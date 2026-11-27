@@ -1,0 +1,973 @@
+{
+  "description": "Historical input and definition provenance for Supplementary M5, transcribed from the archived methodology article, not new primary-study extraction or new v3 calculations.",
+  "source_pdf_relative_path": "standards/GENESIS_Methodology_Article.pdf",
+  "source_pdf_sha256": "9e4ceac5218f60850c85779b4c9539fb7e9412032f715246a7d024f6a59014fc",
+  "actual_source_page_count": 17,
+  "integer_policy": "Only explicitly printed counts; no subtraction to reconstruct failures and no percentages inverted.",
+  "anchor_policy": "Each excerpt has at most 25 whitespace-separated words and was matched to its source page after whitespace normalization.",
+  "verification_actor": "model_assisted_tool_checked",
+  "records": [
+    {
+      "record_id": "A_enrolled",
+      "operator": "A",
+      "study": "Shibasaki",
+      "record_category": "reported_count",
+      "transcribed_values": {
+        "enrolled_embryos": 1109,
+        "experiments": 24
+      },
+      "anchors": [
+        {
+          "source_page": "7",
+          "verbatim_anchor": "The Shibasaki developmental example comprised 1,109 embryos across 24 experiments [1].",
+          "word_count_whitespace": 11,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    },
+    {
+      "record_id": "A_visible_NMB",
+      "operator": "A",
+      "study": "Shibasaki",
+      "record_category": "reported_count",
+      "transcribed_values": {
+        "group": "visible two-cell micronucleus",
+        "N": 503,
+        "M": 368,
+        "B": 77,
+        "unit": "embryo"
+      },
+      "anchors": [
+        {
+          "source_page": "7",
+          "verbatim_anchor": "Among 503 embryos with a visible two-cell micronucleus, 368 were morulae at 48 hours and 77 were blastocysts at 72 hours.",
+          "word_count_whitespace": 21,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    },
+    {
+      "record_id": "A_none_visible_NMB",
+      "operator": "A",
+      "study": "Shibasaki",
+      "record_category": "reported_count",
+      "transcribed_values": {
+        "group": "no visible micronucleus",
+        "N": 606,
+        "M": 566,
+        "B": 359,
+        "unit": "embryo"
+      },
+      "anchors": [
+        {
+          "source_page": "7",
+          "verbatim_anchor": "Corresponding counts without a visible micronucleus were 606, 566 and 359.",
+          "word_count_whitespace": 11,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    },
+    {
+      "record_id": "A_endpoints",
+      "operator": "A",
+      "study": "Shibasaki",
+      "record_category": "endpoint_definition",
+      "transcribed_values": {
+        "morula_hours": 48,
+        "blastocyst_hours": 72,
+        "time_origin": "two-cell imaging assessment"
+      },
+      "anchors": [
+        {
+          "source_page": "7",
+          "verbatim_anchor": "Among 503 embryos with a visible two-cell micronucleus, 368 were morulae at 48 hours and 77 were blastocysts at 72 hours.",
+          "word_count_whitespace": 21,
+          "exact_match_after_whitespace_normalization": true
+        },
+        {
+          "source_page": "7",
+          "verbatim_anchor": "Times are measured from the two-cell imaging assessment.",
+          "word_count_whitespace": 8,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "Recorded assessment times, not newly annotated frame boundaries.",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    },
+    {
+      "record_id": "A_experiment_signs",
+      "operator": "A",
+      "study": "Shibasaki",
+      "record_category": "historical_result_summary",
+      "transcribed_values": {
+        "negative_only_experiments": 23,
+        "total_experiments": 24,
+        "exception_experiment": 16
+      },
+      "anchors": [
+        {
+          "source_page": "7",
+          "verbatim_anchor": "Considered individually, 23 of the 24 experiments admitted only negative differences.",
+          "word_count_whitespace": 11,
+          "exact_match_after_whitespace_normalization": true
+        },
+        {
+          "source_page": "7",
+          "verbatim_anchor": "Experiment 16 admitted −22.22 to +11.11 points.",
+          "word_count_whitespace": 7,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "Historical summary, not a current v3 paper count.",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    },
+    {
+      "record_id": "B_event_flow",
+      "operator": "B",
+      "study": "Mashiko",
+      "record_category": "reported_count",
+      "transcribed_values": {
+        "total_focal_transfers": 75,
+        "focal_pup_recovery": 38,
+        "carrier_only": 27,
+        "neither": 10,
+        "unit": "focal transfer attempt"
+      },
+      "anchors": [
+        {
+          "source_page": "7",
+          "verbatim_anchor": "Mashiko’s principal series contained 75 focal transfers: 38 with a recovered focal pup, 27 with carrier pups only and ten with neither [2].",
+          "word_count_whitespace": 23,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    },
+    {
+      "record_id": "B_failure_linkage",
+      "operator": "B",
+      "study": "Mashiko",
+      "record_category": "missingness_definition",
+      "transcribed_values": {
+        "H_known_unlinked_failures": 10
+      },
+      "anchors": [
+        {
+          "source_page": "7",
+          "verbatim_anchor": "The last ten are known focal failures with missing embryo identities.",
+          "word_count_whitespace": 11,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    },
+    {
+      "record_id": "B_linked_denominator",
+      "operator": "B",
+      "study": "Mashiko",
+      "record_category": "reported_count",
+      "transcribed_values": {
+        "all_focal_transfers": 75,
+        "recipients_with_any_pup": 65
+      },
+      "anchors": [
+        {
+          "source_page": "7",
+          "verbatim_anchor": "changes the denominator from 75 to 65",
+          "word_count_whitespace": 7,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "A directly printed denominator comparison; not reconstructed by summation.",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    },
+    {
+      "record_id": "B_earlier_group",
+      "operator": "B",
+      "study": "Mashiko",
+      "record_category": "reported_count",
+      "transcribed_values": {
+        "group": "first-G4 M1–2",
+        "l_linked": 5,
+        "y_success": 3,
+        "c_capacity": 12
+      },
+      "anchors": [
+        {
+          "source_page": "7",
+          "verbatim_anchor": "Under S1 first-G4 grouping, the combined M1–2 group had five linked transfers and three focal recoveries;",
+          "word_count_whitespace": 16,
+          "exact_match_after_whitespace_normalization": true
+        },
+        {
+          "source_page": "7",
+          "verbatim_anchor": "The available capacities for additional failed transfers were 12, nine and 108.",
+          "word_count_whitespace": 12,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "Capacity bounds eligible candidate membership; it is not an observed additional failure count.",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    },
+    {
+      "record_id": "B_third_group",
+      "operator": "B",
+      "study": "Mashiko",
+      "record_category": "reported_count",
+      "transcribed_values": {
+        "group": "first-G4 M3",
+        "l_linked": 9,
+        "y_success": 3,
+        "c_capacity": 9
+      },
+      "anchors": [
+        {
+          "source_page": "7",
+          "verbatim_anchor": "the M3 group had nine and three.",
+          "word_count_whitespace": 7,
+          "exact_match_after_whitespace_normalization": true
+        },
+        {
+          "source_page": "7",
+          "verbatim_anchor": "The available capacities for additional failed transfers were 12, nine and 108.",
+          "word_count_whitespace": 12,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    },
+    {
+      "record_id": "B_other_group",
+      "operator": "B",
+      "study": "Mashiko",
+      "record_category": "reported_count",
+      "transcribed_values": {
+        "group": "other blastocysts",
+        "l_linked": 51,
+        "y_success": 32,
+        "c_capacity": 108
+      },
+      "anchors": [
+        {
+          "source_page": "7",
+          "verbatim_anchor": "Other blastocysts contributed 51 linked transfers and 32 recoveries.",
+          "word_count_whitespace": 9,
+          "exact_match_after_whitespace_normalization": true
+        },
+        {
+          "source_page": "7",
+          "verbatim_anchor": "The available capacities for additional failed transfers were 12, nine and 108.",
+          "word_count_whitespace": 12,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    },
+    {
+      "record_id": "B_membership",
+      "operator": "B",
+      "study": "Mashiko",
+      "record_category": "candidate_pool_assumption",
+      "transcribed_values": {
+        "focal_transfers": 75,
+        "recorded_blastocysts": 194,
+        "feasible_count_allocations": 65
+      },
+      "anchors": [
+        {
+          "source_page": "7",
+          "verbatim_anchor": "Conditional on all 75 transfers belonging to the 194 recorded blastocysts, 65 group-level count allocations were feasible.",
+          "word_count_whitespace": 17,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "Membership is conditional; enumeration records are not biological observations.",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    },
+    {
+      "record_id": "B_endpoint",
+      "operator": "B",
+      "study": "Mashiko",
+      "record_category": "endpoint_definition",
+      "transcribed_values": {
+        "endpoint": "focal-pup recovery",
+        "assessment": "embryonic day 18.5"
+      },
+      "anchors": [
+        {
+          "source_page": "3",
+          "verbatim_anchor": "the audited outcome is focal-pup recovery at embryonic day 18.5.",
+          "word_count_whitespace": 10,
+          "exact_match_after_whitespace_normalization": true
+        },
+        {
+          "source_page": "3",
+          "verbatim_anchor": "It is not relabelled as postnatal live birth.",
+          "word_count_whitespace": 8,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    },
+    {
+      "record_id": "BC_firstG4",
+      "operator": "B/C",
+      "study": "Mashiko",
+      "record_category": "group_definition",
+      "transcribed_values": {
+        "mitoses": "first three",
+        "criterion": "grade 4 in misalignment or lagging",
+        "membership": "earliest qualifying mitosis"
+      },
+      "anchors": [
+        {
+          "source_page": "3",
+          "verbatim_anchor": "membership is assigned by the earliest of the first three mitoses with grade 4 in either the misalignment or lagging field;",
+          "word_count_whitespace": 21,
+          "exact_match_after_whitespace_normalization": true
+        },
+        {
+          "source_page": "3",
+          "verbatim_anchor": "repeated positive scores do not create additional embryos.",
+          "word_count_whitespace": 8,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    },
+    {
+      "record_id": "C_maximum_grade",
+      "operator": "C",
+      "study": "Mashiko",
+      "record_category": "group_definition",
+      "transcribed_values": {
+        "criterion": "largest recorded score across the misalignment and lagging fields"
+      },
+      "anchors": [
+        {
+          "source_page": "3",
+          "verbatim_anchor": "Maximum grade is the largest recorded score across those fields.",
+          "word_count_whitespace": 10,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "Distinct from first-G4 membership and severity during a specified mitosis.",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    },
+    {
+      "record_id": "B_support",
+      "operator": "B",
+      "study": "Mashiko",
+      "record_category": "reported_count",
+      "transcribed_values": {
+        "earlier_linked_transfers": 5,
+        "actual_first_G4_mitosis": "M2",
+        "imaging_dates": 1
+      },
+      "anchors": [
+        {
+          "source_page": "7",
+          "verbatim_anchor": "All five linked transfers in the earlier group came from M2 cases on one imaging date,",
+          "word_count_whitespace": 16,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    },
+    {
+      "record_id": "B_q0",
+      "operator": "B",
+      "study": "Mashiko",
+      "record_category": "conditional_scenario",
+      "transcribed_values": {
+        "q": 0,
+        "remaining_allocations": 10
+      },
+      "anchors": [
+        {
+          "source_page": "7",
+          "verbatim_anchor": "If that total were zero, ten allocations would remain and the interval would be +26.67 to +43.33 points.",
+          "word_count_whitespace": 18,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "Hypothetical recovered subtotal, not an observed recovery.",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    },
+    {
+      "record_id": "B_q5",
+      "operator": "B",
+      "study": "Mashiko",
+      "record_category": "conditional_scenario",
+      "transcribed_values": {
+        "q": 5,
+        "remaining_allocations": 6
+      },
+      "anchors": [
+        {
+          "source_page": "7",
+          "verbatim_anchor": "A total of five would leave six allocations and −3.33 to +8.57 points.",
+          "word_count_whitespace": 13,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "Hypothetical recovered subtotal, not an observed recovery.",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    },
+    {
+      "record_id": "B_q10",
+      "operator": "B",
+      "study": "Mashiko",
+      "record_category": "conditional_scenario",
+      "transcribed_values": {
+        "q": 10,
+        "remaining_allocations": 1
+      },
+      "anchors": [
+        {
+          "source_page": "7–8",
+          "verbatim_anchor": "A total of ten would leave one allocation and −13.33 points.",
+          "word_count_whitespace": 11,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "Hypothetical recovered subtotal, not an observed recovery.",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    },
+    {
+      "record_id": "C_earlier_dates",
+      "operator": "C",
+      "study": "Mashiko",
+      "record_category": "batch_definition",
+      "transcribed_values": {
+        "period": 0,
+        "imaging_dates": [
+          "20 July 2018",
+          "13 August 2018"
+        ]
+      },
+      "anchors": [
+        {
+          "source_page": "5",
+          "verbatim_anchor": "period 0 contains 20 July and 13 August 2018,",
+          "word_count_whitespace": 9,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "Year applies to both printed dates; these are imaging dates.",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    },
+    {
+      "record_id": "C_later_dates",
+      "operator": "C",
+      "study": "Mashiko",
+      "record_category": "batch_definition",
+      "transcribed_values": {
+        "period": 1,
+        "imaging_dates": [
+          "20 August 2018",
+          "10 September 2018"
+        ]
+      },
+      "anchors": [
+        {
+          "source_page": "5",
+          "verbatim_anchor": "period 1 contains 20 August and 10 September 2018.",
+          "word_count_whitespace": 9,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    },
+    {
+      "record_id": "C_scenario_set",
+      "operator": "C",
+      "study": "Mashiko",
+      "record_category": "grading_scenario",
+      "transcribed_values": {
+        "baseline": "S1",
+        "single_recovery_alternatives": 2
+      },
+      "anchors": [
+        {
+          "source_page": "5",
+          "verbatim_anchor": "The scenario set comprises S1 and two alternative",
+          "word_count_whitespace": 8,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    },
+    {
+      "record_id": "C_regrade_earlier",
+      "operator": "C",
+      "study": "Mashiko",
+      "record_category": "grading_scenario",
+      "transcribed_values": {
+        "record_status": "recovered",
+        "from_grade": 2,
+        "to_grade": 1,
+        "period": "earlier"
+      },
+      "anchors": [
+        {
+          "source_page": "5",
+          "verbatim_anchor": "one moves a recovered grade-2 record to grade 1 in the earlier period;",
+          "word_count_whitespace": 13,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "Scenario restriction, not adjudication of a named embryo.",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    },
+    {
+      "record_id": "C_regrade_later",
+      "operator": "C",
+      "study": "Mashiko",
+      "record_category": "grading_scenario",
+      "transcribed_values": {
+        "record_status": "recovered",
+        "from_grade": 2,
+        "to_grade": 1,
+        "period": "later"
+      },
+      "anchors": [
+        {
+          "source_page": "5",
+          "verbatim_anchor": "one moves a recovered grade-2 record to grade 1 in the earlier period;",
+          "word_count_whitespace": 13,
+          "exact_match_after_whitespace_normalization": true
+        },
+        {
+          "source_page": "5",
+          "verbatim_anchor": "the other makes that move in the later period.",
+          "word_count_whitespace": 9,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    },
+    {
+      "record_id": "C_scenario_constraints",
+      "operator": "C",
+      "study": "Mashiko",
+      "record_category": "grading_scenario",
+      "transcribed_values": {
+        "alternatives": "evaluated separately",
+        "unlinked_candidate_grades": "fixed",
+        "identified_embryo_correction": "none assigned"
+      },
+      "anchors": [
+        {
+          "source_page": "5",
+          "verbatim_anchor": "Each alternative is evaluated separately, with unlinked candidate grades fixed.",
+          "word_count_whitespace": 10,
+          "exact_match_after_whitespace_normalization": true
+        },
+        {
+          "source_page": "5",
+          "verbatim_anchor": "No identified embryo is assigned a correction.",
+          "word_count_whitespace": 7,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    },
+    {
+      "record_id": "C_configuration_count",
+      "operator": "C",
+      "study": "Mashiko",
+      "record_category": "historical_result_summary",
+      "transcribed_values": {
+        "scenario_allocation_records": 58320,
+        "grading_scenarios": 3
+      },
+      "anchors": [
+        {
+          "source_page": "8",
+          "verbatim_anchor": "The period-by-grade analysis spans 58,320 allocation records across the three grading scenarios;",
+          "word_count_whitespace": 12,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "Computational configurations, not experiments or all possible date-by-grade assignments.",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    },
+    {
+      "record_id": "C_source_max1",
+      "operator": "C",
+      "study": "Mashiko",
+      "record_category": "historical_source_comparison",
+      "transcribed_values": {
+        "classification": "maximum grade 1",
+        "figure_successes": 13,
+        "figure_denominator": 19,
+        "S1_successes": 12,
+        "S1_denominator": 18
+      },
+      "anchors": [
+        {
+          "source_page": "8",
+          "verbatim_anchor": "For maximum grades 1 and 2, the published figure recorded 13/19 and 8/15 focal recoveries, compared with 12/18 and 9/16 in S1.",
+          "word_count_whitespace": 22,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "Historical comparison only; not part of the current eight pending internal_reporting records.",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    },
+    {
+      "record_id": "C_source_max2",
+      "operator": "C",
+      "study": "Mashiko",
+      "record_category": "historical_source_comparison",
+      "transcribed_values": {
+        "classification": "maximum grade 2",
+        "figure_successes": 8,
+        "figure_denominator": 15,
+        "S1_successes": 9,
+        "S1_denominator": 16
+      },
+      "anchors": [
+        {
+          "source_page": "8",
+          "verbatim_anchor": "For maximum grades 1 and 2, the published figure recorded 13/19 and 8/15 focal recoveries, compared with 12/18 and 9/16 in S1.",
+          "word_count_whitespace": 22,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "Historical comparison only; not part of the current eight pending internal_reporting records.",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    },
+    {
+      "record_id": "C_source_mitosis2grade2",
+      "operator": "C",
+      "study": "Mashiko",
+      "record_category": "historical_source_comparison",
+      "transcribed_values": {
+        "classification": "second-mitosis grade 2",
+        "figure_successes": 6,
+        "figure_denominator": 10,
+        "S1_successes": 5,
+        "S1_denominator": 9
+      },
+      "anchors": [
+        {
+          "source_page": "8",
+          "verbatim_anchor": "For second-mitosis grades 2 and 4, the figure recorded 6/10 and 2/4, compared with 5/9 and 3/5.",
+          "word_count_whitespace": 17,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "Historical comparison only; not part of the current eight pending internal_reporting records.",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    },
+    {
+      "record_id": "C_source_mitosis2grade4",
+      "operator": "C",
+      "study": "Mashiko",
+      "record_category": "historical_source_comparison",
+      "transcribed_values": {
+        "classification": "second-mitosis grade 4",
+        "figure_successes": 2,
+        "figure_denominator": 4,
+        "S1_successes": 3,
+        "S1_denominator": 5
+      },
+      "anchors": [
+        {
+          "source_page": "8",
+          "verbatim_anchor": "For second-mitosis grades 2 and 4, the figure recorded 6/10 and 2/4, compared with 5/9 and 3/5.",
+          "word_count_whitespace": 17,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "Historical comparison only; not part of the current eight pending internal_reporting records.",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    },
+    {
+      "record_id": "D1_Ajduk_arms",
+      "operator": "D1",
+      "study": "Ajduk",
+      "record_category": "benchmark_input",
+      "transcribed_values": {
+        "arm1_successes": 21,
+        "arm1_total": 24,
+        "arm0_successes": 6,
+        "arm0_total": 19,
+        "source_endpoint_label": "late-endpoint pups"
+      },
+      "anchors": [
+        {
+          "source_page": "8",
+          "verbatim_anchor": "Complete comparison arms yielded 21/24 versus 6/19 late-endpoint pups in Ajduk and 39/55 versus 13/55 live births in Yanez [5,6].",
+          "word_count_whitespace": 20,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "No subtraction used to create failure counts; only explicitly printed counts are transcribed.",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    },
+    {
+      "record_id": "D1_Yanez_arms",
+      "operator": "D1",
+      "study": "Yanez",
+      "record_category": "benchmark_input",
+      "transcribed_values": {
+        "arm1_successes": 39,
+        "arm1_total": 55,
+        "arm0_successes": 13,
+        "arm0_total": 55,
+        "source_endpoint_label": "live births"
+      },
+      "anchors": [
+        {
+          "source_page": "8",
+          "verbatim_anchor": "Complete comparison arms yielded 21/24 versus 6/19 late-endpoint pups in Ajduk and 39/55 versus 13/55 live births in Yanez [5,6].",
+          "word_count_whitespace": 20,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    },
+    {
+      "record_id": "D1_mask_counts",
+      "operator": "D1",
+      "study": "Ajduk; Yanez",
+      "record_category": "historical_result_summary",
+      "transcribed_values": {
+        "Ajduk": 56,
+        "Yanez": 731
+      },
+      "anchors": [
+        {
+          "source_page": "8",
+          "verbatim_anchor": "Enumerating failure-label masks gave 56 and 731 count patterns.",
+          "word_count_whitespace": 9,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "Historical enumeration outputs, not source-study sample sizes.",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    },
+    {
+      "record_id": "D1_information",
+      "operator": "D1",
+      "study": "Generic benchmark contract",
+      "record_category": "information_restriction",
+      "transcribed_values": {
+        "auditor_receives": [
+          "successes",
+          "remaining linked denominators",
+          "hidden failure total"
+        ],
+        "auditor_does_not_receive": [
+          "original group totals",
+          "actual hidden group counts"
+        ]
+      },
+      "anchors": [
+        {
+          "source_page": "6",
+          "verbatim_anchor": "The original group totals and the actual hidden group counts are withheld from that procedure.",
+          "word_count_whitespace": 15,
+          "exact_match_after_whitespace_normalization": true
+        },
+        {
+          "source_page": "6",
+          "verbatim_anchor": "The auditing procedure receives only the successes, the remaining linked denominators",
+          "word_count_whitespace": 11,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "A deliberate benchmark information restriction, not a claim of actual source missingness.",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    },
+    {
+      "record_id": "D2_outcomes",
+      "operator": "D2",
+      "study": "Currie",
+      "record_category": "reported_count",
+      "transcribed_values": {
+        "heartbeat_positive": 80,
+        "heartbeat_negative": 76,
+        "unit": "selected transfer"
+      },
+      "anchors": [
+        {
+          "source_page": "8",
+          "verbatim_anchor": "Currie’s selected human transfer set comprised 80 heartbeat-positive and 76 heartbeat-negative transfers [7].",
+          "word_count_whitespace": 13,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    },
+    {
+      "record_id": "D2_window",
+      "operator": "D2",
+      "study": "Currie",
+      "record_category": "endpoint_definition",
+      "transcribed_values": {
+        "endpoint": "heartbeat",
+        "weeks": 7,
+        "cohort": "selected transfers"
+      },
+      "anchors": [
+        {
+          "source_page": "3",
+          "verbatim_anchor": "Currie’s endpoint is a heartbeat at seven weeks among selected transfers.",
+          "word_count_whitespace": 11,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    },
+    {
+      "record_id": "D2_broad_variant",
+      "operator": "D2",
+      "study": "Currie",
+      "record_category": "phenotype_input",
+      "transcribed_values": {
+        "rule": "published broad variant",
+        "known_positive_in_S": 28,
+        "known_negative_in_S": 45,
+        "unknown_in_S": 7
+      },
+      "anchors": [
+        {
+          "source_page": "8",
+          "verbatim_anchor": "Under the published broad-variant definition, the heartbeat-positive records contained 28 phenotype-positive, 45 negative and seven unknown labels.",
+          "word_count_whitespace": 17,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    },
+    {
+      "record_id": "D2_both_cells",
+      "operator": "D2",
+      "study": "Currie",
+      "record_category": "phenotype_input",
+      "transcribed_values": {
+        "rule": "measurements required in both cells",
+        "known_positive_in_S": 28,
+        "known_negative_in_S": 44,
+        "unknown_in_S": 8
+      },
+      "anchors": [
+        {
+          "source_page": "8",
+          "verbatim_anchor": "Requiring measurements in both cells changed the heartbeat-positive counts to 28, 44 and eight",
+          "word_count_whitespace": 14,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    },
+    {
+      "record_id": "D2_small_nucleus",
+      "operator": "D2",
+      "study": "Currie",
+      "record_category": "phenotype_input",
+      "transcribed_values": {
+        "rule": "any measured nucleus below 10 micrometres",
+        "threshold_um": 10,
+        "known_positive_in_S": 9,
+        "known_negative_in_S": 63,
+        "unknown_in_S": 8
+      },
+      "anchors": [
+        {
+          "source_page": "8–9",
+          "verbatim_anchor": "Defining the phenotype as any measured nucleus below 10 µm gave nine, 63 and eight,",
+          "word_count_whitespace": 15,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    },
+    {
+      "record_id": "D2_unresolved_failure_labels",
+      "operator": "D2",
+      "study": "Currie",
+      "record_category": "information_restriction",
+      "transcribed_values": {
+        "phenotype_labels_among_heartbeat_negative": "all allowed to vary"
+      },
+      "anchors": [
+        {
+          "source_page": "8",
+          "verbatim_anchor": "Allowing the unknown labels and all phenotype labels among heartbeat-negative transfers to vary",
+          "word_count_whitespace": 13,
+          "exact_match_after_whitespace_normalization": true
+        }
+      ],
+      "scope_note": "An analysis information restriction, not an observed phenotype assignment.",
+      "provenance_type": "transcribed_from_archived_methodology_document",
+      "current_v3_result": false
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "source_response_path": "References/api_responses/M24.doi.json",
+  "source_sha256": "34da174dc76e2ba47653e31d2384b566b17b6f02287aab9b123957e6f1556b0d",
+  "source_url": "https://api.crossref.org/works/10.1371%2Fjournal.pmed.1001885",
+  "http_status": 200,
+  "retrieved_at_utc": "2026-11-26T03:16:05.016832+00:00",
+  "retrieval_mode": "live_official_api"
+}

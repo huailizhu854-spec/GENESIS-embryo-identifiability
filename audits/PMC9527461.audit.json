@@ -1,0 +1,638 @@
+{
+  "paper_id": "10.1093/humrep/deac181",
+  "metadata": {
+    "pmcid": "PMC9527461",
+    "doi": "10.1093/humrep/deac181",
+    "title": "Progesterone supplementation in natural cycles improves live birth rates after embryo transfer of frozen-thawed embryos—a randomized controlled trial",
+    "journal": "Human Reproduction",
+    "year": 2022,
+    "publication_year_basis": "Electronic publication year in the frozen JATS front matter; issue/collection year may differ.",
+    "species": "human",
+    "primary_claim_direction": "positive",
+    "primary_claim_verbatim": "Supplementation with vaginal tablets of progesterone after frozen-thawed embryo transfer in natural cycles significantly improves the number of live births.",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/front[1]/article-meta[1]/abstract[1]/sec[2]/p[1]",
+      "verbatim_anchor": "Supplementation with vaginal tablets of progesterone after frozen-thawed embryo transfer in natural cycles significantly improves the number of live births.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/front[1]/article-meta[1]/abstract[1]/sec[2]/p[1]"
+      }
+    },
+    "claim_direction_note": "主结论为孕酮补充提高自然周期冻胚移植后的活产；正文 Table III 的 PP 队列与另行 ITT 分析分开。",
+    "source_files": [
+      {
+        "path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+        "role": "frozen_article_fulltext_jats",
+        "sha256": "dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d"
+      }
+    ],
+    "in_original_methodology_paper": false,
+    "evidence_channel": "body_jats_table_wrap",
+    "frozen_sampling_species": "human",
+    "journal_tier": "Tier 2",
+    "frozen_failure_category": "no_verified_numeric_supplement",
+    "frozen_failure_detail": "no_discoverable_numeric_attachment",
+    "species_verification": {
+      "status": "target_species_confirmed",
+      "actual_species": "human",
+      "cohort_scope": "接受自然周期冻胚移植的人类女性；活产事件按参与者计，双胎不作两个成功事件。",
+      "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "In the present study, 672 infertile women were invited to participate in this RCT. Of these, 500 study entries (74.2%)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]"
+      }
+    },
+    "selection_reason": "按文中指定 primary outcome 选择 Table III 的 live birth；使用该表主要 PP 分析而非另行 ITT 或按胚胎日龄亚组，不择较大效应。",
+    "audit_scope_note": "Checklist coding covers the frozen article text and body-table reporting. Operator inputs cover the explicitly selected same-cohort benchmark only; other endpoints and subgroups are not claimed to have been exhaustively extracted. No original images were reannotated.",
+    "original_failure_preserved": true,
+    "recovery_origin": "attachment_gate",
+    "coding_provenance": {
+      "method": "AI-assisted full-text coding followed by deterministic source replay",
+      "independent_human_review_completed": false,
+      "frozen_rules_changed": false
+    },
+    "body_table_admission": {
+      "unit": "participant",
+      "endpoint": "live birth from 22+0 weeks of pregnancy",
+      "cohort": "Per-protocol natural-cycle FET participants",
+      "n_total": 243,
+      "y_success": 83,
+      "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2] ; denominator /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]",
+      "verbatim_anchor": "83 of 243 (34.2%)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]"
+      },
+      "additional_evidence": [
+        {
+          "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]",
+          "verbatim_anchor": "83 of 243 (34.2%)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]"
+          }
+        },
+        {
+          "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/caption[1]",
+          "verbatim_anchor": "Pregnancy outcomes in treated and control groups (n = 488).",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/caption[1]"
+          }
+        }
+      ],
+      "four_conditions": {
+        "target_endpoint": true,
+        "analysis_unit": true,
+        "same_cohort_integer_numerator": true,
+        "direct_integer_denominator": true
+      },
+      "numerator_evidence": {
+        "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]",
+        "verbatim_anchor": "83 of 243 (34.2%)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]"
+        },
+        "pattern": "(\\d+) of (\\d+)",
+        "group": 1
+      },
+      "denominator_evidence": {
+        "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]",
+        "verbatim_anchor": "83 of 243 (34.2%)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]"
+        },
+        "pattern": "(\\d+) of (\\d+)",
+        "group": 2
+      },
+      "note": "Directly printed integer numerator and denominator with same-cohort table context; values are not reconstructed from percentages."
+    }
+  },
+  "checklist_audit": [
+    {
+      "item_id": 1,
+      "item_name": "source_and_version",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/back[1]/sec[1]",
+      "verbatim_anchor": "Data AvailabilityThe data underlying this article will be shared on reasonable request to the corresponding author.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/back[1]/sec[1]"
+      },
+      "deficiency_note": "数据按请求提供；论文和临床试验标识明确，未公开可重放原始数据版本及校验和。"
+    },
+    {
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage",
+      "status": "reported",
+      "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "The included women were randomized into two groups, by use of numbered opaque sealed envelopes stratified in blocks of 10.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+      },
+      "deficiency_note": "规定每位女性仅一次参加并在 FET 后分组；正文区分单双胚胎移植，活产按患者计数。"
+    },
+    {
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[2]",
+      "verbatim_anchor": "Exclusion criteria were women who did not want to participate in the study or those who had adverse effects from",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[2]"
+      },
+      "deficiency_note": "列出排除与重复入组处理，PP 与 ITT 均有报告；不同记录字段的缺失未逐条关联到最终结局。"
+    },
+    {
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule",
+      "status": "reported",
+      "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "The included women were randomized into two groups, by use of numbered opaque sealed envelopes stratified in blocks of 10.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+      },
+      "deficiency_note": "随机分组、治疗起止和对照定义可复核；胚胎质量分级另有明确说明。"
+    },
+    {
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window",
+      "status": "reported",
+      "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[2]/sec[7]/p[1]",
+      "verbatim_anchor": "The primary outcome was LBR. Secondary outcome measures were pregnancy, biochemical pregnancy, clinical pregnancy and miscarriage rate, and if there",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[7]/p[1]"
+      },
+      "deficiency_note": "妊娠、临床妊娠、流产、活产定义及孕周阈值明确。"
+    },
+    {
+      "item_id": 6,
+      "item_name": "two_stage_margins",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]",
+      "verbatim_anchor": "Table IIIPregnancy outcomes in treated and control groups (n = 488).OutcomeTreatedControls P-valueOR95 % CIPregnancy rate104 of 243 (42.8%)83 of 245",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]"
+      },
+      "deficiency_note": "妊娠到活产的阶段整数可读，但属于已知嵌套结局；无逐实验胚胎 N/M/B 非配对设计。"
+    },
+    {
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "The included women were randomized into two groups, by use of numbered opaque sealed envelopes stratified in blocks of 10.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+      },
+      "deficiency_note": "报告电话或病历补齐妊娠结局程序以及按组结局；未另列身份失联失败池。"
+    },
+    {
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]",
+      "verbatim_anchor": "Table IIIPregnancy outcomes in treated and control groups (n = 488).OutcomeTreatedControls P-valueOR95 % CIPregnancy rate104 of 243 (42.8%)83 of 245",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]"
+      },
+      "deficiency_note": "PP 分母直接列于每个终点；缺少用于失联失败容量审计的候选分配表。"
+    },
+    {
+      "item_id": 9,
+      "item_name": "batch_and_clustering",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[3]/sec[2]/p[3]",
+      "verbatim_anchor": "There was no significant difference in the number of live births between the two centres, 48 of 193 (24.9%) at",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[2]/p[3]"
+      },
+      "deficiency_note": "两中心在不同时间段招募且胚胎阶段构成不同，中心结局合计可见；正文未提供中心×治疗组完整交叉计数。"
+    },
+    {
+      "item_id": 10,
+      "item_name": "source_reconciliation",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[3]/sec[2]/p[1]",
+      "verbatim_anchor": "LBR was significantly improved by progesterone supplementation. In the progesterone supplemented group, 83 of 243 patients (34.2%) and in the",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[2]/p[1]"
+      },
+      "deficiency_note": "Table III 活产整数与 Results 核对一致；Table IV 中不同亚组及血清检测分母不合并，未检查未缓存附表。"
+    },
+    {
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[3]/sec[4]/p[3]",
+      "verbatim_anchor": "There was no difference in LBR between women in the control group with serum progesterone ≤29 nmol/l, 22 of 90",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[4]/p[3]"
+      },
+      "deficiency_note": "给出血清孕酮阈值分层，但未逐结局组独立标记未知表型数；不以总数相减补数。"
+    },
+    {
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification",
+      "status": "unreported",
+      "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[2]/sec[8]/p[3]",
+      "verbatim_anchor": "Differences in descriptive data between study groups were analysed by use of Mann–Whitney Rank-Sum test or Student’s T-test. Comparison of",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[8]/p[3]"
+      },
+      "deficiency_note": "原文给出统计检验而未给部分识别可行域及审计代码入口。"
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": false,
+      "reason": "所选临床妊娠、流产和活产是已知嵌套参与者结局；不将其当作无结构限制的未配对胚胎阶段。",
+      "execution_status": "not_applicable",
+      "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]",
+      "verbatim_anchor": "Table IIIPregnancy outcomes in treated and control groups (n = 488).OutcomeTreatedControls P-valueOR95 % CIPregnancy rate104 of 243 (42.8%)83 of 245",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]"
+      },
+      "unit": "participant",
+      "strata": []
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "reason": "未报告组标签缺失但已知失败的事件池；已排除对象和潜在表型缺失不能充作 H。",
+      "execution_status": "not_applicable",
+      "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]",
+      "verbatim_anchor": "Table IIIPregnancy outcomes in treated and control groups (n = 488).OutcomeTreatedControls P-valueOR95 % CIPregnancy rate104 of 243 (42.8%)83 of 245",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]"
+      },
+      "endpoint": "live birth from 22+0 weeks of pregnancy",
+      "H_unlinked_known_failures": null,
+      "groups": []
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "reason": "正文与 Table III 的活产整数可内部核对；中心时期混杂仅能记录，不能凭聚合值构造中心×治疗组分解。",
+      "execution_status": "ready",
+      "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]",
+      "verbatim_anchor": "Table IIIPregnancy outcomes in treated and control groups (n = 488).OutcomeTreatedControls P-valueOR95 % CIPregnancy rate104 of 243 (42.8%)83 of 245",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]"
+      },
+      "batch_variable": "centre and recruitment period",
+      "batches_and_strata": [],
+      "source_discrepancies": [],
+      "submode_status": {
+        "source_reconciliation": "internal_reporting_review_performed",
+        "batch_decomposition": "applicable_missing_inputs"
+      },
+      "source_reconciliation_status": "limited_internal_comparison_only",
+      "reconciliation_scope": {
+        "evidence_channel": "body_jats_table_wrap",
+        "scope": "Only the specifically listed JATS table/text/caption comparisons were checked. No external workbook or image transcription was used.",
+        "external_source_workbook_checked": false
+      },
+      "reconciliation_records": [
+        {
+          "metric": "PP live birth: Table III versus Results",
+          "result": "matched_exactly",
+          "comparison": "The selected treated and control integer pairs are repeated in the Results; ITT pairs are a different analysis population.",
+          "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]",
+          "verbatim_anchor": "83 of 243 (34.2%)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]"
+          },
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[3]/sec[2]/p[1]",
+            "verbatim_anchor": "LBR was significantly improved by progesterone supplementation. In the progesterone supplemented group, 83 of 243 patients (34.2%) and in the",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[2]/p[1]"
+            }
+          }
+        },
+        {
+          "metric": "PP control live birth: Table III versus Results",
+          "result": "matched_exactly",
+          "comparison": "The control pair is retained without substituting the ITT denominator.",
+          "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[3]",
+          "verbatim_anchor": "59 of 245 (24.1%)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[3]"
+          },
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[3]/sec[2]/p[1]",
+            "verbatim_anchor": "LBR was significantly improved by progesterone supplementation. In the progesterone supplemented group, 83 of 243 patients (34.2%) and in the",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[2]/p[1]"
+            }
+          }
+        }
+      ],
+      "missing_inputs": [
+        "Centre-by-treatment live birth integers, stage composition and linkage keys."
+      ]
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "reason": "两组同单位、同观察窗的原文整数 n/y 可构造已报告结局基准的合成失败标签掩蔽实验；这不是对该研究真实失联频率的估计。",
+      "execution_status": "ready",
+      "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]",
+      "verbatim_anchor": "Table IIIPregnancy outcomes in treated and control groups (n = 488).OutcomeTreatedControls P-valueOR95 % CIPregnancy rate104 of 243 (42.8%)83 of 245",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]"
+      },
+      "unit": "participant",
+      "submode": "D1_masking",
+      "D1_arms": [
+        {
+          "unit": "participant",
+          "endpoint": "live birth from 22+0 weeks of pregnancy",
+          "cohort": "Per-protocol natural-cycle FET participants",
+          "n_total": 243,
+          "y_success": 83,
+          "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2] ; denominator /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]",
+          "verbatim_anchor": "83 of 243 (34.2%)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]",
+              "verbatim_anchor": "83 of 243 (34.2%)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/caption[1]",
+              "verbatim_anchor": "Pregnancy outcomes in treated and control groups (n = 488).",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/caption[1]"
+              }
+            }
+          ],
+          "group_id": "1",
+          "group_label": "Progesterone vaginal tablets",
+          "group_role": "intervention",
+          "group_role_note": "The group role records the reported comparison; it does not establish a causal estimand.",
+          "derived_from_pct": false
+        },
+        {
+          "unit": "participant",
+          "endpoint": "live birth from 22+0 weeks of pregnancy",
+          "cohort": "Per-protocol natural-cycle FET participants",
+          "n_total": 245,
+          "y_success": 59,
+          "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[3] ; denominator /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[3]",
+          "verbatim_anchor": "59 of 245 (24.1%)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[3]"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[3]",
+              "verbatim_anchor": "59 of 245 (24.1%)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[3]"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/caption[1]",
+              "verbatim_anchor": "Pregnancy outcomes in treated and control groups (n = 488).",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/caption[1]"
+              }
+            }
+          ],
+          "group_id": "0",
+          "group_label": "No progesterone treatment",
+          "group_role": "control",
+          "group_role_note": "The group role records the reported comparison; it does not establish a causal estimand.",
+          "derived_from_pct": false
+        }
+      ],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "positive",
+      "benchmark_claim_direction": "positive",
+      "selection_reason": "按文中指定 primary outcome 选择 Table III 的 live birth；使用该表主要 PP 分析而非另行 ITT 或按胚胎日龄亚组，不择较大效应。",
+      "D2_status": "not_applied_to_selected_exposure_contrast",
+      "D2_note": "No outcome-by-phenotype missingness table is asserted for the selected treatment/exposure contrast. Unmeasured phenotypes are not equated with negative outcomes.",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": true,
+        "reason": "Author primary claim and selected live-birth benchmark have positive direction; any threshold remains a synthetic label-masking result conditional on the reported PP cohort."
+      },
+      "complete_benchmark_note": "The reported aggregate endpoint defines the benchmark. Hypothetical masking concerns group labels of known benchmark failures, not an estimate of actual missing outcomes.",
+      "complete_benchmark_evidence": {
+        "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+        "verbatim_anchor": "the pregnancies were followed up until the end of pregnancy, regardless of pregnancy outcome.",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+        }
+      },
+      "masking_threshold_recheck": {
+        "kappa_id": null,
+        "value_kind": "audit_computation",
+        "status": "not_computed_in_count_extraction",
+        "note": "No observed count is inferred from a masking computation. A strictly positive full-benchmark contrast and known-outcome benchmark are prerequisites."
+      }
+    }
+  },
+  "human_verification_flags": [
+    "PP 与 ITT 及按胚胎阶段分析的分母不可混用；双胎活产按一位患者成功处理。",
+    "中心与招募时间重合；正文只给中心合计，不能据此跑 Kitagawa 分解。",
+    "Table IV 的血清检测子集与移植日龄子集口径仍需人工分开复核，不先推定为计数分歧。"
+  ],
+  "count_evidence": [
+    {
+      "field": "/metadata/body_table_admission/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]",
+      "pattern": "(\\d+) of (\\d+)",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/metadata/body_table_admission/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]",
+      "pattern": "(\\d+) of (\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]",
+      "pattern": "(\\d+) of (\\d+)",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]",
+      "pattern": "(\\d+) of (\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[3]",
+      "pattern": "(\\d+) of (\\d+)",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[3]",
+      "pattern": "(\\d+) of (\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    }
+  ],
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "not_separately_enumerated",
+      "note": "治疗组结局表完整列出选定 PP 分母，身份失联数未单列。",
+      "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]",
+      "verbatim_anchor": "Table IIIPregnancy outcomes in treated and control groups (n = 488).OutcomeTreatedControls P-valueOR95 % CIPregnancy rate104 of 243 (42.8%)83 of 245",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]"
+      }
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "not_separately_enumerated",
+      "note": "结局未主动回报时从病历或电话查询；原文未另报最终未知结局数。",
+      "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "The included women were randomized into two groups, by use of numbered opaque sealed envelopes stratified in blocks of 10.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+      }
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "outside_selected_cohort",
+      "note": "入组分配发生在 FET 后；入组前未移植候选不在此参与者队列，不填零。",
+      "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "The included women were randomized into two groups, by use of numbered opaque sealed envelopes stratified in blocks of 10.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+      }
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "not_separately_enumerated",
+      "note": "低质量复苏胚胎可被新的胚胎替换，未给逐胚胎阶段失败总数。",
+      "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[1]",
+      "verbatim_anchor": "All cleavage stage embryos were slow frozen and all blastocysts were vitrified. The embryo quality was assessed before embryo freezing",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[1]"
+      }
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "not_separately_enumerated",
+      "note": "血清阈值分析分母与主结局分母不同，未明示每个结局组的表型缺失总数。",
+      "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[3]/sec[4]/p[3]",
+      "verbatim_anchor": "There was no difference in LBR between women in the control group with serum progesterone ≤29 nmol/l, 22 of 90",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[4]/p[3]"
+      }
+    }
+  }
+}

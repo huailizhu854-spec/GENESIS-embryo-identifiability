@@ -1,0 +1,783 @@
+{
+  "paper_id": "10.1038/s41556-025-01823-6",
+  "metadata": {
+    "pmcid": "PMC12807875",
+    "doi": "10.1038/s41556-025-01823-6",
+    "title": "Escape from X inactivation is directly modulated by Xist noncoding RNA.",
+    "journal": "Nature Cell Biology",
+    "year": 2026,
+    "species": "mouse",
+    "frozen_sampling_species": "mouse",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "source_files": [
+      {
+        "path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+        "sha256": "df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9",
+        "original_filename": "PMC12807875.1.xml",
+        "role": "frozen_article_fulltext_jats",
+        "pmc_version": 1
+      },
+      {
+        "path": "downloads_full/objects/6ec8b3dafb7f90b9e6115246aa672b05c3a3473a275de3f303ba31a58e1f5f48.xlsx",
+        "sha256": "6ec8b3dafb7f90b9e6115246aa672b05c3a3473a275de3f303ba31a58e1f5f48",
+        "original_filename": "41556_2025_1823_MOESM11_ESM.xlsx",
+        "role": "frozen_source_data_workbook",
+        "pmc_version": 1
+      },
+      {
+        "path": "downloads_full/objects/486956839eb402f13134c26aa4497f67b1e0c8d3764b8fe3f54340d10fb1b29d.xlsx",
+        "sha256": "486956839eb402f13134c26aa4497f67b1e0c8d3764b8fe3f54340d10fb1b29d",
+        "original_filename": "41556_2025_1823_MOESM12_ESM.xlsx",
+        "role": "frozen_source_data_workbook",
+        "pmc_version": 1
+      },
+      {
+        "path": "downloads_full/objects/5dbaadbb529d1ed6493e2760eaa277155898b46140df4c3e32b6b1739fc386a7.xlsx",
+        "sha256": "5dbaadbb529d1ed6493e2760eaa277155898b46140df4c3e32b6b1739fc386a7",
+        "original_filename": "41556_2025_1823_MOESM13_ESM.xlsx",
+        "role": "frozen_source_data_workbook",
+        "pmc_version": 1
+      },
+      {
+        "path": "downloads_full/objects/f9665b231c8966dcfd441cdcc8d6c4da4ab246182a80096c7d9c24b276699c2d.xlsx",
+        "sha256": "f9665b231c8966dcfd441cdcc8d6c4da4ab246182a80096c7d9c24b276699c2d",
+        "original_filename": "41556_2025_1823_MOESM14_ESM.xlsx",
+        "role": "frozen_source_data_workbook",
+        "pmc_version": 1
+      },
+      {
+        "path": "supplemental_fetched_objects/b12f3e6a1aa5e3ea27c2ff5fb9b4302f1c4a204284b60a6d4322d6ab87125e4d.xlsx",
+        "sha256": "b12f3e6a1aa5e3ea27c2ff5fb9b4302f1c4a204284b60a6d4322d6ab87125e4d",
+        "original_filename": "41556_2025_1823_MOESM4_ESM.xlsx",
+        "role": "round2_supplemental_source_object",
+        "pmc_version": 1
+      },
+      {
+        "path": "supplemental_fetched_objects/6364c8787fb35864fb9f6e2388493b93f5b748886227cd31f4568ed52a40a027.xlsx",
+        "sha256": "6364c8787fb35864fb9f6e2388493b93f5b748886227cd31f4568ed52a40a027",
+        "original_filename": "41556_2025_1823_MOESM23_ESM.xlsx",
+        "role": "round2_supplemental_source_object",
+        "pmc_version": 1
+      },
+      {
+        "path": "supplemental_fetched_objects/4928168cd43ae16f9573b6ece17b07a9c64e1b3b5a446c44cfb49ab0f6a640eb.pdf",
+        "sha256": "4928168cd43ae16f9573b6ece17b07a9c64e1b3b5a446c44cfb49ab0f6a640eb",
+        "original_filename": "41556_2025_1823_MOESM1_ESM.pdf",
+        "role": "round2_supplemental_source_object",
+        "pmc_version": 1
+      },
+      {
+        "path": "supplemental_fetched_objects/55b0d894977ec280f1932661170beec5446bcdbb63623ee790d5dd913c0998b3.xlsx",
+        "sha256": "55b0d894977ec280f1932661170beec5446bcdbb63623ee790d5dd913c0998b3",
+        "original_filename": "41556_2025_1823_MOESM5_ESM.xlsx",
+        "role": "round2_supplemental_source_object",
+        "pmc_version": 1
+      },
+      {
+        "path": "supplemental_fetched_objects/eb811c9c41d4c8e97757876171a5d5e44a1fbc090a61cea48ecbf9cf7fab892c.xlsx",
+        "sha256": "eb811c9c41d4c8e97757876171a5d5e44a1fbc090a61cea48ecbf9cf7fab892c",
+        "original_filename": "41556_2025_1823_MOESM6_ESM.xlsx",
+        "role": "round2_supplemental_source_object",
+        "pmc_version": 1
+      },
+      {
+        "path": "supplemental_fetched_objects/6dfaf57f9d08b0d0d11c37e04109b1f5959dcd680a3f5bc2822b731f96047b31.xlsx",
+        "sha256": "6dfaf57f9d08b0d0d11c37e04109b1f5959dcd680a3f5bc2822b731f96047b31",
+        "original_filename": "41556_2025_1823_MOESM7_ESM.xlsx",
+        "role": "round2_supplemental_source_object",
+        "pmc_version": 1
+      },
+      {
+        "path": "supplemental_fetched_objects/243f12a3ef6da43910c04d46e14f5991b8ebbe7a992d18d8751e51992a6ae1a8.xlsx",
+        "sha256": "243f12a3ef6da43910c04d46e14f5991b8ebbe7a992d18d8751e51992a6ae1a8",
+        "original_filename": "41556_2025_1823_MOESM8_ESM.xlsx",
+        "role": "round2_supplemental_source_object",
+        "pmc_version": 1
+      },
+      {
+        "path": "supplemental_fetched_objects/c46436cddba293e491adcb1a4746ef2faf7db714527af1288f2a103acd0bf5ca.xlsx",
+        "sha256": "c46436cddba293e491adcb1a4746ef2faf7db714527af1288f2a103acd0bf5ca",
+        "original_filename": "41556_2025_1823_MOESM15_ESM.xlsx",
+        "role": "round2_supplemental_source_object",
+        "pmc_version": 1
+      },
+      {
+        "path": "supplemental_fetched_objects/bbe7a589ead9d9738ea7cec04ac1c31ac985660b3b8a5f371a628d42bfb90fb8.xlsx",
+        "sha256": "bbe7a589ead9d9738ea7cec04ac1c31ac985660b3b8a5f371a628d42bfb90fb8",
+        "original_filename": "41556_2025_1823_MOESM16_ESM.xlsx",
+        "role": "round2_supplemental_source_object",
+        "pmc_version": 1
+      },
+      {
+        "path": "supplemental_fetched_objects/31c0df4916e7672a5027d2e75ec6879b12d29858e25c9051158433f3ebae7021.xlsx",
+        "sha256": "31c0df4916e7672a5027d2e75ec6879b12d29858e25c9051158433f3ebae7021",
+        "original_filename": "41556_2025_1823_MOESM17_ESM.xlsx",
+        "role": "round2_supplemental_source_object",
+        "pmc_version": 1
+      },
+      {
+        "path": "supplemental_fetched_objects/3ff571e49704f4da18c8faa4b7900b00defffe809b5afdecf0009f6fdda6e9d4.xlsx",
+        "sha256": "3ff571e49704f4da18c8faa4b7900b00defffe809b5afdecf0009f6fdda6e9d4",
+        "original_filename": "41556_2025_1823_MOESM18_ESM.xlsx",
+        "role": "round2_supplemental_source_object",
+        "pmc_version": 1
+      },
+      {
+        "path": "supplemental_fetched_objects/2fc29fed14450a9657ba340d5edb9e3808898782d973434b2634dc2bffc1cf26.xlsx",
+        "sha256": "2fc29fed14450a9657ba340d5edb9e3808898782d973434b2634dc2bffc1cf26",
+        "original_filename": "41556_2025_1823_MOESM21_ESM.xlsx",
+        "role": "round2_supplemental_source_object",
+        "pmc_version": 1
+      },
+      {
+        "path": "supplemental_fetched_objects/472676900f2bc610ee2153f1e9139623ecd29d0185955ae5d4bf248762f90699.xlsx",
+        "sha256": "472676900f2bc610ee2153f1e9139623ecd29d0185955ae5d4bf248762f90699",
+        "original_filename": "41556_2025_1823_MOESM22_ESM.xlsx",
+        "role": "round2_supplemental_source_object",
+        "pmc_version": 1
+      },
+      {
+        "path": "supplemental_fetched_objects/774b036a1884ad0e85f2289a0757a81752579b5647c52a35335dbf2c2ea055c2.xls",
+        "sha256": "774b036a1884ad0e85f2289a0757a81752579b5647c52a35335dbf2c2ea055c2",
+        "original_filename": "41556_2025_1823_MOESM9_ESM.xls",
+        "role": "round2_supplemental_source_object",
+        "pmc_version": 1
+      },
+      {
+        "path": "supplemental_fetched_objects/4a1e9032e7b3318e97e3648cf442bf50edcef5533defc502bcd15c6d09664923.xls",
+        "sha256": "4a1e9032e7b3318e97e3648cf442bf50edcef5533defc502bcd15c6d09664923",
+        "original_filename": "41556_2025_1823_MOESM10_ESM.xls",
+        "role": "round2_supplemental_source_object",
+        "pmc_version": 1
+      },
+      {
+        "path": "supplemental_fetched_objects/e200d78aa6749a3770f3bdc2447243c4e00274ce54d3724e2ce2cc4e7a76956d.xls",
+        "sha256": "e200d78aa6749a3770f3bdc2447243c4e00274ce54d3724e2ce2cc4e7a76956d",
+        "original_filename": "41556_2025_1823_MOESM19_ESM.xls",
+        "role": "round2_supplemental_source_object",
+        "pmc_version": 1
+      },
+      {
+        "path": "supplemental_fetched_objects/7888b56f6d6dec77204582bc6425a2aa4ee14d63df61bca5e5c1f6c850fc278a.xls",
+        "sha256": "7888b56f6d6dec77204582bc6425a2aa4ee14d63df61bca5e5c1f6c850fc278a",
+        "original_filename": "41556_2025_1823_MOESM20_ESM.xls",
+        "role": "round2_supplemental_source_object",
+        "pmc_version": 1
+      }
+    ],
+    "coding_provenance": {
+      "method": "AI-assisted full-text and workbook coding followed by deterministic offline source replay",
+      "independent_human_review_completed": false,
+      "frozen_rules_changed": false
+    },
+    "primary_claim_direction": "positive",
+    "primary_claim_verbatim": "rtTA+ embryos showed reduced X-linked allelic ratios compared with controls at E4.5, indicating enhanced Xi silencing",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml :: /article/body/sec[2]/sec[7]/p[3]",
+      "verbatim_anchor": "rtTA+ embryos showed reduced X-linked allelic ratios compared with controls at E4.5, indicating enhanced Xi silencing",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[7]/p[3]"
+      }
+    },
+    "claim_direction_note": "A mechanistic gene-silencing effect is claimed. This is not a positive embryo-survival, implantation or live-birth claim and is not eligible for D1 positive developmental-claim collapse.",
+    "species_verification": {
+      "status": "target_species_confirmed",
+      "actual_species": "mouse",
+      "cohort_scope": "Mouse preimplantation embryo RNA-seq and naturally conceived E8.5 extraembryonic tissues; human GTEx and somatic-cell analyses are separate datasets.",
+      "source_location": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml :: /article/body/sec[2]/sec[7]/p[3]",
+      "verbatim_anchor": "Female embryos carrying rtTA showed Xist induction, while rtTA-negative siblings served as controls",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[7]/p[3]"
+      }
+    },
+    "audit_scope_note": "Fig.8 embryo experiments and their source data are the biological count scope. Direct caption sample Ns are preserved; continuous allelic ratios and gene counts are not embryo success/failure counts. The same untreated E8.5 source-row list appears in Figure 8e, Figure 8f and Extended Figure 10i; it is recorded once as an unresolved caption/source comparison. A separate unresolved preimplantation cohort-coverage record preserves the Extended Figure 10b/c/d row labels and explicit caption Ns. The online publication date and issue year are retained as distinct metadata concepts. Gene-level or human GTEx samples are not pooled with mouse embryos. Per-sheet coverage: 41556_2025_1823_MOESM11_ESM.xlsx :: Figure 6b!A1:C8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM11_ESM.xlsx :: Figure 6d!A1:E8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM11_ESM.xlsx :: Figure 6e!A1:D8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM11_ESM.xlsx :: Figure 6f!A1:F8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM11_ESM.xlsx :: Figure 6g!A1:D8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM12_ESM.xlsx :: Figure 7a!A1:F8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM12_ESM.xlsx :: Figure 7b!A1:F8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM12_ESM.xlsx :: Figure 7c!A1:F8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM12_ESM.xlsx :: Figure 7d!A1:G8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM12_ESM.xlsx :: Figure 7e!A1:F8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM12_ESM.xlsx :: Figure 7g!A1:E8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM12_ESM.xlsx :: Figure 7h!A1:G8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM13_ESM.xlsx :: Figure 8c!A1:D8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM13_ESM.xlsx :: Figure 8e!A1:B18 [full selected embryo sample sheet; individual E8.5 embryo expression measurements, without binary survival endpoint]; 41556_2025_1823_MOESM13_ESM.xlsx :: Figure 8f!A1:C18 [full selected embryo sample sheet; individual E8.5 embryo expression measurements, without binary survival endpoint]; 41556_2025_1823_MOESM13_ESM.xlsx :: Figure 8,g,h,i!A1:E8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM14_ESM.xlsx :: Extended Figure 1a!A1:D8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM14_ESM.xlsx :: Extended Figure 1b!A1:E8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM14_ESM.xlsx :: Extended Figure 1c!A1:D8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM14_ESM.xlsx :: Extended Figure 1d!A1:D8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM14_ESM.xlsx :: Extended Figure 1f!A1:E8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM14_ESM.xlsx :: Extended Figure 1g!A1:F8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM14_ESM.xlsx :: Extended Figure 1h!A1:D8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM14_ESM.xlsx :: Extended Figure 1i!A1:F8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM4_ESM.xlsx :: Supplementary Table 1!A1:Z8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM4_ESM.xlsx :: Supplementary Table 2!A1:AV8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM4_ESM.xlsx :: Supplementary Table 3!A1:F8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM4_ESM.xlsx :: Supplementary Table 4!A1:G8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM4_ESM.xlsx :: Supplementary Table 5!A1:BN8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM4_ESM.xlsx :: Supplementary Table 6!A1:U8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM4_ESM.xlsx :: Supplementary Table 7!A1:M8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM4_ESM.xlsx :: Supplementary Table 8!A1:AMJ8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM23_ESM.xlsx :: Extended Figure 10b!A1:C51 [full selected embryo sample sheet; embryo gene-expression or genotype-related continuous measurements; not binary developmental counts]; 41556_2025_1823_MOESM23_ESM.xlsx :: Extended Figure 10c,d!A1:D54 [full selected embryo sample sheet; embryo gene-expression or genotype-related continuous measurements; not binary developmental counts]; 41556_2025_1823_MOESM23_ESM.xlsx :: Extended Figure 10e!A1:D8 [header and structure inspection; embryo gene-expression or genotype-related continuous measurements; not binary developmental counts]; 41556_2025_1823_MOESM23_ESM.xlsx :: Extended Figure 10f,g!A1:D8 [header and structure inspection; embryo gene-expression or genotype-related continuous measurements; not binary developmental counts]; 41556_2025_1823_MOESM23_ESM.xlsx :: Extended Figure 10h!A1:E8 [header and structure inspection; embryo gene-expression or genotype-related continuous measurements; not binary developmental counts]; 41556_2025_1823_MOESM23_ESM.xlsx :: Extended Figure 10i!A1:D18 [full selected embryo sample sheet; embryo gene-expression or genotype-related continuous measurements; not binary developmental counts]; 41556_2025_1823_MOESM23_ESM.xlsx :: Extended Figure 10j!A1:D8 [header and structure inspection; embryo gene-expression or genotype-related continuous measurements; not binary developmental counts]; 41556_2025_1823_MOESM23_ESM.xlsx :: Extended Figure 10k!A1:C8 [header and structure inspection; embryo gene-expression or genotype-related continuous measurements; not binary developmental counts]; 41556_2025_1823_MOESM5_ESM.xlsx :: Fig. 1!A1:U8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM5_ESM.xlsx :: Fig. 2!A1:C5 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM5_ESM.xlsx ::  Fig. 3!A1:E8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM5_ESM.xlsx :: Fig. 6!A1:H8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM5_ESM.xlsx :: Fig. 7!A1:H8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM5_ESM.xlsx :: Fig. 8!A1:S8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM5_ESM.xlsx :: Extended Fig. 2!A1:W8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM5_ESM.xlsx :: Extended Fig. 3!A1:C5 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM5_ESM.xlsx :: Extended Fig. 5!A1:K8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM5_ESM.xlsx :: Fig3!A1:G8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM5_ESM.xlsx :: Extended Fig. 8!A1:N8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM5_ESM.xlsx :: Extended Fig. 9!A1:C8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM5_ESM.xlsx :: Extended Fig. 10!A1:L8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM6_ESM.xlsx :: Figure 1a!A1:B8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM6_ESM.xlsx :: Figure 1d!A1:C8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM6_ESM.xlsx :: Figure 1e!A1:F8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM6_ESM.xlsx :: Figure 1f!A1:F8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM6_ESM.xlsx :: Figure 1g!A1:F8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM6_ESM.xlsx :: Figure 1i!A1:D8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM6_ESM.xlsx :: Figure 1j!A1:F8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM6_ESM.xlsx :: Figure 1k!A1:D8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM7_ESM.xlsx :: Figure 2c!A1:C8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM7_ESM.xlsx :: Figure 2d!A1:E8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM7_ESM.xlsx :: Figure 2e!A1:F8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM8_ESM.xlsx :: Figure 3b!A1:E8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM8_ESM.xlsx :: Figure 3c!A1:D8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM8_ESM.xlsx :: Figure 3d!A1:E8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM8_ESM.xlsx :: Figure 3e!A1:E8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM8_ESM.xlsx :: Figure 3f!A1:E8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM15_ESM.xlsx :: Figure S2a!A1:A1 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM15_ESM.xlsx :: Figure S2b!A1:A1 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM15_ESM.xlsx :: Figure S2c!A1:A1 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM15_ESM.xlsx :: Figure S2d!A1:A1 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM15_ESM.xlsx :: Figure S2e!A1:A1 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM15_ESM.xlsx :: Figure S2f!A1:A1 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM15_ESM.xlsx :: Figure S2g!A1:A1 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM15_ESM.xlsx :: Figure S2h!A1:A1 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM15_ESM.xlsx :: Figure S2i!A1:A1 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM16_ESM.xlsx :: Extended Figure 3a!A1:D8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM16_ESM.xlsx :: Extended Figure 3b!A1:F8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM16_ESM.xlsx :: Extended Figure 3c!A1:D8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM16_ESM.xlsx :: Extended Figure 3d!A1:D8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM16_ESM.xlsx :: Extended Figure 3e!A1:B8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM16_ESM.xlsx :: Extended Figure 3f!A1:F8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM16_ESM.xlsx :: Extended Figure 3g!A1:F8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM16_ESM.xlsx :: Extended Figure 3h!A1:F8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM16_ESM.xlsx :: Extended Figure 3i!A1:D8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM16_ESM.xlsx :: Extended Figure 3j!A1:F8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM16_ESM.xlsx :: Extended Figure 3k!A1:C8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM16_ESM.xlsx :: Extended Figure 3l!A1:C8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM16_ESM.xlsx :: Extended Figure 3m!A1:D8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM17_ESM.xlsx :: Extended Figure 4a!A1:G8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM17_ESM.xlsx :: Extended Figure 4b!A1:G8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM17_ESM.xlsx :: Extended Figure 4c!A1:H8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM17_ESM.xlsx :: Extended Figure 4d!A1:H8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM17_ESM.xlsx :: Extended Figure 4e!A1:H8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM17_ESM.xlsx :: Extended Figure 4f!A1:H8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM17_ESM.xlsx :: Extended Figure 4g!A1:H8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM18_ESM.xlsx :: Extended Figure 5b!A1:E8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM18_ESM.xlsx :: Extended Figure 5c!A1:E8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM18_ESM.xlsx :: Extended Figure 5d!A1:F8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM18_ESM.xlsx :: Extended Figure 5e!A1:E8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM18_ESM.xlsx :: Extended Figure 5f!A1:E8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM18_ESM.xlsx :: Extended Figure 5g!A1:C8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM18_ESM.xlsx :: Extended Figure 5h!A1:F8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM21_ESM.xlsx :: Extended Figure 8a!A1:E8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM21_ESM.xlsx :: Extended Figure 8b!A1:E8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM21_ESM.xlsx :: Extended Figure 8c!A1:C8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM21_ESM.xlsx :: Extended Figure 8d!A1:C8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM21_ESM.xlsx :: Extended Figure 8e!A1:E8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM21_ESM.xlsx :: Extended Figure 8f!A1:E8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM22_ESM.xlsx :: Extended Figure9a!A1:E8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM22_ESM.xlsx :: Extended Figure 9b!A1:E8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM22_ESM.xlsx :: Extended Figure 9c!A1:F8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM22_ESM.xlsx :: Extended Figure 9d!A1:F8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM22_ESM.xlsx :: Extended Figure 9e!A1:F8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM22_ESM.xlsx :: Extended Figure 9f!A1:D8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM22_ESM.xlsx :: Extended Figure 9g!A1:G8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM22_ESM.xlsx :: Extended Figure 9h!A1:G8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM22_ESM.xlsx :: Extended Figure 9i!A1:J8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM9_ESM.xls :: Figure 4a!A1:I8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM9_ESM.xls :: Figure 4b,c!A1:I8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM10_ESM.xls :: Figure 5a!A1:I8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM19_ESM.xls :: Extended Figure 6a,b,e!A1:K8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM19_ESM.xls :: Extended Figure 6c!A1:I8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM19_ESM.xls :: Extended Figure 6d!A1:I8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM20_ESM.xls :: Extended Figure 7a!A1:H8 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]; 41556_2025_1823_MOESM20_ESM.xls :: Extended Figure 7b!A1:H5 [header and structure inspection; gene-, chromatin-, library- or cell-level molecular data; not embryo outcome counts]. Large molecular tables were reviewed by header and structure; selected embryo sample sheets were reviewed through their final row. Worksheet dimensions and label-row tallies are structural audit metadata, not directly reported biological counts."
+  },
+  "checklist_audit": [
+    {
+      "item_id": 1,
+      "item_name": "source_and_version",
+      "status": "reported",
+      "deficiency_note": "The frozen XML and source files have separate hashes. Online publication was in 2025 and the issue year used by the frozen shortlist is 2026.",
+      "source_location": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml :: /article/front/article-meta/article-id[6]",
+      "verbatim_anchor": "10.1038/s41556-025-01823-6",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+        "format": "jats_xml",
+        "xpath": "/article/front/article-meta/article-id[6]"
+      }
+    },
+    {
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage",
+      "status": "partly_reported",
+      "deficiency_note": "Single-embryo assays are identified; destructive E3.5/E4.5 sampling is not a longitudinal two-stage cohort. Source Fig.8e/f rows identify groups but not unique embryos.",
+      "source_location": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml :: /article/body/sec[2]/sec[7]/p[3]",
+      "verbatim_anchor": "F1 embryos were collected at E2.5 and E3.5, cultured 24 h with Dox and analysed using single-embryo RNA-seq",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[7]/p[3]"
+      }
+    },
+    {
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow",
+      "status": "partly_reported",
+      "deficiency_note": "Caption Ns refer to analysed samples; initial recovered embryos, sex-selection exclusions and failed-library counts are not supplied as an integer flow.",
+      "source_location": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml :: /article/body/sec[4]/sec[8]/p",
+      "verbatim_anchor": "Obtained libraries that passed the QC step were pooled in equimolar amounts.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[8]/p"
+      }
+    },
+    {
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule",
+      "status": "reported",
+      "deficiency_note": "rtTA genotype and induction conditions are defined; gene escape thresholds classify genes and must not be recoded as embryo-level phenotypes.",
+      "source_location": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml :: /article/body/sec[4]/sec[14]/sec[12]/p",
+      "verbatim_anchor": "any embryo with >150 mapped transgene reads was considered rtTA positive.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[14]/sec[12]/p"
+      }
+    },
+    {
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window",
+      "status": "reported",
+      "deficiency_note": "RNA expression is measured at defined developmental stages. It is a continuous molecular endpoint, not a binary developmental-survival endpoint.",
+      "source_location": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml :: /article/body/sec[2]/sec[7]/p[3]",
+      "verbatim_anchor": "F1 embryos were collected at E2.5 and E3.5, cultured 24 h with Dox and analysed using single-embryo RNA-seq",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[7]/p[3]"
+      }
+    },
+    {
+      "item_id": 6,
+      "item_name": "two_stage_margins",
+      "status": "not_applicable",
+      "deficiency_note": "The E3.5/E4.5 analyses use separate destructively sampled cohorts; their sample Ns cannot be used as sequential stage margins.",
+      "source_location": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml :: /article/body/sec[2]/sec[7]/p[3]",
+      "verbatim_anchor": "F1 embryos were collected at E2.5 and E3.5, cultured 24 h with Dox and analysed using single-embryo RNA-seq",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[7]/p[3]"
+      }
+    },
+    {
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes",
+      "status": "not_applicable",
+      "deficiency_note": "Natural pregnancies and in vitro embryo sampling are described; no documented transfer-failure pool with lost group linkage is reported.",
+      "source_location": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml :: /article/body/sec[4]/sec[9]/p",
+      "verbatim_anchor": "After 5 days of Dox treatment (E8.5 after coitum), embryos were dissected from the uteri of the pregnant females.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[9]/p"
+      }
+    },
+    {
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals",
+      "status": "partly_reported",
+      "deficiency_note": "Direct stage/genotype sample Ns are present. There is no allocation-capacity table for unlinked failures.",
+      "source_location": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml :: /article/body/sec[2]/sec[7]/p[3]/fig/caption/p[1]",
+      "verbatim_anchor": "for E3.5, −rtTA n = 2 embryos, +rtTA n = 4 embryos; for E4.5, −rtTA n = 17 embryos,",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[7]/p[3]/fig/caption/p[1]"
+      }
+    },
+    {
+      "item_id": 9,
+      "item_name": "batch_and_clustering",
+      "status": "partly_reported",
+      "deficiency_note": "Sibling controls are described, but source-data group rows lack dam/litter identifiers needed for embryo-outcome batch decomposition.",
+      "source_location": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml :: /article/body/sec[2]/sec[7]/p[3]",
+      "verbatim_anchor": "Female embryos carrying rtTA showed Xist induction, while rtTA-negative siblings served as controls",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[7]/p[3]"
+      }
+    },
+    {
+      "item_id": 10,
+      "item_name": "source_reconciliation",
+      "status": "partly_reported",
+      "deficiency_note": "E8.5 and preimplantation caption Ns differ from the corresponding sets of labelled source rows. They remain unresolved cohort-coverage cases, not corrected sample counts.",
+      "source_location": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml :: /article/body/sec[2]/sec[7]/p[3]/fig/caption/p[1]",
+      "verbatim_anchor": "+rtTA, −Dox n = 8 embryos.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[7]/p[3]/fig/caption/p[1]"
+      }
+    },
+    {
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness",
+      "status": "not_applicable",
+      "deficiency_note": "No binary developmental success/failure outcome is defined. Genotype and gene-expression missingness cannot be substituted for D2 outcome-stratified embryo phenotype missingness.",
+      "source_location": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml :: /article/body/sec[4]/sec[14]/sec[12]/p",
+      "verbatim_anchor": "any embryo with >150 mapped transgene reads was considered rtTA positive.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[14]/sec[12]/p"
+      }
+    },
+    {
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification",
+      "status": "partly_reported",
+      "deficiency_note": "Molecular analysis code and source data are provided; candidate flow, unique sample identifiers in plotted data, and the unresolved caption/source issue limit cohort audit reproduction.",
+      "source_location": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml :: /article/back/notes[5]/p",
+      "verbatim_anchor": "All code to reproduce the analysis presented in the paper is available via GitHub",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+        "format": "jats_xml",
+        "xpath": "/article/back/notes[5]/p"
+      }
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": false,
+      "execution_status": "not_applicable",
+      "reason": "E3.5 and E4.5 are separate destructive RNA-seq sample cohorts, not common-cohort binary stage margins.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml :: /article/body/sec[2]/sec[7]/p[3]",
+      "verbatim_anchor": "F1 embryos were collected at E2.5 and E3.5, cultured 24 h with Dox and analysed using single-embryo RNA-seq",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[7]/p[3]"
+      },
+      "strata": [],
+      "missing_inputs": []
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "execution_status": "not_applicable",
+      "reason": "No embryo-transfer experiment or known-failure pool with lost group linkage is defined in the audited embryo RNA-seq cohorts.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml :: /article/body/sec[4]/sec[9]/p",
+      "verbatim_anchor": "After 5 days of Dox treatment (E8.5 after coitum), embryos were dissected from the uteri of the pregnant females.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[9]/p"
+      },
+      "endpoint": "X-linked allelic expression at E3.5/E4.5 and E8.5",
+      "H_unlinked_known_failures": null,
+      "groups": [],
+      "missing_inputs": []
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "execution_status": "ready",
+      "reason": "Source reconciliation is executable and retains separate unresolved E8.5 and preimplantation cohort-coverage records. Batch rate decomposition is not applicable to the continuous molecular endpoint.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml :: /article/body/sec[2]/sec[7]/p[3]/fig/caption/p[1]",
+      "verbatim_anchor": "+rtTA, −Dox n = 8 embryos.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[7]/p[3]/fig/caption/p[1]"
+      },
+      "batch_variable": null,
+      "batches_and_strata": [],
+      "source_discrepancies": [
+        {
+          "discrepancy_type": "source_vs_text",
+          "metric": "Shared Fig.8e/f E8.5 rtTA-positive untreated cohort denominator",
+          "unit": "embryo",
+          "figure_value": "Caption: +rtTA, −Dox n = 8 embryos",
+          "table_value": "Figure 8e rows 2,3,5,6,7,8,10,12,14 are labelled Rtta+ Dox-; Figure 8f and Extended Figure 10i the same row indices are labelled +rtTA -Dox.",
+          "locations": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml :: /article/body/sec[2]/sec[7]/p[3]/fig/caption/p[1]; downloads_full/objects/5dbaadbb529d1ed6493e2760eaa277155898b46140df4c3e32b6b1739fc386a7.xlsx :: Figure 8e!A1:B18; downloads_full/objects/5dbaadbb529d1ed6493e2760eaa277155898b46140df4c3e32b6b1739fc386a7.xlsx :: Figure 8f!A1:C18; supplemental_fetched_objects/6364c8787fb35864fb9f6e2388493b93f5b748886227cd31f4568ed52a40a027.xlsx :: Extended Figure 10i!A1:D18",
+          "status": "unresolved_requires_author_or_independent_source_review",
+          "resolution": "No source count is silently corrected. Labelled rows are not assumed to represent unique eligible embryos without sample identifiers and an exclusion record.",
+          "note": "This is one shared cohort-denominator issue reproduced across related panels, not independent discrepancies. Row-list cardinality is an audit operation and is not used as a directly printed biological count or solver input.",
+          "cohort_denominator_equivalence_confirmed": false,
+          "source_location": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml :: /article/body/sec[2]/sec[7]/p[3]/fig/caption/p[1]",
+          "verbatim_anchor": "+rtTA, −Dox n = 8 embryos.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[7]/p[3]/fig/caption/p[1]"
+          },
+          "evidence_sides": [
+            {
+              "source_location": "downloads_full/objects/5dbaadbb529d1ed6493e2760eaa277155898b46140df4c3e32b6b1739fc386a7.xlsx :: Figure 8e!A1:B18",
+              "verbatim_anchor": "Condition Fold Change Xist expression",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/5dbaadbb529d1ed6493e2760eaa277155898b46140df4c3e32b6b1739fc386a7.xlsx",
+                "format": "xlsx",
+                "sheet": "Figure 8e",
+                "cell_range": "A1:B18"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/5dbaadbb529d1ed6493e2760eaa277155898b46140df4c3e32b6b1739fc386a7.xlsx :: Figure 8f!A1:C18",
+              "verbatim_anchor": "Genotype PC1 Average allelic ratio",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/5dbaadbb529d1ed6493e2760eaa277155898b46140df4c3e32b6b1739fc386a7.xlsx",
+                "format": "xlsx",
+                "sheet": "Figure 8f",
+                "cell_range": "A1:C18"
+              }
+            },
+            {
+              "source_location": "supplemental_fetched_objects/6364c8787fb35864fb9f6e2388493b93f5b748886227cd31f4568ed52a40a027.xlsx :: Extended Figure 10i!A1:D18",
+              "verbatim_anchor": "Genotype PC1 Average allelic ratio Xist expression",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/6364c8787fb35864fb9f6e2388493b93f5b748886227cd31f4568ed52a40a027.xlsx",
+                "format": "xlsx",
+                "sheet": "Extended Figure 10i",
+                "cell_range": "A1:D18"
+              }
+            }
+          ]
+        },
+        {
+          "discrepancy_type": "source_vs_text",
+          "metric": "Extended Fig.10b/c/d preimplantation cohort coverage relative to caption Ns",
+          "unit": "embryo",
+          "figure_value": "Caption E4.5: -rtTA n=17 embryos; +rtTA n=20 embryos",
+          "table_value": "Extended Figure 10b: rows 8-29 label -rtTA E4.5; rows 30-51 label +rtTA E4.5. Extended Figure 10c,d: E4.5 -rtTA rows 11,14,15,16,17,19,20,24,25,28,30,32,33,35,37,38,39,40,42,43,50,53,54; E4.5 +rtTA rows 7,10,18,21,22,23,26,27,29,31,34,36,41,44,45,46,47,48,49,51,52; additional Morula-labelled rows 3-5.",
+          "locations": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml :: /article/back/app-group/app/sec/p[10]/fig/caption/p[1]; supplemental_fetched_objects/6364c8787fb35864fb9f6e2388493b93f5b748886227cd31f4568ed52a40a027.xlsx :: Extended Figure 10b!A1:C51; supplemental_fetched_objects/6364c8787fb35864fb9f6e2388493b93f5b748886227cd31f4568ed52a40a027.xlsx :: Extended Figure 10c,d!A1:D54",
+          "status": "unresolved_requires_author_or_independent_source_review",
+          "resolution": "No count is corrected or converted to a solver input. Reconciliation requires the source selection/QC rules and unique embryo identifiers.",
+          "note": "The labelled source rows span a broader or differently classified set than the stated analysis Ns. Stage classification, QC exclusions or repeated measurements may explain this; source-row cardinalities are not treated as observed biological totals. Related preimplantation panels are grouped into one unresolved cohort-coverage record.",
+          "cohort_denominator_equivalence_confirmed": false,
+          "source_location": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml :: /article/back/app-group/app/sec/p[10]/fig/caption/p[1]",
+          "verbatim_anchor": "For E4.5, -rtTA n = 17 embryos, +rtTA n = 20 embryos.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+            "format": "jats_xml",
+            "xpath": "/article/back/app-group/app/sec/p[10]/fig/caption/p[1]"
+          },
+          "evidence_sides": [
+            {
+              "source_location": "supplemental_fetched_objects/6364c8787fb35864fb9f6e2388493b93f5b748886227cd31f4568ed52a40a027.xlsx :: Extended Figure 10b!A1:C51",
+              "verbatim_anchor": "Genotype Stage Xist expression (CPM)",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/6364c8787fb35864fb9f6e2388493b93f5b748886227cd31f4568ed52a40a027.xlsx",
+                "format": "xlsx",
+                "sheet": "Extended Figure 10b",
+                "cell_range": "A1:C51"
+              }
+            },
+            {
+              "source_location": "supplemental_fetched_objects/6364c8787fb35864fb9f6e2388493b93f5b748886227cd31f4568ed52a40a027.xlsx :: Extended Figure 10c,d!A1:D54",
+              "verbatim_anchor": "Developmental Stage Genotype PC1 Average allelic ratio",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/6364c8787fb35864fb9f6e2388493b93f5b748886227cd31f4568ed52a40a027.xlsx",
+                "format": "xlsx",
+                "sheet": "Extended Figure 10c,d",
+                "cell_range": "A1:D54"
+              }
+            }
+          ]
+        }
+      ],
+      "reconciliation_records": [
+        {
+          "metric": "Fig.8 caption: E3.5 rtTA-negative embryos, analysed sample size",
+          "unit": "embryo",
+          "table_value": 2,
+          "result": "direct_source_count_extracted",
+          "note": "Direct caption count. Distinct developmental stages are separate cohorts. The untreated E8.5 caption N is preserved despite the unresolved source-row listing.",
+          "source_location": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml :: /article/body/sec[2]/sec[7]/p[3]/fig/caption/p[1]",
+          "verbatim_anchor": "for E3.5, −rtTA n = 2 embryos, +rtTA n = 4 embryos;",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[7]/p[3]/fig/caption/p[1]"
+          }
+        },
+        {
+          "metric": "Fig.8 caption: E3.5 rtTA-positive embryos, analysed sample size",
+          "unit": "embryo",
+          "table_value": 4,
+          "result": "direct_source_count_extracted",
+          "note": "Direct caption count. Distinct developmental stages are separate cohorts. The untreated E8.5 caption N is preserved despite the unresolved source-row listing.",
+          "source_location": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml :: /article/body/sec[2]/sec[7]/p[3]/fig/caption/p[1]",
+          "verbatim_anchor": "for E3.5, −rtTA n = 2 embryos, +rtTA n = 4 embryos;",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[7]/p[3]/fig/caption/p[1]"
+          }
+        },
+        {
+          "metric": "Fig.8 caption: E4.5 rtTA-negative embryos, analysed sample size",
+          "unit": "embryo",
+          "table_value": 17,
+          "result": "direct_source_count_extracted",
+          "note": "Direct caption count. Distinct developmental stages are separate cohorts. The untreated E8.5 caption N is preserved despite the unresolved source-row listing.",
+          "source_location": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml :: /article/body/sec[2]/sec[7]/p[3]/fig/caption/p[1]",
+          "verbatim_anchor": "for E4.5, −rtTA n = 17 embryos, +rtTA n = 20 embryos.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[7]/p[3]/fig/caption/p[1]"
+          }
+        },
+        {
+          "metric": "Fig.8 caption: E4.5 rtTA-positive embryos, analysed sample size",
+          "unit": "embryo",
+          "table_value": 20,
+          "result": "direct_source_count_extracted",
+          "note": "Direct caption count. Distinct developmental stages are separate cohorts. The untreated E8.5 caption N is preserved despite the unresolved source-row listing.",
+          "source_location": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml :: /article/body/sec[2]/sec[7]/p[3]/fig/caption/p[1]",
+          "verbatim_anchor": "for E4.5, −rtTA n = 17 embryos, +rtTA n = 20 embryos.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[7]/p[3]/fig/caption/p[1]"
+          }
+        },
+        {
+          "metric": "Fig.8 caption: E8.5 rtTA-negative with Dox, analysed sample size",
+          "unit": "embryo",
+          "table_value": 2,
+          "result": "direct_source_count_extracted",
+          "note": "Direct caption count. Distinct developmental stages are separate cohorts. The untreated E8.5 caption N is preserved despite the unresolved source-row listing.",
+          "source_location": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml :: /article/body/sec[2]/sec[7]/p[3]/fig/caption/p[1]",
+          "verbatim_anchor": "−rtTA, +Dox n = 2 embryos; +rtTA, +Dox n = 6 embryos;",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[7]/p[3]/fig/caption/p[1]"
+          }
+        },
+        {
+          "metric": "Fig.8 caption: E8.5 rtTA-positive with Dox, analysed sample size",
+          "unit": "embryo",
+          "table_value": 6,
+          "result": "direct_source_count_extracted",
+          "note": "Direct caption count. Distinct developmental stages are separate cohorts. The untreated E8.5 caption N is preserved despite the unresolved source-row listing.",
+          "source_location": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml :: /article/body/sec[2]/sec[7]/p[3]/fig/caption/p[1]",
+          "verbatim_anchor": "+rtTA, +Dox n = 6 embryos; +rtTA, −Dox n = 8 embryos.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[7]/p[3]/fig/caption/p[1]"
+          }
+        },
+        {
+          "metric": "Fig.8 caption: E8.5 rtTA-positive without Dox, analysed sample size",
+          "unit": "embryo",
+          "table_value": 8,
+          "result": "direct_source_count_extracted",
+          "note": "Direct caption count. Distinct developmental stages are separate cohorts. The untreated E8.5 caption N is preserved despite the unresolved source-row listing.",
+          "source_location": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml :: /article/body/sec[2]/sec[7]/p[3]/fig/caption/p[1]",
+          "verbatim_anchor": "+rtTA, −Dox n = 8 embryos.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[7]/p[3]/fig/caption/p[1]"
+          }
+        }
+      ],
+      "submode_status": {
+        "source_reconciliation": "ready",
+        "batch_decomposition": "not_applicable"
+      },
+      "missing_inputs": [],
+      "reconciliation_scope": {
+        "reconciliation_file": "reports/round2_sheet_coverage/PMC12807875_row_label_replay.json"
+      }
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": false,
+      "execution_status": "not_applicable",
+      "reason": "The outcomes are continuous molecular measurements; no binary developmental endpoint or outcome-stratified missing embryo phenotype table is available.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml :: /article/body/sec[2]/sec[7]/p[3]",
+      "verbatim_anchor": "rtTA+ embryos showed reduced X-linked allelic ratios compared with controls at E4.5, indicating enhanced Xi silencing",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[7]/p[3]"
+      },
+      "submode": null,
+      "D1_arms": [],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "positive",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "The outcomes are continuous molecular measurements; no binary developmental endpoint or outcome-stratified missing embryo phenotype table is available."
+      },
+      "missing_inputs": []
+    }
+  },
+  "count_evidence": [
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/0/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[7]/p[3]/fig/caption/p[1]",
+      "pattern": "for E3\\.5, −rtTA n\\s*=\\s*(2) embryos",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/1/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[7]/p[3]/fig/caption/p[1]",
+      "pattern": "for E3\\.5, −rtTA n\\s*=\\s*2 embryos, \\+rtTA n\\s*=\\s*(4) embryos",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/2/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[7]/p[3]/fig/caption/p[1]",
+      "pattern": "for E4\\.5, −rtTA n\\s*=\\s*(17) embryos",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/3/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[7]/p[3]/fig/caption/p[1]",
+      "pattern": "for E4\\.5, −rtTA n\\s*=\\s*17 embryos, \\+rtTA n\\s*=\\s*(20) embryos",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/4/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[7]/p[3]/fig/caption/p[1]",
+      "pattern": "Each dot represents an individual embryo\\. Biological replicates: .*?−rtTA, \\+Dox n\\s*=\\s*(2) embryos",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/5/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[7]/p[3]/fig/caption/p[1]",
+      "pattern": "Each dot represents an individual embryo\\. Biological replicates: .*?\\+rtTA, \\+Dox n\\s*=\\s*(6) embryos",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/6/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[7]/p[3]/fig/caption/p[1]",
+      "pattern": "Each dot represents an individual embryo\\. Biological replicates: .*?\\+rtTA, −Dox n\\s*=\\s*(8) embryos",
+      "group": 1,
+      "derived_from_pct": false
+    }
+  ],
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "unreported",
+      "note": "Group labels in source tables do not establish missing linkage, and no lost-linkage event count is reported.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml :: /article/body/sec[2]/sec[7]/p[3]",
+      "verbatim_anchor": "F1 embryos were collected at E2.5 and E3.5, cultured 24 h with Dox and analysed using single-embryo RNA-seq",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[7]/p[3]"
+      }
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "unreported",
+      "note": "The number of embryos excluded before a usable library or endpoint measurement is not reported.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml :: /article/body/sec[4]/sec[8]/p",
+      "verbatim_anchor": "Obtained libraries that passed the QC step were pooled in equimolar amounts.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[8]/p"
+      }
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "not_applicable",
+      "note": "The analysed postimplantation embryos result from natural matings; no planned embryo-transfer cohort is defined.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml :: /article/body/sec[4]/sec[9]/p",
+      "verbatim_anchor": "After 5 days of Dox treatment (E8.5 after coitum), embryos were dissected from the uteri of the pregnant females.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[9]/p"
+      }
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "unreported",
+      "note": "Stage-specific sampling Ns do not count embryos failing to reach each stage.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml :: /article/body/sec[4]/sec[8]/p",
+      "verbatim_anchor": "Embryos were harvested at E2.5 and E3.5 and cultured in vitro in G-1 PLUS media",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[8]/p"
+      }
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "unreported",
+      "note": "Library QC and sex/genotype assessment are described without an outcome-stratified count of unmeasured embryo phenotypes.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml :: /article/body/sec[4]/sec[8]/p",
+      "verbatim_anchor": "Obtained libraries that passed the QC step were pooled in equimolar amounts.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[8]/p"
+      }
+    }
+  },
+  "human_verification_flags": [
+    "Resolve E8.5 Fig.8e/f and Extended Fig.10i, and preimplantation Extended Fig.10b/c/d caption Ns against source-row lists using unique embryo identifiers and QC/selection rules; do not replace caption counts automatically.",
+    "The recorded embryo Ns quantify analysed RNA-seq samples, not survival or stage-transition events. Gene counts and expression ratios must not enter A/B/D.",
+    "Independent human coding is pending. Source reconciliation readiness does not imply that batch decomposition or D1/D2 is executable."
+  ]
+}

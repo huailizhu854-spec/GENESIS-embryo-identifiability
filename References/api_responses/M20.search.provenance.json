@@ -1,0 +1,8 @@
+{
+  "source_response_path": "References/api_responses/M20.search.json",
+  "source_sha256": "acc08250c272f8ddeee390ce6899441aee4b4f58918469e3b3cfc673aa98a61b",
+  "source_url": "https://api.crossref.org/works?query.bibliographic=CONSORT+2025+statement+updated+guideline+for+reporting+randomised+trials+Hopewell&rows=5",
+  "http_status": 200,
+  "retrieved_at_utc": "2026-11-26T03:16:02.177273+00:00",
+  "retrieval_mode": "live_official_api"
+}

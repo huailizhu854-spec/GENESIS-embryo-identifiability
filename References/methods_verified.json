@@ -1,0 +1,3081 @@
+[
+  {
+    "reference_id": "M01",
+    "category": "partial_identification",
+    "title": "Les tableaux dont les marges sont données",
+    "authors": [
+      {
+        "given": "M.",
+        "family": "Fréchet"
+      }
+    ],
+    "authors_display": "M. Fréchet",
+    "year": 1960,
+    "year_basis": "published-print",
+    "publication_dates": {
+      "published-print": [
+        [
+          1960,
+          2
+        ]
+      ],
+      "published-online": [],
+      "published": [
+        [
+          1960,
+          2
+        ]
+      ],
+      "issued": [
+        [
+          1960,
+          2
+        ]
+      ]
+    },
+    "journal": "Trabajos de Estadistica",
+    "volume": "11",
+    "issue": "1",
+    "pages": "3-18",
+    "article_number": null,
+    "type": "journal-article",
+    "publisher": "Springer Science and Business Media LLC",
+    "doi": "10.1007/bf03009203",
+    "url": "https://doi.org/10.1007/bf03009203",
+    "crossref_url": "https://doi.org/10.1007/bf03009203",
+    "usage_context": "A verified 1960 primary discussion of tables with given margins; do not cite this DOI as the unverified 1951 source.",
+    "verification_status": "verified_official_crossref_api",
+    "verification_scope": "Title, full author metadata, publication dates, journal and DOI identity; full-text claims have not been independently re-reviewed by this script.",
+    "title_and_author_identity_guard_passed": true,
+    "reference_text": "M. Fréchet. Les tableaux dont les marges sont données. Trabajos de Estadistica (1960). https://doi.org/10.1007/bf03009203",
+    "source_response_path": "References/api_responses/M01.doi.json",
+    "source_sha256": "11b65ad6984ed187677cd303bc76da4908480023637da4f394b37b96a395042d",
+    "source_url": "https://api.crossref.org/works/10.1007%2Fbf03009203",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-26T03:18:56.709657+00:00",
+    "retrieval_mode": "cached_response_replayed"
+  },
+  {
+    "reference_id": "M03",
+    "category": "partial_identification",
+    "title": "Anatomy of the Selection Problem",
+    "authors": [
+      {
+        "given": "Charles F.",
+        "family": "Manski"
+      }
+    ],
+    "authors_display": "Charles F. Manski",
+    "year": 1989,
+    "year_basis": "published-print",
+    "publication_dates": {
+      "published-print": [
+        [
+          1989
+        ]
+      ],
+      "published-online": [],
+      "published": [
+        [
+          1989
+        ]
+      ],
+      "issued": [
+        [
+          1989
+        ]
+      ]
+    },
+    "journal": "The Journal of Human Resources",
+    "volume": "24",
+    "issue": "3",
+    "pages": "343",
+    "article_number": null,
+    "type": "journal-article",
+    "publisher": "JSTOR",
+    "doi": "10.2307/145818",
+    "url": "https://doi.org/10.2307/145818",
+    "crossref_url": "https://doi.org/10.2307/145818",
+    "usage_context": "Identification limitations created by selected or missing outcomes.",
+    "verification_status": "verified_official_crossref_api",
+    "verification_scope": "Title, full author metadata, publication dates, journal and DOI identity; full-text claims have not been independently re-reviewed by this script.",
+    "title_and_author_identity_guard_passed": true,
+    "reference_text": "Charles F. Manski. Anatomy of the Selection Problem. The Journal of Human Resources (1989). https://doi.org/10.2307/145818",
+    "source_response_path": "References/api_responses/M03.doi.json",
+    "source_sha256": "edd3246e4458b78fa236e81fd912a775ccf4cf5f29f09fbdb21fd08450caebc9",
+    "source_url": "https://api.crossref.org/works/10.2307%2F145818",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-26T03:15:46.573591+00:00",
+    "retrieval_mode": "cached_response_replayed"
+  },
+  {
+    "reference_id": "M04",
+    "category": "partial_identification",
+    "title": "Confidence Intervals for Partially Identified Parameters",
+    "authors": [
+      {
+        "given": "Guido W.",
+        "family": "Imbens"
+      },
+      {
+        "given": "Charles F.",
+        "family": "Manski"
+      }
+    ],
+    "authors_display": "Guido W. Imbens; Charles F. Manski",
+    "year": 2004,
+    "year_basis": "published-print",
+    "publication_dates": {
+      "published-print": [
+        [
+          2004,
+          11
+        ]
+      ],
+      "published-online": [],
+      "published": [
+        [
+          2004,
+          11
+        ]
+      ],
+      "issued": [
+        [
+          2004,
+          11
+        ]
+      ]
+    },
+    "journal": "Econometrica",
+    "volume": "72",
+    "issue": "6",
+    "pages": "1845-1857",
+    "article_number": null,
+    "type": "journal-article",
+    "publisher": "The Econometric Society",
+    "doi": "10.1111/j.1468-0262.2004.00555.x",
+    "url": "https://doi.org/10.1111/j.1468-0262.2004.00555.x",
+    "crossref_url": "https://doi.org/10.1111/j.1468-0262.2004.00555.x",
+    "usage_context": "Distinguish identification regions from sampling uncertainty and confidence intervals.",
+    "verification_status": "verified_official_crossref_api",
+    "verification_scope": "Title, full author metadata, publication dates, journal and DOI identity; full-text claims have not been independently re-reviewed by this script.",
+    "title_and_author_identity_guard_passed": true,
+    "reference_text": "Guido W. Imbens; Charles F. Manski. Confidence Intervals for Partially Identified Parameters. Econometrica (2004). https://doi.org/10.1111/j.1468-0262.2004.00555.x",
+    "source_response_path": "References/api_responses/M04.doi.json",
+    "source_sha256": "bc6ecfd6a3fba2ea6dae49dc704f9a31b4c7b7c099c43be981baf0eff5567ac2",
+    "source_url": "https://api.crossref.org/works/10.1111%2Fj.1468-0262.2004.00555.x",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-26T03:15:47.390406+00:00",
+    "retrieval_mode": "cached_response_replayed"
+  },
+  {
+    "reference_id": "M06",
+    "category": "partial_identification",
+    "title": "Partial Identification in Econometrics",
+    "authors": [
+      {
+        "given": "Elie",
+        "family": "Tamer"
+      }
+    ],
+    "authors_display": "Elie Tamer",
+    "year": 2010,
+    "year_basis": "published-print",
+    "publication_dates": {
+      "published-print": [
+        [
+          2010,
+          9,
+          4
+        ]
+      ],
+      "published-online": [],
+      "published": [
+        [
+          2010,
+          9,
+          4
+        ]
+      ],
+      "issued": [
+        [
+          2010,
+          9,
+          4
+        ]
+      ]
+    },
+    "journal": "Annual Review of Economics",
+    "volume": "2",
+    "issue": "1",
+    "pages": "167-195",
+    "article_number": null,
+    "type": "journal-article",
+    "publisher": "Annual Reviews",
+    "doi": "10.1146/annurev.economics.050708.143401",
+    "url": "https://doi.org/10.1146/annurev.economics.050708.143401",
+    "crossref_url": "https://doi.org/10.1146/annurev.economics.050708.143401",
+    "usage_context": "General partial-identification framework and the role of maintained assumptions.",
+    "verification_status": "verified_official_crossref_api",
+    "verification_scope": "Title, full author metadata, publication dates, journal and DOI identity; full-text claims have not been independently re-reviewed by this script.",
+    "title_and_author_identity_guard_passed": true,
+    "reference_text": "Elie Tamer. Partial Identification in Econometrics. Annual Review of Economics (2010). https://doi.org/10.1146/annurev.economics.050708.143401",
+    "source_response_path": "References/api_responses/M06.doi.json",
+    "source_sha256": "524566cd878540fb37b50d511ac48fa6e331197093ade10a99362bbeaf83044a",
+    "source_url": "https://api.crossref.org/works/10.1146%2Fannurev.economics.050708.143401",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-26T03:15:49.005097+00:00",
+    "retrieval_mode": "cached_response_replayed"
+  },
+  {
+    "reference_id": "M07",
+    "category": "partial_identification",
+    "title": "Microeconometrics with Partial Identiﬁcation",
+    "authors": [
+      {
+        "given": "Francesca",
+        "family": "Molinari"
+      }
+    ],
+    "authors_display": "Francesca Molinari",
+    "year": 2020,
+    "year_basis": "published-online",
+    "publication_dates": {
+      "published-print": [],
+      "published-online": [
+        [
+          2020,
+          5,
+          4
+        ]
+      ],
+      "published": [
+        [
+          2020,
+          5,
+          4
+        ]
+      ],
+      "issued": [
+        [
+          2020,
+          5,
+          4
+        ]
+      ]
+    },
+    "journal": "",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "article_number": null,
+    "type": "report",
+    "publisher": "The IFS",
+    "doi": "10.1920/wp.cem.2020.1520",
+    "url": "https://doi.org/10.1920/wp.cem.2020.1520",
+    "crossref_url": "https://doi.org/10.1920/wp.cem.2020.1520",
+    "usage_context": "Modern treatment of identified sets and partial-identification methods.",
+    "verification_status": "verified_official_crossref_api",
+    "verification_scope": "Title, full author metadata, publication dates, journal and DOI identity; full-text claims have not been independently re-reviewed by this script.",
+    "title_and_author_identity_guard_passed": true,
+    "reference_text": "Francesca Molinari. Microeconometrics with Partial Identiﬁcation. The IFS (2020). https://doi.org/10.1920/wp.cem.2020.1520",
+    "source_response_path": "References/api_responses/M07.doi.json",
+    "source_sha256": "e78c62f9ddf96e8706ca5e7a96b8ecc9d089a9a8c129906a39466b4844635962",
+    "source_url": "https://api.crossref.org/works/10.1920%2Fwp.cem.2020.1520",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-26T03:15:50.603322+00:00",
+    "retrieval_mode": "cached_response_replayed"
+  },
+  {
+    "reference_id": "M08",
+    "category": "partial_identification",
+    "title": "Training, Wages, and Sample Selection: Estimating Sharp Bounds on Treatment Effects",
+    "authors": [
+      {
+        "given": "DAVID S.",
+        "family": "LEE"
+      }
+    ],
+    "authors_display": "DAVID S. LEE",
+    "year": 2009,
+    "year_basis": "published-print",
+    "publication_dates": {
+      "published-print": [
+        [
+          2009,
+          7
+        ]
+      ],
+      "published-online": [],
+      "published": [
+        [
+          2009,
+          7
+        ]
+      ],
+      "issued": [
+        [
+          2009,
+          7
+        ]
+      ]
+    },
+    "journal": "Review of Economic Studies",
+    "volume": "76",
+    "issue": "3",
+    "pages": "1071-1102",
+    "article_number": null,
+    "type": "journal-article",
+    "publisher": "Oxford University Press (OUP)",
+    "doi": "10.1111/j.1467-937x.2009.00536.x",
+    "url": "https://doi.org/10.1111/j.1467-937x.2009.00536.x",
+    "crossref_url": "https://doi.org/10.1111/j.1467-937x.2009.00536.x",
+    "usage_context": "Established sharp bounds for outcome selection; clarify the limited novelty of generic bounding ideas.",
+    "verification_status": "verified_official_crossref_api",
+    "verification_scope": "Title, full author metadata, publication dates, journal and DOI identity; full-text claims have not been independently re-reviewed by this script.",
+    "title_and_author_identity_guard_passed": true,
+    "reference_text": "DAVID S. LEE. Training, Wages, and Sample Selection: Estimating Sharp Bounds on Treatment Effects. Review of Economic Studies (2009). https://doi.org/10.1111/j.1467-937x.2009.00536.x",
+    "source_response_path": "References/api_responses/M08.doi.json",
+    "source_sha256": "adaf814e4854d08d420d1e20ff0c5586b121ad70620fa25ee7d23cba5f69157b",
+    "source_url": "https://api.crossref.org/works/10.1111%2Fj.1467-937X.2009.00536.x",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-26T03:15:51.413699+00:00",
+    "retrieval_mode": "cached_response_replayed"
+  },
+  {
+    "reference_id": "M09",
+    "category": "partial_identification",
+    "title": "Bounds on Treatment Effects from Studies with Imperfect Compliance",
+    "authors": [
+      {
+        "given": "Alexander",
+        "family": "Balke"
+      },
+      {
+        "given": "Judea",
+        "family": "Pearl"
+      }
+    ],
+    "authors_display": "Alexander Balke; Judea Pearl",
+    "year": 1997,
+    "year_basis": "published-print",
+    "publication_dates": {
+      "published-print": [
+        [
+          1997,
+          9
+        ]
+      ],
+      "published-online": [],
+      "published": [
+        [
+          1997,
+          9
+        ]
+      ],
+      "issued": [
+        [
+          1997,
+          9
+        ]
+      ]
+    },
+    "journal": "Journal of the American Statistical Association",
+    "volume": "92",
+    "issue": "439",
+    "pages": "1171-1176",
+    "article_number": null,
+    "type": "journal-article",
+    "publisher": "Informa UK Limited",
+    "doi": "10.1080/01621459.1997.10474074",
+    "url": "https://doi.org/10.1080/01621459.1997.10474074",
+    "crossref_url": "https://doi.org/10.1080/01621459.1997.10474074",
+    "usage_context": "Feasible-set bounds for treatment effects under incomplete compliance information.",
+    "verification_status": "verified_official_crossref_api",
+    "verification_scope": "Title, full author metadata, publication dates, journal and DOI identity; full-text claims have not been independently re-reviewed by this script.",
+    "title_and_author_identity_guard_passed": true,
+    "reference_text": "Alexander Balke; Judea Pearl. Bounds on Treatment Effects from Studies with Imperfect Compliance. Journal of the American Statistical Association (1997). https://doi.org/10.1080/01621459.1997.10474074",
+    "source_response_path": "References/api_responses/M09.doi.json",
+    "source_sha256": "f85e995346c24cc8b5d0c398acf1175125e321c30c2007d092fa789dd8df0c1b",
+    "source_url": "https://api.crossref.org/works/10.1080%2F01621459.1997.10474074",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-26T03:15:52.202584+00:00",
+    "retrieval_mode": "cached_response_replayed"
+  },
+  {
+    "reference_id": "M10",
+    "category": "partial_identification",
+    "title": "Identification and Robustness with Contaminated and Corrupted Data",
+    "authors": [
+      {
+        "given": "Joel L.",
+        "family": "Horowitz"
+      },
+      {
+        "given": "Charles F.",
+        "family": "Manski"
+      }
+    ],
+    "authors_display": "Joel L. Horowitz; Charles F. Manski",
+    "year": 1995,
+    "year_basis": "published-print",
+    "publication_dates": {
+      "published-print": [
+        [
+          1995,
+          3
+        ]
+      ],
+      "published-online": [],
+      "published": [
+        [
+          1995,
+          3
+        ]
+      ],
+      "issued": [
+        [
+          1995,
+          3
+        ]
+      ]
+    },
+    "journal": "Econometrica",
+    "volume": "63",
+    "issue": "2",
+    "pages": "281",
+    "article_number": null,
+    "type": "journal-article",
+    "publisher": "JSTOR",
+    "doi": "10.2307/2951627",
+    "url": "https://doi.org/10.2307/2951627",
+    "crossref_url": "https://doi.org/10.2307/2951627",
+    "usage_context": "Worst-case identification under imperfect data; motivates explicit feasible data completions.",
+    "verification_status": "verified_official_crossref_api",
+    "verification_scope": "Title, full author metadata, publication dates, journal and DOI identity; full-text claims have not been independently re-reviewed by this script.",
+    "title_and_author_identity_guard_passed": true,
+    "reference_text": "Joel L. Horowitz; Charles F. Manski. Identification and Robustness with Contaminated and Corrupted Data. Econometrica (1995). https://doi.org/10.2307/2951627",
+    "source_response_path": "References/api_responses/M10.doi.json",
+    "source_sha256": "b5aa27baaf8e43c17c53988ab860385bf425cac91eb8b9cc7e3e715d0f8dc274",
+    "source_url": "https://api.crossref.org/works/10.2307%2F2951627",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-26T03:15:53.801954+00:00",
+    "retrieval_mode": "cached_response_replayed"
+  },
+  {
+    "reference_id": "M11",
+    "category": "partial_identification",
+    "title": "Monotone Instrumental Variables: With an Application to the Returns to Schooling",
+    "authors": [
+      {
+        "given": "Charles F.",
+        "family": "Manski"
+      },
+      {
+        "given": "John V.",
+        "family": "Pepper"
+      }
+    ],
+    "authors_display": "Charles F. Manski; John V. Pepper",
+    "year": 2000,
+    "year_basis": "published-print",
+    "publication_dates": {
+      "published-print": [
+        [
+          2000,
+          7
+        ]
+      ],
+      "published-online": [],
+      "published": [
+        [
+          2000,
+          7
+        ]
+      ],
+      "issued": [
+        [
+          2000,
+          7
+        ]
+      ]
+    },
+    "journal": "Econometrica",
+    "volume": "68",
+    "issue": "4",
+    "pages": "997-1010",
+    "article_number": null,
+    "type": "journal-article",
+    "publisher": "The Econometric Society",
+    "doi": "10.1111/1468-0262.00144",
+    "url": "https://doi.org/10.1111/1468-0262.00144",
+    "crossref_url": "https://doi.org/10.1111/1468-0262.00144",
+    "usage_context": "Sensitivity of identified sets to additional shape or monotonicity restrictions.",
+    "verification_status": "verified_official_crossref_api",
+    "verification_scope": "Title, full author metadata, publication dates, journal and DOI identity; full-text claims have not been independently re-reviewed by this script.",
+    "title_and_author_identity_guard_passed": true,
+    "reference_text": "Charles F. Manski; John V. Pepper. Monotone Instrumental Variables: With an Application to the Returns to Schooling. Econometrica (2000). https://doi.org/10.1111/1468-0262.00144",
+    "source_response_path": "References/api_responses/M11.doi.json",
+    "source_sha256": "eb17d94cb784e7145acc36673ddc979709a46569707f207c6e28aa9a32c1ef88",
+    "source_url": "https://api.crossref.org/works/10.1111%2F1468-0262.00144",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-26T03:15:54.608675+00:00",
+    "retrieval_mode": "cached_response_replayed"
+  },
+  {
+    "reference_id": "M12",
+    "category": "missingness_and_sensitivity",
+    "title": "Inference and missing data",
+    "authors": [
+      {
+        "given": "DONALD B.",
+        "family": "RUBIN"
+      }
+    ],
+    "authors_display": "DONALD B. RUBIN",
+    "year": 1976,
+    "year_basis": "published-print",
+    "publication_dates": {
+      "published-print": [
+        [
+          1976
+        ]
+      ],
+      "published-online": [],
+      "published": [
+        [
+          1976
+        ]
+      ],
+      "issued": [
+        [
+          1976
+        ]
+      ]
+    },
+    "journal": "Biometrika",
+    "volume": "63",
+    "issue": "3",
+    "pages": "581-592",
+    "article_number": null,
+    "type": "journal-article",
+    "publisher": "Oxford University Press (OUP)",
+    "doi": "10.1093/biomet/63.3.581",
+    "url": "https://doi.org/10.1093/biomet/63.3.581",
+    "crossref_url": "https://doi.org/10.1093/biomet/63.3.581",
+    "usage_context": "Missingness mechanisms and the distinction between observed-data facts and ignorability assumptions.",
+    "verification_status": "verified_official_crossref_api",
+    "verification_scope": "Title, full author metadata, publication dates, journal and DOI identity; full-text claims have not been independently re-reviewed by this script.",
+    "title_and_author_identity_guard_passed": true,
+    "reference_text": "DONALD B. RUBIN. Inference and missing data. Biometrika (1976). https://doi.org/10.1093/biomet/63.3.581",
+    "source_response_path": "References/api_responses/M12.doi.json",
+    "source_sha256": "8be19af47b3abcf6cacccd50499d430efa65a04edf53fc7b76db5b728e8469cf",
+    "source_url": "https://api.crossref.org/works/10.1093%2Fbiomet%2F63.3.581",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-26T03:15:55.401568+00:00",
+    "retrieval_mode": "cached_response_replayed"
+  },
+  {
+    "reference_id": "M13",
+    "category": "missingness_and_sensitivity",
+    "title": "Sensitivity analysis for certain permutation inferences in matched observational studies",
+    "authors": [
+      {
+        "given": "PAUL R.",
+        "family": "ROSENBAUM"
+      }
+    ],
+    "authors_display": "PAUL R. ROSENBAUM",
+    "year": 1987,
+    "year_basis": "published-print",
+    "publication_dates": {
+      "published-print": [
+        [
+          1987
+        ]
+      ],
+      "published-online": [],
+      "published": [
+        [
+          1987
+        ]
+      ],
+      "issued": [
+        [
+          1987
+        ]
+      ]
+    },
+    "journal": "Biometrika",
+    "volume": "74",
+    "issue": "1",
+    "pages": "13-26",
+    "article_number": null,
+    "type": "journal-article",
+    "publisher": "Oxford University Press (OUP)",
+    "doi": "10.1093/biomet/74.1.13",
+    "url": "https://doi.org/10.1093/biomet/74.1.13",
+    "crossref_url": "https://doi.org/10.1093/biomet/74.1.13",
+    "usage_context": "Sensitivity analysis indexed by explicit departures from a reference assignment mechanism.",
+    "verification_status": "verified_official_crossref_api",
+    "verification_scope": "Title, full author metadata, publication dates, journal and DOI identity; full-text claims have not been independently re-reviewed by this script.",
+    "title_and_author_identity_guard_passed": true,
+    "reference_text": "PAUL R. ROSENBAUM. Sensitivity analysis for certain permutation inferences in matched observational studies. Biometrika (1987). https://doi.org/10.1093/biomet/74.1.13",
+    "source_response_path": "References/api_responses/M13.doi.json",
+    "source_sha256": "a6cbc4a8d8f5b02c8193e0b81381e201e94791ebc51f2673cd0dbddbadb07883",
+    "source_url": "https://api.crossref.org/works/10.1093%2Fbiomet%2F74.1.13",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-26T03:15:56.214227+00:00",
+    "retrieval_mode": "cached_response_replayed"
+  },
+  {
+    "reference_id": "M14",
+    "category": "missingness_and_sensitivity",
+    "title": "Adjusting for Nonignorable Drop-Out Using Semiparametric Nonresponse Models",
+    "authors": [
+      {
+        "given": "Daniel O.",
+        "family": "Scharfstein"
+      },
+      {
+        "given": "Andrea",
+        "family": "Rotnitzky"
+      },
+      {
+        "given": "James M.",
+        "family": "Robins"
+      }
+    ],
+    "authors_display": "Daniel O. Scharfstein; Andrea Rotnitzky; James M. Robins",
+    "year": 1999,
+    "year_basis": "published-print",
+    "publication_dates": {
+      "published-print": [
+        [
+          1999,
+          12
+        ]
+      ],
+      "published-online": [
+        [
+          2012,
+          2,
+          17
+        ]
+      ],
+      "published": [
+        [
+          1999,
+          12
+        ]
+      ],
+      "issued": [
+        [
+          1999,
+          12
+        ]
+      ]
+    },
+    "journal": "Journal of the American Statistical Association",
+    "volume": "94",
+    "issue": "448",
+    "pages": "1096-1120",
+    "article_number": null,
+    "type": "journal-article",
+    "publisher": "Informa UK Limited",
+    "doi": "10.1080/01621459.1999.10473862",
+    "url": "https://doi.org/10.1080/01621459.1999.10473862",
+    "crossref_url": "https://doi.org/10.1080/01621459.1999.10473862",
+    "usage_context": "Sensitivity to nonignorable observation/selection mechanisms, rather than restricting the target effect itself.",
+    "verification_status": "verified_official_crossref_api",
+    "verification_scope": "Title, full author metadata, publication dates, journal and DOI identity; full-text claims have not been independently re-reviewed by this script.",
+    "title_and_author_identity_guard_passed": true,
+    "reference_text": "Daniel O. Scharfstein; Andrea Rotnitzky; James M. Robins. Adjusting for Nonignorable Drop-Out Using Semiparametric Nonresponse Models. Journal of the American Statistical Association (1999). https://doi.org/10.1080/01621459.1999.10473862",
+    "source_response_path": "References/api_responses/M14.doi.json",
+    "source_sha256": "4bd697da47830d553bc43474b779fe77ab33cd2af8291ca7991574be72e9ab43",
+    "source_url": "https://api.crossref.org/works/10.1080%2F01621459.1999.10473862",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-26T03:15:57.019664+00:00",
+    "retrieval_mode": "cached_response_replayed"
+  },
+  {
+    "reference_id": "M15",
+    "category": "missingness_and_sensitivity",
+    "title": "Sensitivity Analysis Without Assumptions",
+    "authors": [
+      {
+        "given": "Peng",
+        "family": "Ding"
+      },
+      {
+        "given": "Tyler J.",
+        "family": "VanderWeele"
+      }
+    ],
+    "authors_display": "Peng Ding; Tyler J. VanderWeele",
+    "year": 2016,
+    "year_basis": "published-print",
+    "publication_dates": {
+      "published-print": [
+        [
+          2016,
+          5
+        ]
+      ],
+      "published-online": [],
+      "published": [
+        [
+          2016,
+          5
+        ]
+      ],
+      "issued": [
+        [
+          2016,
+          5
+        ]
+      ]
+    },
+    "journal": "Epidemiology",
+    "volume": "27",
+    "issue": "3",
+    "pages": "368-377",
+    "article_number": null,
+    "type": "journal-article",
+    "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+    "doi": "10.1097/ede.0000000000000457",
+    "url": "https://doi.org/10.1097/ede.0000000000000457",
+    "crossref_url": "https://doi.org/10.1097/ede.0000000000000457",
+    "usage_context": "Explicit sensitivity parameters and bounds for unmeasured confounding; contrast with this audit's missing-label constraints.",
+    "verification_status": "verified_official_crossref_api",
+    "verification_scope": "Title, full author metadata, publication dates, journal and DOI identity; full-text claims have not been independently re-reviewed by this script.",
+    "title_and_author_identity_guard_passed": true,
+    "reference_text": "Peng Ding; Tyler J. VanderWeele. Sensitivity Analysis Without Assumptions. Epidemiology (2016). https://doi.org/10.1097/ede.0000000000000457",
+    "source_response_path": "References/api_responses/M15.doi.json",
+    "source_sha256": "a89ae4140660dc76aa1682be8cd78aa9a98809703c74829f22f50b58bd787e70",
+    "source_url": "https://api.crossref.org/works/10.1097%2FEDE.0000000000000457",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-26T03:15:57.818576+00:00",
+    "retrieval_mode": "cached_response_replayed"
+  },
+  {
+    "reference_id": "M16",
+    "category": "missingness_and_sensitivity",
+    "title": "Sensitivity Analysis in Observational Research: Introducing the E-Value",
+    "authors": [
+      {
+        "given": "Tyler J.",
+        "family": "VanderWeele"
+      },
+      {
+        "given": "Peng",
+        "family": "Ding"
+      }
+    ],
+    "authors_display": "Tyler J. VanderWeele; Peng Ding",
+    "year": 2017,
+    "year_basis": "published-print",
+    "publication_dates": {
+      "published-print": [
+        [
+          2017,
+          8,
+          15
+        ]
+      ],
+      "published-online": [],
+      "published": [
+        [
+          2017,
+          8,
+          15
+        ]
+      ],
+      "issued": [
+        [
+          2017,
+          8,
+          15
+        ]
+      ]
+    },
+    "journal": "Annals of Internal Medicine",
+    "volume": "167",
+    "issue": "4",
+    "pages": "268-274",
+    "article_number": null,
+    "type": "journal-article",
+    "publisher": "American College of Physicians",
+    "doi": "10.7326/m16-2607",
+    "url": "https://doi.org/10.7326/m16-2607",
+    "crossref_url": "https://doi.org/10.7326/m16-2607",
+    "usage_context": "A familiar sensitivity-reporting comparator; do not equate E-values with label-masking identification thresholds.",
+    "verification_status": "verified_official_crossref_api",
+    "verification_scope": "Title, full author metadata, publication dates, journal and DOI identity; full-text claims have not been independently re-reviewed by this script.",
+    "title_and_author_identity_guard_passed": true,
+    "reference_text": "Tyler J. VanderWeele; Peng Ding. Sensitivity Analysis in Observational Research: Introducing the E-Value. Annals of Internal Medicine (2017). https://doi.org/10.7326/m16-2607",
+    "source_response_path": "References/api_responses/M16.doi.json",
+    "source_sha256": "bdfa3bbc8056d685d96ba8f83ca5c2828e59e8d5c4520baa169d1567887d5046",
+    "source_url": "https://api.crossref.org/works/10.7326%2FM16-2607",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-26T03:15:58.604490+00:00",
+    "retrieval_mode": "cached_response_replayed"
+  },
+  {
+    "reference_id": "M17",
+    "category": "missingness_and_sensitivity",
+    "title": "What Is Meant by “Missing at Random”?",
+    "authors": [
+      {
+        "given": "Shaun",
+        "family": "Seaman"
+      },
+      {
+        "given": "John",
+        "family": "Galati"
+      },
+      {
+        "given": "Dan",
+        "family": "Jackson"
+      },
+      {
+        "given": "John",
+        "family": "Carlin"
+      }
+    ],
+    "authors_display": "Shaun Seaman; John Galati; Dan Jackson; John Carlin",
+    "year": 2013,
+    "year_basis": "published-print",
+    "publication_dates": {
+      "published-print": [
+        [
+          2013,
+          5,
+          1
+        ]
+      ],
+      "published-online": [],
+      "published": [
+        [
+          2013,
+          5,
+          1
+        ]
+      ],
+      "issued": [
+        [
+          2013,
+          5,
+          1
+        ]
+      ]
+    },
+    "journal": "Statistical Science",
+    "volume": "28",
+    "issue": "2",
+    "pages": "257-268",
+    "article_number": null,
+    "type": "journal-article",
+    "publisher": "Institute of Mathematical Statistics",
+    "doi": "10.1214/13-sts415",
+    "url": "https://doi.org/10.1214/13-sts415",
+    "crossref_url": "https://doi.org/10.1214/13-sts415",
+    "usage_context": "Precise interpretation of missing-at-random statements and their scope.",
+    "verification_status": "verified_official_crossref_api",
+    "verification_scope": "Title, full author metadata, publication dates, journal and DOI identity; full-text claims have not been independently re-reviewed by this script.",
+    "title_and_author_identity_guard_passed": true,
+    "reference_text": "Shaun Seaman; John Galati; Dan Jackson; John Carlin. What Is Meant by “Missing at Random”?. Statistical Science (2013). https://doi.org/10.1214/13-sts415",
+    "source_response_path": "References/api_responses/M17.doi.json",
+    "source_sha256": "0f61d5011eca07c821078c206af38c59cfdba66f3e2ad20114ecaa084041731a",
+    "source_url": "https://api.crossref.org/works/10.1214%2F13-STS415",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-26T03:15:59.418900+00:00",
+    "retrieval_mode": "cached_response_replayed"
+  },
+  {
+    "reference_id": "M18",
+    "category": "missingness_and_sensitivity",
+    "title": "The Prevention and Treatment of Missing Data in Clinical Trials",
+    "authors": [
+      {
+        "given": "Roderick J.",
+        "family": "Little"
+      },
+      {
+        "given": "Ralph",
+        "family": "D'Agostino"
+      },
+      {
+        "given": "Michael L.",
+        "family": "Cohen"
+      },
+      {
+        "given": "Kay",
+        "family": "Dickersin"
+      },
+      {
+        "given": "Scott S.",
+        "family": "Emerson"
+      },
+      {
+        "given": "John T.",
+        "family": "Farrar"
+      },
+      {
+        "given": "Constantine",
+        "family": "Frangakis"
+      },
+      {
+        "given": "Joseph W.",
+        "family": "Hogan"
+      },
+      {
+        "given": "Geert",
+        "family": "Molenberghs"
+      },
+      {
+        "given": "Susan A.",
+        "family": "Murphy"
+      },
+      {
+        "given": "James D.",
+        "family": "Neaton"
+      },
+      {
+        "given": "Andrea",
+        "family": "Rotnitzky"
+      },
+      {
+        "given": "Daniel",
+        "family": "Scharfstein"
+      },
+      {
+        "given": "Weichung J.",
+        "family": "Shih"
+      },
+      {
+        "given": "Jay P.",
+        "family": "Siegel"
+      },
+      {
+        "given": "Hal",
+        "family": "Stern"
+      }
+    ],
+    "authors_display": "Roderick J. Little; Ralph D'Agostino; Michael L. Cohen; Kay Dickersin; Scott S. Emerson; John T. Farrar; Constantine Frangakis; Joseph W. Hogan; Geert Molenberghs; Susan A. Murphy; James D. Neaton; Andrea Rotnitzky; Daniel Scharfstein; Weichung J. Shih; Jay P. Siegel; Hal Stern",
+    "year": 2012,
+    "year_basis": "published-print",
+    "publication_dates": {
+      "published-print": [
+        [
+          2012,
+          10,
+          4
+        ]
+      ],
+      "published-online": [],
+      "published": [
+        [
+          2012,
+          10,
+          4
+        ]
+      ],
+      "issued": [
+        [
+          2012,
+          10,
+          4
+        ]
+      ]
+    },
+    "journal": "New England Journal of Medicine",
+    "volume": "367",
+    "issue": "14",
+    "pages": "1355-1360",
+    "article_number": null,
+    "type": "journal-article",
+    "publisher": "Massachusetts Medical Society",
+    "doi": "10.1056/nejmsr1203730",
+    "url": "https://doi.org/10.1056/nejmsr1203730",
+    "crossref_url": "https://doi.org/10.1056/nejmsr1203730",
+    "usage_context": "Clinical missing-data reporting and prevention of untraceable outcomes.",
+    "verification_status": "verified_official_crossref_api",
+    "verification_scope": "Title, full author metadata, publication dates, journal and DOI identity; full-text claims have not been independently re-reviewed by this script.",
+    "title_and_author_identity_guard_passed": true,
+    "reference_text": "Roderick J. Little; Ralph D'Agostino; Michael L. Cohen; Kay Dickersin; Scott S. Emerson; John T. Farrar; Constantine Frangakis; Joseph W. Hogan; Geert Molenberghs; Susan A. Murphy; James D. Neaton; Andrea Rotnitzky; Daniel Scharfstein; Weichung J. Shih; Jay P. Siegel; Hal Stern. The Prevention and Treatment of Missing Data in Clinical Trials. New England Journal of Medicine (2012). https://doi.org/10.1056/nejmsr1203730",
+    "source_response_path": "References/api_responses/M18.doi.json",
+    "source_sha256": "60dcf017ec731f2adad918186f844e0f3d6723d5948d460ee8221bb190f42679",
+    "source_url": "https://api.crossref.org/works/10.1056%2FNEJMsr1203730",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-26T03:16:00.237261+00:00",
+    "retrieval_mode": "cached_response_replayed"
+  },
+  {
+    "reference_id": "M19",
+    "category": "missingness_and_sensitivity",
+    "title": "Every Missingness not at Random Model Has a Missingness at Random Counterpart with Equal Fit",
+    "authors": [
+      {
+        "given": "Geert",
+        "family": "Molenberghs"
+      },
+      {
+        "given": "Caroline",
+        "family": "Beunckens"
+      },
+      {
+        "given": "Cristina",
+        "family": "Sotto"
+      },
+      {
+        "given": "Michael G.",
+        "family": "Kenward"
+      }
+    ],
+    "authors_display": "Geert Molenberghs; Caroline Beunckens; Cristina Sotto; Michael G. Kenward",
+    "year": 2008,
+    "year_basis": "published-print",
+    "publication_dates": {
+      "published-print": [
+        [
+          2008,
+          4,
+          1
+        ]
+      ],
+      "published-online": [
+        [
+          2008,
+          2,
+          6
+        ]
+      ],
+      "published": [
+        [
+          2008,
+          2,
+          6
+        ]
+      ],
+      "issued": [
+        [
+          2008,
+          2,
+          6
+        ]
+      ]
+    },
+    "journal": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+    "volume": "70",
+    "issue": "2",
+    "pages": "371-388",
+    "article_number": null,
+    "type": "journal-article",
+    "publisher": "Oxford University Press (OUP)",
+    "doi": "10.1111/j.1467-9868.2007.00640.x",
+    "url": "https://doi.org/10.1111/j.1467-9868.2007.00640.x",
+    "crossref_url": "https://doi.org/10.1111/j.1467-9868.2007.00640.x",
+    "usage_context": "Observed-data fit alone cannot determine the missingness mechanism.",
+    "verification_status": "verified_official_crossref_api",
+    "verification_scope": "Title, full author metadata, publication dates, journal and DOI identity; full-text claims have not been independently re-reviewed by this script.",
+    "title_and_author_identity_guard_passed": true,
+    "reference_text": "Geert Molenberghs; Caroline Beunckens; Cristina Sotto; Michael G. Kenward. Every Missingness not at Random Model Has a Missingness at Random Counterpart with Equal Fit. Journal of the Royal Statistical Society Series B: Statistical Methodology (2008). https://doi.org/10.1111/j.1467-9868.2007.00640.x",
+    "source_response_path": "References/api_responses/M19.doi.json",
+    "source_sha256": "c3b4b17f1aa5acb13395c516db750824a5d062fb713147b9f5f243c898cb1750",
+    "source_url": "https://api.crossref.org/works/10.1111%2Fj.1467-9868.2007.00640.x",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-26T03:16:01.036748+00:00",
+    "retrieval_mode": "cached_response_replayed"
+  },
+  {
+    "reference_id": "M20",
+    "category": "reporting_and_reproducibility",
+    "title": "CONSORT 2025 statement: updated guideline for reporting randomised trials",
+    "authors": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-6881-6984",
+        "given": "Sally",
+        "family": "Hopewell"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-4498-3382",
+        "given": "An-Wen",
+        "family": "Chan"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-2772-2316",
+        "given": "Gary S",
+        "family": "Collins"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-2451-5012",
+        "given": "Asbjørn",
+        "family": "Hróbjartsson"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-2434-4206",
+        "given": "David",
+        "family": "Moher"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-2596-7616",
+        "given": "Kenneth F",
+        "family": "Schulz"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-1187-1808",
+        "given": "Ruth",
+        "family": "Tunn"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-9689-494X",
+        "given": "Rakesh",
+        "family": "Aggarwal"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-5962-2857",
+        "given": "Michael",
+        "family": "Berkwits"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-9810-745X",
+        "given": "Jesse A",
+        "family": "Berlin"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-0349-087X",
+        "given": "Nita",
+        "family": "Bhandari"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-5152-0108",
+        "given": "Nancy J",
+        "family": "Butcher"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-5386-4097",
+        "given": "Marion K",
+        "family": "Campbell"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-6025-776X",
+        "given": "Runcie C W",
+        "family": "Chidebe"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-3044-4545",
+        "given": "Diana",
+        "family": "Elbourne"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-6170-4402",
+        "given": "Andrew",
+        "family": "Farmer"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-3389-2485",
+        "given": "Dean A",
+        "family": "Fergusson"
+      },
+      {
+        "given": "Robert M",
+        "family": "Golub"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-3872-5723",
+        "given": "Steven N",
+        "family": "Goodman"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-5210-8548",
+        "given": "Tammy C",
+        "family": "Hoffmann"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-3118-6859",
+        "given": "John P A",
+        "family": "Ioannidis"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-9957-0844",
+        "given": "Brennan C",
+        "family": "Kahan"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-5490-7682",
+        "given": "Rachel L",
+        "family": "Knowles"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-4349-7195",
+        "given": "Sarah E",
+        "family": "Lamb"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-1210-2314",
+        "given": "Steff",
+        "family": "Lewis"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-1501-2947",
+        "given": "Elizabeth",
+        "family": "Loder"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-4402-5299",
+        "given": "Martin",
+        "family": "Offringa"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-8264-9206",
+        "given": "Philippe",
+        "family": "Ravaud"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-1151-0826",
+        "given": "Dawn P",
+        "family": "Richards"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-3732-4765",
+        "given": "Frank W",
+        "family": "Rockhold"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-0242-1127",
+        "given": "David L",
+        "family": "Schriger"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-4081-1698",
+        "given": "Nandi L",
+        "family": "Siegfried"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-7723-9074",
+        "given": "Sophie",
+        "family": "Staniszewska"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-3043-6011",
+        "given": "Rod S",
+        "family": "Taylor"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-0355-9734",
+        "given": "Lehana",
+        "family": "Thabane"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-1667-4275",
+        "given": "David",
+        "family": "Torgerson"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-6210-7933",
+        "given": "Sunita",
+        "family": "Vohra"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-6718-7661",
+        "given": "Ian R",
+        "family": "White"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-5263-6241",
+        "given": "Isabelle",
+        "family": "Boutron"
+      }
+    ],
+    "authors_display": "Sally Hopewell; An-Wen Chan; Gary S Collins; Asbjørn Hróbjartsson; David Moher; Kenneth F Schulz; Ruth Tunn; Rakesh Aggarwal; Michael Berkwits; Jesse A Berlin; Nita Bhandari; Nancy J Butcher; Marion K Campbell; Runcie C W Chidebe; Diana Elbourne; Andrew Farmer; Dean A Fergusson; Robert M Golub; Steven N Goodman; Tammy C Hoffmann; John P A Ioannidis; Brennan C Kahan; Rachel L Knowles; Sarah E Lamb; Steff Lewis; Elizabeth Loder; Martin Offringa; Philippe Ravaud; Dawn P Richards; Frank W Rockhold; David L Schriger; Nandi L Siegfried; Sophie Staniszewska; Rod S Taylor; Lehana Thabane; David Torgerson; Sunita Vohra; Ian R White; Isabelle Boutron",
+    "year": 2025,
+    "year_basis": "published-online",
+    "publication_dates": {
+      "published-print": [],
+      "published-online": [
+        [
+          2025,
+          4,
+          14
+        ]
+      ],
+      "published": [
+        [
+          2025,
+          4,
+          14
+        ]
+      ],
+      "issued": [
+        [
+          2025,
+          4,
+          14
+        ]
+      ]
+    },
+    "journal": "BMJ",
+    "volume": "389",
+    "issue": null,
+    "pages": "e081123",
+    "article_number": null,
+    "type": "journal-article",
+    "publisher": "BMJ",
+    "doi": "10.1136/bmj-2024-081123",
+    "url": "https://doi.org/10.1136/bmj-2024-081123",
+    "crossref_url": "https://doi.org/10.1136/bmj-2024-081123",
+    "usage_context": "Current randomized-trial reporting of participant flow, denominators and outcomes.",
+    "verification_status": "verified_official_crossref_api",
+    "verification_scope": "Title, full author metadata, publication dates, journal and DOI identity; full-text claims have not been independently re-reviewed by this script.",
+    "title_and_author_identity_guard_passed": true,
+    "reference_text": "Sally Hopewell; An-Wen Chan; Gary S Collins; Asbjørn Hróbjartsson; David Moher; Kenneth F Schulz; Ruth Tunn; Rakesh Aggarwal; Michael Berkwits; Jesse A Berlin; Nita Bhandari; Nancy J Butcher; Marion K Campbell; Runcie C W Chidebe; Diana Elbourne; Andrew Farmer; Dean A Fergusson; Robert M Golub; Steven N Goodman; Tammy C Hoffmann; John P A Ioannidis; Brennan C Kahan; Rachel L Knowles; Sarah E Lamb; Steff Lewis; Elizabeth Loder; Martin Offringa; Philippe Ravaud; Dawn P Richards; Frank W Rockhold; David L Schriger; Nandi L Siegfried; Sophie Staniszewska; Rod S Taylor; Lehana Thabane; David Torgerson; Sunita Vohra; Ian R White; Isabelle Boutron. CONSORT 2025 statement: updated guideline for reporting randomised trials. BMJ (2025). https://doi.org/10.1136/bmj-2024-081123",
+    "source_response_path": "References/api_responses/M20.doi.json",
+    "source_sha256": "3d349611b27d9bce7d703573989f379180940b31a968b09d15ac27ff94887586",
+    "source_url": "https://api.crossref.org/works/10.1136%2Fbmj-2024-081123",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-26T03:17:49.999222+00:00",
+    "retrieval_mode": "cached_response_replayed"
+  },
+  {
+    "reference_id": "M21",
+    "category": "reporting_and_reproducibility",
+    "title": "The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) Statement: Guidelines for Reporting Observational Studies",
+    "authors": [
+      {
+        "given": "Erik",
+        "family": "von Elm"
+      },
+      {
+        "given": "Douglas G",
+        "family": "Altman"
+      },
+      {
+        "given": "Matthias",
+        "family": "Egger"
+      },
+      {
+        "given": "Stuart J",
+        "family": "Pocock"
+      },
+      {
+        "given": "Peter C",
+        "family": "Gøtzsche"
+      },
+      {
+        "given": "Jan P",
+        "family": "Vandenbroucke"
+      },
+      {
+        "name": "for the STROBE Initiative"
+      }
+    ],
+    "authors_display": "Erik von Elm; Douglas G Altman; Matthias Egger; Stuart J Pocock; Peter C Gøtzsche; Jan P Vandenbroucke; for the STROBE Initiative",
+    "year": 2007,
+    "year_basis": "published-online",
+    "publication_dates": {
+      "published-print": [],
+      "published-online": [
+        [
+          2007,
+          10,
+          16
+        ]
+      ],
+      "published": [
+        [
+          2007,
+          10,
+          16
+        ]
+      ],
+      "issued": [
+        [
+          2007,
+          10,
+          16
+        ]
+      ]
+    },
+    "journal": "PLoS Medicine",
+    "volume": "4",
+    "issue": "10",
+    "pages": "e296",
+    "article_number": null,
+    "type": "journal-article",
+    "publisher": "Public Library of Science (PLoS)",
+    "doi": "10.1371/journal.pmed.0040296",
+    "url": "https://doi.org/10.1371/journal.pmed.0040296",
+    "crossref_url": "https://doi.org/10.1371/journal.pmed.0040296",
+    "usage_context": "Observational-study participant flow, missingness and analysis-unit reporting.",
+    "verification_status": "verified_official_crossref_api",
+    "verification_scope": "Title, full author metadata, publication dates, journal and DOI identity; full-text claims have not been independently re-reviewed by this script.",
+    "title_and_author_identity_guard_passed": true,
+    "reference_text": "Erik von Elm; Douglas G Altman; Matthias Egger; Stuart J Pocock; Peter C Gøtzsche; Jan P Vandenbroucke; for the STROBE Initiative. The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) Statement: Guidelines for Reporting Observational Studies. PLoS Medicine (2007). https://doi.org/10.1371/journal.pmed.0040296",
+    "source_response_path": "References/api_responses/M21.doi.json",
+    "source_sha256": "4f08c1e4fa51589ee757b4937387fff439cea4e364cbcbf7f74dc81ffbe3c95d",
+    "source_url": "https://api.crossref.org/works/10.1371%2Fjournal.pmed.0040296",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-26T03:16:02.609216+00:00",
+    "retrieval_mode": "cached_response_replayed"
+  },
+  {
+    "reference_id": "M22",
+    "category": "reporting_and_reproducibility",
+    "title": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
+    "authors": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-4242-7526",
+        "given": "Matthew J",
+        "family": "Page"
+      },
+      {
+        "given": "Joanne E",
+        "family": "McKenzie"
+      },
+      {
+        "given": "Patrick M",
+        "family": "Bossuyt"
+      },
+      {
+        "given": "Isabelle",
+        "family": "Boutron"
+      },
+      {
+        "given": "Tammy C",
+        "family": "Hoffmann"
+      },
+      {
+        "given": "Cynthia D",
+        "family": "Mulrow"
+      },
+      {
+        "given": "Larissa",
+        "family": "Shamseer"
+      },
+      {
+        "given": "Jennifer M",
+        "family": "Tetzlaff"
+      },
+      {
+        "given": "Elie A",
+        "family": "Akl"
+      },
+      {
+        "given": "Sue E",
+        "family": "Brennan"
+      },
+      {
+        "given": "Roger",
+        "family": "Chou"
+      },
+      {
+        "given": "Julie",
+        "family": "Glanville"
+      },
+      {
+        "given": "Jeremy M",
+        "family": "Grimshaw"
+      },
+      {
+        "given": "Asbjørn",
+        "family": "Hróbjartsson"
+      },
+      {
+        "given": "Manoj M",
+        "family": "Lalu"
+      },
+      {
+        "given": "Tianjing",
+        "family": "Li"
+      },
+      {
+        "given": "Elizabeth W",
+        "family": "Loder"
+      },
+      {
+        "given": "Evan",
+        "family": "Mayo-Wilson"
+      },
+      {
+        "given": "Steve",
+        "family": "McDonald"
+      },
+      {
+        "given": "Luke A",
+        "family": "McGuinness"
+      },
+      {
+        "given": "Lesley A",
+        "family": "Stewart"
+      },
+      {
+        "given": "James",
+        "family": "Thomas"
+      },
+      {
+        "given": "Andrea C",
+        "family": "Tricco"
+      },
+      {
+        "given": "Vivian A",
+        "family": "Welch"
+      },
+      {
+        "given": "Penny",
+        "family": "Whiting"
+      },
+      {
+        "given": "David",
+        "family": "Moher"
+      }
+    ],
+    "authors_display": "Matthew J Page; Joanne E McKenzie; Patrick M Bossuyt; Isabelle Boutron; Tammy C Hoffmann; Cynthia D Mulrow; Larissa Shamseer; Jennifer M Tetzlaff; Elie A Akl; Sue E Brennan; Roger Chou; Julie Glanville; Jeremy M Grimshaw; Asbjørn Hróbjartsson; Manoj M Lalu; Tianjing Li; Elizabeth W Loder; Evan Mayo-Wilson; Steve McDonald; Luke A McGuinness; Lesley A Stewart; James Thomas; Andrea C Tricco; Vivian A Welch; Penny Whiting; David Moher",
+    "year": 2021,
+    "year_basis": "published-online",
+    "publication_dates": {
+      "published-print": [],
+      "published-online": [
+        [
+          2021,
+          3,
+          29
+        ]
+      ],
+      "published": [
+        [
+          2021,
+          3,
+          29
+        ]
+      ],
+      "issued": [
+        [
+          2021,
+          3,
+          29
+        ]
+      ]
+    },
+    "journal": "BMJ",
+    "volume": null,
+    "issue": null,
+    "pages": "n71",
+    "article_number": null,
+    "type": "journal-article",
+    "publisher": "BMJ",
+    "doi": "10.1136/bmj.n71",
+    "url": "https://doi.org/10.1136/bmj.n71",
+    "crossref_url": "https://doi.org/10.1136/bmj.n71",
+    "usage_context": "Transparent reporting of review identification, screening and inclusion flow.",
+    "verification_status": "verified_official_crossref_api",
+    "verification_scope": "Title, full author metadata, publication dates, journal and DOI identity; full-text claims have not been independently re-reviewed by this script.",
+    "title_and_author_identity_guard_passed": true,
+    "reference_text": "Matthew J Page; Joanne E McKenzie; Patrick M Bossuyt; Isabelle Boutron; Tammy C Hoffmann; Cynthia D Mulrow; Larissa Shamseer; Jennifer M Tetzlaff; Elie A Akl; Sue E Brennan; Roger Chou; Julie Glanville; Jeremy M Grimshaw; Asbjørn Hróbjartsson; Manoj M Lalu; Tianjing Li; Elizabeth W Loder; Evan Mayo-Wilson; Steve McDonald; Luke A McGuinness; Lesley A Stewart; James Thomas; Andrea C Tricco; Vivian A Welch; Penny Whiting; David Moher. The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. BMJ (2021). https://doi.org/10.1136/bmj.n71",
+    "source_response_path": "References/api_responses/M22.doi.json",
+    "source_sha256": "effd99f84e62f66c6253bcf45a9a24732c100038c476d2177f6c2bb83870a395",
+    "source_url": "https://api.crossref.org/works/10.1136%2Fbmj.n71",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-26T03:16:03.406375+00:00",
+    "retrieval_mode": "cached_response_replayed"
+  },
+  {
+    "reference_id": "M23",
+    "category": "reporting_and_reproducibility",
+    "title": "PRISMA-S: an extension to the PRISMA Statement for Reporting Literature Searches in Systematic Reviews",
+    "authors": [
+      {
+        "ORCID": "https://orcid.org/0000-0001-5322-9368",
+        "given": "Melissa L.",
+        "family": "Rethlefsen"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-7801-5777",
+        "given": "Shona",
+        "family": "Kirtley"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-6860-6699",
+        "given": "Siw",
+        "family": "Waffenschmidt"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-3613-2270",
+        "given": "Ana Patricia",
+        "family": "Ayala"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-2434-4206",
+        "given": "David",
+        "family": "Moher"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-4242-7526",
+        "given": "Matthew J.",
+        "family": "Page"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-1723-5087",
+        "given": "Jonathan B.",
+        "family": "Koffel"
+      },
+      {
+        "name": "PRISMA-S Group"
+      },
+      {
+        "given": "Heather",
+        "family": "Blunt"
+      },
+      {
+        "given": "Tara",
+        "family": "Brigham"
+      },
+      {
+        "given": "Steven",
+        "family": "Chang"
+      },
+      {
+        "given": "Justin",
+        "family": "Clark"
+      },
+      {
+        "given": "Aislinn",
+        "family": "Conway"
+      },
+      {
+        "given": "Rachel",
+        "family": "Couban"
+      },
+      {
+        "given": "Shelley",
+        "family": "de Kock"
+      },
+      {
+        "given": "Kelly",
+        "family": "Farrah"
+      },
+      {
+        "given": "Paul",
+        "family": "Fehrmann"
+      },
+      {
+        "given": "Margaret",
+        "family": "Foster"
+      },
+      {
+        "given": "Susan A.",
+        "family": "Fowler"
+      },
+      {
+        "given": "Julie",
+        "family": "Glanville"
+      },
+      {
+        "given": "Elizabeth",
+        "family": "Harris"
+      },
+      {
+        "given": "Lilian",
+        "family": "Hoffecker"
+      },
+      {
+        "given": "Jaana",
+        "family": "Isojarvi"
+      },
+      {
+        "given": "David",
+        "family": "Kaunelis"
+      },
+      {
+        "given": "Hans",
+        "family": "Ket"
+      },
+      {
+        "given": "Paul",
+        "family": "Levay"
+      },
+      {
+        "given": "Jennifer",
+        "family": "Lyon"
+      },
+      {
+        "given": "Jessie",
+        "family": "McGowan"
+      },
+      {
+        "given": "M. Hassan",
+        "family": "Murad"
+      },
+      {
+        "given": "Joey",
+        "family": "Nicholson"
+      },
+      {
+        "given": "Virginia",
+        "family": "Pannabecker"
+      },
+      {
+        "given": "Robin",
+        "family": "Paynter"
+      },
+      {
+        "given": "Rachel",
+        "family": "Pinotti"
+      },
+      {
+        "given": "Amanda",
+        "family": "Ross-White"
+      },
+      {
+        "given": "Margaret",
+        "family": "Sampson"
+      },
+      {
+        "given": "Tracy",
+        "family": "Shields"
+      },
+      {
+        "given": "Adrienne",
+        "family": "Stevens"
+      },
+      {
+        "given": "Anthea",
+        "family": "Sutton"
+      },
+      {
+        "given": "Elizabeth",
+        "family": "Weinfurter"
+      },
+      {
+        "given": "Kath",
+        "family": "Wright"
+      },
+      {
+        "given": "Sarah",
+        "family": "Young"
+      }
+    ],
+    "authors_display": "Melissa L. Rethlefsen; Shona Kirtley; Siw Waffenschmidt; Ana Patricia Ayala; David Moher; Matthew J. Page; Jonathan B. Koffel; PRISMA-S Group; Heather Blunt; Tara Brigham; Steven Chang; Justin Clark; Aislinn Conway; Rachel Couban; Shelley de Kock; Kelly Farrah; Paul Fehrmann; Margaret Foster; Susan A. Fowler; Julie Glanville; Elizabeth Harris; Lilian Hoffecker; Jaana Isojarvi; David Kaunelis; Hans Ket; Paul Levay; Jennifer Lyon; Jessie McGowan; M. Hassan Murad; Joey Nicholson; Virginia Pannabecker; Robin Paynter; Rachel Pinotti; Amanda Ross-White; Margaret Sampson; Tracy Shields; Adrienne Stevens; Anthea Sutton; Elizabeth Weinfurter; Kath Wright; Sarah Young",
+    "year": 2021,
+    "year_basis": "published-online",
+    "publication_dates": {
+      "published-print": [],
+      "published-online": [
+        [
+          2021,
+          1,
+          26
+        ]
+      ],
+      "published": [
+        [
+          2021,
+          1,
+          26
+        ]
+      ],
+      "issued": [
+        [
+          2021,
+          1,
+          26
+        ]
+      ]
+    },
+    "journal": "Systematic Reviews",
+    "volume": "10",
+    "issue": "1",
+    "pages": null,
+    "article_number": "39",
+    "type": "journal-article",
+    "publisher": "Springer Science and Business Media LLC",
+    "doi": "10.1186/s13643-020-01542-z",
+    "url": "https://doi.org/10.1186/s13643-020-01542-z",
+    "crossref_url": "https://doi.org/10.1186/s13643-020-01542-z",
+    "usage_context": "Reproducible search syntax, dates, sources and search-process documentation.",
+    "verification_status": "verified_official_crossref_api",
+    "verification_scope": "Title, full author metadata, publication dates, journal and DOI identity; full-text claims have not been independently re-reviewed by this script.",
+    "title_and_author_identity_guard_passed": true,
+    "reference_text": "Melissa L. Rethlefsen; Shona Kirtley; Siw Waffenschmidt; Ana Patricia Ayala; David Moher; Matthew J. Page; Jonathan B. Koffel; PRISMA-S Group; Heather Blunt; Tara Brigham; Steven Chang; Justin Clark; Aislinn Conway; Rachel Couban; Shelley de Kock; Kelly Farrah; Paul Fehrmann; Margaret Foster; Susan A. Fowler; Julie Glanville; Elizabeth Harris; Lilian Hoffecker; Jaana Isojarvi; David Kaunelis; Hans Ket; Paul Levay; Jennifer Lyon; Jessie McGowan; M. Hassan Murad; Joey Nicholson; Virginia Pannabecker; Robin Paynter; Rachel Pinotti; Amanda Ross-White; Margaret Sampson; Tracy Shields; Adrienne Stevens; Anthea Sutton; Elizabeth Weinfurter; Kath Wright; Sarah Young. PRISMA-S: an extension to the PRISMA Statement for Reporting Literature Searches in Systematic Reviews. Systematic Reviews (2021). https://doi.org/10.1186/s13643-020-01542-z",
+    "source_response_path": "References/api_responses/M23.doi.json",
+    "source_sha256": "daecf28161ba017691afc61f199394ed6e323fbf1b2d82800c5baf5fad19557a",
+    "source_url": "https://api.crossref.org/works/10.1186%2Fs13643-020-01542-z",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-26T03:16:04.212992+00:00",
+    "retrieval_mode": "cached_response_replayed"
+  },
+  {
+    "reference_id": "M24",
+    "category": "reporting_and_reproducibility",
+    "title": "The REporting of studies Conducted using Observational Routinely-collected health Data (RECORD) Statement",
+    "authors": [
+      {
+        "given": "Eric I.",
+        "family": "Benchimol"
+      },
+      {
+        "given": "Liam",
+        "family": "Smeeth"
+      },
+      {
+        "given": "Astrid",
+        "family": "Guttmann"
+      },
+      {
+        "given": "Katie",
+        "family": "Harron"
+      },
+      {
+        "given": "David",
+        "family": "Moher"
+      },
+      {
+        "given": "Irene",
+        "family": "Petersen"
+      },
+      {
+        "given": "Henrik T.",
+        "family": "Sørensen"
+      },
+      {
+        "given": "Erik",
+        "family": "von Elm"
+      },
+      {
+        "given": "Sinéad M.",
+        "family": "Langan"
+      },
+      {
+        "name": "RECORD Working Committee"
+      }
+    ],
+    "authors_display": "Eric I. Benchimol; Liam Smeeth; Astrid Guttmann; Katie Harron; David Moher; Irene Petersen; Henrik T. Sørensen; Erik von Elm; Sinéad M. Langan; RECORD Working Committee",
+    "year": 2015,
+    "year_basis": "published-online",
+    "publication_dates": {
+      "published-print": [],
+      "published-online": [
+        [
+          2015,
+          10,
+          6
+        ]
+      ],
+      "published": [
+        [
+          2015,
+          10,
+          6
+        ]
+      ],
+      "issued": [
+        [
+          2015,
+          10,
+          6
+        ]
+      ]
+    },
+    "journal": "PLOS Medicine",
+    "volume": "12",
+    "issue": "10",
+    "pages": "e1001885",
+    "article_number": null,
+    "type": "journal-article",
+    "publisher": "Public Library of Science (PLoS)",
+    "doi": "10.1371/journal.pmed.1001885",
+    "url": "https://doi.org/10.1371/journal.pmed.1001885",
+    "crossref_url": "https://doi.org/10.1371/journal.pmed.1001885",
+    "usage_context": "Data provenance, linkage and selection when auditing routinely collected records.",
+    "verification_status": "verified_official_crossref_api",
+    "verification_scope": "Title, full author metadata, publication dates, journal and DOI identity; full-text claims have not been independently re-reviewed by this script.",
+    "title_and_author_identity_guard_passed": true,
+    "reference_text": "Eric I. Benchimol; Liam Smeeth; Astrid Guttmann; Katie Harron; David Moher; Irene Petersen; Henrik T. Sørensen; Erik von Elm; Sinéad M. Langan; RECORD Working Committee. The REporting of studies Conducted using Observational Routinely-collected health Data (RECORD) Statement. PLOS Medicine (2015). https://doi.org/10.1371/journal.pmed.1001885",
+    "source_response_path": "References/api_responses/M24.doi.json",
+    "source_sha256": "34da174dc76e2ba47653e31d2384b566b17b6f02287aab9b123957e6f1556b0d",
+    "source_url": "https://api.crossref.org/works/10.1371%2Fjournal.pmed.1001885",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-26T03:16:05.016832+00:00",
+    "retrieval_mode": "cached_response_replayed"
+  },
+  {
+    "reference_id": "M25",
+    "category": "reporting_and_reproducibility",
+    "title": "The ARRIVE guidelines 2.0: Updated guidelines for reporting animal research",
+    "authors": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-9478-0540",
+        "given": "Nathalie",
+        "family": "Percie du Sert"
+      },
+      {
+        "given": "Viki",
+        "family": "Hurst"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-7626-6399",
+        "given": "Amrita",
+        "family": "Ahluwalia"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-8615-9658",
+        "given": "Sabina",
+        "family": "Alam"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-8696-3232",
+        "given": "Marc T.",
+        "family": "Avey"
+      },
+      {
+        "given": "Monya",
+        "family": "Baker"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-6659-6885",
+        "given": "William J.",
+        "family": "Browne"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-1292-0408",
+        "given": "Alejandra",
+        "family": "Clark"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-5007-8856",
+        "given": "Innes C.",
+        "family": "Cuthill"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-0755-6119",
+        "given": "Ulrich",
+        "family": "Dirnagl"
+      },
+      {
+        "given": "Michael",
+        "family": "Emerson"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-0607-6941",
+        "given": "Paul",
+        "family": "Garner"
+      },
+      {
+        "given": "Stephen T.",
+        "family": "Holgate"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-2512-7724",
+        "given": "David W.",
+        "family": "Howells"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-8404-2907",
+        "given": "Natasha A.",
+        "family": "Karp"
+      },
+      {
+        "given": "Stanley E.",
+        "family": "Lazic"
+      },
+      {
+        "given": "Katie",
+        "family": "Lidster"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-9623-2225",
+        "given": "Catriona J.",
+        "family": "MacCallum"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-9187-9839",
+        "given": "Malcolm",
+        "family": "Macleod"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-6510-0959",
+        "given": "Esther J.",
+        "family": "Pearl"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-6998-0380",
+        "given": "Ole H.",
+        "family": "Petersen"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-8877-6262",
+        "given": "Frances",
+        "family": "Rawle"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-7480-6275",
+        "given": "Penny",
+        "family": "Reynolds"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-6563-7617",
+        "given": "Kieron",
+        "family": "Rooney"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-3282-8502",
+        "given": "Emily S.",
+        "family": "Sena"
+      },
+      {
+        "given": "Shai D.",
+        "family": "Silberberg"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-9927-5121",
+        "given": "Thomas",
+        "family": "Steckler"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-2934-3010",
+        "given": "Hanno",
+        "family": "Würbel"
+      }
+    ],
+    "authors_display": "Nathalie Percie du Sert; Viki Hurst; Amrita Ahluwalia; Sabina Alam; Marc T. Avey; Monya Baker; William J. Browne; Alejandra Clark; Innes C. Cuthill; Ulrich Dirnagl; Michael Emerson; Paul Garner; Stephen T. Holgate; David W. Howells; Natasha A. Karp; Stanley E. Lazic; Katie Lidster; Catriona J. MacCallum; Malcolm Macleod; Esther J. Pearl; Ole H. Petersen; Frances Rawle; Penny Reynolds; Kieron Rooney; Emily S. Sena; Shai D. Silberberg; Thomas Steckler; Hanno Würbel",
+    "year": 2020,
+    "year_basis": "published-online",
+    "publication_dates": {
+      "published-print": [],
+      "published-online": [
+        [
+          2020,
+          7,
+          14
+        ]
+      ],
+      "published": [
+        [
+          2020,
+          7,
+          14
+        ]
+      ],
+      "issued": [
+        [
+          2020,
+          7,
+          14
+        ]
+      ]
+    },
+    "journal": "PLOS Biology",
+    "volume": "18",
+    "issue": "7",
+    "pages": "e3000410",
+    "article_number": null,
+    "type": "journal-article",
+    "publisher": "Public Library of Science (PLoS)",
+    "doi": "10.1371/journal.pbio.3000410",
+    "url": "https://doi.org/10.1371/journal.pbio.3000410",
+    "crossref_url": "https://doi.org/10.1371/journal.pbio.3000410",
+    "usage_context": "Animal-study reporting of experimental units, design, exclusions and sample sizes.",
+    "verification_status": "verified_official_crossref_api",
+    "verification_scope": "Title, full author metadata, publication dates, journal and DOI identity; full-text claims have not been independently re-reviewed by this script.",
+    "title_and_author_identity_guard_passed": true,
+    "reference_text": "Nathalie Percie du Sert; Viki Hurst; Amrita Ahluwalia; Sabina Alam; Marc T. Avey; Monya Baker; William J. Browne; Alejandra Clark; Innes C. Cuthill; Ulrich Dirnagl; Michael Emerson; Paul Garner; Stephen T. Holgate; David W. Howells; Natasha A. Karp; Stanley E. Lazic; Katie Lidster; Catriona J. MacCallum; Malcolm Macleod; Esther J. Pearl; Ole H. Petersen; Frances Rawle; Penny Reynolds; Kieron Rooney; Emily S. Sena; Shai D. Silberberg; Thomas Steckler; Hanno Würbel. The ARRIVE guidelines 2.0: Updated guidelines for reporting animal research. PLOS Biology (2020). https://doi.org/10.1371/journal.pbio.3000410",
+    "source_response_path": "References/api_responses/M25.doi.json",
+    "source_sha256": "dee6d259503f0c9296e3138270ac62fc558667402633861f1a7f7eec74046519",
+    "source_url": "https://api.crossref.org/works/10.1371%2Fjournal.pbio.3000410",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-26T03:16:05.824928+00:00",
+    "retrieval_mode": "cached_response_replayed"
+  },
+  {
+    "reference_id": "M26",
+    "category": "reporting_and_reproducibility",
+    "title": "The FAIR Guiding Principles for scientific data management and stewardship",
+    "authors": [
+      {
+        "ORCID": "https://orcid.org/0000-0001-6960-357X",
+        "given": "Mark D.",
+        "family": "Wilkinson"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-4727-9435",
+        "given": "Michel",
+        "family": "Dumontier"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-0209-4480",
+        "given": "IJsbrand Jan",
+        "family": "Aalbersberg"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-0179-7384",
+        "given": "Gabrielle",
+        "family": "Appleton"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-8042-4131",
+        "given": "Myles",
+        "family": "Axton"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-2829-6715",
+        "given": "Arie",
+        "family": "Baak"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-4155-5910",
+        "given": "Niklas",
+        "family": "Blomberg"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-0327-638X",
+        "given": "Jan-Willem",
+        "family": "Boiten"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-1164-1351",
+        "given": "Luiz Bonino",
+        "family": "da Silva Santos"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-7618-7292",
+        "given": "Philip E.",
+        "family": "Bourne"
+      },
+      {
+        "given": "Jildau",
+        "family": "Bouwman"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-8686-0017",
+        "given": "Anthony J.",
+        "family": "Brookes"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-4060-7360",
+        "given": "Tim",
+        "family": "Clark"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-1304-1939",
+        "given": "Mercè",
+        "family": "Crosas"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-5654-2392",
+        "given": "Ingrid",
+        "family": "Dillo"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-8599-7345",
+        "given": "Olivier",
+        "family": "Dumon"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-6444-1436",
+        "given": "Scott",
+        "family": "Edmunds"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-5301-3142",
+        "given": "Chris T.",
+        "family": "Evelo"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-4368-8058",
+        "given": "Richard",
+        "family": "Finkers"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-3499-8262",
+        "given": "Alejandra",
+        "family": "Gonzalez-Beltran"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-5711-4872",
+        "given": "Alasdair J.G.",
+        "family": "Gray"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-0183-6910",
+        "given": "Paul",
+        "family": "Groth"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-1219-2137",
+        "given": "Carole",
+        "family": "Goble"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-5212-7052",
+        "given": "Jeffrey S.",
+        "family": "Grethe"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-8641-4930",
+        "given": "Jaap",
+        "family": "Heringa"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-4450-3112",
+        "given": "Peter A.C",
+        "family": "’t Hoen"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-6825-9439",
+        "given": "Rob",
+        "family": "Hooft"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-1267-0234",
+        "given": "Tobias",
+        "family": "Kuhn"
+      },
+      {
+        "given": "Ruben",
+        "family": "Kok"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-7352-1400",
+        "given": "Joost",
+        "family": "Kok"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-2401-4223",
+        "given": "Scott J.",
+        "family": "Lusher"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-8406-3871",
+        "given": "Maryann E.",
+        "family": "Martone"
+      },
+      {
+        "given": "Albert",
+        "family": "Mons"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-9610-5728",
+        "given": "Abel L.",
+        "family": "Packer"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-3165-5344",
+        "given": "Bengt",
+        "family": "Persson"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-9853-5668",
+        "given": "Philippe",
+        "family": "Rocca-Serra"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-8691-772X",
+        "given": "Marco",
+        "family": "Roos"
+      },
+      {
+        "given": "Rene",
+        "family": "van Schaik"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-5306-5690",
+        "given": "Susanna-Assunta",
+        "family": "Sansone"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-8888-635X",
+        "given": "Erik",
+        "family": "Schultes"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-7516-6246",
+        "given": "Thierry",
+        "family": "Sengstag"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-1386-0731",
+        "given": "Ted",
+        "family": "Slater"
+      },
+      {
+        "given": "George",
+        "family": "Strawn"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-0979-3401",
+        "given": "Morris A.",
+        "family": "Swertz"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-7633-1442",
+        "given": "Mark",
+        "family": "Thompson"
+      },
+      {
+        "given": "Johan",
+        "family": "van der Lei"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-1377-9386",
+        "given": "Erik",
+        "family": "van Mulligen"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-4836-6568",
+        "given": "Jan",
+        "family": "Velterop"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-9773-4008",
+        "given": "Andra",
+        "family": "Waagmeester"
+      },
+      {
+        "given": "Peter",
+        "family": "Wittenburg"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-1279-5133",
+        "given": "Katherine",
+        "family": "Wolstencroft"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-6935-9028",
+        "given": "Jun",
+        "family": "Zhao"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-3934-0072",
+        "given": "Barend",
+        "family": "Mons"
+      }
+    ],
+    "authors_display": "Mark D. Wilkinson; Michel Dumontier; IJsbrand Jan Aalbersberg; Gabrielle Appleton; Myles Axton; Arie Baak; Niklas Blomberg; Jan-Willem Boiten; Luiz Bonino da Silva Santos; Philip E. Bourne; Jildau Bouwman; Anthony J. Brookes; Tim Clark; Mercè Crosas; Ingrid Dillo; Olivier Dumon; Scott Edmunds; Chris T. Evelo; Richard Finkers; Alejandra Gonzalez-Beltran; Alasdair J.G. Gray; Paul Groth; Carole Goble; Jeffrey S. Grethe; Jaap Heringa; Peter A.C ’t Hoen; Rob Hooft; Tobias Kuhn; Ruben Kok; Joost Kok; Scott J. Lusher; Maryann E. Martone; Albert Mons; Abel L. Packer; Bengt Persson; Philippe Rocca-Serra; Marco Roos; Rene van Schaik; Susanna-Assunta Sansone; Erik Schultes; Thierry Sengstag; Ted Slater; George Strawn; Morris A. Swertz; Mark Thompson; Johan van der Lei; Erik van Mulligen; Jan Velterop; Andra Waagmeester; Peter Wittenburg; Katherine Wolstencroft; Jun Zhao; Barend Mons",
+    "year": 2016,
+    "year_basis": "published-online",
+    "publication_dates": {
+      "published-print": [],
+      "published-online": [
+        [
+          2016,
+          3,
+          15
+        ]
+      ],
+      "published": [
+        [
+          2016,
+          3,
+          15
+        ]
+      ],
+      "issued": [
+        [
+          2016,
+          3,
+          15
+        ]
+      ]
+    },
+    "journal": "Scientific Data",
+    "volume": "3",
+    "issue": "1",
+    "pages": null,
+    "article_number": "160018",
+    "type": "journal-article",
+    "publisher": "Springer Science and Business Media LLC",
+    "doi": "10.1038/sdata.2016.18",
+    "url": "https://doi.org/10.1038/sdata.2016.18",
+    "crossref_url": "https://doi.org/10.1038/sdata.2016.18",
+    "usage_context": "Findable, accessible and reusable research data and metadata.",
+    "verification_status": "verified_official_crossref_api",
+    "verification_scope": "Title, full author metadata, publication dates, journal and DOI identity; full-text claims have not been independently re-reviewed by this script.",
+    "title_and_author_identity_guard_passed": true,
+    "reference_text": "Mark D. Wilkinson; Michel Dumontier; IJsbrand Jan Aalbersberg; Gabrielle Appleton; Myles Axton; Arie Baak; Niklas Blomberg; Jan-Willem Boiten; Luiz Bonino da Silva Santos; Philip E. Bourne; Jildau Bouwman; Anthony J. Brookes; Tim Clark; Mercè Crosas; Ingrid Dillo; Olivier Dumon; Scott Edmunds; Chris T. Evelo; Richard Finkers; Alejandra Gonzalez-Beltran; Alasdair J.G. Gray; Paul Groth; Carole Goble; Jeffrey S. Grethe; Jaap Heringa; Peter A.C ’t Hoen; Rob Hooft; Tobias Kuhn; Ruben Kok; Joost Kok; Scott J. Lusher; Maryann E. Martone; Albert Mons; Abel L. Packer; Bengt Persson; Philippe Rocca-Serra; Marco Roos; Rene van Schaik; Susanna-Assunta Sansone; Erik Schultes; Thierry Sengstag; Ted Slater; George Strawn; Morris A. Swertz; Mark Thompson; Johan van der Lei; Erik van Mulligen; Jan Velterop; Andra Waagmeester; Peter Wittenburg; Katherine Wolstencroft; Jun Zhao; Barend Mons. The FAIR Guiding Principles for scientific data management and stewardship. Scientific Data (2016). https://doi.org/10.1038/sdata.2016.18",
+    "source_response_path": "References/api_responses/M26.doi.json",
+    "source_sha256": "2831cc95712a1da7cbcbaade2937883b88e8eeabe3171e19babb8254642fc791",
+    "source_url": "https://api.crossref.org/works/10.1038%2Fsdata.2016.18",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-26T03:16:06.611681+00:00",
+    "retrieval_mode": "cached_response_replayed"
+  },
+  {
+    "reference_id": "M27",
+    "category": "reporting_and_reproducibility",
+    "title": "Promoting an open research culture",
+    "authors": [
+      {
+        "given": "B. A.",
+        "family": "Nosek"
+      },
+      {
+        "given": "G.",
+        "family": "Alter"
+      },
+      {
+        "given": "G. C.",
+        "family": "Banks"
+      },
+      {
+        "given": "D.",
+        "family": "Borsboom"
+      },
+      {
+        "given": "S. D.",
+        "family": "Bowman"
+      },
+      {
+        "given": "S. J.",
+        "family": "Breckler"
+      },
+      {
+        "given": "S.",
+        "family": "Buck"
+      },
+      {
+        "given": "C. D.",
+        "family": "Chambers"
+      },
+      {
+        "given": "G.",
+        "family": "Chin"
+      },
+      {
+        "given": "G.",
+        "family": "Christensen"
+      },
+      {
+        "given": "M.",
+        "family": "Contestabile"
+      },
+      {
+        "given": "A.",
+        "family": "Dafoe"
+      },
+      {
+        "given": "E.",
+        "family": "Eich"
+      },
+      {
+        "given": "J.",
+        "family": "Freese"
+      },
+      {
+        "given": "R.",
+        "family": "Glennerster"
+      },
+      {
+        "given": "D.",
+        "family": "Goroff"
+      },
+      {
+        "given": "D. P.",
+        "family": "Green"
+      },
+      {
+        "given": "B.",
+        "family": "Hesse"
+      },
+      {
+        "given": "M.",
+        "family": "Humphreys"
+      },
+      {
+        "given": "J.",
+        "family": "Ishiyama"
+      },
+      {
+        "given": "D.",
+        "family": "Karlan"
+      },
+      {
+        "given": "A.",
+        "family": "Kraut"
+      },
+      {
+        "given": "A.",
+        "family": "Lupia"
+      },
+      {
+        "given": "P.",
+        "family": "Mabry"
+      },
+      {
+        "given": "T.",
+        "family": "Madon"
+      },
+      {
+        "given": "N.",
+        "family": "Malhotra"
+      },
+      {
+        "given": "E.",
+        "family": "Mayo-Wilson"
+      },
+      {
+        "given": "M.",
+        "family": "McNutt"
+      },
+      {
+        "given": "E.",
+        "family": "Miguel"
+      },
+      {
+        "given": "E. Levy",
+        "family": "Paluck"
+      },
+      {
+        "given": "U.",
+        "family": "Simonsohn"
+      },
+      {
+        "given": "C.",
+        "family": "Soderberg"
+      },
+      {
+        "given": "B. A.",
+        "family": "Spellman"
+      },
+      {
+        "given": "J.",
+        "family": "Turitto"
+      },
+      {
+        "given": "G.",
+        "family": "VandenBos"
+      },
+      {
+        "given": "S.",
+        "family": "Vazire"
+      },
+      {
+        "given": "E. J.",
+        "family": "Wagenmakers"
+      },
+      {
+        "given": "R.",
+        "family": "Wilson"
+      },
+      {
+        "given": "T.",
+        "family": "Yarkoni"
+      }
+    ],
+    "authors_display": "B. A. Nosek; G. Alter; G. C. Banks; D. Borsboom; S. D. Bowman; S. J. Breckler; S. Buck; C. D. Chambers; G. Chin; G. Christensen; M. Contestabile; A. Dafoe; E. Eich; J. Freese; R. Glennerster; D. Goroff; D. P. Green; B. Hesse; M. Humphreys; J. Ishiyama; D. Karlan; A. Kraut; A. Lupia; P. Mabry; T. Madon; N. Malhotra; E. Mayo-Wilson; M. McNutt; E. Miguel; E. Levy Paluck; U. Simonsohn; C. Soderberg; B. A. Spellman; J. Turitto; G. VandenBos; S. Vazire; E. J. Wagenmakers; R. Wilson; T. Yarkoni",
+    "year": 2015,
+    "year_basis": "published-print",
+    "publication_dates": {
+      "published-print": [
+        [
+          2015,
+          6,
+          26
+        ]
+      ],
+      "published-online": [],
+      "published": [
+        [
+          2015,
+          6,
+          26
+        ]
+      ],
+      "issued": [
+        [
+          2015,
+          6,
+          26
+        ]
+      ]
+    },
+    "journal": "Science",
+    "volume": "348",
+    "issue": "6242",
+    "pages": "1422-1425",
+    "article_number": null,
+    "type": "journal-article",
+    "publisher": "American Association for the Advancement of Science (AAAS)",
+    "doi": "10.1126/science.aab2374",
+    "url": "https://doi.org/10.1126/science.aab2374",
+    "crossref_url": "https://doi.org/10.1126/science.aab2374",
+    "usage_context": "Transparency and Openness Promotion standards for data, materials and analytical reporting.",
+    "verification_status": "verified_official_crossref_api",
+    "verification_scope": "Title, full author metadata, publication dates, journal and DOI identity; full-text claims have not been independently re-reviewed by this script.",
+    "title_and_author_identity_guard_passed": true,
+    "reference_text": "B. A. Nosek; G. Alter; G. C. Banks; D. Borsboom; S. D. Bowman; S. J. Breckler; S. Buck; C. D. Chambers; G. Chin; G. Christensen; M. Contestabile; A. Dafoe; E. Eich; J. Freese; R. Glennerster; D. Goroff; D. P. Green; B. Hesse; M. Humphreys; J. Ishiyama; D. Karlan; A. Kraut; A. Lupia; P. Mabry; T. Madon; N. Malhotra; E. Mayo-Wilson; M. McNutt; E. Miguel; E. Levy Paluck; U. Simonsohn; C. Soderberg; B. A. Spellman; J. Turitto; G. VandenBos; S. Vazire; E. J. Wagenmakers; R. Wilson; T. Yarkoni. Promoting an open research culture. Science (2015). https://doi.org/10.1126/science.aab2374",
+    "source_response_path": "References/api_responses/M27.doi.json",
+    "source_sha256": "5126c1dc80d570e5e71f91353f648931c01df05323bbdf87286a836e52d6457e",
+    "source_url": "https://api.crossref.org/works/10.1126%2Fscience.aab2374",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-26T03:16:07.432900+00:00",
+    "retrieval_mode": "cached_response_replayed"
+  },
+  {
+    "reference_id": "M28",
+    "category": "reporting_and_reproducibility",
+    "title": "The preregistration revolution",
+    "authors": [
+      {
+        "ORCID": "https://orcid.org/0000-0001-6797-5476",
+        "given": "Brian A.",
+        "family": "Nosek"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-8607-2579",
+        "given": "Charles R.",
+        "family": "Ebersole"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-2241-7259",
+        "given": "Alexander C.",
+        "family": "DeHaven"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-3125-5888",
+        "given": "David T.",
+        "family": "Mellor"
+      }
+    ],
+    "authors_display": "Brian A. Nosek; Charles R. Ebersole; Alexander C. DeHaven; David T. Mellor",
+    "year": 2018,
+    "year_basis": "published-print",
+    "publication_dates": {
+      "published-print": [
+        [
+          2018,
+          3,
+          13
+        ]
+      ],
+      "published-online": [
+        [
+          2018,
+          3,
+          12
+        ]
+      ],
+      "published": [
+        [
+          2018,
+          3,
+          12
+        ]
+      ],
+      "issued": [
+        [
+          2018,
+          3,
+          12
+        ]
+      ]
+    },
+    "journal": "Proceedings of the National Academy of Sciences",
+    "volume": "115",
+    "issue": "11",
+    "pages": "2600-2606",
+    "article_number": null,
+    "type": "journal-article",
+    "publisher": "National Academy of Sciences",
+    "doi": "10.1073/pnas.1708274114",
+    "url": "https://doi.org/10.1073/pnas.1708274114",
+    "crossref_url": "https://doi.org/10.1073/pnas.1708274114",
+    "usage_context": "Prespecification and separation of planned analyses from exploratory changes.",
+    "verification_status": "verified_official_crossref_api",
+    "verification_scope": "Title, full author metadata, publication dates, journal and DOI identity; full-text claims have not been independently re-reviewed by this script.",
+    "title_and_author_identity_guard_passed": true,
+    "reference_text": "Brian A. Nosek; Charles R. Ebersole; Alexander C. DeHaven; David T. Mellor. The preregistration revolution. Proceedings of the National Academy of Sciences (2018). https://doi.org/10.1073/pnas.1708274114",
+    "source_response_path": "References/api_responses/M28.doi.json",
+    "source_sha256": "cd3a576c7c4c04694517e00e98f0d5f01bb1062bf9019231f0735c3216781121",
+    "source_url": "https://api.crossref.org/works/10.1073%2Fpnas.1708274114",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-26T03:16:08.223975+00:00",
+    "retrieval_mode": "cached_response_replayed"
+  },
+  {
+    "reference_id": "M29",
+    "category": "reporting_and_reproducibility",
+    "title": "What does research reproducibility mean?",
+    "authors": [
+      {
+        "given": "Steven N.",
+        "family": "Goodman"
+      },
+      {
+        "given": "Daniele",
+        "family": "Fanelli"
+      },
+      {
+        "given": "John P. A.",
+        "family": "Ioannidis"
+      }
+    ],
+    "authors_display": "Steven N. Goodman; Daniele Fanelli; John P. A. Ioannidis",
+    "year": 2016,
+    "year_basis": "published-print",
+    "publication_dates": {
+      "published-print": [
+        [
+          2016,
+          6
+        ]
+      ],
+      "published-online": [],
+      "published": [
+        [
+          2016,
+          6
+        ]
+      ],
+      "issued": [
+        [
+          2016,
+          6
+        ]
+      ]
+    },
+    "journal": "Science Translational Medicine",
+    "volume": "8",
+    "issue": "341",
+    "pages": null,
+    "article_number": null,
+    "type": "journal-article",
+    "publisher": "American Association for the Advancement of Science (AAAS)",
+    "doi": "10.1126/scitranslmed.aaf5027",
+    "url": "https://doi.org/10.1126/scitranslmed.aaf5027",
+    "crossref_url": "https://doi.org/10.1126/scitranslmed.aaf5027",
+    "usage_context": "Separate computational reproducibility from scientific replication and generalizability.",
+    "verification_status": "verified_official_crossref_api",
+    "verification_scope": "Title, full author metadata, publication dates, journal and DOI identity; full-text claims have not been independently re-reviewed by this script.",
+    "title_and_author_identity_guard_passed": true,
+    "reference_text": "Steven N. Goodman; Daniele Fanelli; John P. A. Ioannidis. What does research reproducibility mean?. Science Translational Medicine (2016). https://doi.org/10.1126/scitranslmed.aaf5027",
+    "source_response_path": "References/api_responses/M29.doi.json",
+    "source_sha256": "b5977eedc48044c37486afb88c181ac9794ff03710aa4f0a4a801cba1eddeb69",
+    "source_url": "https://api.crossref.org/works/10.1126%2Fscitranslmed.aaf5027",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-26T03:16:09.015340+00:00",
+    "retrieval_mode": "cached_response_replayed"
+  },
+  {
+    "reference_id": "M30",
+    "category": "reporting_and_reproducibility",
+    "title": "Increasing Transparency Through a Multiverse Analysis",
+    "authors": [
+      {
+        "given": "Sara",
+        "family": "Steegen"
+      },
+      {
+        "given": "Francis",
+        "family": "Tuerlinckx"
+      },
+      {
+        "given": "Andrew",
+        "family": "Gelman"
+      },
+      {
+        "given": "Wolf",
+        "family": "Vanpaemel"
+      }
+    ],
+    "authors_display": "Sara Steegen; Francis Tuerlinckx; Andrew Gelman; Wolf Vanpaemel",
+    "year": 2016,
+    "year_basis": "published-print",
+    "publication_dates": {
+      "published-print": [
+        [
+          2016,
+          9
+        ]
+      ],
+      "published-online": [
+        [
+          2016,
+          9,
+          29
+        ]
+      ],
+      "published": [
+        [
+          2016,
+          9
+        ]
+      ],
+      "issued": [
+        [
+          2016,
+          9
+        ]
+      ]
+    },
+    "journal": "Perspectives on Psychological Science",
+    "volume": "11",
+    "issue": "5",
+    "pages": "702-712",
+    "article_number": null,
+    "type": "journal-article",
+    "publisher": "SAGE Publications",
+    "doi": "10.1177/1745691616658637",
+    "url": "https://doi.org/10.1177/1745691616658637",
+    "crossref_url": "https://doi.org/10.1177/1745691616658637",
+    "usage_context": "Reporting analytic choices and sensitivity across reasonable specifications.",
+    "verification_status": "verified_official_crossref_api",
+    "verification_scope": "Title, full author metadata, publication dates, journal and DOI identity; full-text claims have not been independently re-reviewed by this script.",
+    "title_and_author_identity_guard_passed": true,
+    "reference_text": "Sara Steegen; Francis Tuerlinckx; Andrew Gelman; Wolf Vanpaemel. Increasing Transparency Through a Multiverse Analysis. Perspectives on Psychological Science (2016). https://doi.org/10.1177/1745691616658637",
+    "source_response_path": "References/api_responses/M30.doi.json",
+    "source_sha256": "4bbf645151ebcfba8388557636f65b49d9003737c5fe19969b3fc188a017985d",
+    "source_url": "https://api.crossref.org/works/10.1177%2F1745691616658637",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-26T03:16:09.819294+00:00",
+    "retrieval_mode": "cached_response_replayed"
+  },
+  {
+    "reference_id": "M31",
+    "category": "reporting_and_reproducibility",
+    "title": "Specification curve analysis",
+    "authors": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-8601-7211",
+        "given": "Uri",
+        "family": "Simonsohn"
+      },
+      {
+        "given": "Joseph P.",
+        "family": "Simmons"
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-1148-4461",
+        "given": "Leif D.",
+        "family": "Nelson"
+      }
+    ],
+    "authors_display": "Uri Simonsohn; Joseph P. Simmons; Leif D. Nelson",
+    "year": 2020,
+    "year_basis": "published-online",
+    "publication_dates": {
+      "published-print": [],
+      "published-online": [
+        [
+          2020,
+          7,
+          27
+        ]
+      ],
+      "published": [
+        [
+          2020,
+          7,
+          27
+        ]
+      ],
+      "issued": [
+        [
+          2020,
+          7,
+          27
+        ]
+      ]
+    },
+    "journal": "Nature Human Behaviour",
+    "volume": "4",
+    "issue": "11",
+    "pages": "1208-1214",
+    "article_number": null,
+    "type": "journal-article",
+    "publisher": "Springer Science and Business Media LLC",
+    "doi": "10.1038/s41562-020-0912-z",
+    "url": "https://doi.org/10.1038/s41562-020-0912-z",
+    "crossref_url": "https://doi.org/10.1038/s41562-020-0912-z",
+    "usage_context": "Specification robustness as a comparator for this framework's prespecified completion sets.",
+    "verification_status": "verified_official_crossref_api",
+    "verification_scope": "Title, full author metadata, publication dates, journal and DOI identity; full-text claims have not been independently re-reviewed by this script.",
+    "title_and_author_identity_guard_passed": true,
+    "reference_text": "Uri Simonsohn; Joseph P. Simmons; Leif D. Nelson. Specification curve analysis. Nature Human Behaviour (2020). https://doi.org/10.1038/s41562-020-0912-z",
+    "source_response_path": "References/api_responses/M31.doi.json",
+    "source_sha256": "ff7c389289adcbadf8e6ec42433618c20c605b1b9041ce2963c46ddfaa18a9e6",
+    "source_url": "https://api.crossref.org/works/10.1038%2Fs41562-020-0912-z",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-26T03:16:10.617438+00:00",
+    "retrieval_mode": "cached_response_replayed"
+  },
+  {
+    "reference_id": "M32",
+    "category": "reporting_and_reproducibility",
+    "title": "A Coefficient of Agreement for Nominal Scales",
+    "authors": [
+      {
+        "given": "Jacob",
+        "family": "Cohen"
+      }
+    ],
+    "authors_display": "Jacob Cohen",
+    "year": 1960,
+    "year_basis": "published-print",
+    "publication_dates": {
+      "published-print": [
+        [
+          1960,
+          4
+        ]
+      ],
+      "published-online": [
+        [
+          1960,
+          4,
+          1
+        ]
+      ],
+      "published": [
+        [
+          1960,
+          4
+        ]
+      ],
+      "issued": [
+        [
+          1960,
+          4
+        ]
+      ]
+    },
+    "journal": "Educational and Psychological Measurement",
+    "volume": "20",
+    "issue": "1",
+    "pages": "37-46",
+    "article_number": null,
+    "type": "journal-article",
+    "publisher": "SAGE Publications",
+    "doi": "10.1177/001316446002000104",
+    "url": "https://doi.org/10.1177/001316446002000104",
+    "crossref_url": "https://doi.org/10.1177/001316446002000104",
+    "usage_context": "Prespecified chance-corrected inter-rater agreement after genuine independent coding; no value is asserted without coder data.",
+    "verification_status": "verified_official_crossref_api",
+    "verification_scope": "Title, full author metadata, publication dates, journal and DOI identity; full-text claims have not been independently re-reviewed by this script.",
+    "title_and_author_identity_guard_passed": true,
+    "reference_text": "Jacob Cohen. A Coefficient of Agreement for Nominal Scales. Educational and Psychological Measurement (1960). https://doi.org/10.1177/001316446002000104",
+    "source_response_path": "References/api_responses/M32.doi.json",
+    "source_sha256": "1fa52d8b1468f158d8cdfbabecc13c878f46ad0e83cd162f8aaccdaa2024e1c1",
+    "source_url": "https://api.crossref.org/works/10.1177%2F001316446002000104",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-26T03:18:56.936500+00:00",
+    "retrieval_mode": "cached_response_replayed"
+  },
+  {
+    "reference_id": "M33",
+    "category": "reporting_and_reproducibility",
+    "title": "Computing inter‐rater reliability and its variance in the presence of high agreement",
+    "authors": [
+      {
+        "given": "Kilem Li",
+        "family": "Gwet"
+      }
+    ],
+    "authors_display": "Kilem Li Gwet",
+    "year": 2008,
+    "year_basis": "published-print",
+    "publication_dates": {
+      "published-print": [
+        [
+          2008,
+          5
+        ]
+      ],
+      "published-online": [
+        [
+          2010,
+          12,
+          24
+        ]
+      ],
+      "published": [
+        [
+          2008,
+          5
+        ]
+      ],
+      "issued": [
+        [
+          2008,
+          5
+        ]
+      ]
+    },
+    "journal": "British Journal of Mathematical and Statistical Psychology",
+    "volume": "61",
+    "issue": "1",
+    "pages": "29-48",
+    "article_number": null,
+    "type": "journal-article",
+    "publisher": "Wiley",
+    "doi": "10.1348/000711006x126600",
+    "url": "https://doi.org/10.1348/000711006x126600",
+    "crossref_url": "https://doi.org/10.1348/000711006x126600",
+    "usage_context": "An agreement-coefficient comparator for future independent screening; no AC1 statistic is fabricated.",
+    "verification_status": "verified_official_crossref_api",
+    "verification_scope": "Title, full author metadata, publication dates, journal and DOI identity; full-text claims have not been independently re-reviewed by this script.",
+    "title_and_author_identity_guard_passed": true,
+    "reference_text": "Kilem Li Gwet. Computing inter‐rater reliability and its variance in the presence of high agreement. British Journal of Mathematical and Statistical Psychology (2008). https://doi.org/10.1348/000711006x126600",
+    "source_response_path": "References/api_responses/M33.doi.json",
+    "source_sha256": "ecb062af8e97ee145ff22dda5e8e3ae91ee7c61badc9cab2052df28cf5bed639",
+    "source_url": "https://api.crossref.org/works/10.1348%2F000711006X126600",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-26T03:18:57.737518+00:00",
+    "retrieval_mode": "cached_response_replayed"
+  },
+  {
+    "reference_id": "M34",
+    "category": "rate_decomposition",
+    "title": "Components of a Difference Between Two Rates*",
+    "authors": [
+      {
+        "given": "Evelyn M.",
+        "family": "Kitagawa"
+      }
+    ],
+    "authors_display": "Evelyn M. Kitagawa",
+    "year": 1955,
+    "year_basis": "published-print",
+    "publication_dates": {
+      "published-print": [
+        [
+          1955,
+          12
+        ]
+      ],
+      "published-online": [],
+      "published": [
+        [
+          1955,
+          12
+        ]
+      ],
+      "issued": [
+        [
+          1955,
+          12
+        ]
+      ]
+    },
+    "journal": "Journal of the American Statistical Association",
+    "volume": "50",
+    "issue": "272",
+    "pages": "1168-1194",
+    "article_number": null,
+    "type": "journal-article",
+    "publisher": "Informa UK Limited",
+    "doi": "10.1080/01621459.1955.10501299",
+    "url": "https://doi.org/10.1080/01621459.1955.10501299",
+    "crossref_url": "https://doi.org/10.1080/01621459.1955.10501299",
+    "usage_context": "Original rate-difference decomposition underlying Operator C; use rates and composition on the same declared analysis unit.",
+    "verification_status": "verified_official_crossref_api",
+    "verification_scope": "Title, full author metadata, publication dates, journal and DOI identity; full-text claims have not been independently re-reviewed by this script.",
+    "title_and_author_identity_guard_passed": true,
+    "reference_text": "Evelyn M. Kitagawa. Components of a Difference Between Two Rates*. Journal of the American Statistical Association (1955). https://doi.org/10.1080/01621459.1955.10501299",
+    "source_response_path": "References/api_responses/M34.doi.json",
+    "source_sha256": "d3bd90ccdcd06b797c95b3586c825f53e98092280fb083fce4820ddd7780a21f",
+    "source_url": "https://api.crossref.org/works/10.1080%2F01621459.1955.10501299",
+    "http_status": 200,
+    "retrieved_at_utc": "2026-11-26T03:18:58.538994+00:00",
+    "retrieval_mode": "cached_response_replayed"
+  }
+]

@@ -1,0 +1,4103 @@
+{
+  "PMC11377718": {
+    "paper_id": "10.1038/s41467-024-52008-y",
+    "pmcid": "PMC11377718",
+    "primary_claim_direction": "positive",
+    "operators": {
+      "A": {
+        "execution_status": "not_applicable",
+        "executed": false
+      },
+      "B": {
+        "execution_status": "not_applicable",
+        "executed": false
+      },
+      "C": {
+        "execution_status": "applicable_missing_inputs",
+        "submode_status": {
+          "source_reconciliation": "ready",
+          "batch_decomposition": "applicable_missing_inputs"
+        },
+        "kitagawa_executed": false
+      },
+      "D": {
+        "execution_status": "applicable_missing_inputs",
+        "submode": "D1_masking",
+        "meta_analysis_eligibility": {
+          "required_primary_claim_direction": "positive",
+          "eligible_for_positive_claim_collapse": false,
+          "reason": "Although primary claim and ITT live-birth contrast are positive, Table 3 footnotes e and f document post-conception loss to follow-up retained as non-live-birth in the cleavage-stage ITT denominator, leaving exact known-failure totals unverified."
+        }
+      }
+    },
+    "input_audit_path": "audits/PMC11377718.audit.json",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "gamma_sensitivity": {
+      "A_C_scope_note": "A uses overlap bounds and experiment omission; C uses exact complete-table decomposition or shared allocations. No Gamma restriction on A or C is asserted without an additional specified model."
+    }
+  },
+  "PMC9643329": {
+    "paper_id": "10.1038/s41467-022-34294-6",
+    "pmcid": "PMC9643329",
+    "primary_claim_direction": "mixed",
+    "operators": {
+      "A": {
+        "execution_status": "not_applicable",
+        "executed": false
+      },
+      "B": {
+        "execution_status": "not_applicable",
+        "executed": false
+      },
+      "C": {
+        "execution_status": "applicable_missing_inputs",
+        "submode_status": {
+          "source_reconciliation": "performed_with_discrepancies",
+          "batch_decomposition": "applicable_missing_inputs"
+        },
+        "kitagawa_executed": false
+      },
+      "D": {
+        "execution_status": "applicable_missing_inputs",
+        "submode": "D2_missing_phenotype",
+        "meta_analysis_eligibility": {
+          "required_primary_claim_direction": "positive",
+          "eligible_for_positive_claim_collapse": false,
+          "reason": "Original methodology D2 example with mixed/null clinical miscarriage claim and unselected 2-cell nuclear phenotype missingness in F_neg = 76."
+        }
+      }
+    },
+    "input_audit_path": "audits/PMC9643329.audit.json",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": true,
+    "gamma_sensitivity": {
+      "A_C_scope_note": "A uses overlap bounds and experiment omission; C uses exact complete-table decomposition or shared allocations. No Gamma restriction on A or C is asserted without an additional specified model."
+    }
+  },
+  "PMC9636173": {
+    "paper_id": "10.1038/s41467-022-34427-x",
+    "pmcid": "PMC9636173",
+    "primary_claim_direction": "negative",
+    "operators": {
+      "A": {
+        "pooled": {
+          "operator": "A",
+          "feasible": true,
+          "defined": true,
+          "reason": "Exact stratum-constrained Fréchet bounds computed",
+          "n_strata": 10,
+          "group1_totals": {
+            "N": 184,
+            "M": 61,
+            "B": 42
+          },
+          "group0_totals": {
+            "N": 250,
+            "M": 188,
+            "B": 168
+          },
+          "group1_overlap_bounds": [
+            0,
+            42
+          ],
+          "group0_overlap_bounds": [
+            106,
+            168
+          ],
+          "group1_rate_pct": {
+            "lower": {
+              "proportion_rational": "0/1",
+              "pp_rational": "0/1",
+              "pp_float": 0.0,
+              "pp_rounded": "0.00"
+            },
+            "upper": {
+              "proportion_rational": "42/61",
+              "pp_rational": "4200/61",
+              "pp_float": 68.85245901639344,
+              "pp_rounded": "68.85"
+            }
+          },
+          "group0_rate_pct": {
+            "lower": {
+              "proportion_rational": "53/94",
+              "pp_rational": "2650/47",
+              "pp_float": 56.38297872340426,
+              "pp_rounded": "56.38"
+            },
+            "upper": {
+              "proportion_rational": "42/47",
+              "pp_rational": "4200/47",
+              "pp_float": 89.36170212765957,
+              "pp_rounded": "89.36"
+            }
+          },
+          "contrast_hull": {
+            "lower": {
+              "proportion_rational": "-42/47",
+              "pp_rational": "-4200/47",
+              "pp_float": -89.36170212765957,
+              "pp_rounded": "-89.36"
+            },
+            "upper": {
+              "proportion_rational": "715/5734",
+              "pp_rational": "35750/2867",
+              "pp_float": 12.469480292989187,
+              "pp_rounded": "+12.47"
+            },
+            "width_pp_rational": "291950/2867",
+            "width_pp_rounded": "101.83",
+            "direction": "unidentified_spans_zero",
+            "direction_identified": false,
+            "witness_min": {
+              "rule": "x_j1k = L_j1k for group 1, x_j0k = U_j0k for group 0",
+              "group1_overlap_sum": 0,
+              "group1_denominator": 61,
+              "group0_overlap_sum": 168,
+              "group0_denominator": 188,
+              "stratum_overlaps": {
+                "siCtrl_Rep1": 13,
+                "siCtrl_Rep2": 48,
+                "siCtrl_Rep3": 46,
+                "siCtrl_Rep4": 15,
+                "siCtrl_Rep5": 46,
+                "siBzw1_Rep1": 0,
+                "siBzw1_Rep2": 0,
+                "siBzw1_Rep3": 0,
+                "siBzw1_Rep4": 0,
+                "siBzw1_Rep5": 0
+              }
+            },
+            "witness_max": {
+              "rule": "x_j1k = U_j1k for group 1, x_j0k = L_j0k for group 0",
+              "group1_overlap_sum": 42,
+              "group1_denominator": 61,
+              "group0_overlap_sum": 106,
+              "group0_denominator": 188,
+              "stratum_overlaps": {
+                "siCtrl_Rep1": 10,
+                "siCtrl_Rep2": 17,
+                "siCtrl_Rep3": 35,
+                "siCtrl_Rep4": 9,
+                "siCtrl_Rep5": 35,
+                "siBzw1_Rep1": 4,
+                "siBzw1_Rep2": 3,
+                "siBzw1_Rep3": 16,
+                "siBzw1_Rep4": 6,
+                "siBzw1_Rep5": 13
+              }
+            }
+          },
+          "stratum_bounds": [
+            {
+              "stratum_id": "siCtrl_Rep1",
+              "group": "0",
+              "experiment_id": "Rep1",
+              "subtype_id": "2cell_cohort",
+              "N": 17,
+              "M": 14,
+              "B": 13,
+              "L": 10,
+              "U": 13,
+              "table_at_L": [
+                [
+                  10,
+                  4
+                ],
+                [
+                  3,
+                  0
+                ]
+              ],
+              "table_at_U": [
+                [
+                  13,
+                  1
+                ],
+                [
+                  0,
+                  3
+                ]
+              ]
+            },
+            {
+              "stratum_id": "siCtrl_Rep2",
+              "group": "0",
+              "experiment_id": "Rep2",
+              "subtype_id": "2cell_cohort",
+              "N": 83,
+              "M": 52,
+              "B": 48,
+              "L": 17,
+              "U": 48,
+              "table_at_L": [
+                [
+                  17,
+                  35
+                ],
+                [
+                  31,
+                  0
+                ]
+              ],
+              "table_at_U": [
+                [
+                  48,
+                  4
+                ],
+                [
+                  0,
+                  31
+                ]
+              ]
+            },
+            {
+              "stratum_id": "siCtrl_Rep3",
+              "group": "0",
+              "experiment_id": "Rep3",
+              "subtype_id": "2cell_cohort",
+              "N": 63,
+              "M": 52,
+              "B": 46,
+              "L": 35,
+              "U": 46,
+              "table_at_L": [
+                [
+                  35,
+                  17
+                ],
+                [
+                  11,
+                  0
+                ]
+              ],
+              "table_at_U": [
+                [
+                  46,
+                  6
+                ],
+                [
+                  0,
+                  11
+                ]
+              ]
+            },
+            {
+              "stratum_id": "siCtrl_Rep4",
+              "group": "0",
+              "experiment_id": "Rep4",
+              "subtype_id": "2cell_cohort",
+              "N": 24,
+              "M": 18,
+              "B": 15,
+              "L": 9,
+              "U": 15,
+              "table_at_L": [
+                [
+                  9,
+                  9
+                ],
+                [
+                  6,
+                  0
+                ]
+              ],
+              "table_at_U": [
+                [
+                  15,
+                  3
+                ],
+                [
+                  0,
+                  6
+                ]
+              ]
+            },
+            {
+              "stratum_id": "siCtrl_Rep5",
+              "group": "0",
+              "experiment_id": "Rep5",
+              "subtype_id": "2cell_cohort",
+              "N": 63,
+              "M": 52,
+              "B": 46,
+              "L": 35,
+              "U": 46,
+              "table_at_L": [
+                [
+                  35,
+                  17
+                ],
+                [
+                  11,
+                  0
+                ]
+              ],
+              "table_at_U": [
+                [
+                  46,
+                  6
+                ],
+                [
+                  0,
+                  11
+                ]
+              ]
+            },
+            {
+              "stratum_id": "siBzw1_Rep1",
+              "group": "1",
+              "experiment_id": "Rep1",
+              "subtype_id": "2cell_cohort",
+              "N": 15,
+              "M": 5,
+              "B": 4,
+              "L": 0,
+              "U": 4,
+              "table_at_L": [
+                [
+                  0,
+                  5
+                ],
+                [
+                  4,
+                  6
+                ]
+              ],
+              "table_at_U": [
+                [
+                  4,
+                  1
+                ],
+                [
+                  0,
+                  10
+                ]
+              ]
+            },
+            {
+              "stratum_id": "siBzw1_Rep2",
+              "group": "1",
+              "experiment_id": "Rep2",
+              "subtype_id": "2cell_cohort",
+              "N": 41,
+              "M": 10,
+              "B": 3,
+              "L": 0,
+              "U": 3,
+              "table_at_L": [
+                [
+                  0,
+                  10
+                ],
+                [
+                  3,
+                  28
+                ]
+              ],
+              "table_at_U": [
+                [
+                  3,
+                  7
+                ],
+                [
+                  0,
+                  31
+                ]
+              ]
+            },
+            {
+              "stratum_id": "siBzw1_Rep3",
+              "group": "1",
+              "experiment_id": "Rep3",
+              "subtype_id": "2cell_cohort",
+              "N": 48,
+              "M": 20,
+              "B": 16,
+              "L": 0,
+              "U": 16,
+              "table_at_L": [
+                [
+                  0,
+                  20
+                ],
+                [
+                  16,
+                  12
+                ]
+              ],
+              "table_at_U": [
+                [
+                  16,
+                  4
+                ],
+                [
+                  0,
+                  28
+                ]
+              ]
+            },
+            {
+              "stratum_id": "siBzw1_Rep4",
+              "group": "1",
+              "experiment_id": "Rep4",
+              "subtype_id": "2cell_cohort",
+              "N": 32,
+              "M": 10,
+              "B": 6,
+              "L": 0,
+              "U": 6,
+              "table_at_L": [
+                [
+                  0,
+                  10
+                ],
+                [
+                  6,
+                  16
+                ]
+              ],
+              "table_at_U": [
+                [
+                  6,
+                  4
+                ],
+                [
+                  0,
+                  22
+                ]
+              ]
+            },
+            {
+              "stratum_id": "siBzw1_Rep5",
+              "group": "1",
+              "experiment_id": "Rep5",
+              "subtype_id": "2cell_cohort",
+              "N": 48,
+              "M": 16,
+              "B": 13,
+              "L": 0,
+              "U": 13,
+              "table_at_L": [
+                [
+                  0,
+                  16
+                ],
+                [
+                  13,
+                  19
+                ]
+              ],
+              "table_at_U": [
+                [
+                  13,
+                  3
+                ],
+                [
+                  0,
+                  32
+                ]
+              ]
+            }
+          ]
+        },
+        "n_experiments": 5,
+        "per_experiment": [
+          {
+            "experiment_id": "Rep1",
+            "feasible": true,
+            "defined": true,
+            "lower_pp_rounded": "-92.86",
+            "upper_pp_rounded": "+8.57",
+            "direction": "unidentified_spans_zero",
+            "hull": {
+              "lower": {
+                "proportion_rational": "-13/14",
+                "pp_rational": "-650/7",
+                "pp_float": -92.85714285714286,
+                "pp_rounded": "-92.86"
+              },
+              "upper": {
+                "proportion_rational": "3/35",
+                "pp_rational": "60/7",
+                "pp_float": 8.571428571428571,
+                "pp_rounded": "+8.57"
+              },
+              "width_pp_rational": "710/7",
+              "width_pp_rounded": "101.43",
+              "direction": "unidentified_spans_zero",
+              "direction_identified": false,
+              "witness_min": {
+                "rule": "x_j1k = L_j1k for group 1, x_j0k = U_j0k for group 0",
+                "group1_overlap_sum": 0,
+                "group1_denominator": 5,
+                "group0_overlap_sum": 13,
+                "group0_denominator": 14,
+                "stratum_overlaps": {
+                  "siCtrl_Rep1": 13,
+                  "siBzw1_Rep1": 0
+                }
+              },
+              "witness_max": {
+                "rule": "x_j1k = U_j1k for group 1, x_j0k = L_j0k for group 0",
+                "group1_overlap_sum": 4,
+                "group1_denominator": 5,
+                "group0_overlap_sum": 10,
+                "group0_denominator": 14,
+                "stratum_overlaps": {
+                  "siCtrl_Rep1": 10,
+                  "siBzw1_Rep1": 4
+                }
+              }
+            }
+          },
+          {
+            "experiment_id": "Rep2",
+            "feasible": true,
+            "defined": true,
+            "lower_pp_rounded": "-92.31",
+            "upper_pp_rounded": "-2.69",
+            "direction": "strictly_negative",
+            "hull": {
+              "lower": {
+                "proportion_rational": "-12/13",
+                "pp_rational": "-1200/13",
+                "pp_float": -92.3076923076923,
+                "pp_rounded": "-92.31"
+              },
+              "upper": {
+                "proportion_rational": "-7/260",
+                "pp_rational": "-35/13",
+                "pp_float": -2.6923076923076925,
+                "pp_rounded": "-2.69"
+              },
+              "width_pp_rational": "1165/13",
+              "width_pp_rounded": "89.62",
+              "direction": "strictly_negative",
+              "direction_identified": true,
+              "witness_min": {
+                "rule": "x_j1k = L_j1k for group 1, x_j0k = U_j0k for group 0",
+                "group1_overlap_sum": 0,
+                "group1_denominator": 10,
+                "group0_overlap_sum": 48,
+                "group0_denominator": 52,
+                "stratum_overlaps": {
+                  "siCtrl_Rep2": 48,
+                  "siBzw1_Rep2": 0
+                }
+              },
+              "witness_max": {
+                "rule": "x_j1k = U_j1k for group 1, x_j0k = L_j0k for group 0",
+                "group1_overlap_sum": 3,
+                "group1_denominator": 10,
+                "group0_overlap_sum": 17,
+                "group0_denominator": 52,
+                "stratum_overlaps": {
+                  "siCtrl_Rep2": 17,
+                  "siBzw1_Rep2": 3
+                }
+              }
+            }
+          },
+          {
+            "experiment_id": "Rep3",
+            "feasible": true,
+            "defined": true,
+            "lower_pp_rounded": "-88.46",
+            "upper_pp_rounded": "+12.69",
+            "direction": "unidentified_spans_zero",
+            "hull": {
+              "lower": {
+                "proportion_rational": "-23/26",
+                "pp_rational": "-1150/13",
+                "pp_float": -88.46153846153847,
+                "pp_rounded": "-88.46"
+              },
+              "upper": {
+                "proportion_rational": "33/260",
+                "pp_rational": "165/13",
+                "pp_float": 12.692307692307692,
+                "pp_rounded": "+12.69"
+              },
+              "width_pp_rational": "1315/13",
+              "width_pp_rounded": "101.15",
+              "direction": "unidentified_spans_zero",
+              "direction_identified": false,
+              "witness_min": {
+                "rule": "x_j1k = L_j1k for group 1, x_j0k = U_j0k for group 0",
+                "group1_overlap_sum": 0,
+                "group1_denominator": 20,
+                "group0_overlap_sum": 46,
+                "group0_denominator": 52,
+                "stratum_overlaps": {
+                  "siCtrl_Rep3": 46,
+                  "siBzw1_Rep3": 0
+                }
+              },
+              "witness_max": {
+                "rule": "x_j1k = U_j1k for group 1, x_j0k = L_j0k for group 0",
+                "group1_overlap_sum": 16,
+                "group1_denominator": 20,
+                "group0_overlap_sum": 35,
+                "group0_denominator": 52,
+                "stratum_overlaps": {
+                  "siCtrl_Rep3": 35,
+                  "siBzw1_Rep3": 16
+                }
+              }
+            }
+          },
+          {
+            "experiment_id": "Rep4",
+            "feasible": true,
+            "defined": true,
+            "lower_pp_rounded": "-83.33",
+            "upper_pp_rounded": "+10.00",
+            "direction": "unidentified_spans_zero",
+            "hull": {
+              "lower": {
+                "proportion_rational": "-5/6",
+                "pp_rational": "-250/3",
+                "pp_float": -83.33333333333333,
+                "pp_rounded": "-83.33"
+              },
+              "upper": {
+                "proportion_rational": "1/10",
+                "pp_rational": "10/1",
+                "pp_float": 10.0,
+                "pp_rounded": "+10.00"
+              },
+              "width_pp_rational": "280/3",
+              "width_pp_rounded": "93.33",
+              "direction": "unidentified_spans_zero",
+              "direction_identified": false,
+              "witness_min": {
+                "rule": "x_j1k = L_j1k for group 1, x_j0k = U_j0k for group 0",
+                "group1_overlap_sum": 0,
+                "group1_denominator": 10,
+                "group0_overlap_sum": 15,
+                "group0_denominator": 18,
+                "stratum_overlaps": {
+                  "siCtrl_Rep4": 15,
+                  "siBzw1_Rep4": 0
+                }
+              },
+              "witness_max": {
+                "rule": "x_j1k = U_j1k for group 1, x_j0k = L_j0k for group 0",
+                "group1_overlap_sum": 6,
+                "group1_denominator": 10,
+                "group0_overlap_sum": 9,
+                "group0_denominator": 18,
+                "stratum_overlaps": {
+                  "siCtrl_Rep4": 9,
+                  "siBzw1_Rep4": 6
+                }
+              }
+            }
+          },
+          {
+            "experiment_id": "Rep5",
+            "feasible": true,
+            "defined": true,
+            "lower_pp_rounded": "-88.46",
+            "upper_pp_rounded": "+13.94",
+            "direction": "unidentified_spans_zero",
+            "hull": {
+              "lower": {
+                "proportion_rational": "-23/26",
+                "pp_rational": "-1150/13",
+                "pp_float": -88.46153846153847,
+                "pp_rounded": "-88.46"
+              },
+              "upper": {
+                "proportion_rational": "29/208",
+                "pp_rational": "725/52",
+                "pp_float": 13.942307692307692,
+                "pp_rounded": "+13.94"
+              },
+              "width_pp_rational": "5325/52",
+              "width_pp_rounded": "102.40",
+              "direction": "unidentified_spans_zero",
+              "direction_identified": false,
+              "witness_min": {
+                "rule": "x_j1k = L_j1k for group 1, x_j0k = U_j0k for group 0",
+                "group1_overlap_sum": 0,
+                "group1_denominator": 16,
+                "group0_overlap_sum": 46,
+                "group0_denominator": 52,
+                "stratum_overlaps": {
+                  "siCtrl_Rep5": 46,
+                  "siBzw1_Rep5": 0
+                }
+              },
+              "witness_max": {
+                "rule": "x_j1k = U_j1k for group 1, x_j0k = L_j0k for group 0",
+                "group1_overlap_sum": 13,
+                "group1_denominator": 16,
+                "group0_overlap_sum": 35,
+                "group0_denominator": 52,
+                "stratum_overlaps": {
+                  "siCtrl_Rep5": 35,
+                  "siBzw1_Rep5": 13
+                }
+              }
+            }
+          }
+        ],
+        "leave_one_experiment_out": [
+          {
+            "omitted_experiment_id": "Rep1",
+            "feasible": true,
+            "defined": true,
+            "lower_pp_rounded": "-89.08",
+            "upper_pp_rounded": "+12.68",
+            "direction": "unidentified_spans_zero",
+            "hull": {
+              "lower": {
+                "proportion_rational": "-155/174",
+                "pp_rational": "-7750/87",
+                "pp_float": -89.08045977011494,
+                "pp_rounded": "-89.08"
+              },
+              "upper": {
+                "proportion_rational": "103/812",
+                "pp_rational": "2575/203",
+                "pp_float": 12.68472906403941,
+                "pp_rounded": "+12.68"
+              },
+              "width_pp_rational": "61975/609",
+              "width_pp_rounded": "101.77",
+              "direction": "unidentified_spans_zero",
+              "direction_identified": false,
+              "witness_min": {
+                "rule": "x_j1k = L_j1k for group 1, x_j0k = U_j0k for group 0",
+                "group1_overlap_sum": 0,
+                "group1_denominator": 56,
+                "group0_overlap_sum": 155,
+                "group0_denominator": 174,
+                "stratum_overlaps": {
+                  "siCtrl_Rep2": 48,
+                  "siCtrl_Rep3": 46,
+                  "siCtrl_Rep4": 15,
+                  "siCtrl_Rep5": 46,
+                  "siBzw1_Rep2": 0,
+                  "siBzw1_Rep3": 0,
+                  "siBzw1_Rep4": 0,
+                  "siBzw1_Rep5": 0
+                }
+              },
+              "witness_max": {
+                "rule": "x_j1k = U_j1k for group 1, x_j0k = L_j0k for group 0",
+                "group1_overlap_sum": 38,
+                "group1_denominator": 56,
+                "group0_overlap_sum": 96,
+                "group0_denominator": 174,
+                "stratum_overlaps": {
+                  "siCtrl_Rep2": 17,
+                  "siCtrl_Rep3": 35,
+                  "siCtrl_Rep4": 9,
+                  "siCtrl_Rep5": 35,
+                  "siBzw1_Rep2": 3,
+                  "siBzw1_Rep3": 16,
+                  "siBzw1_Rep4": 6,
+                  "siBzw1_Rep5": 13
+                }
+              }
+            }
+          },
+          {
+            "omitted_experiment_id": "Rep2",
+            "feasible": true,
+            "defined": true,
+            "lower_pp_rounded": "-88.24",
+            "upper_pp_rounded": "+11.03",
+            "direction": "unidentified_spans_zero",
+            "hull": {
+              "lower": {
+                "proportion_rational": "-15/17",
+                "pp_rational": "-1500/17",
+                "pp_float": -88.23529411764706,
+                "pp_rounded": "-88.24"
+              },
+              "upper": {
+                "proportion_rational": "15/136",
+                "pp_rational": "375/34",
+                "pp_float": 11.029411764705882,
+                "pp_rounded": "+11.03"
+              },
+              "width_pp_rational": "3375/34",
+              "width_pp_rounded": "99.26",
+              "direction": "unidentified_spans_zero",
+              "direction_identified": false,
+              "witness_min": {
+                "rule": "x_j1k = L_j1k for group 1, x_j0k = U_j0k for group 0",
+                "group1_overlap_sum": 0,
+                "group1_denominator": 51,
+                "group0_overlap_sum": 120,
+                "group0_denominator": 136,
+                "stratum_overlaps": {
+                  "siCtrl_Rep1": 13,
+                  "siCtrl_Rep3": 46,
+                  "siCtrl_Rep4": 15,
+                  "siCtrl_Rep5": 46,
+                  "siBzw1_Rep1": 0,
+                  "siBzw1_Rep3": 0,
+                  "siBzw1_Rep4": 0,
+                  "siBzw1_Rep5": 0
+                }
+              },
+              "witness_max": {
+                "rule": "x_j1k = U_j1k for group 1, x_j0k = L_j0k for group 0",
+                "group1_overlap_sum": 39,
+                "group1_denominator": 51,
+                "group0_overlap_sum": 89,
+                "group0_denominator": 136,
+                "stratum_overlaps": {
+                  "siCtrl_Rep1": 10,
+                  "siCtrl_Rep3": 35,
+                  "siCtrl_Rep4": 9,
+                  "siCtrl_Rep5": 35,
+                  "siBzw1_Rep1": 4,
+                  "siBzw1_Rep3": 16,
+                  "siBzw1_Rep4": 6,
+                  "siBzw1_Rep5": 13
+                }
+              }
+            }
+          },
+          {
+            "omitted_experiment_id": "Rep3",
+            "feasible": true,
+            "defined": true,
+            "lower_pp_rounded": "-89.71",
+            "upper_pp_rounded": "+11.21",
+            "direction": "unidentified_spans_zero",
+            "hull": {
+              "lower": {
+                "proportion_rational": "-61/68",
+                "pp_rational": "-1525/17",
+                "pp_float": -89.70588235294117,
+                "pp_rounded": "-89.71"
+              },
+              "upper": {
+                "proportion_rational": "625/5576",
+                "pp_rational": "15625/1394",
+                "pp_float": 11.208751793400287,
+                "pp_rounded": "+11.21"
+              },
+              "width_pp_rational": "8275/82",
+              "width_pp_rounded": "100.91",
+              "direction": "unidentified_spans_zero",
+              "direction_identified": false,
+              "witness_min": {
+                "rule": "x_j1k = L_j1k for group 1, x_j0k = U_j0k for group 0",
+                "group1_overlap_sum": 0,
+                "group1_denominator": 41,
+                "group0_overlap_sum": 122,
+                "group0_denominator": 136,
+                "stratum_overlaps": {
+                  "siCtrl_Rep1": 13,
+                  "siCtrl_Rep2": 48,
+                  "siCtrl_Rep4": 15,
+                  "siCtrl_Rep5": 46,
+                  "siBzw1_Rep1": 0,
+                  "siBzw1_Rep2": 0,
+                  "siBzw1_Rep4": 0,
+                  "siBzw1_Rep5": 0
+                }
+              },
+              "witness_max": {
+                "rule": "x_j1k = U_j1k for group 1, x_j0k = L_j0k for group 0",
+                "group1_overlap_sum": 26,
+                "group1_denominator": 41,
+                "group0_overlap_sum": 71,
+                "group0_denominator": 136,
+                "stratum_overlaps": {
+                  "siCtrl_Rep1": 10,
+                  "siCtrl_Rep2": 17,
+                  "siCtrl_Rep4": 9,
+                  "siCtrl_Rep5": 35,
+                  "siBzw1_Rep1": 4,
+                  "siBzw1_Rep2": 3,
+                  "siBzw1_Rep4": 6,
+                  "siBzw1_Rep5": 13
+                }
+              }
+            }
+          },
+          {
+            "omitted_experiment_id": "Rep4",
+            "feasible": true,
+            "defined": true,
+            "lower_pp_rounded": "-90.00",
+            "upper_pp_rounded": "+13.53",
+            "direction": "unidentified_spans_zero",
+            "hull": {
+              "lower": {
+                "proportion_rational": "-9/10",
+                "pp_rational": "-90/1",
+                "pp_float": -90.0,
+                "pp_rounded": "-90.00"
+              },
+              "upper": {
+                "proportion_rational": "23/170",
+                "pp_rational": "230/17",
+                "pp_float": 13.529411764705882,
+                "pp_rounded": "+13.53"
+              },
+              "width_pp_rational": "1760/17",
+              "width_pp_rounded": "103.53",
+              "direction": "unidentified_spans_zero",
+              "direction_identified": false,
+              "witness_min": {
+                "rule": "x_j1k = L_j1k for group 1, x_j0k = U_j0k for group 0",
+                "group1_overlap_sum": 0,
+                "group1_denominator": 51,
+                "group0_overlap_sum": 153,
+                "group0_denominator": 170,
+                "stratum_overlaps": {
+                  "siCtrl_Rep1": 13,
+                  "siCtrl_Rep2": 48,
+                  "siCtrl_Rep3": 46,
+                  "siCtrl_Rep5": 46,
+                  "siBzw1_Rep1": 0,
+                  "siBzw1_Rep2": 0,
+                  "siBzw1_Rep3": 0,
+                  "siBzw1_Rep5": 0
+                }
+              },
+              "witness_max": {
+                "rule": "x_j1k = U_j1k for group 1, x_j0k = L_j0k for group 0",
+                "group1_overlap_sum": 36,
+                "group1_denominator": 51,
+                "group0_overlap_sum": 97,
+                "group0_denominator": 170,
+                "stratum_overlaps": {
+                  "siCtrl_Rep1": 10,
+                  "siCtrl_Rep2": 17,
+                  "siCtrl_Rep3": 35,
+                  "siCtrl_Rep5": 35,
+                  "siBzw1_Rep1": 4,
+                  "siBzw1_Rep2": 3,
+                  "siBzw1_Rep3": 16,
+                  "siBzw1_Rep5": 13
+                }
+              }
+            }
+          },
+          {
+            "omitted_experiment_id": "Rep5",
+            "feasible": true,
+            "defined": true,
+            "lower_pp_rounded": "-89.71",
+            "upper_pp_rounded": "+12.24",
+            "direction": "unidentified_spans_zero",
+            "hull": {
+              "lower": {
+                "proportion_rational": "-61/68",
+                "pp_rational": "-1525/17",
+                "pp_float": -89.70588235294117,
+                "pp_rounded": "-89.71"
+              },
+              "upper": {
+                "proportion_rational": "749/6120",
+                "pp_rational": "3745/306",
+                "pp_float": 12.238562091503267,
+                "pp_rounded": "+12.24"
+              },
+              "width_pp_rational": "1835/18",
+              "width_pp_rounded": "101.94",
+              "direction": "unidentified_spans_zero",
+              "direction_identified": false,
+              "witness_min": {
+                "rule": "x_j1k = L_j1k for group 1, x_j0k = U_j0k for group 0",
+                "group1_overlap_sum": 0,
+                "group1_denominator": 45,
+                "group0_overlap_sum": 122,
+                "group0_denominator": 136,
+                "stratum_overlaps": {
+                  "siCtrl_Rep1": 13,
+                  "siCtrl_Rep2": 48,
+                  "siCtrl_Rep3": 46,
+                  "siCtrl_Rep4": 15,
+                  "siBzw1_Rep1": 0,
+                  "siBzw1_Rep2": 0,
+                  "siBzw1_Rep3": 0,
+                  "siBzw1_Rep4": 0
+                }
+              },
+              "witness_max": {
+                "rule": "x_j1k = U_j1k for group 1, x_j0k = L_j0k for group 0",
+                "group1_overlap_sum": 29,
+                "group1_denominator": 45,
+                "group0_overlap_sum": 71,
+                "group0_denominator": 136,
+                "stratum_overlaps": {
+                  "siCtrl_Rep1": 10,
+                  "siCtrl_Rep2": 17,
+                  "siCtrl_Rep3": 35,
+                  "siCtrl_Rep4": 9,
+                  "siBzw1_Rep1": 4,
+                  "siBzw1_Rep2": 3,
+                  "siBzw1_Rep3": 16,
+                  "siBzw1_Rep4": 6
+                }
+              }
+            }
+          }
+        ],
+        "loeo_envelope": {
+          "lower": {
+            "proportion_rational": "-9/10",
+            "pp_rational": "-90/1",
+            "pp_float": -90.0,
+            "pp_rounded": "-90.00"
+          },
+          "upper": {
+            "proportion_rational": "23/170",
+            "pp_rational": "230/17",
+            "pp_float": 13.529411764705882,
+            "pp_rounded": "+13.53"
+          },
+          "attained_by_omitting_for_min": "Rep4",
+          "attained_by_omitting_for_max": "Rep4"
+        }
+      },
+      "B": {
+        "execution_status": "not_applicable",
+        "executed": false
+      },
+      "C": {
+        "execution_status": "applicable_missing_inputs",
+        "submode_status": {
+          "source_reconciliation": "performed_with_discrepancies",
+          "batch_decomposition": "applicable_missing_inputs"
+        },
+        "kitagawa_executed": false
+      },
+      "D": {
+        "execution_status": "ready",
+        "submode": "D1_masking",
+        "meta_analysis_eligibility": {
+          "required_primary_claim_direction": "positive",
+          "eligible_for_positive_claim_collapse": false,
+          "reason": "Primary claim direction is negative (siBzw1 represses compaction and blastocyst formation: 42/184 vs 168/250)."
+        },
+        "D1": {
+          "operator": "D1",
+          "feasible": true,
+          "strictly_positive_full_benchmark": false,
+          "reason": "Full-benchmark contrast is not strictly positive; kappa_id and kappa_link require y1/n1 > y0/n0",
+          "group1": {
+            "n_total": 184,
+            "y_success": 42,
+            "f_failure": 142
+          },
+          "group0": {
+            "n_total": 250,
+            "y_success": 168,
+            "f_failure": 82
+          },
+          "full_contrast": {
+            "proportion_rational": "-5103/11500",
+            "pp_rational": "-5103/115",
+            "pp_float": -44.37391304347826,
+            "pp_rounded": "-44.37"
+          },
+          "enumerated_mask_patterns": 11869,
+          "defined_mask_patterns": 11869,
+          "kappa_id": null,
+          "kappa_id_status": "not_applicable_nonpositive_full_contrast",
+          "kappa_id_witness": null,
+          "kappa_link": null,
+          "kappa_link_status": "not_applicable_nonpositive_full_contrast",
+          "kappa_link_witness": null,
+          "intervention_label": "siBzw1 zygote microinjection",
+          "control_label": "siCtrl zygote microinjection",
+          "unit": "2_cell_embryo",
+          "endpoint": "blastocyst formation at 84 h post-hCG"
+        }
+      }
+    },
+    "input_audit_path": "audits/PMC9636173.audit.json",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "gamma_sensitivity": {
+      "D1": {
+        "mode": "diagnostic_mask_without_positive_direction_threshold",
+        "scope": "Synthetic diagnostic only: hide one known failure per arm when available while retaining a positive linked denominator. These are not observed missing failures or a positive-claim collapse threshold. Arm roles and the original contrast are unchanged.",
+        "generator_mask": {
+          "m1": 1,
+          "m0": 1,
+          "H": 2
+        },
+        "reduced_inputs": {
+          "y1": 42,
+          "l1": 183,
+          "y0": 168,
+          "l0": 249,
+          "H": 2
+        },
+        "points": [
+          {
+            "operator_context": "Operator_D1_auditor",
+            "gamma": "1/1",
+            "feasible_at_gamma": false,
+            "hull": null,
+            "gamma_star_tipping_rational": null,
+            "gamma_star_tipping_float": null,
+            "gamma_star_status": "direction_robust_on_unrestricted_defined_set",
+            "sensitivity_model": "hidden_to_linked_failure_ratio",
+            "feasibility_status": "no_defined_completion_at_requested_gamma",
+            "model_parameters": {
+              "y1": 42,
+              "l1": 183,
+              "linked_failures_1": 141,
+              "y0": 168,
+              "l0": 249,
+              "linked_failures_0": 81,
+              "H": 2
+            },
+            "minimum_feasible_gamma_rational": "47/27",
+            "minimum_feasible_hull": {
+              "lower": {
+                "proportion_rational": "-5103/11500",
+                "pp_rational": "-5103/115",
+                "pp_float": -44.37391304347826,
+                "pp_rounded": "-44.37"
+              },
+              "upper": {
+                "proportion_rational": "-5103/11500",
+                "pp_rational": "-5103/115",
+                "pp_float": -44.37391304347826,
+                "pp_rounded": "-44.37"
+              },
+              "width_pp_rational": "0/1",
+              "width_pp_rounded": "0.00",
+              "direction": "strictly_negative",
+              "direction_identified": true,
+              "witness_min": {
+                "t1": 1,
+                "t0": 1
+              },
+              "witness_max": {
+                "t1": 1,
+                "t0": 1
+              }
+            },
+            "reference_direction": "negative",
+            "gamma_star_witness": null,
+            "critical_gamma_values": [
+              "47/27",
+              "inf"
+            ],
+            "conditional_on_defined_denominators": false,
+            "note": "No lattice rounding is applied to Gamma. The minimum feasible Gamma and exact nearest hull are supplied separately. A zero linked failure count preserves its support at every finite Gamma; Gamma=inf explicitly removes this restriction."
+          },
+          {
+            "operator_context": "Operator_D1_auditor",
+            "gamma": "5/4",
+            "feasible_at_gamma": false,
+            "hull": null,
+            "gamma_star_tipping_rational": null,
+            "gamma_star_tipping_float": null,
+            "gamma_star_status": "direction_robust_on_unrestricted_defined_set",
+            "sensitivity_model": "hidden_to_linked_failure_ratio",
+            "feasibility_status": "no_defined_completion_at_requested_gamma",
+            "model_parameters": {
+              "y1": 42,
+              "l1": 183,
+              "linked_failures_1": 141,
+              "y0": 168,
+              "l0": 249,
+              "linked_failures_0": 81,
+              "H": 2
+            },
+            "minimum_feasible_gamma_rational": "47/27",
+            "minimum_feasible_hull": {
+              "lower": {
+                "proportion_rational": "-5103/11500",
+                "pp_rational": "-5103/115",
+                "pp_float": -44.37391304347826,
+                "pp_rounded": "-44.37"
+              },
+              "upper": {
+                "proportion_rational": "-5103/11500",
+                "pp_rational": "-5103/115",
+                "pp_float": -44.37391304347826,
+                "pp_rounded": "-44.37"
+              },
+              "width_pp_rational": "0/1",
+              "width_pp_rounded": "0.00",
+              "direction": "strictly_negative",
+              "direction_identified": true,
+              "witness_min": {
+                "t1": 1,
+                "t0": 1
+              },
+              "witness_max": {
+                "t1": 1,
+                "t0": 1
+              }
+            },
+            "reference_direction": "negative",
+            "gamma_star_witness": null,
+            "critical_gamma_values": [
+              "47/27",
+              "inf"
+            ],
+            "conditional_on_defined_denominators": false,
+            "note": "No lattice rounding is applied to Gamma. The minimum feasible Gamma and exact nearest hull are supplied separately. A zero linked failure count preserves its support at every finite Gamma; Gamma=inf explicitly removes this restriction."
+          },
+          {
+            "operator_context": "Operator_D1_auditor",
+            "gamma": "3/2",
+            "feasible_at_gamma": false,
+            "hull": null,
+            "gamma_star_tipping_rational": null,
+            "gamma_star_tipping_float": null,
+            "gamma_star_status": "direction_robust_on_unrestricted_defined_set",
+            "sensitivity_model": "hidden_to_linked_failure_ratio",
+            "feasibility_status": "no_defined_completion_at_requested_gamma",
+            "model_parameters": {
+              "y1": 42,
+              "l1": 183,
+              "linked_failures_1": 141,
+              "y0": 168,
+              "l0": 249,
+              "linked_failures_0": 81,
+              "H": 2
+            },
+            "minimum_feasible_gamma_rational": "47/27",
+            "minimum_feasible_hull": {
+              "lower": {
+                "proportion_rational": "-5103/11500",
+                "pp_rational": "-5103/115",
+                "pp_float": -44.37391304347826,
+                "pp_rounded": "-44.37"
+              },
+              "upper": {
+                "proportion_rational": "-5103/11500",
+                "pp_rational": "-5103/115",
+                "pp_float": -44.37391304347826,
+                "pp_rounded": "-44.37"
+              },
+              "width_pp_rational": "0/1",
+              "width_pp_rounded": "0.00",
+              "direction": "strictly_negative",
+              "direction_identified": true,
+              "witness_min": {
+                "t1": 1,
+                "t0": 1
+              },
+              "witness_max": {
+                "t1": 1,
+                "t0": 1
+              }
+            },
+            "reference_direction": "negative",
+            "gamma_star_witness": null,
+            "critical_gamma_values": [
+              "47/27",
+              "inf"
+            ],
+            "conditional_on_defined_denominators": false,
+            "note": "No lattice rounding is applied to Gamma. The minimum feasible Gamma and exact nearest hull are supplied separately. A zero linked failure count preserves its support at every finite Gamma; Gamma=inf explicitly removes this restriction."
+          },
+          {
+            "operator_context": "Operator_D1_auditor",
+            "gamma": "2/1",
+            "feasible_at_gamma": true,
+            "hull": {
+              "lower": {
+                "proportion_rational": "-5103/11500",
+                "pp_rational": "-5103/115",
+                "pp_float": -44.37391304347826,
+                "pp_rounded": "-44.37"
+              },
+              "upper": {
+                "proportion_rational": "-5103/11500",
+                "pp_rational": "-5103/115",
+                "pp_float": -44.37391304347826,
+                "pp_rounded": "-44.37"
+              },
+              "width_pp_rational": "0/1",
+              "width_pp_rounded": "0.00",
+              "direction": "strictly_negative",
+              "direction_identified": true,
+              "witness_min": {
+                "t1": 1,
+                "t0": 1
+              },
+              "witness_max": {
+                "t1": 1,
+                "t0": 1
+              }
+            },
+            "gamma_star_tipping_rational": null,
+            "gamma_star_tipping_float": null,
+            "gamma_star_status": "direction_robust_on_unrestricted_defined_set",
+            "sensitivity_model": "hidden_to_linked_failure_ratio",
+            "feasibility_status": "defined_feasible",
+            "model_parameters": {
+              "y1": 42,
+              "l1": 183,
+              "linked_failures_1": 141,
+              "y0": 168,
+              "l0": 249,
+              "linked_failures_0": 81,
+              "H": 2
+            },
+            "minimum_feasible_gamma_rational": "47/27",
+            "minimum_feasible_hull": {
+              "lower": {
+                "proportion_rational": "-5103/11500",
+                "pp_rational": "-5103/115",
+                "pp_float": -44.37391304347826,
+                "pp_rounded": "-44.37"
+              },
+              "upper": {
+                "proportion_rational": "-5103/11500",
+                "pp_rational": "-5103/115",
+                "pp_float": -44.37391304347826,
+                "pp_rounded": "-44.37"
+              },
+              "width_pp_rational": "0/1",
+              "width_pp_rounded": "0.00",
+              "direction": "strictly_negative",
+              "direction_identified": true,
+              "witness_min": {
+                "t1": 1,
+                "t0": 1
+              },
+              "witness_max": {
+                "t1": 1,
+                "t0": 1
+              }
+            },
+            "reference_direction": "negative",
+            "gamma_star_witness": null,
+            "critical_gamma_values": [
+              "47/27",
+              "inf"
+            ],
+            "conditional_on_defined_denominators": false,
+            "note": "No lattice rounding is applied to Gamma. The minimum feasible Gamma and exact nearest hull are supplied separately. A zero linked failure count preserves its support at every finite Gamma; Gamma=inf explicitly removes this restriction."
+          },
+          {
+            "operator_context": "Operator_D1_auditor",
+            "gamma": "3/1",
+            "feasible_at_gamma": true,
+            "hull": {
+              "lower": {
+                "proportion_rational": "-5103/11500",
+                "pp_rational": "-5103/115",
+                "pp_float": -44.37391304347826,
+                "pp_rounded": "-44.37"
+              },
+              "upper": {
+                "proportion_rational": "-5103/11500",
+                "pp_rational": "-5103/115",
+                "pp_float": -44.37391304347826,
+                "pp_rounded": "-44.37"
+              },
+              "width_pp_rational": "0/1",
+              "width_pp_rounded": "0.00",
+              "direction": "strictly_negative",
+              "direction_identified": true,
+              "witness_min": {
+                "t1": 1,
+                "t0": 1
+              },
+              "witness_max": {
+                "t1": 1,
+                "t0": 1
+              }
+            },
+            "gamma_star_tipping_rational": null,
+            "gamma_star_tipping_float": null,
+            "gamma_star_status": "direction_robust_on_unrestricted_defined_set",
+            "sensitivity_model": "hidden_to_linked_failure_ratio",
+            "feasibility_status": "defined_feasible",
+            "model_parameters": {
+              "y1": 42,
+              "l1": 183,
+              "linked_failures_1": 141,
+              "y0": 168,
+              "l0": 249,
+              "linked_failures_0": 81,
+              "H": 2
+            },
+            "minimum_feasible_gamma_rational": "47/27",
+            "minimum_feasible_hull": {
+              "lower": {
+                "proportion_rational": "-5103/11500",
+                "pp_rational": "-5103/115",
+                "pp_float": -44.37391304347826,
+                "pp_rounded": "-44.37"
+              },
+              "upper": {
+                "proportion_rational": "-5103/11500",
+                "pp_rational": "-5103/115",
+                "pp_float": -44.37391304347826,
+                "pp_rounded": "-44.37"
+              },
+              "width_pp_rational": "0/1",
+              "width_pp_rounded": "0.00",
+              "direction": "strictly_negative",
+              "direction_identified": true,
+              "witness_min": {
+                "t1": 1,
+                "t0": 1
+              },
+              "witness_max": {
+                "t1": 1,
+                "t0": 1
+              }
+            },
+            "reference_direction": "negative",
+            "gamma_star_witness": null,
+            "critical_gamma_values": [
+              "47/27",
+              "inf"
+            ],
+            "conditional_on_defined_denominators": false,
+            "note": "No lattice rounding is applied to Gamma. The minimum feasible Gamma and exact nearest hull are supplied separately. A zero linked failure count preserves its support at every finite Gamma; Gamma=inf explicitly removes this restriction."
+          },
+          {
+            "operator_context": "Operator_D1_auditor",
+            "gamma": "5/1",
+            "feasible_at_gamma": true,
+            "hull": {
+              "lower": {
+                "proportion_rational": "-5103/11500",
+                "pp_rational": "-5103/115",
+                "pp_float": -44.37391304347826,
+                "pp_rounded": "-44.37"
+              },
+              "upper": {
+                "proportion_rational": "-5103/11500",
+                "pp_rational": "-5103/115",
+                "pp_float": -44.37391304347826,
+                "pp_rounded": "-44.37"
+              },
+              "width_pp_rational": "0/1",
+              "width_pp_rounded": "0.00",
+              "direction": "strictly_negative",
+              "direction_identified": true,
+              "witness_min": {
+                "t1": 1,
+                "t0": 1
+              },
+              "witness_max": {
+                "t1": 1,
+                "t0": 1
+              }
+            },
+            "gamma_star_tipping_rational": null,
+            "gamma_star_tipping_float": null,
+            "gamma_star_status": "direction_robust_on_unrestricted_defined_set",
+            "sensitivity_model": "hidden_to_linked_failure_ratio",
+            "feasibility_status": "defined_feasible",
+            "model_parameters": {
+              "y1": 42,
+              "l1": 183,
+              "linked_failures_1": 141,
+              "y0": 168,
+              "l0": 249,
+              "linked_failures_0": 81,
+              "H": 2
+            },
+            "minimum_feasible_gamma_rational": "47/27",
+            "minimum_feasible_hull": {
+              "lower": {
+                "proportion_rational": "-5103/11500",
+                "pp_rational": "-5103/115",
+                "pp_float": -44.37391304347826,
+                "pp_rounded": "-44.37"
+              },
+              "upper": {
+                "proportion_rational": "-5103/11500",
+                "pp_rational": "-5103/115",
+                "pp_float": -44.37391304347826,
+                "pp_rounded": "-44.37"
+              },
+              "width_pp_rational": "0/1",
+              "width_pp_rounded": "0.00",
+              "direction": "strictly_negative",
+              "direction_identified": true,
+              "witness_min": {
+                "t1": 1,
+                "t0": 1
+              },
+              "witness_max": {
+                "t1": 1,
+                "t0": 1
+              }
+            },
+            "reference_direction": "negative",
+            "gamma_star_witness": null,
+            "critical_gamma_values": [
+              "47/27",
+              "inf"
+            ],
+            "conditional_on_defined_denominators": false,
+            "note": "No lattice rounding is applied to Gamma. The minimum feasible Gamma and exact nearest hull are supplied separately. A zero linked failure count preserves its support at every finite Gamma; Gamma=inf explicitly removes this restriction."
+          },
+          {
+            "operator_context": "Operator_D1_auditor",
+            "gamma": "10/1",
+            "feasible_at_gamma": true,
+            "hull": {
+              "lower": {
+                "proportion_rational": "-5103/11500",
+                "pp_rational": "-5103/115",
+                "pp_float": -44.37391304347826,
+                "pp_rounded": "-44.37"
+              },
+              "upper": {
+                "proportion_rational": "-5103/11500",
+                "pp_rational": "-5103/115",
+                "pp_float": -44.37391304347826,
+                "pp_rounded": "-44.37"
+              },
+              "width_pp_rational": "0/1",
+              "width_pp_rounded": "0.00",
+              "direction": "strictly_negative",
+              "direction_identified": true,
+              "witness_min": {
+                "t1": 1,
+                "t0": 1
+              },
+              "witness_max": {
+                "t1": 1,
+                "t0": 1
+              }
+            },
+            "gamma_star_tipping_rational": null,
+            "gamma_star_tipping_float": null,
+            "gamma_star_status": "direction_robust_on_unrestricted_defined_set",
+            "sensitivity_model": "hidden_to_linked_failure_ratio",
+            "feasibility_status": "defined_feasible",
+            "model_parameters": {
+              "y1": 42,
+              "l1": 183,
+              "linked_failures_1": 141,
+              "y0": 168,
+              "l0": 249,
+              "linked_failures_0": 81,
+              "H": 2
+            },
+            "minimum_feasible_gamma_rational": "47/27",
+            "minimum_feasible_hull": {
+              "lower": {
+                "proportion_rational": "-5103/11500",
+                "pp_rational": "-5103/115",
+                "pp_float": -44.37391304347826,
+                "pp_rounded": "-44.37"
+              },
+              "upper": {
+                "proportion_rational": "-5103/11500",
+                "pp_rational": "-5103/115",
+                "pp_float": -44.37391304347826,
+                "pp_rounded": "-44.37"
+              },
+              "width_pp_rational": "0/1",
+              "width_pp_rounded": "0.00",
+              "direction": "strictly_negative",
+              "direction_identified": true,
+              "witness_min": {
+                "t1": 1,
+                "t0": 1
+              },
+              "witness_max": {
+                "t1": 1,
+                "t0": 1
+              }
+            },
+            "reference_direction": "negative",
+            "gamma_star_witness": null,
+            "critical_gamma_values": [
+              "47/27",
+              "inf"
+            ],
+            "conditional_on_defined_denominators": false,
+            "note": "No lattice rounding is applied to Gamma. The minimum feasible Gamma and exact nearest hull are supplied separately. A zero linked failure count preserves its support at every finite Gamma; Gamma=inf explicitly removes this restriction."
+          },
+          {
+            "operator_context": "Operator_D1_auditor",
+            "gamma": "20/1",
+            "feasible_at_gamma": true,
+            "hull": {
+              "lower": {
+                "proportion_rational": "-5103/11500",
+                "pp_rational": "-5103/115",
+                "pp_float": -44.37391304347826,
+                "pp_rounded": "-44.37"
+              },
+              "upper": {
+                "proportion_rational": "-5103/11500",
+                "pp_rational": "-5103/115",
+                "pp_float": -44.37391304347826,
+                "pp_rounded": "-44.37"
+              },
+              "width_pp_rational": "0/1",
+              "width_pp_rounded": "0.00",
+              "direction": "strictly_negative",
+              "direction_identified": true,
+              "witness_min": {
+                "t1": 1,
+                "t0": 1
+              },
+              "witness_max": {
+                "t1": 1,
+                "t0": 1
+              }
+            },
+            "gamma_star_tipping_rational": null,
+            "gamma_star_tipping_float": null,
+            "gamma_star_status": "direction_robust_on_unrestricted_defined_set",
+            "sensitivity_model": "hidden_to_linked_failure_ratio",
+            "feasibility_status": "defined_feasible",
+            "model_parameters": {
+              "y1": 42,
+              "l1": 183,
+              "linked_failures_1": 141,
+              "y0": 168,
+              "l0": 249,
+              "linked_failures_0": 81,
+              "H": 2
+            },
+            "minimum_feasible_gamma_rational": "47/27",
+            "minimum_feasible_hull": {
+              "lower": {
+                "proportion_rational": "-5103/11500",
+                "pp_rational": "-5103/115",
+                "pp_float": -44.37391304347826,
+                "pp_rounded": "-44.37"
+              },
+              "upper": {
+                "proportion_rational": "-5103/11500",
+                "pp_rational": "-5103/115",
+                "pp_float": -44.37391304347826,
+                "pp_rounded": "-44.37"
+              },
+              "width_pp_rational": "0/1",
+              "width_pp_rounded": "0.00",
+              "direction": "strictly_negative",
+              "direction_identified": true,
+              "witness_min": {
+                "t1": 1,
+                "t0": 1
+              },
+              "witness_max": {
+                "t1": 1,
+                "t0": 1
+              }
+            },
+            "reference_direction": "negative",
+            "gamma_star_witness": null,
+            "critical_gamma_values": [
+              "47/27",
+              "inf"
+            ],
+            "conditional_on_defined_denominators": false,
+            "note": "No lattice rounding is applied to Gamma. The minimum feasible Gamma and exact nearest hull are supplied separately. A zero linked failure count preserves its support at every finite Gamma; Gamma=inf explicitly removes this restriction."
+          },
+          {
+            "operator_context": "Operator_D1_auditor",
+            "gamma": "100/1",
+            "feasible_at_gamma": true,
+            "hull": {
+              "lower": {
+                "proportion_rational": "-5103/11500",
+                "pp_rational": "-5103/115",
+                "pp_float": -44.37391304347826,
+                "pp_rounded": "-44.37"
+              },
+              "upper": {
+                "proportion_rational": "-5103/11500",
+                "pp_rational": "-5103/115",
+                "pp_float": -44.37391304347826,
+                "pp_rounded": "-44.37"
+              },
+              "width_pp_rational": "0/1",
+              "width_pp_rounded": "0.00",
+              "direction": "strictly_negative",
+              "direction_identified": true,
+              "witness_min": {
+                "t1": 1,
+                "t0": 1
+              },
+              "witness_max": {
+                "t1": 1,
+                "t0": 1
+              }
+            },
+            "gamma_star_tipping_rational": null,
+            "gamma_star_tipping_float": null,
+            "gamma_star_status": "direction_robust_on_unrestricted_defined_set",
+            "sensitivity_model": "hidden_to_linked_failure_ratio",
+            "feasibility_status": "defined_feasible",
+            "model_parameters": {
+              "y1": 42,
+              "l1": 183,
+              "linked_failures_1": 141,
+              "y0": 168,
+              "l0": 249,
+              "linked_failures_0": 81,
+              "H": 2
+            },
+            "minimum_feasible_gamma_rational": "47/27",
+            "minimum_feasible_hull": {
+              "lower": {
+                "proportion_rational": "-5103/11500",
+                "pp_rational": "-5103/115",
+                "pp_float": -44.37391304347826,
+                "pp_rounded": "-44.37"
+              },
+              "upper": {
+                "proportion_rational": "-5103/11500",
+                "pp_rational": "-5103/115",
+                "pp_float": -44.37391304347826,
+                "pp_rounded": "-44.37"
+              },
+              "width_pp_rational": "0/1",
+              "width_pp_rounded": "0.00",
+              "direction": "strictly_negative",
+              "direction_identified": true,
+              "witness_min": {
+                "t1": 1,
+                "t0": 1
+              },
+              "witness_max": {
+                "t1": 1,
+                "t0": 1
+              }
+            },
+            "reference_direction": "negative",
+            "gamma_star_witness": null,
+            "critical_gamma_values": [
+              "47/27",
+              "inf"
+            ],
+            "conditional_on_defined_denominators": false,
+            "note": "No lattice rounding is applied to Gamma. The minimum feasible Gamma and exact nearest hull are supplied separately. A zero linked failure count preserves its support at every finite Gamma; Gamma=inf explicitly removes this restriction."
+          },
+          {
+            "operator_context": "Operator_D1_auditor",
+            "gamma": "inf",
+            "feasible_at_gamma": true,
+            "hull": {
+              "lower": {
+                "proportion_rational": "-6874/15355",
+                "pp_rational": "-137480/3071",
+                "pp_float": -44.76717681536959,
+                "pp_rounded": "-44.77"
+              },
+              "upper": {
+                "proportion_rational": "-6734/15311",
+                "pp_rational": "-673400/15311",
+                "pp_float": -43.98145124420351,
+                "pp_rounded": "-43.98"
+              },
+              "width_pp_rational": "36944880/47020081",
+              "width_pp_rounded": "0.79",
+              "direction": "strictly_negative",
+              "direction_identified": true,
+              "witness_min": {
+                "t1": 2,
+                "t0": 0
+              },
+              "witness_max": {
+                "t1": 0,
+                "t0": 2
+              }
+            },
+            "gamma_star_tipping_rational": null,
+            "gamma_star_tipping_float": null,
+            "gamma_star_status": "direction_robust_on_unrestricted_defined_set",
+            "sensitivity_model": "hidden_to_linked_failure_ratio",
+            "feasibility_status": "defined_feasible",
+            "model_parameters": {
+              "y1": 42,
+              "l1": 183,
+              "linked_failures_1": 141,
+              "y0": 168,
+              "l0": 249,
+              "linked_failures_0": 81,
+              "H": 2
+            },
+            "minimum_feasible_gamma_rational": "47/27",
+            "minimum_feasible_hull": {
+              "lower": {
+                "proportion_rational": "-5103/11500",
+                "pp_rational": "-5103/115",
+                "pp_float": -44.37391304347826,
+                "pp_rounded": "-44.37"
+              },
+              "upper": {
+                "proportion_rational": "-5103/11500",
+                "pp_rational": "-5103/115",
+                "pp_float": -44.37391304347826,
+                "pp_rounded": "-44.37"
+              },
+              "width_pp_rational": "0/1",
+              "width_pp_rounded": "0.00",
+              "direction": "strictly_negative",
+              "direction_identified": true,
+              "witness_min": {
+                "t1": 1,
+                "t0": 1
+              },
+              "witness_max": {
+                "t1": 1,
+                "t0": 1
+              }
+            },
+            "reference_direction": "negative",
+            "gamma_star_witness": null,
+            "critical_gamma_values": [
+              "47/27",
+              "inf"
+            ],
+            "conditional_on_defined_denominators": false,
+            "note": "No lattice rounding is applied to Gamma. The minimum feasible Gamma and exact nearest hull are supplied separately. A zero linked failure count preserves its support at every finite Gamma; Gamma=inf explicitly removes this restriction."
+          }
+        ]
+      },
+      "A_C_scope_note": "A uses overlap bounds and experiment omission; C uses exact complete-table decomposition or shared allocations. No Gamma restriction on A or C is asserted without an additional specified model."
+    }
+  },
+  "PMC13168238": {
+    "paper_id": "10.1038/s41467-026-70964-5",
+    "pmcid": "PMC13168238",
+    "primary_claim_direction": "null",
+    "operators": {
+      "A": {
+        "execution_status": "not_applicable",
+        "executed": false
+      },
+      "B": {
+        "execution_status": "not_applicable",
+        "executed": false
+      },
+      "C": {
+        "executed": true,
+        "submode_status": {
+          "source_reconciliation": "performed_with_discrepancies",
+          "batch_decomposition": "ready"
+        },
+        "completion_scope": "Explicit H=0 analysis of the complete reported table; no assertion of zero unreported outcomes in the entire study.",
+        "kitagawa": {
+          "operator": "C_kitagawa",
+          "feasible": true,
+          "defined": true,
+          "conditional_on_defined_denominators": false,
+          "solver_method": "dp",
+          "optimization_certification": "exact_rational_optimization",
+          "n_scenarios": 1,
+          "H_unlinked_known_failures": 0,
+          "total_allocations_across_scenarios": 1,
+          "total_defined_allocations": 1,
+          "linked_only": {
+            "scenario_id": "primary",
+            "Delta_C": {
+              "proportion_rational": "50/423",
+              "pp_rational": "5000/423",
+              "pp_float": 11.82033096926714,
+              "pp_rounded": "+11.82"
+            },
+            "W_C": {
+              "proportion_rational": "4481581/37105560",
+              "pp_rational": "22407905/1855278",
+              "pp_float": 12.077923092927314,
+              "pp_rounded": "+12.08"
+            },
+            "Q_C": {
+              "proportion_rational": "-95581/37105560",
+              "pp_rational": "-477905/1855278",
+              "pp_float": -0.25759212366017387,
+              "pp_rounded": "-0.26"
+            }
+          },
+          "within_stratum_W_hull": {
+            "lower": {
+              "proportion_rational": "4481581/37105560",
+              "pp_rational": "22407905/1855278",
+              "pp_float": 12.077923092927314,
+              "pp_rounded": "+12.08"
+            },
+            "upper": {
+              "proportion_rational": "4481581/37105560",
+              "pp_rational": "22407905/1855278",
+              "pp_float": 12.077923092927314,
+              "pp_rounded": "+12.08"
+            },
+            "width_pp_rational": "0/1",
+            "width_pp_rounded": "0.00",
+            "direction": "strictly_positive",
+            "direction_identified": true,
+            "witness_min": {
+              "scenario_id": "primary",
+              "u1": {
+                "DOR_under_40y": 0,
+                "Age_40_to_45y": 0
+              },
+              "u0": {
+                "DOR_under_40y": 0,
+                "Age_40_to_45y": 0
+              },
+              "u_external": 0,
+              "joint_triple_pp_rounded": {
+                "Delta_C": "+11.82",
+                "W_C": "+12.08",
+                "Q_C": "-0.26"
+              },
+              "joint_triple_proportion_rational": {
+                "Delta_C": "50/423",
+                "W_C": "4481581/37105560",
+                "Q_C": "-95581/37105560"
+              }
+            },
+            "witness_max": {
+              "scenario_id": "primary",
+              "u1": {
+                "DOR_under_40y": 0,
+                "Age_40_to_45y": 0
+              },
+              "u0": {
+                "DOR_under_40y": 0,
+                "Age_40_to_45y": 0
+              },
+              "u_external": 0,
+              "joint_triple_pp_rounded": {
+                "Delta_C": "+11.82",
+                "W_C": "+12.08",
+                "Q_C": "-0.26"
+              },
+              "joint_triple_proportion_rational": {
+                "Delta_C": "50/423",
+                "W_C": "4481581/37105560",
+                "Q_C": "-95581/37105560"
+              }
+            }
+          },
+          "composition_Q_hull": {
+            "lower": {
+              "proportion_rational": "-95581/37105560",
+              "pp_rational": "-477905/1855278",
+              "pp_float": -0.25759212366017387,
+              "pp_rounded": "-0.26"
+            },
+            "upper": {
+              "proportion_rational": "-95581/37105560",
+              "pp_rational": "-477905/1855278",
+              "pp_float": -0.25759212366017387,
+              "pp_rounded": "-0.26"
+            },
+            "width_pp_rational": "0/1",
+            "width_pp_rounded": "0.00",
+            "direction": "strictly_negative",
+            "direction_identified": true,
+            "witness_min": {
+              "scenario_id": "primary",
+              "u1": {
+                "DOR_under_40y": 0,
+                "Age_40_to_45y": 0
+              },
+              "u0": {
+                "DOR_under_40y": 0,
+                "Age_40_to_45y": 0
+              },
+              "u_external": 0,
+              "joint_triple_pp_rounded": {
+                "Delta_C": "+11.82",
+                "W_C": "+12.08",
+                "Q_C": "-0.26"
+              },
+              "joint_triple_proportion_rational": {
+                "Delta_C": "50/423",
+                "W_C": "4481581/37105560",
+                "Q_C": "-95581/37105560"
+              }
+            },
+            "witness_max": {
+              "scenario_id": "primary",
+              "u1": {
+                "DOR_under_40y": 0,
+                "Age_40_to_45y": 0
+              },
+              "u0": {
+                "DOR_under_40y": 0,
+                "Age_40_to_45y": 0
+              },
+              "u_external": 0,
+              "joint_triple_pp_rounded": {
+                "Delta_C": "+11.82",
+                "W_C": "+12.08",
+                "Q_C": "-0.26"
+              },
+              "joint_triple_proportion_rational": {
+                "Delta_C": "50/423",
+                "W_C": "4481581/37105560",
+                "Q_C": "-95581/37105560"
+              }
+            }
+          },
+          "total_Delta_hull": {
+            "lower": {
+              "proportion_rational": "50/423",
+              "pp_rational": "5000/423",
+              "pp_float": 11.82033096926714,
+              "pp_rounded": "+11.82"
+            },
+            "upper": {
+              "proportion_rational": "50/423",
+              "pp_rational": "5000/423",
+              "pp_float": 11.82033096926714,
+              "pp_rounded": "+11.82"
+            },
+            "width_pp_rational": "0/1",
+            "width_pp_rounded": "0.00",
+            "direction": "strictly_positive",
+            "direction_identified": true,
+            "witness_min": {
+              "scenario_id": "primary",
+              "u1": {
+                "DOR_under_40y": 0,
+                "Age_40_to_45y": 0
+              },
+              "u0": {
+                "DOR_under_40y": 0,
+                "Age_40_to_45y": 0
+              },
+              "u_external": 0,
+              "joint_triple_pp_rounded": {
+                "Delta_C": "+11.82",
+                "W_C": "+12.08",
+                "Q_C": "-0.26"
+              },
+              "joint_triple_proportion_rational": {
+                "Delta_C": "50/423",
+                "W_C": "4481581/37105560",
+                "Q_C": "-95581/37105560"
+              }
+            },
+            "witness_max": {
+              "scenario_id": "primary",
+              "u1": {
+                "DOR_under_40y": 0,
+                "Age_40_to_45y": 0
+              },
+              "u0": {
+                "DOR_under_40y": 0,
+                "Age_40_to_45y": 0
+              },
+              "u_external": 0,
+              "joint_triple_pp_rounded": {
+                "Delta_C": "+11.82",
+                "W_C": "+12.08",
+                "Q_C": "-0.26"
+              },
+              "joint_triple_proportion_rational": {
+                "Delta_C": "50/423",
+                "W_C": "4481581/37105560",
+                "Q_C": "-95581/37105560"
+              }
+            }
+          }
+        }
+      },
+      "D": {
+        "execution_status": "ready",
+        "submode": "D1_masking",
+        "meta_analysis_eligibility": {
+          "required_primary_claim_direction": "positive",
+          "eligible_for_positive_claim_collapse": false,
+          "reason": "Primary trial conclusion is null (no significant CLBR difference: 39/153 vs 36/150, P = 0.991)."
+        },
+        "D1": {
+          "operator": "D1",
+          "feasible": true,
+          "strictly_positive_full_benchmark": true,
+          "reason": "Exact closed-form D1 masking thresholds computed",
+          "group1": {
+            "n_total": 153,
+            "y_success": 39,
+            "f_failure": 114
+          },
+          "group0": {
+            "n_total": 150,
+            "y_success": 36,
+            "f_failure": 114
+          },
+          "full_contrast": {
+            "proportion_rational": "19/1275",
+            "pp_rational": "76/51",
+            "pp_float": 1.4901960784313726,
+            "pp_rounded": "+1.49"
+          },
+          "enumerated_mask_patterns": 13225,
+          "defined_mask_patterns": 13225,
+          "kappa_id": 5,
+          "kappa_id_status": "attained",
+          "kappa_id_witness": {
+            "generator_mask_m": {
+              "m1": 0,
+              "m0": 5,
+              "H": 5
+            },
+            "auditor_inputs": {
+              "y1": 39,
+              "l1": 153,
+              "y0": 36,
+              "l0": 145,
+              "H": 5
+            },
+            "adversarial_reallocation_t": {
+              "t1": 5,
+              "t0": 0
+            },
+            "auditor_hull_pp_rounded": [
+              "-0.14",
+              "+1.49"
+            ],
+            "auditor_min_contrast": {
+              "proportion_rational": "-33/22910",
+              "pp_rational": "-330/2291",
+              "pp_float": -0.14404190309908338,
+              "pp_rounded": "-0.14"
+            },
+            "auditor_max_contrast": {
+              "proportion_rational": "19/1275",
+              "pp_rational": "76/51",
+              "pp_float": 1.4901960784313726,
+              "pp_rounded": "+1.49"
+            },
+            "exact_zero_completion_attainable": false
+          },
+          "kappa_link": 9,
+          "kappa_link_status": "attained",
+          "kappa_link_witness": {
+            "generator_mask_m": {
+              "m1": 0,
+              "m0": 9,
+              "H": 9
+            },
+            "auditor_inputs": {
+              "y1": 39,
+              "l1": 153,
+              "y0": 36,
+              "l0": 141,
+              "H": 9
+            },
+            "linked_only_contrast": {
+              "proportion_rational": "-1/2397",
+              "pp_rational": "-100/2397",
+              "pp_float": -0.041718815185648725,
+              "pp_rounded": "-0.04"
+            }
+          },
+          "intervention_label": "Modified letrozole protocol (mLP)",
+          "control_label": "GnRH antagonist protocol (GnRH-ant)",
+          "unit": "participant_cos_cycle",
+          "endpoint": "cumulative live birth per COS cycle",
+          "gamma_sensitivity_at_kappa_id": {
+            "operator_context": "Operator_D1_auditor",
+            "gamma": "inf",
+            "feasible_at_gamma": true,
+            "hull": {
+              "lower": {
+                "proportion_rational": "-33/22910",
+                "pp_rational": "-330/2291",
+                "pp_float": -0.14404190309908338,
+                "pp_rounded": "-0.14"
+              },
+              "upper": {
+                "proportion_rational": "19/1275",
+                "pp_rational": "76/51",
+                "pp_float": 1.4901960784313726,
+                "pp_rounded": "+1.49"
+              },
+              "width_pp_rational": "190946/116841",
+              "width_pp_rounded": "1.63",
+              "direction": "unidentified_spans_zero",
+              "direction_identified": false,
+              "witness_min": {
+                "t1": 5,
+                "t0": 0
+              },
+              "witness_max": {
+                "t1": 0,
+                "t0": 5
+              }
+            },
+            "gamma_star_tipping_rational": "inf",
+            "gamma_star_tipping_float": null,
+            "gamma_star_status": "requires_unrestricted_endpoint",
+            "sensitivity_model": "hidden_to_linked_failure_ratio",
+            "feasibility_status": "defined_feasible",
+            "model_parameters": {
+              "y1": 39,
+              "l1": 153,
+              "linked_failures_1": 114,
+              "y0": 36,
+              "l0": 145,
+              "linked_failures_0": 109,
+              "H": 5
+            },
+            "minimum_feasible_gamma_rational": "109/76",
+            "minimum_feasible_hull": {
+              "lower": {
+                "proportion_rational": "1/196",
+                "pp_rational": "25/49",
+                "pp_float": 0.5102040816326531,
+                "pp_rounded": "+0.51"
+              },
+              "upper": {
+                "proportion_rational": "1/196",
+                "pp_rational": "25/49",
+                "pp_float": 0.5102040816326531,
+                "pp_rounded": "+0.51"
+              },
+              "width_pp_rational": "0/1",
+              "width_pp_rounded": "0.00",
+              "direction": "strictly_positive",
+              "direction_identified": true,
+              "witness_min": {
+                "t1": 3,
+                "t0": 2
+              },
+              "witness_max": {
+                "t1": 3,
+                "t0": 2
+              }
+            },
+            "reference_direction": "positive",
+            "gamma_star_witness": {
+              "t1": 5,
+              "t0": 0
+            },
+            "critical_gamma_values": [
+              "109/76",
+              "171/109",
+              "218/57",
+              "456/109",
+              "inf"
+            ],
+            "conditional_on_defined_denominators": false,
+            "note": "No lattice rounding is applied to Gamma. The minimum feasible Gamma and exact nearest hull are supplied separately. A zero linked failure count preserves its support at every finite Gamma; Gamma=inf explicitly removes this restriction."
+          }
+        }
+      }
+    },
+    "input_audit_path": "audits/PMC13168238.audit.json",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "gamma_sensitivity": {
+      "D1": {
+        "mode": "positive_direction_threshold",
+        "scope": "Synthetic reduced view at the minimum adversarial masking threshold; not observed missingness.",
+        "generator_mask": {
+          "m1": 0,
+          "m0": 5,
+          "H": 5
+        },
+        "reduced_inputs": {
+          "y1": 39,
+          "l1": 153,
+          "y0": 36,
+          "l0": 145,
+          "H": 5
+        },
+        "points": [
+          {
+            "operator_context": "Operator_D1_auditor",
+            "gamma": "1/1",
+            "feasible_at_gamma": false,
+            "hull": null,
+            "gamma_star_tipping_rational": "inf",
+            "gamma_star_tipping_float": null,
+            "gamma_star_status": "requires_unrestricted_endpoint",
+            "sensitivity_model": "hidden_to_linked_failure_ratio",
+            "feasibility_status": "no_defined_completion_at_requested_gamma",
+            "model_parameters": {
+              "y1": 39,
+              "l1": 153,
+              "linked_failures_1": 114,
+              "y0": 36,
+              "l0": 145,
+              "linked_failures_0": 109,
+              "H": 5
+            },
+            "minimum_feasible_gamma_rational": "109/76",
+            "minimum_feasible_hull": {
+              "lower": {
+                "proportion_rational": "1/196",
+                "pp_rational": "25/49",
+                "pp_float": 0.5102040816326531,
+                "pp_rounded": "+0.51"
+              },
+              "upper": {
+                "proportion_rational": "1/196",
+                "pp_rational": "25/49",
+                "pp_float": 0.5102040816326531,
+                "pp_rounded": "+0.51"
+              },
+              "width_pp_rational": "0/1",
+              "width_pp_rounded": "0.00",
+              "direction": "strictly_positive",
+              "direction_identified": true,
+              "witness_min": {
+                "t1": 3,
+                "t0": 2
+              },
+              "witness_max": {
+                "t1": 3,
+                "t0": 2
+              }
+            },
+            "reference_direction": "positive",
+            "gamma_star_witness": {
+              "t1": 5,
+              "t0": 0
+            },
+            "critical_gamma_values": [
+              "109/76",
+              "171/109",
+              "218/57",
+              "456/109",
+              "inf"
+            ],
+            "conditional_on_defined_denominators": false,
+            "note": "No lattice rounding is applied to Gamma. The minimum feasible Gamma and exact nearest hull are supplied separately. A zero linked failure count preserves its support at every finite Gamma; Gamma=inf explicitly removes this restriction."
+          },
+          {
+            "operator_context": "Operator_D1_auditor",
+            "gamma": "5/4",
+            "feasible_at_gamma": false,
+            "hull": null,
+            "gamma_star_tipping_rational": "inf",
+            "gamma_star_tipping_float": null,
+            "gamma_star_status": "requires_unrestricted_endpoint",
+            "sensitivity_model": "hidden_to_linked_failure_ratio",
+            "feasibility_status": "no_defined_completion_at_requested_gamma",
+            "model_parameters": {
+              "y1": 39,
+              "l1": 153,
+              "linked_failures_1": 114,
+              "y0": 36,
+              "l0": 145,
+              "linked_failures_0": 109,
+              "H": 5
+            },
+            "minimum_feasible_gamma_rational": "109/76",
+            "minimum_feasible_hull": {
+              "lower": {
+                "proportion_rational": "1/196",
+                "pp_rational": "25/49",
+                "pp_float": 0.5102040816326531,
+                "pp_rounded": "+0.51"
+              },
+              "upper": {
+                "proportion_rational": "1/196",
+                "pp_rational": "25/49",
+                "pp_float": 0.5102040816326531,
+                "pp_rounded": "+0.51"
+              },
+              "width_pp_rational": "0/1",
+              "width_pp_rounded": "0.00",
+              "direction": "strictly_positive",
+              "direction_identified": true,
+              "witness_min": {
+                "t1": 3,
+                "t0": 2
+              },
+              "witness_max": {
+                "t1": 3,
+                "t0": 2
+              }
+            },
+            "reference_direction": "positive",
+            "gamma_star_witness": {
+              "t1": 5,
+              "t0": 0
+            },
+            "critical_gamma_values": [
+              "109/76",
+              "171/109",
+              "218/57",
+              "456/109",
+              "inf"
+            ],
+            "conditional_on_defined_denominators": false,
+            "note": "No lattice rounding is applied to Gamma. The minimum feasible Gamma and exact nearest hull are supplied separately. A zero linked failure count preserves its support at every finite Gamma; Gamma=inf explicitly removes this restriction."
+          },
+          {
+            "operator_context": "Operator_D1_auditor",
+            "gamma": "3/2",
+            "feasible_at_gamma": true,
+            "hull": {
+              "lower": {
+                "proportion_rational": "1/196",
+                "pp_rational": "25/49",
+                "pp_float": 0.5102040816326531,
+                "pp_rounded": "+0.51"
+              },
+              "upper": {
+                "proportion_rational": "1/196",
+                "pp_rational": "25/49",
+                "pp_float": 0.5102040816326531,
+                "pp_rounded": "+0.51"
+              },
+              "width_pp_rational": "0/1",
+              "width_pp_rounded": "0.00",
+              "direction": "strictly_positive",
+              "direction_identified": true,
+              "witness_min": {
+                "t1": 3,
+                "t0": 2
+              },
+              "witness_max": {
+                "t1": 3,
+                "t0": 2
+              }
+            },
+            "gamma_star_tipping_rational": "inf",
+            "gamma_star_tipping_float": null,
+            "gamma_star_status": "requires_unrestricted_endpoint",
+            "sensitivity_model": "hidden_to_linked_failure_ratio",
+            "feasibility_status": "defined_feasible",
+            "model_parameters": {
+              "y1": 39,
+              "l1": 153,
+              "linked_failures_1": 114,
+              "y0": 36,
+              "l0": 145,
+              "linked_failures_0": 109,
+              "H": 5
+            },
+            "minimum_feasible_gamma_rational": "109/76",
+            "minimum_feasible_hull": {
+              "lower": {
+                "proportion_rational": "1/196",
+                "pp_rational": "25/49",
+                "pp_float": 0.5102040816326531,
+                "pp_rounded": "+0.51"
+              },
+              "upper": {
+                "proportion_rational": "1/196",
+                "pp_rational": "25/49",
+                "pp_float": 0.5102040816326531,
+                "pp_rounded": "+0.51"
+              },
+              "width_pp_rational": "0/1",
+              "width_pp_rounded": "0.00",
+              "direction": "strictly_positive",
+              "direction_identified": true,
+              "witness_min": {
+                "t1": 3,
+                "t0": 2
+              },
+              "witness_max": {
+                "t1": 3,
+                "t0": 2
+              }
+            },
+            "reference_direction": "positive",
+            "gamma_star_witness": {
+              "t1": 5,
+              "t0": 0
+            },
+            "critical_gamma_values": [
+              "109/76",
+              "171/109",
+              "218/57",
+              "456/109",
+              "inf"
+            ],
+            "conditional_on_defined_denominators": false,
+            "note": "No lattice rounding is applied to Gamma. The minimum feasible Gamma and exact nearest hull are supplied separately. A zero linked failure count preserves its support at every finite Gamma; Gamma=inf explicitly removes this restriction."
+          },
+          {
+            "operator_context": "Operator_D1_auditor",
+            "gamma": "2/1",
+            "feasible_at_gamma": true,
+            "hull": {
+              "lower": {
+                "proportion_rational": "1/196",
+                "pp_rational": "25/49",
+                "pp_float": 0.5102040816326531,
+                "pp_rounded": "+0.51"
+              },
+              "upper": {
+                "proportion_rational": "48/5735",
+                "pp_rational": "960/1147",
+                "pp_float": 0.8369659982563208,
+                "pp_rounded": "+0.84"
+              },
+              "width_pp_rational": "18365/56203",
+              "width_pp_rounded": "0.33",
+              "direction": "strictly_positive",
+              "direction_identified": true,
+              "witness_min": {
+                "t1": 3,
+                "t0": 2
+              },
+              "witness_max": {
+                "t1": 2,
+                "t0": 3
+              }
+            },
+            "gamma_star_tipping_rational": "inf",
+            "gamma_star_tipping_float": null,
+            "gamma_star_status": "requires_unrestricted_endpoint",
+            "sensitivity_model": "hidden_to_linked_failure_ratio",
+            "feasibility_status": "defined_feasible",
+            "model_parameters": {
+              "y1": 39,
+              "l1": 153,
+              "linked_failures_1": 114,
+              "y0": 36,
+              "l0": 145,
+              "linked_failures_0": 109,
+              "H": 5
+            },
+            "minimum_feasible_gamma_rational": "109/76",
+            "minimum_feasible_hull": {
+              "lower": {
+                "proportion_rational": "1/196",
+                "pp_rational": "25/49",
+                "pp_float": 0.5102040816326531,
+                "pp_rounded": "+0.51"
+              },
+              "upper": {
+                "proportion_rational": "1/196",
+                "pp_rational": "25/49",
+                "pp_float": 0.5102040816326531,
+                "pp_rounded": "+0.51"
+              },
+              "width_pp_rational": "0/1",
+              "width_pp_rounded": "0.00",
+              "direction": "strictly_positive",
+              "direction_identified": true,
+              "witness_min": {
+                "t1": 3,
+                "t0": 2
+              },
+              "witness_max": {
+                "t1": 3,
+                "t0": 2
+              }
+            },
+            "reference_direction": "positive",
+            "gamma_star_witness": {
+              "t1": 5,
+              "t0": 0
+            },
+            "critical_gamma_values": [
+              "109/76",
+              "171/109",
+              "218/57",
+              "456/109",
+              "inf"
+            ],
+            "conditional_on_defined_denominators": false,
+            "note": "No lattice rounding is applied to Gamma. The minimum feasible Gamma and exact nearest hull are supplied separately. A zero linked failure count preserves its support at every finite Gamma; Gamma=inf explicitly removes this restriction."
+          },
+          {
+            "operator_context": "Operator_D1_auditor",
+            "gamma": "3/1",
+            "feasible_at_gamma": true,
+            "hull": {
+              "lower": {
+                "proportion_rational": "1/196",
+                "pp_rational": "25/49",
+                "pp_float": 0.5102040816326531,
+                "pp_rounded": "+0.51"
+              },
+              "upper": {
+                "proportion_rational": "48/5735",
+                "pp_rational": "960/1147",
+                "pp_float": 0.8369659982563208,
+                "pp_rounded": "+0.84"
+              },
+              "width_pp_rational": "18365/56203",
+              "width_pp_rounded": "0.33",
+              "direction": "strictly_positive",
+              "direction_identified": true,
+              "witness_min": {
+                "t1": 3,
+                "t0": 2
+              },
+              "witness_max": {
+                "t1": 2,
+                "t0": 3
+              }
+            },
+            "gamma_star_tipping_rational": "inf",
+            "gamma_star_tipping_float": null,
+            "gamma_star_status": "requires_unrestricted_endpoint",
+            "sensitivity_model": "hidden_to_linked_failure_ratio",
+            "feasibility_status": "defined_feasible",
+            "model_parameters": {
+              "y1": 39,
+              "l1": 153,
+              "linked_failures_1": 114,
+              "y0": 36,
+              "l0": 145,
+              "linked_failures_0": 109,
+              "H": 5
+            },
+            "minimum_feasible_gamma_rational": "109/76",
+            "minimum_feasible_hull": {
+              "lower": {
+                "proportion_rational": "1/196",
+                "pp_rational": "25/49",
+                "pp_float": 0.5102040816326531,
+                "pp_rounded": "+0.51"
+              },
+              "upper": {
+                "proportion_rational": "1/196",
+                "pp_rational": "25/49",
+                "pp_float": 0.5102040816326531,
+                "pp_rounded": "+0.51"
+              },
+              "width_pp_rational": "0/1",
+              "width_pp_rounded": "0.00",
+              "direction": "strictly_positive",
+              "direction_identified": true,
+              "witness_min": {
+                "t1": 3,
+                "t0": 2
+              },
+              "witness_max": {
+                "t1": 3,
+                "t0": 2
+              }
+            },
+            "reference_direction": "positive",
+            "gamma_star_witness": {
+              "t1": 5,
+              "t0": 0
+            },
+            "critical_gamma_values": [
+              "109/76",
+              "171/109",
+              "218/57",
+              "456/109",
+              "inf"
+            ],
+            "conditional_on_defined_denominators": false,
+            "note": "No lattice rounding is applied to Gamma. The minimum feasible Gamma and exact nearest hull are supplied separately. A zero linked failure count preserves its support at every finite Gamma; Gamma=inf explicitly removes this restriction."
+          },
+          {
+            "operator_context": "Operator_D1_auditor",
+            "gamma": "5/1",
+            "feasible_at_gamma": true,
+            "hull": {
+              "lower": {
+                "proportion_rational": "21/11461",
+                "pp_rational": "2100/11461",
+                "pp_float": 0.1832300846348486,
+                "pp_rounded": "+0.18"
+              },
+              "upper": {
+                "proportion_rational": "267/22946",
+                "pp_rational": "13350/11473",
+                "pp_float": 1.163601499171969,
+                "pp_rounded": "+1.16"
+              },
+              "width_pp_rational": "128911050/131492053",
+              "width_pp_rounded": "0.98",
+              "direction": "strictly_positive",
+              "direction_identified": true,
+              "witness_min": {
+                "t1": 4,
+                "t0": 1
+              },
+              "witness_max": {
+                "t1": 1,
+                "t0": 4
+              }
+            },
+            "gamma_star_tipping_rational": "inf",
+            "gamma_star_tipping_float": null,
+            "gamma_star_status": "requires_unrestricted_endpoint",
+            "sensitivity_model": "hidden_to_linked_failure_ratio",
+            "feasibility_status": "defined_feasible",
+            "model_parameters": {
+              "y1": 39,
+              "l1": 153,
+              "linked_failures_1": 114,
+              "y0": 36,
+              "l0": 145,
+              "linked_failures_0": 109,
+              "H": 5
+            },
+            "minimum_feasible_gamma_rational": "109/76",
+            "minimum_feasible_hull": {
+              "lower": {
+                "proportion_rational": "1/196",
+                "pp_rational": "25/49",
+                "pp_float": 0.5102040816326531,
+                "pp_rounded": "+0.51"
+              },
+              "upper": {
+                "proportion_rational": "1/196",
+                "pp_rational": "25/49",
+                "pp_float": 0.5102040816326531,
+                "pp_rounded": "+0.51"
+              },
+              "width_pp_rational": "0/1",
+              "width_pp_rounded": "0.00",
+              "direction": "strictly_positive",
+              "direction_identified": true,
+              "witness_min": {
+                "t1": 3,
+                "t0": 2
+              },
+              "witness_max": {
+                "t1": 3,
+                "t0": 2
+              }
+            },
+            "reference_direction": "positive",
+            "gamma_star_witness": {
+              "t1": 5,
+              "t0": 0
+            },
+            "critical_gamma_values": [
+              "109/76",
+              "171/109",
+              "218/57",
+              "456/109",
+              "inf"
+            ],
+            "conditional_on_defined_denominators": false,
+            "note": "No lattice rounding is applied to Gamma. The minimum feasible Gamma and exact nearest hull are supplied separately. A zero linked failure count preserves its support at every finite Gamma; Gamma=inf explicitly removes this restriction."
+          },
+          {
+            "operator_context": "Operator_D1_auditor",
+            "gamma": "10/1",
+            "feasible_at_gamma": true,
+            "hull": {
+              "lower": {
+                "proportion_rational": "21/11461",
+                "pp_rational": "2100/11461",
+                "pp_float": 0.1832300846348486,
+                "pp_rounded": "+0.18"
+              },
+              "upper": {
+                "proportion_rational": "267/22946",
+                "pp_rational": "13350/11473",
+                "pp_float": 1.163601499171969,
+                "pp_rounded": "+1.16"
+              },
+              "width_pp_rational": "128911050/131492053",
+              "width_pp_rounded": "0.98",
+              "direction": "strictly_positive",
+              "direction_identified": true,
+              "witness_min": {
+                "t1": 4,
+                "t0": 1
+              },
+              "witness_max": {
+                "t1": 1,
+                "t0": 4
+              }
+            },
+            "gamma_star_tipping_rational": "inf",
+            "gamma_star_tipping_float": null,
+            "gamma_star_status": "requires_unrestricted_endpoint",
+            "sensitivity_model": "hidden_to_linked_failure_ratio",
+            "feasibility_status": "defined_feasible",
+            "model_parameters": {
+              "y1": 39,
+              "l1": 153,
+              "linked_failures_1": 114,
+              "y0": 36,
+              "l0": 145,
+              "linked_failures_0": 109,
+              "H": 5
+            },
+            "minimum_feasible_gamma_rational": "109/76",
+            "minimum_feasible_hull": {
+              "lower": {
+                "proportion_rational": "1/196",
+                "pp_rational": "25/49",
+                "pp_float": 0.5102040816326531,
+                "pp_rounded": "+0.51"
+              },
+              "upper": {
+                "proportion_rational": "1/196",
+                "pp_rational": "25/49",
+                "pp_float": 0.5102040816326531,
+                "pp_rounded": "+0.51"
+              },
+              "width_pp_rational": "0/1",
+              "width_pp_rounded": "0.00",
+              "direction": "strictly_positive",
+              "direction_identified": true,
+              "witness_min": {
+                "t1": 3,
+                "t0": 2
+              },
+              "witness_max": {
+                "t1": 3,
+                "t0": 2
+              }
+            },
+            "reference_direction": "positive",
+            "gamma_star_witness": {
+              "t1": 5,
+              "t0": 0
+            },
+            "critical_gamma_values": [
+              "109/76",
+              "171/109",
+              "218/57",
+              "456/109",
+              "inf"
+            ],
+            "conditional_on_defined_denominators": false,
+            "note": "No lattice rounding is applied to Gamma. The minimum feasible Gamma and exact nearest hull are supplied separately. A zero linked failure count preserves its support at every finite Gamma; Gamma=inf explicitly removes this restriction."
+          },
+          {
+            "operator_context": "Operator_D1_auditor",
+            "gamma": "20/1",
+            "feasible_at_gamma": true,
+            "hull": {
+              "lower": {
+                "proportion_rational": "21/11461",
+                "pp_rational": "2100/11461",
+                "pp_float": 0.1832300846348486,
+                "pp_rounded": "+0.18"
+              },
+              "upper": {
+                "proportion_rational": "267/22946",
+                "pp_rational": "13350/11473",
+                "pp_float": 1.163601499171969,
+                "pp_rounded": "+1.16"
+              },
+              "width_pp_rational": "128911050/131492053",
+              "width_pp_rounded": "0.98",
+              "direction": "strictly_positive",
+              "direction_identified": true,
+              "witness_min": {
+                "t1": 4,
+                "t0": 1
+              },
+              "witness_max": {
+                "t1": 1,
+                "t0": 4
+              }
+            },
+            "gamma_star_tipping_rational": "inf",
+            "gamma_star_tipping_float": null,
+            "gamma_star_status": "requires_unrestricted_endpoint",
+            "sensitivity_model": "hidden_to_linked_failure_ratio",
+            "feasibility_status": "defined_feasible",
+            "model_parameters": {
+              "y1": 39,
+              "l1": 153,
+              "linked_failures_1": 114,
+              "y0": 36,
+              "l0": 145,
+              "linked_failures_0": 109,
+              "H": 5
+            },
+            "minimum_feasible_gamma_rational": "109/76",
+            "minimum_feasible_hull": {
+              "lower": {
+                "proportion_rational": "1/196",
+                "pp_rational": "25/49",
+                "pp_float": 0.5102040816326531,
+                "pp_rounded": "+0.51"
+              },
+              "upper": {
+                "proportion_rational": "1/196",
+                "pp_rational": "25/49",
+                "pp_float": 0.5102040816326531,
+                "pp_rounded": "+0.51"
+              },
+              "width_pp_rational": "0/1",
+              "width_pp_rounded": "0.00",
+              "direction": "strictly_positive",
+              "direction_identified": true,
+              "witness_min": {
+                "t1": 3,
+                "t0": 2
+              },
+              "witness_max": {
+                "t1": 3,
+                "t0": 2
+              }
+            },
+            "reference_direction": "positive",
+            "gamma_star_witness": {
+              "t1": 5,
+              "t0": 0
+            },
+            "critical_gamma_values": [
+              "109/76",
+              "171/109",
+              "218/57",
+              "456/109",
+              "inf"
+            ],
+            "conditional_on_defined_denominators": false,
+            "note": "No lattice rounding is applied to Gamma. The minimum feasible Gamma and exact nearest hull are supplied separately. A zero linked failure count preserves its support at every finite Gamma; Gamma=inf explicitly removes this restriction."
+          },
+          {
+            "operator_context": "Operator_D1_auditor",
+            "gamma": "100/1",
+            "feasible_at_gamma": true,
+            "hull": {
+              "lower": {
+                "proportion_rational": "21/11461",
+                "pp_rational": "2100/11461",
+                "pp_float": 0.1832300846348486,
+                "pp_rounded": "+0.18"
+              },
+              "upper": {
+                "proportion_rational": "267/22946",
+                "pp_rational": "13350/11473",
+                "pp_float": 1.163601499171969,
+                "pp_rounded": "+1.16"
+              },
+              "width_pp_rational": "128911050/131492053",
+              "width_pp_rounded": "0.98",
+              "direction": "strictly_positive",
+              "direction_identified": true,
+              "witness_min": {
+                "t1": 4,
+                "t0": 1
+              },
+              "witness_max": {
+                "t1": 1,
+                "t0": 4
+              }
+            },
+            "gamma_star_tipping_rational": "inf",
+            "gamma_star_tipping_float": null,
+            "gamma_star_status": "requires_unrestricted_endpoint",
+            "sensitivity_model": "hidden_to_linked_failure_ratio",
+            "feasibility_status": "defined_feasible",
+            "model_parameters": {
+              "y1": 39,
+              "l1": 153,
+              "linked_failures_1": 114,
+              "y0": 36,
+              "l0": 145,
+              "linked_failures_0": 109,
+              "H": 5
+            },
+            "minimum_feasible_gamma_rational": "109/76",
+            "minimum_feasible_hull": {
+              "lower": {
+                "proportion_rational": "1/196",
+                "pp_rational": "25/49",
+                "pp_float": 0.5102040816326531,
+                "pp_rounded": "+0.51"
+              },
+              "upper": {
+                "proportion_rational": "1/196",
+                "pp_rational": "25/49",
+                "pp_float": 0.5102040816326531,
+                "pp_rounded": "+0.51"
+              },
+              "width_pp_rational": "0/1",
+              "width_pp_rounded": "0.00",
+              "direction": "strictly_positive",
+              "direction_identified": true,
+              "witness_min": {
+                "t1": 3,
+                "t0": 2
+              },
+              "witness_max": {
+                "t1": 3,
+                "t0": 2
+              }
+            },
+            "reference_direction": "positive",
+            "gamma_star_witness": {
+              "t1": 5,
+              "t0": 0
+            },
+            "critical_gamma_values": [
+              "109/76",
+              "171/109",
+              "218/57",
+              "456/109",
+              "inf"
+            ],
+            "conditional_on_defined_denominators": false,
+            "note": "No lattice rounding is applied to Gamma. The minimum feasible Gamma and exact nearest hull are supplied separately. A zero linked failure count preserves its support at every finite Gamma; Gamma=inf explicitly removes this restriction."
+          },
+          {
+            "operator_context": "Operator_D1_auditor",
+            "gamma": "inf",
+            "feasible_at_gamma": true,
+            "hull": {
+              "lower": {
+                "proportion_rational": "-33/22910",
+                "pp_rational": "-330/2291",
+                "pp_float": -0.14404190309908338,
+                "pp_rounded": "-0.14"
+              },
+              "upper": {
+                "proportion_rational": "19/1275",
+                "pp_rational": "76/51",
+                "pp_float": 1.4901960784313726,
+                "pp_rounded": "+1.49"
+              },
+              "width_pp_rational": "190946/116841",
+              "width_pp_rounded": "1.63",
+              "direction": "unidentified_spans_zero",
+              "direction_identified": false,
+              "witness_min": {
+                "t1": 5,
+                "t0": 0
+              },
+              "witness_max": {
+                "t1": 0,
+                "t0": 5
+              }
+            },
+            "gamma_star_tipping_rational": "inf",
+            "gamma_star_tipping_float": null,
+            "gamma_star_status": "requires_unrestricted_endpoint",
+            "sensitivity_model": "hidden_to_linked_failure_ratio",
+            "feasibility_status": "defined_feasible",
+            "model_parameters": {
+              "y1": 39,
+              "l1": 153,
+              "linked_failures_1": 114,
+              "y0": 36,
+              "l0": 145,
+              "linked_failures_0": 109,
+              "H": 5
+            },
+            "minimum_feasible_gamma_rational": "109/76",
+            "minimum_feasible_hull": {
+              "lower": {
+                "proportion_rational": "1/196",
+                "pp_rational": "25/49",
+                "pp_float": 0.5102040816326531,
+                "pp_rounded": "+0.51"
+              },
+              "upper": {
+                "proportion_rational": "1/196",
+                "pp_rational": "25/49",
+                "pp_float": 0.5102040816326531,
+                "pp_rounded": "+0.51"
+              },
+              "width_pp_rational": "0/1",
+              "width_pp_rounded": "0.00",
+              "direction": "strictly_positive",
+              "direction_identified": true,
+              "witness_min": {
+                "t1": 3,
+                "t0": 2
+              },
+              "witness_max": {
+                "t1": 3,
+                "t0": 2
+              }
+            },
+            "reference_direction": "positive",
+            "gamma_star_witness": {
+              "t1": 5,
+              "t0": 0
+            },
+            "critical_gamma_values": [
+              "109/76",
+              "171/109",
+              "218/57",
+              "456/109",
+              "inf"
+            ],
+            "conditional_on_defined_denominators": false,
+            "note": "No lattice rounding is applied to Gamma. The minimum feasible Gamma and exact nearest hull are supplied separately. A zero linked failure count preserves its support at every finite Gamma; Gamma=inf explicitly removes this restriction."
+          }
+        ]
+      },
+      "A_C_scope_note": "A uses overlap bounds and experiment omission; C uses exact complete-table decomposition or shared allocations. No Gamma restriction on A or C is asserted without an additional specified model."
+    }
+  },
+  "PMC12000469": {
+    "paper_id": "10.1038/s42003-025-08044-5",
+    "pmcid": "PMC12000469",
+    "primary_claim_direction": "positive",
+    "operators": {
+      "A": {
+        "execution_status": "not_applicable",
+        "executed": false
+      },
+      "B": {
+        "execution_status": "not_applicable",
+        "executed": false
+      },
+      "C": {
+        "execution_status": "applicable_missing_inputs",
+        "submode_status": {
+          "source_reconciliation": "ready",
+          "batch_decomposition": "applicable_missing_inputs"
+        },
+        "kitagawa_executed": false
+      },
+      "D": {
+        "execution_status": "applicable_missing_inputs",
+        "submode": "D2_missing_phenotype",
+        "meta_analysis_eligibility": {
+          "required_primary_claim_direction": "positive",
+          "eligible_for_positive_claim_collapse": false,
+          "reason": "Predictors (ECC2, cc2a, ECC3, nuclear volume symmetry) are continuous measurements without a prespecified binary exposure cutoff or direct integer summary table."
+        }
+      }
+    },
+    "input_audit_path": "audits/PMC12000469.audit.json",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "gamma_sensitivity": {
+      "A_C_scope_note": "A uses overlap bounds and experiment omission; C uses exact complete-table decomposition or shared allocations. No Gamma restriction on A or C is asserted without an additional specified model."
+    }
+  },
+  "PMC10866708": {
+    "paper_id": "10.1038/s41556-023-01325-3",
+    "pmcid": "PMC10866708",
+    "primary_claim_direction": "positive",
+    "operators": {
+      "A": {
+        "execution_status": "not_applicable",
+        "executed": false
+      },
+      "B": {
+        "execution_status": "not_applicable",
+        "executed": false
+      },
+      "C": {
+        "execution_status": "applicable_missing_inputs",
+        "submode_status": {
+          "source_reconciliation": "performed_with_discrepancies",
+          "batch_decomposition": "applicable_missing_inputs"
+        },
+        "kitagawa_executed": false
+      },
+      "D": {
+        "execution_status": "applicable_missing_inputs",
+        "submode": "D1_masking",
+        "meta_analysis_eligibility": {
+          "required_primary_claim_direction": "positive",
+          "eligible_for_positive_claim_collapse": false,
+          "reason": "Embryo longevity is reported as continuous days-until-collapse (all status=1) without a binary viable-transfer or fixed-day integer numerator/denominator summary cell."
+        }
+      }
+    },
+    "input_audit_path": "audits/PMC10866708.audit.json",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "gamma_sensitivity": {
+      "A_C_scope_note": "A uses overlap bounds and experiment omission; C uses exact complete-table decomposition or shared allocations. No Gamma restriction on A or C is asserted without an additional specified model."
+    }
+  },
+  "PMC9755531": {
+    "paper_id": "10.1038/s41467-022-34549-2",
+    "pmcid": "PMC9755531",
+    "primary_claim_direction": "positive",
+    "operators": {
+      "A": {
+        "execution_status": "applicable_missing_inputs",
+        "executed": false
+      },
+      "B": {
+        "execution_status": "not_applicable",
+        "executed": false
+      },
+      "C": {
+        "execution_status": "applicable_missing_inputs",
+        "submode_status": {
+          "source_reconciliation": "performed_with_discrepancies",
+          "batch_decomposition": "applicable_missing_inputs"
+        },
+        "kitagawa_executed": false
+      },
+      "D": {
+        "execution_status": "applicable_missing_inputs",
+        "submode": "D1_masking",
+        "meta_analysis_eligibility": {
+          "required_primary_claim_direction": "positive",
+          "eligible_for_positive_claim_collapse": false,
+          "reason": "MOESM10_ESM.xlsx prints per-replicate rows (e.g., 19,23,21,18 and 22,21,24,18 in Fig.3d) without a single printed pooled n_total / y_success cell in JATS or XLSX."
+        }
+      }
+    },
+    "input_audit_path": "audits/PMC9755531.audit.json",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "gamma_sensitivity": {
+      "A_C_scope_note": "A uses overlap bounds and experiment omission; C uses exact complete-table decomposition or shared allocations. No Gamma restriction on A or C is asserted without an additional specified model."
+    }
+  },
+  "PMC11711444": {
+    "paper_id": "10.1038/s41467-024-55301-y",
+    "pmcid": "PMC11711444",
+    "primary_claim_direction": "positive",
+    "operators": {
+      "A": {
+        "execution_status": "not_applicable",
+        "executed": false
+      },
+      "B": {
+        "execution_status": "not_applicable",
+        "executed": false
+      },
+      "C": {
+        "execution_status": "applicable_missing_inputs",
+        "submode_status": {
+          "source_reconciliation": "performed_with_discrepancies",
+          "batch_decomposition": "applicable_missing_inputs"
+        },
+        "kitagawa_executed": false
+      },
+      "D": {
+        "execution_status": "applicable_missing_inputs",
+        "submode": "D1_masking",
+        "meta_analysis_eligibility": {
+          "required_primary_claim_direction": "positive",
+          "eligible_for_positive_claim_collapse": false,
+          "reason": "Primary outcome (mature oocyte yield) is continuous, and downstream live birth is reported only as percentages/decimals without direct integer y_success counts and with 33% EHR missingness."
+        }
+      }
+    },
+    "input_audit_path": "audits/PMC11711444.audit.json",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "gamma_sensitivity": {
+      "A_C_scope_note": "A uses overlap bounds and experiment omission; C uses exact complete-table decomposition or shared allocations. No Gamma restriction on A or C is asserted without an additional specified model."
+    }
+  },
+  "PMC13680382": {
+    "paper_id": "10.1038/s42003-026-10665-3",
+    "pmcid": "PMC13680382",
+    "primary_claim_direction": "mixed",
+    "operators": {
+      "A": {
+        "execution_status": "applicable_missing_inputs",
+        "executed": false
+      },
+      "B": {
+        "execution_status": "not_applicable",
+        "executed": false
+      },
+      "C": {
+        "execution_status": "applicable_missing_inputs",
+        "submode_status": {
+          "source_reconciliation": "performed_with_discrepancies",
+          "batch_decomposition": "applicable_missing_inputs"
+        },
+        "kitagawa_executed": false
+      },
+      "D": {
+        "execution_status": "ready",
+        "submode": "D1_masking",
+        "meta_analysis_eligibility": {
+          "required_primary_claim_direction": "positive",
+          "eligible_for_positive_claim_collapse": false,
+          "reason": "Primary claim is mixed (single STAG1 or STAG2 depletion is dispensable for viability; Fig. 3E tests null viability difference between Stag1 ASO1 10/14 and Hprt ASO 11/16)."
+        },
+        "D1": {
+          "operator": "D1",
+          "feasible": true,
+          "strictly_positive_full_benchmark": true,
+          "reason": "Exact closed-form D1 masking thresholds computed",
+          "group1": {
+            "n_total": 14,
+            "y_success": 10,
+            "f_failure": 4
+          },
+          "group0": {
+            "n_total": 16,
+            "y_success": 11,
+            "f_failure": 5
+          },
+          "full_contrast": {
+            "proportion_rational": "3/112",
+            "pp_rational": "75/28",
+            "pp_float": 2.6785714285714284,
+            "pp_rounded": "+2.68"
+          },
+          "enumerated_mask_patterns": 30,
+          "defined_mask_patterns": 30,
+          "kappa_id": 1,
+          "kappa_id_status": "attained",
+          "kappa_id_witness": {
+            "generator_mask_m": {
+              "m1": 0,
+              "m0": 1,
+              "H": 1
+            },
+            "auditor_inputs": {
+              "y1": 10,
+              "l1": 14,
+              "y0": 11,
+              "l0": 15,
+              "H": 1
+            },
+            "adversarial_reallocation_t": {
+              "t1": 1,
+              "t0": 0
+            },
+            "auditor_hull_pp_rounded": [
+              "-6.67",
+              "+2.68"
+            ],
+            "auditor_min_contrast": {
+              "proportion_rational": "-1/15",
+              "pp_rational": "-20/3",
+              "pp_float": -6.666666666666667,
+              "pp_rounded": "-6.67"
+            },
+            "auditor_max_contrast": {
+              "proportion_rational": "3/112",
+              "pp_rational": "75/28",
+              "pp_float": 2.6785714285714284,
+              "pp_rounded": "+2.68"
+            },
+            "exact_zero_completion_attainable": false
+          },
+          "kappa_link": 1,
+          "kappa_link_status": "attained",
+          "kappa_link_witness": {
+            "generator_mask_m": {
+              "m1": 0,
+              "m0": 1,
+              "H": 1
+            },
+            "auditor_inputs": {
+              "y1": 10,
+              "l1": 14,
+              "y0": 11,
+              "l0": 15,
+              "H": 1
+            },
+            "linked_only_contrast": {
+              "proportion_rational": "-2/105",
+              "pp_rational": "-40/21",
+              "pp_float": -1.9047619047619047,
+              "pp_rounded": "-1.90"
+            }
+          },
+          "intervention_label": "Stag1 ASO 1 microinjection",
+          "control_label": "Hprt ASO control microinjection",
+          "unit": "microinjected_embryo",
+          "endpoint": "blastocyst stage three days after ASO microinjection",
+          "gamma_sensitivity_at_kappa_id": {
+            "operator_context": "Operator_D1_auditor",
+            "gamma": "inf",
+            "feasible_at_gamma": true,
+            "hull": {
+              "lower": {
+                "proportion_rational": "-1/15",
+                "pp_rational": "-20/3",
+                "pp_float": -6.666666666666667,
+                "pp_rounded": "-6.67"
+              },
+              "upper": {
+                "proportion_rational": "3/112",
+                "pp_rational": "75/28",
+                "pp_float": 2.6785714285714284,
+                "pp_rounded": "+2.68"
+              },
+              "width_pp_rational": "785/84",
+              "width_pp_rounded": "9.35",
+              "direction": "unidentified_spans_zero",
+              "direction_identified": false,
+              "witness_min": {
+                "t1": 1,
+                "t0": 0
+              },
+              "witness_max": {
+                "t1": 0,
+                "t0": 1
+              }
+            },
+            "gamma_star_tipping_rational": "inf",
+            "gamma_star_tipping_float": null,
+            "gamma_star_status": "requires_unrestricted_endpoint",
+            "sensitivity_model": "hidden_to_linked_failure_ratio",
+            "feasibility_status": "defined_feasible",
+            "model_parameters": {
+              "y1": 10,
+              "l1": 14,
+              "linked_failures_1": 4,
+              "y0": 11,
+              "l0": 15,
+              "linked_failures_0": 4,
+              "H": 1
+            },
+            "minimum_feasible_gamma_rational": "inf",
+            "minimum_feasible_hull": {
+              "lower": {
+                "proportion_rational": "-1/15",
+                "pp_rational": "-20/3",
+                "pp_float": -6.666666666666667,
+                "pp_rounded": "-6.67"
+              },
+              "upper": {
+                "proportion_rational": "3/112",
+                "pp_rational": "75/28",
+                "pp_float": 2.6785714285714284,
+                "pp_rounded": "+2.68"
+              },
+              "width_pp_rational": "785/84",
+              "width_pp_rounded": "9.35",
+              "direction": "unidentified_spans_zero",
+              "direction_identified": false,
+              "witness_min": {
+                "t1": 1,
+                "t0": 0
+              },
+              "witness_max": {
+                "t1": 0,
+                "t0": 1
+              }
+            },
+            "reference_direction": "negative",
+            "gamma_star_witness": {
+              "t1": 0,
+              "t0": 1
+            },
+            "critical_gamma_values": [
+              "inf"
+            ],
+            "conditional_on_defined_denominators": false,
+            "note": "No lattice rounding is applied to Gamma. The minimum feasible Gamma and exact nearest hull are supplied separately. A zero linked failure count preserves its support at every finite Gamma; Gamma=inf explicitly removes this restriction."
+          }
+        }
+      }
+    },
+    "input_audit_path": "audits/PMC13680382.audit.json",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "gamma_sensitivity": {
+      "D1": {
+        "mode": "positive_direction_threshold",
+        "scope": "Synthetic reduced view at the minimum adversarial masking threshold; not observed missingness.",
+        "generator_mask": {
+          "m1": 0,
+          "m0": 1,
+          "H": 1
+        },
+        "reduced_inputs": {
+          "y1": 10,
+          "l1": 14,
+          "y0": 11,
+          "l0": 15,
+          "H": 1
+        },
+        "points": [
+          {
+            "operator_context": "Operator_D1_auditor",
+            "gamma": "1/1",
+            "feasible_at_gamma": false,
+            "hull": null,
+            "gamma_star_tipping_rational": "inf",
+            "gamma_star_tipping_float": null,
+            "gamma_star_status": "requires_unrestricted_endpoint",
+            "sensitivity_model": "hidden_to_linked_failure_ratio",
+            "feasibility_status": "no_defined_completion_at_requested_gamma",
+            "model_parameters": {
+              "y1": 10,
+              "l1": 14,
+              "linked_failures_1": 4,
+              "y0": 11,
+              "l0": 15,
+              "linked_failures_0": 4,
+              "H": 1
+            },
+            "minimum_feasible_gamma_rational": "inf",
+            "minimum_feasible_hull": {
+              "lower": {
+                "proportion_rational": "-1/15",
+                "pp_rational": "-20/3",
+                "pp_float": -6.666666666666667,
+                "pp_rounded": "-6.67"
+              },
+              "upper": {
+                "proportion_rational": "3/112",
+                "pp_rational": "75/28",
+                "pp_float": 2.6785714285714284,
+                "pp_rounded": "+2.68"
+              },
+              "width_pp_rational": "785/84",
+              "width_pp_rounded": "9.35",
+              "direction": "unidentified_spans_zero",
+              "direction_identified": false,
+              "witness_min": {
+                "t1": 1,
+                "t0": 0
+              },
+              "witness_max": {
+                "t1": 0,
+                "t0": 1
+              }
+            },
+            "reference_direction": "negative",
+            "gamma_star_witness": {
+              "t1": 0,
+              "t0": 1
+            },
+            "critical_gamma_values": [
+              "inf"
+            ],
+            "conditional_on_defined_denominators": false,
+            "note": "No lattice rounding is applied to Gamma. The minimum feasible Gamma and exact nearest hull are supplied separately. A zero linked failure count preserves its support at every finite Gamma; Gamma=inf explicitly removes this restriction."
+          },
+          {
+            "operator_context": "Operator_D1_auditor",
+            "gamma": "5/4",
+            "feasible_at_gamma": false,
+            "hull": null,
+            "gamma_star_tipping_rational": "inf",
+            "gamma_star_tipping_float": null,
+            "gamma_star_status": "requires_unrestricted_endpoint",
+            "sensitivity_model": "hidden_to_linked_failure_ratio",
+            "feasibility_status": "no_defined_completion_at_requested_gamma",
+            "model_parameters": {
+              "y1": 10,
+              "l1": 14,
+              "linked_failures_1": 4,
+              "y0": 11,
+              "l0": 15,
+              "linked_failures_0": 4,
+              "H": 1
+            },
+            "minimum_feasible_gamma_rational": "inf",
+            "minimum_feasible_hull": {
+              "lower": {
+                "proportion_rational": "-1/15",
+                "pp_rational": "-20/3",
+                "pp_float": -6.666666666666667,
+                "pp_rounded": "-6.67"
+              },
+              "upper": {
+                "proportion_rational": "3/112",
+                "pp_rational": "75/28",
+                "pp_float": 2.6785714285714284,
+                "pp_rounded": "+2.68"
+              },
+              "width_pp_rational": "785/84",
+              "width_pp_rounded": "9.35",
+              "direction": "unidentified_spans_zero",
+              "direction_identified": false,
+              "witness_min": {
+                "t1": 1,
+                "t0": 0
+              },
+              "witness_max": {
+                "t1": 0,
+                "t0": 1
+              }
+            },
+            "reference_direction": "negative",
+            "gamma_star_witness": {
+              "t1": 0,
+              "t0": 1
+            },
+            "critical_gamma_values": [
+              "inf"
+            ],
+            "conditional_on_defined_denominators": false,
+            "note": "No lattice rounding is applied to Gamma. The minimum feasible Gamma and exact nearest hull are supplied separately. A zero linked failure count preserves its support at every finite Gamma; Gamma=inf explicitly removes this restriction."
+          },
+          {
+            "operator_context": "Operator_D1_auditor",
+            "gamma": "3/2",
+            "feasible_at_gamma": false,
+            "hull": null,
+            "gamma_star_tipping_rational": "inf",
+            "gamma_star_tipping_float": null,
+            "gamma_star_status": "requires_unrestricted_endpoint",
+            "sensitivity_model": "hidden_to_linked_failure_ratio",
+            "feasibility_status": "no_defined_completion_at_requested_gamma",
+            "model_parameters": {
+              "y1": 10,
+              "l1": 14,
+              "linked_failures_1": 4,
+              "y0": 11,
+              "l0": 15,
+              "linked_failures_0": 4,
+              "H": 1
+            },
+            "minimum_feasible_gamma_rational": "inf",
+            "minimum_feasible_hull": {
+              "lower": {
+                "proportion_rational": "-1/15",
+                "pp_rational": "-20/3",
+                "pp_float": -6.666666666666667,
+                "pp_rounded": "-6.67"
+              },
+              "upper": {
+                "proportion_rational": "3/112",
+                "pp_rational": "75/28",
+                "pp_float": 2.6785714285714284,
+                "pp_rounded": "+2.68"
+              },
+              "width_pp_rational": "785/84",
+              "width_pp_rounded": "9.35",
+              "direction": "unidentified_spans_zero",
+              "direction_identified": false,
+              "witness_min": {
+                "t1": 1,
+                "t0": 0
+              },
+              "witness_max": {
+                "t1": 0,
+                "t0": 1
+              }
+            },
+            "reference_direction": "negative",
+            "gamma_star_witness": {
+              "t1": 0,
+              "t0": 1
+            },
+            "critical_gamma_values": [
+              "inf"
+            ],
+            "conditional_on_defined_denominators": false,
+            "note": "No lattice rounding is applied to Gamma. The minimum feasible Gamma and exact nearest hull are supplied separately. A zero linked failure count preserves its support at every finite Gamma; Gamma=inf explicitly removes this restriction."
+          },
+          {
+            "operator_context": "Operator_D1_auditor",
+            "gamma": "2/1",
+            "feasible_at_gamma": false,
+            "hull": null,
+            "gamma_star_tipping_rational": "inf",
+            "gamma_star_tipping_float": null,
+            "gamma_star_status": "requires_unrestricted_endpoint",
+            "sensitivity_model": "hidden_to_linked_failure_ratio",
+            "feasibility_status": "no_defined_completion_at_requested_gamma",
+            "model_parameters": {
+              "y1": 10,
+              "l1": 14,
+              "linked_failures_1": 4,
+              "y0": 11,
+              "l0": 15,
+              "linked_failures_0": 4,
+              "H": 1
+            },
+            "minimum_feasible_gamma_rational": "inf",
+            "minimum_feasible_hull": {
+              "lower": {
+                "proportion_rational": "-1/15",
+                "pp_rational": "-20/3",
+                "pp_float": -6.666666666666667,
+                "pp_rounded": "-6.67"
+              },
+              "upper": {
+                "proportion_rational": "3/112",
+                "pp_rational": "75/28",
+                "pp_float": 2.6785714285714284,
+                "pp_rounded": "+2.68"
+              },
+              "width_pp_rational": "785/84",
+              "width_pp_rounded": "9.35",
+              "direction": "unidentified_spans_zero",
+              "direction_identified": false,
+              "witness_min": {
+                "t1": 1,
+                "t0": 0
+              },
+              "witness_max": {
+                "t1": 0,
+                "t0": 1
+              }
+            },
+            "reference_direction": "negative",
+            "gamma_star_witness": {
+              "t1": 0,
+              "t0": 1
+            },
+            "critical_gamma_values": [
+              "inf"
+            ],
+            "conditional_on_defined_denominators": false,
+            "note": "No lattice rounding is applied to Gamma. The minimum feasible Gamma and exact nearest hull are supplied separately. A zero linked failure count preserves its support at every finite Gamma; Gamma=inf explicitly removes this restriction."
+          },
+          {
+            "operator_context": "Operator_D1_auditor",
+            "gamma": "3/1",
+            "feasible_at_gamma": false,
+            "hull": null,
+            "gamma_star_tipping_rational": "inf",
+            "gamma_star_tipping_float": null,
+            "gamma_star_status": "requires_unrestricted_endpoint",
+            "sensitivity_model": "hidden_to_linked_failure_ratio",
+            "feasibility_status": "no_defined_completion_at_requested_gamma",
+            "model_parameters": {
+              "y1": 10,
+              "l1": 14,
+              "linked_failures_1": 4,
+              "y0": 11,
+              "l0": 15,
+              "linked_failures_0": 4,
+              "H": 1
+            },
+            "minimum_feasible_gamma_rational": "inf",
+            "minimum_feasible_hull": {
+              "lower": {
+                "proportion_rational": "-1/15",
+                "pp_rational": "-20/3",
+                "pp_float": -6.666666666666667,
+                "pp_rounded": "-6.67"
+              },
+              "upper": {
+                "proportion_rational": "3/112",
+                "pp_rational": "75/28",
+                "pp_float": 2.6785714285714284,
+                "pp_rounded": "+2.68"
+              },
+              "width_pp_rational": "785/84",
+              "width_pp_rounded": "9.35",
+              "direction": "unidentified_spans_zero",
+              "direction_identified": false,
+              "witness_min": {
+                "t1": 1,
+                "t0": 0
+              },
+              "witness_max": {
+                "t1": 0,
+                "t0": 1
+              }
+            },
+            "reference_direction": "negative",
+            "gamma_star_witness": {
+              "t1": 0,
+              "t0": 1
+            },
+            "critical_gamma_values": [
+              "inf"
+            ],
+            "conditional_on_defined_denominators": false,
+            "note": "No lattice rounding is applied to Gamma. The minimum feasible Gamma and exact nearest hull are supplied separately. A zero linked failure count preserves its support at every finite Gamma; Gamma=inf explicitly removes this restriction."
+          },
+          {
+            "operator_context": "Operator_D1_auditor",
+            "gamma": "5/1",
+            "feasible_at_gamma": false,
+            "hull": null,
+            "gamma_star_tipping_rational": "inf",
+            "gamma_star_tipping_float": null,
+            "gamma_star_status": "requires_unrestricted_endpoint",
+            "sensitivity_model": "hidden_to_linked_failure_ratio",
+            "feasibility_status": "no_defined_completion_at_requested_gamma",
+            "model_parameters": {
+              "y1": 10,
+              "l1": 14,
+              "linked_failures_1": 4,
+              "y0": 11,
+              "l0": 15,
+              "linked_failures_0": 4,
+              "H": 1
+            },
+            "minimum_feasible_gamma_rational": "inf",
+            "minimum_feasible_hull": {
+              "lower": {
+                "proportion_rational": "-1/15",
+                "pp_rational": "-20/3",
+                "pp_float": -6.666666666666667,
+                "pp_rounded": "-6.67"
+              },
+              "upper": {
+                "proportion_rational": "3/112",
+                "pp_rational": "75/28",
+                "pp_float": 2.6785714285714284,
+                "pp_rounded": "+2.68"
+              },
+              "width_pp_rational": "785/84",
+              "width_pp_rounded": "9.35",
+              "direction": "unidentified_spans_zero",
+              "direction_identified": false,
+              "witness_min": {
+                "t1": 1,
+                "t0": 0
+              },
+              "witness_max": {
+                "t1": 0,
+                "t0": 1
+              }
+            },
+            "reference_direction": "negative",
+            "gamma_star_witness": {
+              "t1": 0,
+              "t0": 1
+            },
+            "critical_gamma_values": [
+              "inf"
+            ],
+            "conditional_on_defined_denominators": false,
+            "note": "No lattice rounding is applied to Gamma. The minimum feasible Gamma and exact nearest hull are supplied separately. A zero linked failure count preserves its support at every finite Gamma; Gamma=inf explicitly removes this restriction."
+          },
+          {
+            "operator_context": "Operator_D1_auditor",
+            "gamma": "10/1",
+            "feasible_at_gamma": false,
+            "hull": null,
+            "gamma_star_tipping_rational": "inf",
+            "gamma_star_tipping_float": null,
+            "gamma_star_status": "requires_unrestricted_endpoint",
+            "sensitivity_model": "hidden_to_linked_failure_ratio",
+            "feasibility_status": "no_defined_completion_at_requested_gamma",
+            "model_parameters": {
+              "y1": 10,
+              "l1": 14,
+              "linked_failures_1": 4,
+              "y0": 11,
+              "l0": 15,
+              "linked_failures_0": 4,
+              "H": 1
+            },
+            "minimum_feasible_gamma_rational": "inf",
+            "minimum_feasible_hull": {
+              "lower": {
+                "proportion_rational": "-1/15",
+                "pp_rational": "-20/3",
+                "pp_float": -6.666666666666667,
+                "pp_rounded": "-6.67"
+              },
+              "upper": {
+                "proportion_rational": "3/112",
+                "pp_rational": "75/28",
+                "pp_float": 2.6785714285714284,
+                "pp_rounded": "+2.68"
+              },
+              "width_pp_rational": "785/84",
+              "width_pp_rounded": "9.35",
+              "direction": "unidentified_spans_zero",
+              "direction_identified": false,
+              "witness_min": {
+                "t1": 1,
+                "t0": 0
+              },
+              "witness_max": {
+                "t1": 0,
+                "t0": 1
+              }
+            },
+            "reference_direction": "negative",
+            "gamma_star_witness": {
+              "t1": 0,
+              "t0": 1
+            },
+            "critical_gamma_values": [
+              "inf"
+            ],
+            "conditional_on_defined_denominators": false,
+            "note": "No lattice rounding is applied to Gamma. The minimum feasible Gamma and exact nearest hull are supplied separately. A zero linked failure count preserves its support at every finite Gamma; Gamma=inf explicitly removes this restriction."
+          },
+          {
+            "operator_context": "Operator_D1_auditor",
+            "gamma": "20/1",
+            "feasible_at_gamma": false,
+            "hull": null,
+            "gamma_star_tipping_rational": "inf",
+            "gamma_star_tipping_float": null,
+            "gamma_star_status": "requires_unrestricted_endpoint",
+            "sensitivity_model": "hidden_to_linked_failure_ratio",
+            "feasibility_status": "no_defined_completion_at_requested_gamma",
+            "model_parameters": {
+              "y1": 10,
+              "l1": 14,
+              "linked_failures_1": 4,
+              "y0": 11,
+              "l0": 15,
+              "linked_failures_0": 4,
+              "H": 1
+            },
+            "minimum_feasible_gamma_rational": "inf",
+            "minimum_feasible_hull": {
+              "lower": {
+                "proportion_rational": "-1/15",
+                "pp_rational": "-20/3",
+                "pp_float": -6.666666666666667,
+                "pp_rounded": "-6.67"
+              },
+              "upper": {
+                "proportion_rational": "3/112",
+                "pp_rational": "75/28",
+                "pp_float": 2.6785714285714284,
+                "pp_rounded": "+2.68"
+              },
+              "width_pp_rational": "785/84",
+              "width_pp_rounded": "9.35",
+              "direction": "unidentified_spans_zero",
+              "direction_identified": false,
+              "witness_min": {
+                "t1": 1,
+                "t0": 0
+              },
+              "witness_max": {
+                "t1": 0,
+                "t0": 1
+              }
+            },
+            "reference_direction": "negative",
+            "gamma_star_witness": {
+              "t1": 0,
+              "t0": 1
+            },
+            "critical_gamma_values": [
+              "inf"
+            ],
+            "conditional_on_defined_denominators": false,
+            "note": "No lattice rounding is applied to Gamma. The minimum feasible Gamma and exact nearest hull are supplied separately. A zero linked failure count preserves its support at every finite Gamma; Gamma=inf explicitly removes this restriction."
+          },
+          {
+            "operator_context": "Operator_D1_auditor",
+            "gamma": "100/1",
+            "feasible_at_gamma": false,
+            "hull": null,
+            "gamma_star_tipping_rational": "inf",
+            "gamma_star_tipping_float": null,
+            "gamma_star_status": "requires_unrestricted_endpoint",
+            "sensitivity_model": "hidden_to_linked_failure_ratio",
+            "feasibility_status": "no_defined_completion_at_requested_gamma",
+            "model_parameters": {
+              "y1": 10,
+              "l1": 14,
+              "linked_failures_1": 4,
+              "y0": 11,
+              "l0": 15,
+              "linked_failures_0": 4,
+              "H": 1
+            },
+            "minimum_feasible_gamma_rational": "inf",
+            "minimum_feasible_hull": {
+              "lower": {
+                "proportion_rational": "-1/15",
+                "pp_rational": "-20/3",
+                "pp_float": -6.666666666666667,
+                "pp_rounded": "-6.67"
+              },
+              "upper": {
+                "proportion_rational": "3/112",
+                "pp_rational": "75/28",
+                "pp_float": 2.6785714285714284,
+                "pp_rounded": "+2.68"
+              },
+              "width_pp_rational": "785/84",
+              "width_pp_rounded": "9.35",
+              "direction": "unidentified_spans_zero",
+              "direction_identified": false,
+              "witness_min": {
+                "t1": 1,
+                "t0": 0
+              },
+              "witness_max": {
+                "t1": 0,
+                "t0": 1
+              }
+            },
+            "reference_direction": "negative",
+            "gamma_star_witness": {
+              "t1": 0,
+              "t0": 1
+            },
+            "critical_gamma_values": [
+              "inf"
+            ],
+            "conditional_on_defined_denominators": false,
+            "note": "No lattice rounding is applied to Gamma. The minimum feasible Gamma and exact nearest hull are supplied separately. A zero linked failure count preserves its support at every finite Gamma; Gamma=inf explicitly removes this restriction."
+          },
+          {
+            "operator_context": "Operator_D1_auditor",
+            "gamma": "inf",
+            "feasible_at_gamma": true,
+            "hull": {
+              "lower": {
+                "proportion_rational": "-1/15",
+                "pp_rational": "-20/3",
+                "pp_float": -6.666666666666667,
+                "pp_rounded": "-6.67"
+              },
+              "upper": {
+                "proportion_rational": "3/112",
+                "pp_rational": "75/28",
+                "pp_float": 2.6785714285714284,
+                "pp_rounded": "+2.68"
+              },
+              "width_pp_rational": "785/84",
+              "width_pp_rounded": "9.35",
+              "direction": "unidentified_spans_zero",
+              "direction_identified": false,
+              "witness_min": {
+                "t1": 1,
+                "t0": 0
+              },
+              "witness_max": {
+                "t1": 0,
+                "t0": 1
+              }
+            },
+            "gamma_star_tipping_rational": "inf",
+            "gamma_star_tipping_float": null,
+            "gamma_star_status": "requires_unrestricted_endpoint",
+            "sensitivity_model": "hidden_to_linked_failure_ratio",
+            "feasibility_status": "defined_feasible",
+            "model_parameters": {
+              "y1": 10,
+              "l1": 14,
+              "linked_failures_1": 4,
+              "y0": 11,
+              "l0": 15,
+              "linked_failures_0": 4,
+              "H": 1
+            },
+            "minimum_feasible_gamma_rational": "inf",
+            "minimum_feasible_hull": {
+              "lower": {
+                "proportion_rational": "-1/15",
+                "pp_rational": "-20/3",
+                "pp_float": -6.666666666666667,
+                "pp_rounded": "-6.67"
+              },
+              "upper": {
+                "proportion_rational": "3/112",
+                "pp_rational": "75/28",
+                "pp_float": 2.6785714285714284,
+                "pp_rounded": "+2.68"
+              },
+              "width_pp_rational": "785/84",
+              "width_pp_rounded": "9.35",
+              "direction": "unidentified_spans_zero",
+              "direction_identified": false,
+              "witness_min": {
+                "t1": 1,
+                "t0": 0
+              },
+              "witness_max": {
+                "t1": 0,
+                "t0": 1
+              }
+            },
+            "reference_direction": "negative",
+            "gamma_star_witness": {
+              "t1": 0,
+              "t0": 1
+            },
+            "critical_gamma_values": [
+              "inf"
+            ],
+            "conditional_on_defined_denominators": false,
+            "note": "No lattice rounding is applied to Gamma. The minimum feasible Gamma and exact nearest hull are supplied separately. A zero linked failure count preserves its support at every finite Gamma; Gamma=inf explicitly removes this restriction."
+          }
+        ]
+      },
+      "A_C_scope_note": "A uses overlap bounds and experiment omission; C uses exact complete-table decomposition or shared allocations. No Gamma restriction on A or C is asserted without an additional specified model."
+    }
+  }
+}

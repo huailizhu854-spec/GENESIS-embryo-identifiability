@@ -1,0 +1,68 @@
+[
+  {
+    "claim_id": "evidence_availability_candidates",
+    "value": 53,
+    "source": "reports/corpus_summary_round2.json#/corpus/candidate_n",
+    "interpretation": "Candidates are not all formally audited."
+  },
+  {
+    "claim_id": "formal_audits_completed",
+    "value": 44,
+    "source": "reports/corpus_summary_round2.json#/corpus/formal_completed_n",
+    "interpretation": "Unique completed audit JSONs."
+  },
+  {
+    "claim_id": "attachment_candidates_pending",
+    "value": 9,
+    "source": "reports/corpus_summary_round2.json#/corpus/pending_n",
+    "interpretation": "Pending Round 3, not audited."
+  },
+  {
+    "claim_id": "external_completed_audits",
+    "value": 42,
+    "source": "reports/corpus_summary_round2.json#/corpus/external_completed_n",
+    "interpretation": "Exclude both methodology-overlap examples."
+  },
+  {
+    "claim_id": "checklist_status_records",
+    "value": 528,
+    "source": "reports/corpus_summary_round2.json#/checklist/item_status_rows",
+    "interpretation": "Twelve items per completed audit."
+  },
+  {
+    "claim_id": "source_linked_integer_mappings",
+    "value": 1162,
+    "source": "reports/corpus_summary_round2.json#/source_linked_integer_evidence/mapping_count",
+    "interpretation": "Mappings, not independent observations."
+  },
+  {
+    "claim_id": "source_reconciliation_available_or_performed",
+    "value": 40,
+    "source": "reports/corpus_summary_round2.json#/operators/C_source_comparable_available_or_performed_n",
+    "interpretation": "Limited definition-only reviews excluded; distinct from batch decomposition."
+  },
+  {
+    "claim_id": "executed_batch_decomposition",
+    "value": 1,
+    "source": "reports/corpus_summary_round2.json#/operators/C_batch_executed_n",
+    "interpretation": "Numerical result present in recomputed solver output."
+  },
+  {
+    "claim_id": "executed_D1_benchmarks",
+    "value": 22,
+    "source": "reports/corpus_summary_round2.json#/operators/D1_executed_benchmark_n",
+    "interpretation": "Includes nonpositive descriptive contrasts; does not imply positive-claim collapse."
+  },
+  {
+    "claim_id": "eligible_positive_claim_D1",
+    "value": 2,
+    "source": "reports/corpus_summary_round2.json#/operators/D1_eligible_positive_primary_claim_n",
+    "interpretation": "Only explicit aligned positive claims qualify."
+  },
+  {
+    "claim_id": "unresolved_registered_records",
+    "value": 25,
+    "source": "reports/corpus_summary_round2.json#/unresolved_records/registered_record_n",
+    "interpretation": "No confirmed-error prevalence follows from this count."
+  }
+]

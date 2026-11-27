@@ -1,0 +1,622 @@
+{
+  "paper_id": "10.1038/s41467-024-48258-5",
+  "metadata": {
+    "pmcid": "PMC11087473",
+    "doi": "10.1038/s41467-024-48258-5",
+    "title": "Regulation of Myc transcription by an enhancer cluster dedicated to pluripotency and early embryonic expression",
+    "journal": "Nature Communications",
+    "year": 2024,
+    "species": "mouse",
+    "frozen_sampling_species": "mouse",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "primary_claim_direction": "positive",
+    "primary_claim_verbatim": "Deletion of pluripotency-specific enhancers dampens embryonic stem cell competitive ability.",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml :: /article/front/article-meta/abstract[1]",
+      "verbatim_anchor": "Deletion of pluripotency-specific enhancers dampens embryonic stem cell competitive ability.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+        "format": "jats_xml",
+        "xpath": "/article/front/article-meta/abstract[1]"
+      }
+    },
+    "claim_direction_note": "The direction describes the paper-level finding; no positive-claim masking eligibility is inferred from a molecular association or a harmful intervention.",
+    "species_verification": {
+      "status": "target_species_confirmed",
+      "actual_species": "mouse",
+      "cohort_scope": "Mouse embryo expression cohorts and mESC experiments are distinguished. Every worksheet in the Source Data workbook was inspected; its per-sheet ledger is reports/round2_b_source_coverage.json. Figure 5 supplies direct genotype-specific embryo Ns and continuous fluorescence endpoints at separate destructive harvest stages. These are not counts of surviving embryos from a common starting cohort. Culture competition proportions describe cell populations, not embryo survival or transfer. The full text and workbook contain no enumerated known-unlinked failed-transfer pool or outcome-stratified binary embryo phenotype table. Reconciliation is restricted to the cited source representations; PDF supplements are separately listed when retrieved.",
+      "source_location": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml :: /article/body/sec[4]/sec[5]/p",
+      "verbatim_anchor": "Embryo extraction at E3.5 was performed by flushing the blastocysts out of the uterus",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[5]/p"
+      }
+    },
+    "source_files": [
+      {
+        "path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+        "role": "article_fulltext",
+        "sha256": "c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c",
+        "original_filename": "PMC11087473.1.xml"
+      },
+      {
+        "path": "downloads_full/objects/50592e7839ad7854154f03faf0140559fbb17a103715074aa2a414f156f33b3b.xlsx",
+        "role": "numeric_supplement",
+        "sha256": "50592e7839ad7854154f03faf0140559fbb17a103715074aa2a414f156f33b3b",
+        "original_filename": "41467_2024_48258_MOESM4_ESM.xlsx"
+      },
+      {
+        "path": "supplemental_fetched_objects/05ee9d40d6562f28ccd0f8ec26a713bf775b15dbf62e6b3b6c5a8b56eb679d0c.pdf",
+        "role": "supplemental_retrieved_source",
+        "sha256": "05ee9d40d6562f28ccd0f8ec26a713bf775b15dbf62e6b3b6c5a8b56eb679d0c",
+        "original_filename": "41467_2024_48258_MOESM1_ESM.pdf"
+      }
+    ],
+    "coding_provenance": {
+      "method": "AI-assisted full-text and source-table coding with deterministic source replay",
+      "independent_human_review_completed": false,
+      "frozen_rules_changed": false
+    },
+    "audit_scope_note": "Mouse embryo expression cohorts and mESC experiments are distinguished. Every worksheet in the Source Data workbook was inspected; its per-sheet ledger is reports/round2_b_source_coverage.json. Figure 5 supplies direct genotype-specific embryo Ns and continuous fluorescence endpoints at separate destructive harvest stages. These are not counts of surviving embryos from a common starting cohort. Culture competition proportions describe cell populations, not embryo survival or transfer. The full text and workbook contain no enumerated known-unlinked failed-transfer pool or outcome-stratified binary embryo phenotype table. Reconciliation is restricted to the cited source representations; PDF supplements are separately listed when retrieved."
+  },
+  "checklist_audit": [
+    {
+      "item_id": 1,
+      "item_name": "source_and_version",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/50592e7839ad7854154f03faf0140559fbb17a103715074aa2a414f156f33b3b.xlsx :: Figure 5e!A1:D2",
+      "verbatim_anchor": "GFP+/GFP ∆2 TE GFP+/GFP ∆2 EPI GFP ∆2/GFP ∆2 TE GFP ∆2/GFP ∆2 EPI",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/50592e7839ad7854154f03faf0140559fbb17a103715074aa2a414f156f33b3b.xlsx",
+        "format": "xlsx",
+        "sheet": "Figure 5e",
+        "cell_range": "A1:D2"
+      },
+      "deficiency_note": "A graph-indexed Source Data workbook and article identifiers are supplied; immutable file hashes and source-to-count rules are audit additions."
+    },
+    {
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml :: /article/body/sec[2]/sec[3]/p[4]/fig/caption/p",
+      "verbatim_anchor": "Each dot represents the mean intensity per cell measured in individual embryos.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/p[4]/fig/caption/p"
+      },
+      "deficiency_note": "Cells are nested within individual embryos; embryos are grouped by genotype. Unique embryo identifiers spanning stage collections are not given."
+    },
+    {
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml :: /article/body/sec[2]/sec[3]/p[4]/fig/caption/p",
+      "verbatim_anchor": "N = 8 MycGFP/GFP, 3 MycGFP/GFP∆2/+, 3 MycGFP/GFP∆2/∆2, 10 MycGFP/GFP∆7-3/+; 7 MycGFP/GFP∆7-3/∆7-3.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/p[4]/fig/caption/p"
+      },
+      "deficiency_note": "Analyzed embryo Ns are printed by genotype, but the initial fertilized-egg cohort and complete production/selection flow are not tabulated."
+    },
+    {
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule",
+      "status": "reported",
+      "source_location": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml :: /article/body/sec[2]/sec[3]/p[4]/fig/caption/p",
+      "verbatim_anchor": "Crosses were then set up to generate MycGFP/GFP with enhancer-2 (∆2) or enhancer-7-3 (∆7-3) deletions in the littermate embryos.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/p[4]/fig/caption/p"
+      },
+      "deficiency_note": "Enhancer deletions and littermate genotypes define embryo groups; continuous Myc expression is not silently thresholded into a binary phenotype."
+    },
+    {
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window",
+      "status": "reported",
+      "source_location": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml :: /article/body/sec[4]/sec[5]/p",
+      "verbatim_anchor": "Embryo extraction at E3.5 was performed by flushing the blastocysts out of the uterus",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[5]/p"
+      },
+      "deficiency_note": "Embryos are collected at explicitly described developmental stages, and fluorescence is the measured endpoint."
+    },
+    {
+      "item_id": 6,
+      "item_name": "two_stage_margins",
+      "status": "not_applicable",
+      "source_location": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml :: /article/body/sec[4]/sec[5]/p",
+      "verbatim_anchor": "Embryo extraction at E3.5 was performed by flushing the blastocysts out of the uterus",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[5]/p"
+      },
+      "deficiency_note": "Embryos at different stages are destructively harvested cohorts; their genotype Ns cannot be used as longitudinal two-stage margins."
+    },
+    {
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes",
+      "status": "not_applicable",
+      "source_location": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml :: /article/body/sec[2]/sec[3]/p[4]/fig/caption/p",
+      "verbatim_anchor": "Each dot represents the mean intensity per cell measured in individual embryos.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/p[4]/fig/caption/p"
+      },
+      "deficiency_note": "The focal data are fluorescence in harvested embryos, not linked versus unlinked binary transfer outcomes."
+    },
+    {
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml :: /article/body/sec[2]/sec[3]/p[4]/fig/caption/p",
+      "verbatim_anchor": "N = 8 MycGFP/GFP, 3 MycGFP/GFP∆2/+, 3 MycGFP/GFP∆2/∆2, 10 MycGFP/GFP∆7-3/+; 7 MycGFP/GFP∆7-3/∆7-3.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/p[4]/fig/caption/p"
+      },
+      "deficiency_note": "Analyzed genotype-group totals are printed; originating embryo counts and eligible unlinked capacities are not."
+    },
+    {
+      "item_id": 9,
+      "item_name": "batch_and_clustering",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml :: /article/body/sec[2]/sec[3]/p[4]/fig/caption/p",
+      "verbatim_anchor": "Crosses were then set up to generate MycGFP/GFP with enhancer-2 (∆2) or enhancer-7-3 (∆7-3) deletions in the littermate embryos.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/p[4]/fig/caption/p"
+      },
+      "deficiency_note": "Littermate production is described, but litter-by-genotype integer endpoint tables required for batch rate decomposition are not provided."
+    },
+    {
+      "item_id": 10,
+      "item_name": "source_reconciliation",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/50592e7839ad7854154f03faf0140559fbb17a103715074aa2a414f156f33b3b.xlsx :: Figure 5e!A1:D2",
+      "verbatim_anchor": "GFP+/GFP ∆2 TE GFP+/GFP ∆2 EPI GFP ∆2/GFP ∆2 TE GFP ∆2/GFP ∆2 EPI",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/50592e7839ad7854154f03faf0140559fbb17a103715074aa2a414f156f33b3b.xlsx",
+        "format": "xlsx",
+        "sheet": "Figure 5e",
+        "cell_range": "A1:D2"
+      },
+      "deficiency_note": "Source workbook structure and embryo/tissue variables were checked; full embryo-ID crosswalks across caption totals and source columns are not provided."
+    },
+    {
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness",
+      "status": "not_applicable",
+      "source_location": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml :: /article/body/sec[2]/sec[3]/p[4]/fig/caption/p",
+      "verbatim_anchor": "Each dot represents the mean intensity per cell measured in individual embryos.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/p[4]/fig/caption/p"
+      },
+      "deficiency_note": "There is no outcome-positive/outcome-negative embryo cohort with binary phenotypes; fluorescence samples are not classified as developmental successes or failures."
+    },
+    {
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification",
+      "status": "unreported",
+      "source_location": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml :: /article/body/sec[4]/sec[22]/p",
+      "verbatim_anchor": "No statistical method was used to predetermine the sample size.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[22]/p"
+      },
+      "deficiency_note": "Methods disclose design/analysis features, but no finite-completion audit specification or exact source-linked bounds are supplied."
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": false,
+      "reason": "Figure 5 contains destructive harvest cohorts with continuous expression measurements, not shared-cohort N,M,B margins.",
+      "execution_status": "not_applicable",
+      "unit": "embryo",
+      "strata": [],
+      "source_location": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml :: /article/body/sec[4]/sec[5]/p",
+      "verbatim_anchor": "Embryo extraction at E3.5 was performed by flushing the blastocysts out of the uterus",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[5]/p"
+      }
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "reason": "No known-failure pool with lost embryo-to-group linkage and capacity constraints is reported for the expression cohorts.",
+      "execution_status": "not_applicable",
+      "unit": "embryo",
+      "endpoint": null,
+      "H_unlinked_known_failures": null,
+      "groups": [],
+      "source_location": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml :: /article/body/sec[2]/sec[3]/p[4]/fig/caption/p",
+      "verbatim_anchor": "Each dot represents the mean intensity per cell measured in individual embryos.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/p[4]/fig/caption/p"
+      }
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "reason": "Caption/source-table scope review and direct cohort-size extraction are possible. Litter/batch binary outcome counts are missing; group-level continuous fluorescence cannot serve as a rate.",
+      "execution_status": "applicable_missing_inputs",
+      "unit": "embryo",
+      "batch_variable": null,
+      "batches_and_strata": [],
+      "source_discrepancies": [],
+      "submode_status": {
+        "source_reconciliation": "ready",
+        "batch_decomposition": "applicable_missing_inputs"
+      },
+      "reconciliation_records": [
+        {
+          "metric": "E3.5 MycGFP/GFP control",
+          "unit": "embryo",
+          "table_value": 8,
+          "result": "direct_source_count_extracted",
+          "note": "Direct Figure 5 sample-size literal. These harvested-stage groups are not linked through development; continuous fluorescence is the endpoint, not a binary success count.",
+          "source_location": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml :: /article/body/sec[2]/sec[3]/p[4]/fig/caption/p",
+          "verbatim_anchor": "N = 8 MycGFP/GFP, 3 MycGFP/GFP∆2/+, 3 MycGFP/GFP∆2/∆2, 10 MycGFP/GFP∆7-3/+; 7 MycGFP/GFP∆7-3/∆7-3.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[3]/p[4]/fig/caption/p"
+          }
+        },
+        {
+          "metric": "E3.5 enhancer-2 heterozygous",
+          "unit": "embryo",
+          "table_value": 3,
+          "result": "direct_source_count_extracted",
+          "note": "Direct Figure 5 sample-size literal. These harvested-stage groups are not linked through development; continuous fluorescence is the endpoint, not a binary success count.",
+          "source_location": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml :: /article/body/sec[2]/sec[3]/p[4]/fig/caption/p",
+          "verbatim_anchor": "N = 8 MycGFP/GFP, 3 MycGFP/GFP∆2/+, 3 MycGFP/GFP∆2/∆2, 10 MycGFP/GFP∆7-3/+; 7 MycGFP/GFP∆7-3/∆7-3.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[3]/p[4]/fig/caption/p"
+          }
+        },
+        {
+          "metric": "E3.5 enhancer-2 homozygous",
+          "unit": "embryo",
+          "table_value": 3,
+          "result": "direct_source_count_extracted",
+          "note": "Direct Figure 5 sample-size literal. These harvested-stage groups are not linked through development; continuous fluorescence is the endpoint, not a binary success count.",
+          "source_location": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml :: /article/body/sec[2]/sec[3]/p[4]/fig/caption/p",
+          "verbatim_anchor": "N = 8 MycGFP/GFP, 3 MycGFP/GFP∆2/+, 3 MycGFP/GFP∆2/∆2, 10 MycGFP/GFP∆7-3/+; 7 MycGFP/GFP∆7-3/∆7-3.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[3]/p[4]/fig/caption/p"
+          }
+        },
+        {
+          "metric": "E3.5 enhancer-7-3 heterozygous",
+          "unit": "embryo",
+          "table_value": 10,
+          "result": "direct_source_count_extracted",
+          "note": "Direct Figure 5 sample-size literal. These harvested-stage groups are not linked through development; continuous fluorescence is the endpoint, not a binary success count.",
+          "source_location": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml :: /article/body/sec[2]/sec[3]/p[4]/fig/caption/p",
+          "verbatim_anchor": "N = 8 MycGFP/GFP, 3 MycGFP/GFP∆2/+, 3 MycGFP/GFP∆2/∆2, 10 MycGFP/GFP∆7-3/+; 7 MycGFP/GFP∆7-3/∆7-3.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[3]/p[4]/fig/caption/p"
+          }
+        },
+        {
+          "metric": "E3.5 enhancer-7-3 homozygous",
+          "unit": "embryo",
+          "table_value": 7,
+          "result": "direct_source_count_extracted",
+          "note": "Direct Figure 5 sample-size literal. These harvested-stage groups are not linked through development; continuous fluorescence is the endpoint, not a binary success count.",
+          "source_location": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml :: /article/body/sec[2]/sec[3]/p[4]/fig/caption/p",
+          "verbatim_anchor": "N = 8 MycGFP/GFP, 3 MycGFP/GFP∆2/+, 3 MycGFP/GFP∆2/∆2, 10 MycGFP/GFP∆7-3/+; 7 MycGFP/GFP∆7-3/∆7-3.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[3]/p[4]/fig/caption/p"
+          }
+        },
+        {
+          "metric": "Postimplantation MycGFP/GFP control",
+          "unit": "embryo",
+          "table_value": 3,
+          "result": "direct_source_count_extracted",
+          "note": "Direct Figure 5 sample-size literal. These harvested-stage groups are not linked through development; continuous fluorescence is the endpoint, not a binary success count.",
+          "source_location": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml :: /article/body/sec[2]/sec[3]/p[4]/fig/caption/p",
+          "verbatim_anchor": "N = 3 MycGFP/GFP, 7 MycGFP/GFP∆2/+, 3 MycGFP/GFP∆2/∆2, 6 MycGFP/GFP∆7-3/+ and 5 MycGFP/GFP∆7-3/∆7-3 embryos.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[3]/p[4]/fig/caption/p"
+          }
+        },
+        {
+          "metric": "Postimplantation enhancer-2 heterozygous",
+          "unit": "embryo",
+          "table_value": 7,
+          "result": "direct_source_count_extracted",
+          "note": "Direct Figure 5 sample-size literal. These harvested-stage groups are not linked through development; continuous fluorescence is the endpoint, not a binary success count.",
+          "source_location": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml :: /article/body/sec[2]/sec[3]/p[4]/fig/caption/p",
+          "verbatim_anchor": "N = 3 MycGFP/GFP, 7 MycGFP/GFP∆2/+, 3 MycGFP/GFP∆2/∆2, 6 MycGFP/GFP∆7-3/+ and 5 MycGFP/GFP∆7-3/∆7-3 embryos.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[3]/p[4]/fig/caption/p"
+          }
+        },
+        {
+          "metric": "Postimplantation enhancer-2 homozygous",
+          "unit": "embryo",
+          "table_value": 3,
+          "result": "direct_source_count_extracted",
+          "note": "Direct Figure 5 sample-size literal. These harvested-stage groups are not linked through development; continuous fluorescence is the endpoint, not a binary success count.",
+          "source_location": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml :: /article/body/sec[2]/sec[3]/p[4]/fig/caption/p",
+          "verbatim_anchor": "N = 3 MycGFP/GFP, 7 MycGFP/GFP∆2/+, 3 MycGFP/GFP∆2/∆2, 6 MycGFP/GFP∆7-3/+ and 5 MycGFP/GFP∆7-3/∆7-3 embryos.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[3]/p[4]/fig/caption/p"
+          }
+        },
+        {
+          "metric": "Postimplantation enhancer-7-3 heterozygous",
+          "unit": "embryo",
+          "table_value": 6,
+          "result": "direct_source_count_extracted",
+          "note": "Direct Figure 5 sample-size literal. These harvested-stage groups are not linked through development; continuous fluorescence is the endpoint, not a binary success count.",
+          "source_location": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml :: /article/body/sec[2]/sec[3]/p[4]/fig/caption/p",
+          "verbatim_anchor": "N = 3 MycGFP/GFP, 7 MycGFP/GFP∆2/+, 3 MycGFP/GFP∆2/∆2, 6 MycGFP/GFP∆7-3/+ and 5 MycGFP/GFP∆7-3/∆7-3 embryos.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[3]/p[4]/fig/caption/p"
+          }
+        },
+        {
+          "metric": "Postimplantation enhancer-7-3 homozygous",
+          "unit": "embryo",
+          "table_value": 5,
+          "result": "direct_source_count_extracted",
+          "note": "Direct Figure 5 sample-size literal. These harvested-stage groups are not linked through development; continuous fluorescence is the endpoint, not a binary success count.",
+          "source_location": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml :: /article/body/sec[2]/sec[3]/p[4]/fig/caption/p",
+          "verbatim_anchor": "N = 3 MycGFP/GFP, 7 MycGFP/GFP∆2/+, 3 MycGFP/GFP∆2/∆2, 6 MycGFP/GFP∆7-3/+ and 5 MycGFP/GFP∆7-3/∆7-3 embryos.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[3]/p[4]/fig/caption/p"
+          }
+        }
+      ],
+      "source_location": "downloads_full/objects/50592e7839ad7854154f03faf0140559fbb17a103715074aa2a414f156f33b3b.xlsx :: Figure 5e!A1:D2",
+      "verbatim_anchor": "GFP+/GFP ∆2 TE GFP+/GFP ∆2 EPI GFP ∆2/GFP ∆2 TE GFP ∆2/GFP ∆2 EPI",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/50592e7839ad7854154f03faf0140559fbb17a103715074aa2a414f156f33b3b.xlsx",
+        "format": "xlsx",
+        "sheet": "Figure 5e",
+        "cell_range": "A1:D2"
+      }
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": false,
+      "reason": "Neither binary endpoint counts for D1 nor an outcome-by-binary-phenotype table for D2 is available. The measured Myc intensities are continuous, and genotype-specific collection Ns are not success counts.",
+      "execution_status": "not_applicable",
+      "unit": "embryo",
+      "submode": null,
+      "D1_arms": [],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "positive",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "Neither binary endpoint counts for D1 nor an outcome-by-binary-phenotype table for D2 is available. The measured Myc intensities are continuous, and genotype-specific collection Ns are not success counts."
+      },
+      "source_location": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml :: /article/body/sec[2]/sec[3]/p[4]/fig/caption/p",
+      "verbatim_anchor": "Each dot represents the mean intensity per cell measured in individual embryos.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/p[4]/fig/caption/p"
+      }
+    }
+  },
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "not_a_longitudinal_outcome_table",
+      "note": "No common embryo identities link the destructive E3.5 and postimplantation harvests.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml :: /article/body/sec[4]/sec[5]/p",
+      "verbatim_anchor": "Embryo extraction at E3.5 was performed by flushing the blastocysts out of the uterus",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[5]/p"
+      }
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "not_quantified",
+      "note": "No development-to-birth outcome follow-up is reported for the harvested expression cohorts.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml :: /article/body/sec[2]/sec[3]/p[4]/fig/caption/p",
+      "verbatim_anchor": "Each dot represents the mean intensity per cell measured in individual embryos.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/p[4]/fig/caption/p"
+      }
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "not_quantified",
+      "note": "This expression analysis does not enumerate a candidate-to-transfer flow.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml :: /article/body/sec[2]/sec[3]/p[4]/fig/caption/p",
+      "verbatim_anchor": "Crosses were then set up to generate MycGFP/GFP with enhancer-2 (∆2) or enhancer-7-3 (∆7-3) deletions in the littermate embryos.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/p[4]/fig/caption/p"
+      }
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "not_quantified",
+      "note": "Numbers collected at one stage do not enumerate embryos that failed to reach another stage.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml :: /article/body/sec[4]/sec[5]/p",
+      "verbatim_anchor": "Embryo extraction at E3.5 was performed by flushing the blastocysts out of the uterus",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[5]/p"
+      }
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "not_defined_for_binary_outcome_audit",
+      "note": "Continuous fluorescence and genotypes are measured; a binary phenotype-missingness model is not specified.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml :: /article/body/sec[2]/sec[3]/p[4]/fig/caption/p",
+      "verbatim_anchor": "Each dot represents the mean intensity per cell measured in individual embryos.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/p[4]/fig/caption/p"
+      }
+    }
+  },
+  "count_evidence": [
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/0/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[3]/p[4]/fig/caption/p",
+      "group": 1,
+      "pattern": "N\\s*=\\s*(8) MycGFP/GFP,",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/1/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[3]/p[4]/fig/caption/p",
+      "group": 1,
+      "pattern": ", (3) MycGFP/GFP∆2/\\+,",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/2/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[3]/p[4]/fig/caption/p",
+      "group": 1,
+      "pattern": ", (3) MycGFP/GFP∆2/∆2, 10",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/3/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[3]/p[4]/fig/caption/p",
+      "group": 1,
+      "pattern": ", (10) MycGFP/GFP∆7-3/\\+;",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/4/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[3]/p[4]/fig/caption/p",
+      "group": 1,
+      "pattern": "; (7) MycGFP/GFP∆7-3/∆7-3\\.",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/5/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[3]/p[4]/fig/caption/p",
+      "group": 1,
+      "pattern": "N\\s*=\\s*(3) MycGFP/GFP,",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/6/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[3]/p[4]/fig/caption/p",
+      "group": 1,
+      "pattern": ", (7) MycGFP/GFP∆2/\\+,",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/7/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[3]/p[4]/fig/caption/p",
+      "group": 1,
+      "pattern": ", (3) MycGFP/GFP∆2/∆2, 6",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/8/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[3]/p[4]/fig/caption/p",
+      "group": 1,
+      "pattern": ", (6) MycGFP/GFP∆7-3/\\+ and",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/9/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/c3c04df70100bdb146dd1fab9bf89a54d1c4161b04700ecccd134867dfb3178c.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[3]/p[4]/fig/caption/p",
+      "group": 1,
+      "pattern": "and (5) MycGFP/GFP∆7-3/∆7-3 embryos",
+      "derived_from_pct": false
+    }
+  ],
+  "human_verification_flags": [
+    "Keep individual embryos, measured cells, mESC clones and biological replicates distinct; fluorescence intensity integers are not embryo counts.",
+    "Figure 5f control columns C:D end at row 8 whereas the pooled Figure 5 caption states N=8; inspect embryo IDs and supplementary Figure 8 before adjudicating whether these scopes coincide.",
+    "Do not treat separate destructive stage cohorts as longitudinal margins or derive binary phenotypes from fluorescence without a prespecified rule."
+  ]
+}

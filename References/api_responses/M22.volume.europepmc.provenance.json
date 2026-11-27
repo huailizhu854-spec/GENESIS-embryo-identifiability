@@ -1,0 +1,32 @@
+{
+  "reference_id": "M22",
+  "doi": "10.1136/bmj.n71",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1136%2Fbmj.n71%22&format=json&resultType=core",
+  "http_status": 200,
+  "source_path": "References/api_responses/M22.volume.europepmc.json",
+  "source_sha256": "f5da9da3495e6a5525e841aa62c5490d66b2fa50b1d60c449de36fcbae1ab9b9",
+  "records": [
+    {
+      "id": "33782057",
+      "pmcid": "PMC8005924",
+      "title": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews.",
+      "journalInfo": {
+        "volume": "372",
+        "journalIssueId": 3122166,
+        "dateOfPublication": "2021 Mar",
+        "monthOfPublication": 3,
+        "yearOfPublication": 2021,
+        "journal": {
+          "medlineAbbreviation": "BMJ",
+          "title": "BMJ (Clinical research ed.)",
+          "essn": "1756-1833",
+          "issn": "0959-8138",
+          "nlmid": "8900488",
+          "isoabbreviation": "BMJ"
+        },
+        "printPublicationDate": "2021-03-01"
+      },
+      "pageInfo": "n71"
+    }
+  ]
+}

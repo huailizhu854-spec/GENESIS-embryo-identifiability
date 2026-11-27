@@ -1,0 +1,507 @@
+{
+  "paper_id": "10.1038/s41467-026-77311-8",
+  "metadata": {
+    "pmcid": "PMC13627692",
+    "doi": "10.1038/s41467-026-77311-8",
+    "title": "High-throughput functional characterization of enhancers in totipotent-like cells",
+    "journal": "Nature Communications",
+    "year": 2026,
+    "species": "mouse",
+    "frozen_sampling_species": "mouse",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "source_files": [
+      {
+        "path": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml",
+        "sha256": "e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead",
+        "original_filename": "PMC13627692.1.xml",
+        "role": "frozen_article_fulltext_jats",
+        "pmc_version": 1
+      },
+      {
+        "path": "downloads_full/objects/0c30e52444c5e1852fb69034d3fd84b061c785a8af0006975e32116a80d82995.xlsx",
+        "sha256": "0c30e52444c5e1852fb69034d3fd84b061c785a8af0006975e32116a80d82995",
+        "original_filename": "41467_2026_77311_MOESM13_ESM.xlsx",
+        "role": "frozen_source_data_workbook",
+        "pmc_version": 1
+      },
+      {
+        "path": "downloads_full/objects/93c6e821d62b50a17df6f6e4e520987b46113221d0685f2adb70ead97f0caf34.xlsx",
+        "sha256": "93c6e821d62b50a17df6f6e4e520987b46113221d0685f2adb70ead97f0caf34",
+        "original_filename": "41467_2026_77311_MOESM10_ESM.xlsx",
+        "role": "frozen_source_data_workbook",
+        "pmc_version": 1
+      },
+      {
+        "path": "downloads_full/objects/cac3b964ae8d87f7ea601bb09533b0bc8d7607c1b139e90bc93042c3142d06d1.xlsx",
+        "sha256": "cac3b964ae8d87f7ea601bb09533b0bc8d7607c1b139e90bc93042c3142d06d1",
+        "original_filename": "41467_2026_77311_MOESM4_ESM.xlsx",
+        "role": "frozen_source_data_workbook",
+        "pmc_version": 1
+      },
+      {
+        "path": "supplemental_fetched_objects/3848f88811293626b4e134d527b8ead7c563e3d2a17a38a4104fc9bde119ab93.pdf",
+        "sha256": "3848f88811293626b4e134d527b8ead7c563e3d2a17a38a4104fc9bde119ab93",
+        "original_filename": "41467_2026_77311_MOESM1_ESM.pdf",
+        "role": "round3_supplemental_source_object",
+        "pmc_version": 1
+      },
+      {
+        "path": "supplemental_fetched_objects/a3a990636ef93c71592b3f790bd854d4fdc2cf519adeba8956a750cd40f2dc42.pdf",
+        "sha256": "a3a990636ef93c71592b3f790bd854d4fdc2cf519adeba8956a750cd40f2dc42",
+        "original_filename": "41467_2026_77311_MOESM2_ESM.pdf",
+        "role": "round3_supplemental_source_object",
+        "pmc_version": 1
+      },
+      {
+        "path": "supplemental_fetched_objects/3c31040214208eccaa15e53a2fe9a81129880a33ed93bb13c838178dd56dfb02.xlsx",
+        "sha256": "3c31040214208eccaa15e53a2fe9a81129880a33ed93bb13c838178dd56dfb02",
+        "original_filename": "41467_2026_77311_MOESM3_ESM.xlsx",
+        "role": "round3_supplemental_source_object",
+        "pmc_version": 1
+      },
+      {
+        "path": "supplemental_fetched_objects/b5d8d86a27643811d3b8744e7c7647e0d681f3e6592a16c2b2643edeffd62d30.xlsx",
+        "sha256": "b5d8d86a27643811d3b8744e7c7647e0d681f3e6592a16c2b2643edeffd62d30",
+        "original_filename": "41467_2026_77311_MOESM5_ESM.xlsx",
+        "role": "round3_supplemental_source_object",
+        "pmc_version": 1
+      },
+      {
+        "path": "supplemental_fetched_objects/c392513639c1c9df73ae274e748e67ab49da77c13eb990f2790ba8b7e269f160.xlsx",
+        "sha256": "c392513639c1c9df73ae274e748e67ab49da77c13eb990f2790ba8b7e269f160",
+        "original_filename": "41467_2026_77311_MOESM6_ESM.xlsx",
+        "role": "round3_supplemental_source_object",
+        "pmc_version": 1
+      },
+      {
+        "path": "supplemental_fetched_objects/329e5487302e74bfa79781a8dcde0d4654c24ce196f29a864d975b891ca90a0b.xlsx",
+        "sha256": "329e5487302e74bfa79781a8dcde0d4654c24ce196f29a864d975b891ca90a0b",
+        "original_filename": "41467_2026_77311_MOESM7_ESM.xlsx",
+        "role": "round3_supplemental_source_object",
+        "pmc_version": 1
+      },
+      {
+        "path": "supplemental_fetched_objects/1d5f53f95461c08abcd6052daea260da91745a84f5ce5aca0dd44d15d4d75cf9.xlsx",
+        "sha256": "1d5f53f95461c08abcd6052daea260da91745a84f5ce5aca0dd44d15d4d75cf9",
+        "original_filename": "41467_2026_77311_MOESM8_ESM.xlsx",
+        "role": "round3_supplemental_source_object",
+        "pmc_version": 1
+      },
+      {
+        "path": "supplemental_fetched_objects/3868f63c483e8f0ffe697608104de2643e5e6fd9756ad6d1228e101dcc2427a4.xlsx",
+        "sha256": "3868f63c483e8f0ffe697608104de2643e5e6fd9756ad6d1228e101dcc2427a4",
+        "original_filename": "41467_2026_77311_MOESM9_ESM.xlsx",
+        "role": "round3_supplemental_source_object",
+        "pmc_version": 1
+      }
+    ],
+    "coding_provenance": {
+      "method": "AI-assisted complete JATS, worksheet inventory and supplementary-PDF review; literal integers replayed offline; image-only labels excluded from solver inputs",
+      "independent_human_review_completed": false,
+      "frozen_rules_changed": false
+    },
+    "species_verification": {
+      "status": "target_species_confirmed",
+      "actual_species": "mouse",
+      "cohort_scope": "Mouse chimeric embryos and zygote-to-blastocyst assays; cell-line assays are separate.",
+      "source_location": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml :: /article/body/sec[4]/sec[1]/p",
+      "verbatim_anchor": "ICR and B6D2F1 (C57BL/6×DBA2) adult (eight to nine-week-old) mice were used in this study.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[1]/p"
+      }
+    },
+    "primary_claim_direction": "positive",
+    "primary_claim_verbatim": "both the epiblast and trophectoderm (CDX2⁺) in 6 of 21 chimeric blastocysts",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml :: /article/body/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "both the epiblast and trophectoderm (CDX2⁺) in 6 of 21 chimeric blastocysts",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[1]/p[1]"
+      }
+    },
+    "claim_direction_note": "The observed chimera contribution supports the source's positive totipotency statement. This does not establish eligibility for positive-claim masking collapse: the comparator is only graphically printed.",
+    "audit_scope_note": "Whole JATS body, captions and Methods; all Supplementary Data1-8 and Source Data13 workbooks; Supplementary Information and its description were reviewed. Reporting Summary and peer-review files are listed but excluded from numerical extraction. No raw sequencing reanalysis or image reannotation was performed. Supplementary Fig.1f p.1 has printed comparator labels; their image-only representation is a replay limitation, not an assertion that they were unreported. Supplementary Fig.9f caption p.17 lists embryo sample sizes for fluorescence assays, but that assay does not provide binary developmental outcomes. Every worksheet was scanned through its final populated extent. Per-sheet inventory: 41467_2026_77311_MOESM13_ESM.xlsx :: Fig.2i!A1:D5 (three-replicate blastocyst proportions, without integer denominators); 41467_2026_77311_MOESM13_ESM.xlsx :: Fig.4d!A1:N37 (molecular expression, motif, genomic-coordinate or assay-reagent data; not embryo outcome counts); 41467_2026_77311_MOESM13_ESM.xlsx :: Fig.4f!A1:L18 (molecular expression, motif, genomic-coordinate or assay-reagent data; not embryo outcome counts); 41467_2026_77311_MOESM13_ESM.xlsx :: Fig.4g!A1:S11 (molecular expression, motif, genomic-coordinate or assay-reagent data; not embryo outcome counts); 41467_2026_77311_MOESM13_ESM.xlsx :: Fig.S6f!A1:O8 (zygote-to-blastocyst proportions, without integer stage denominators); 41467_2026_77311_MOESM13_ESM.xlsx :: Fig.S6g!A1:P18 (molecular expression, motif, genomic-coordinate or assay-reagent data; not embryo outcome counts); 41467_2026_77311_MOESM13_ESM.xlsx :: Fig.S9f!A1:R35 (individual embryo fluorescence measurements, not developmental success counts); 41467_2026_77311_MOESM13_ESM.xlsx :: Fig.S10b!A1:L7 (molecular expression, motif, genomic-coordinate or assay-reagent data; not embryo outcome counts); 41467_2026_77311_MOESM13_ESM.xlsx :: Fig.S10c!A1:L13 (molecular expression, motif, genomic-coordinate or assay-reagent data; not embryo outcome counts); 41467_2026_77311_MOESM13_ESM.xlsx :: Fig.S10d!A1:B2 (embedded genotyping image, no numeric cell table); 41467_2026_77311_MOESM13_ESM.xlsx :: Fig.S10f!A1:L6 (late two-cell developmental proportions, without integer denominators); 41467_2026_77311_MOESM13_ESM.xlsx :: Fig.S11b!A1:C3 (embedded genotyping image, no numeric cell table); 41467_2026_77311_MOESM13_ESM.xlsx :: Fig.S11c!A1:R16 (molecular expression, motif, genomic-coordinate or assay-reagent data; not embryo outcome counts); 41467_2026_77311_MOESM10_ESM.xlsx :: sgRNA!A1:P78 (molecular expression, motif, genomic-coordinate or assay-reagent data; not embryo outcome counts); 41467_2026_77311_MOESM10_ESM.xlsx :: GenotypingPCR-primer!A1:B19 (molecular expression, motif, genomic-coordinate or assay-reagent data; not embryo outcome counts); 41467_2026_77311_MOESM10_ESM.xlsx :: RT-qPCR-primer!A1:M87 (molecular expression, motif, genomic-coordinate or assay-reagent data; not embryo outcome counts); 41467_2026_77311_MOESM10_ESM.xlsx :: siRNA!A1:E12 (molecular expression, motif, genomic-coordinate or assay-reagent data; not embryo outcome counts); 41467_2026_77311_MOESM4_ESM.xlsx :: minorZGA!A1:V4745 (molecular expression, motif, genomic-coordinate or assay-reagent data; not embryo outcome counts); 41467_2026_77311_MOESM4_ESM.xlsx :: majorZGA!A1:T3447 (molecular expression, motif, genomic-coordinate or assay-reagent data; not embryo outcome counts); 41467_2026_77311_MOESM4_ESM.xlsx :: all ZGA genes!A1:A6779 (molecular expression, motif, genomic-coordinate or assay-reagent data; not embryo outcome counts); 41467_2026_77311_MOESM3_ESM.xlsx :: GFPpos_vs_GFPneg_down_exp!A1:L1549 (molecular expression, motif, genomic-coordinate or assay-reagent data; not embryo outcome counts); 41467_2026_77311_MOESM3_ESM.xlsx :: GFPpos_vs_GFPneg_up_exp!A1:L4995 (molecular expression, motif, genomic-coordinate or assay-reagent data; not embryo outcome counts); 41467_2026_77311_MOESM5_ESM.xlsx :: Sheet1!A1:U1817 (molecular expression, motif, genomic-coordinate or assay-reagent data; not embryo outcome counts); 41467_2026_77311_MOESM6_ESM.xlsx :: 2C.STARR_promoter_knownmotif!A1:J441 (molecular expression, motif, genomic-coordinate or assay-reagent data; not embryo outcome counts); 41467_2026_77311_MOESM6_ESM.xlsx :: 2C.noSTARR_promoter_knownmotif!A1:J441 (molecular expression, motif, genomic-coordinate or assay-reagent data; not embryo outcome counts); 41467_2026_77311_MOESM7_ESM.xlsx :: Sheet1!A1:E126 (molecular expression, motif, genomic-coordinate or assay-reagent data; not embryo outcome counts); 41467_2026_77311_MOESM8_ESM.xlsx :: MERVL.C1 associated genes!A1:P3730 (molecular expression, motif, genomic-coordinate or assay-reagent data; not embryo outcome counts); 41467_2026_77311_MOESM8_ESM.xlsx :: downregulated genes!A1:D32 (molecular expression, motif, genomic-coordinate or assay-reagent data; not embryo outcome counts); 41467_2026_77311_MOESM8_ESM.xlsx :: upregulated genes!A1:D630 (molecular expression, motif, genomic-coordinate or assay-reagent data; not embryo outcome counts); 41467_2026_77311_MOESM8_ESM.xlsx :: overlapping with ZGA genes!A1:A316 (molecular expression, motif, genomic-coordinate or assay-reagent data; not embryo outcome counts); 41467_2026_77311_MOESM8_ESM.xlsx :: downregulated in MT2_Mmi_2C!A1:N289 (molecular expression, motif, genomic-coordinate or assay-reagent data; not embryo outcome counts); 41467_2026_77311_MOESM9_ESM.xlsx :: Sheet1!A1:K98 (molecular expression, motif, genomic-coordinate or assay-reagent data; not embryo outcome counts). Full PDF native text was reviewed; printed image-table labels are separately identified as non-replayable, and no embryo image was reannotated. Worksheet dimensions are structural metadata, not biological sample sizes. Supplementary PDF inventory: 41467_2026_77311_MOESM1_ESM.pdf: 20 PDF pages; Supplementary Figs 1-11; p.1 Fig.S1f comparator labels are image-only; remaining molecular figures and captions reviewed; 41467_2026_77311_MOESM2_ESM.pdf: 1 PDF pages; description of supplementary files."
+  },
+  "checklist_audit": [
+    {
+      "item_id": 1,
+      "item_name": "source_and_version",
+      "status": "reported",
+      "deficiency_note": "DOI, PMC version and all inspected source-object SHA-256 values are archived.",
+      "source_location": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml :: /article/front/article-meta/article-id[6]",
+      "verbatim_anchor": "10.1038/s41467-026-77311-8",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml",
+        "format": "jats_xml",
+        "xpath": "/article/front/article-meta/article-id[6]"
+      }
+    },
+    {
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage",
+      "status": "partly_reported",
+      "deficiency_note": "Embryo analysis unit is clear. Donor cells, molecular replicates and embryos are separate; no embryo identifier linkage table is supplied.",
+      "source_location": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml :: /article/body/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "mCherry-expressing DUX-induced GFP⁺ or GFP⁻ cells were injected into 8-cell stage embryos",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[1]/p[1]"
+      }
+    },
+    {
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow",
+      "status": "partly_reported",
+      "deficiency_note": "The GFP-positive chimeric-blastocyst endpoint has direct 6/21 counts. Injection-to-blastocyst attrition totals are absent from literal tables.",
+      "source_location": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml :: /article/body/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "in 6 of 21 chimeric blastocysts",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[1]/p[1]"
+      }
+    },
+    {
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule",
+      "status": "reported",
+      "deficiency_note": "GFP-positive and GFP-negative donor groups and lineage immunostaining are described.",
+      "source_location": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml :: /article/body/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "mCherry-expressing DUX-induced GFP⁺ or GFP⁻ cells were injected into 8-cell stage embryos",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[1]/p[1]"
+      }
+    },
+    {
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window",
+      "status": "reported",
+      "deficiency_note": "The chimera observation window is stated; zygote-development and nuclear-transfer assays are distinct cohorts.",
+      "source_location": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml :: /article/body/sec[4]/sec[5]/p",
+      "verbatim_anchor": "Injected embryos were cultured in KSOM medium for 48 h",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[5]/p"
+      }
+    },
+    {
+      "item_id": 6,
+      "item_name": "two_stage_margins",
+      "status": "partly_reported",
+      "deficiency_note": "Stage proportions appear in Fig.S6f, but no direct N/M/B integers or assessment-overlap linkage accompany them.",
+      "source_location": "downloads_full/objects/0c30e52444c5e1852fb69034d3fd84b061c785a8af0006975e32116a80d82995.xlsx :: Fig.S6f!A2:M3",
+      "verbatim_anchor": "Zygote/2PN",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/0c30e52444c5e1852fb69034d3fd84b061c785a8af0006975e32116a80d82995.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig.S6f",
+        "cell_range": "A2:M3"
+      }
+    },
+    {
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes",
+      "status": "not_applicable",
+      "deficiency_note": "In-vitro chimera formation and nuclear transfer are not uterine transfer outcomes; no pooled known-failure allocation problem is established.",
+      "source_location": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml :: /article/body/sec[4]/sec[5]/p",
+      "verbatim_anchor": "Injected embryos were cultured in KSOM medium for 48 h",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[5]/p"
+      }
+    },
+    {
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals",
+      "status": "partly_reported",
+      "deficiency_note": "One machine-replayable endpoint denominator is explicit. No unlinked-event capacity table is reported.",
+      "source_location": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml :: /article/body/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "in 6 of 21 chimeric blastocysts",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[1]/p[1]"
+      }
+    },
+    {
+      "item_id": 9,
+      "item_name": "batch_and_clustering",
+      "status": "partly_reported",
+      "deficiency_note": "Replicate proportions and molecular repeats are available, but embryo counts per replicate and treatment are absent.",
+      "source_location": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml :: /article/body/sec[4]/sec[21]/p[1]",
+      "verbatim_anchor": "For other experiments, the precise numbers of replicates and the data qualities were summarized in a Source Data file.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[21]/p[1]"
+      }
+    },
+    {
+      "item_id": 10,
+      "item_name": "source_reconciliation",
+      "status": "partly_reported",
+      "deficiency_note": "Literal chimera counts and all workbooks were reconciled by scope. Fig.S1f comparator labels exist only as an image and await independent transcription.",
+      "source_location": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml :: /article/body/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "in 6 of 21 chimeric blastocysts",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[1]/p[1]"
+      }
+    },
+    {
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness",
+      "status": "unreported",
+      "deficiency_note": "There is no same-cohort success/failure by measured/unmeasured phenotype table.",
+      "source_location": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml :: /article/body/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "both the epiblast and trophectoderm (CDX2⁺) in 6 of 21 chimeric blastocysts",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[1]/p[1]"
+      }
+    },
+    {
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification",
+      "status": "partly_reported",
+      "deficiency_note": "Public source data support the anchored counts; absent denominators and image-only comparator labels prevent the remaining operator contracts.",
+      "source_location": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml :: /article/back/notes[4]/p",
+      "verbatim_anchor": "This paper does not report original code.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml",
+        "format": "jats_xml",
+        "xpath": "/article/back/notes[4]/p"
+      }
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": true,
+      "execution_status": "applicable_missing_inputs",
+      "reason": "Developmental stage rates are provided without literal cohort denominators and stage counts; no percentage inversion is allowed.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/0c30e52444c5e1852fb69034d3fd84b061c785a8af0006975e32116a80d82995.xlsx :: Fig.S6f!A2:M3",
+      "verbatim_anchor": "Zygote/2PN",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/0c30e52444c5e1852fb69034d3fd84b061c785a8af0006975e32116a80d82995.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig.S6f",
+        "cell_range": "A2:M3"
+      },
+      "strata": [],
+      "missing_inputs": [
+        "integer N, M, B per group",
+        "assessment windows and overlap scope"
+      ]
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "execution_status": "not_applicable",
+      "reason": "No known unlinked failures from a uterine embryo-transfer cohort are studied.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml :: /article/body/sec[4]/sec[5]/p",
+      "verbatim_anchor": "Injected embryos were cultured in KSOM medium for 48 h",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[5]/p"
+      },
+      "endpoint": "in-vitro chimera formation",
+      "H_unlinked_known_failures": null,
+      "groups": [],
+      "missing_inputs": []
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "execution_status": "applicable_missing_inputs",
+      "reason": "Source reconciliation is completed for literal inputs; embryo-by-treatment-by-replicate counts needed for Kitagawa decomposition are missing.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml :: /article/body/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "in 6 of 21 chimeric blastocysts",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[1]/p[1]"
+      },
+      "batch_variable": "experimental replicate",
+      "batches_and_strata": [],
+      "source_discrepancies": [],
+      "reconciliation_records": [
+        {
+          "metric": "GFP-positive chimera contribution to both ICM and TE",
+          "unit": "embryo",
+          "table_value": 6,
+          "result": "direct_source_count_extracted",
+          "note": "Direct source integer; no percentage inversion.",
+          "source_location": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml :: /article/body/sec[2]/sec[1]/p[1]",
+          "verbatim_anchor": "in 6 of 21 chimeric blastocysts",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[1]/p[1]"
+          }
+        },
+        {
+          "metric": "GFP-positive chimeric blastocysts assessed",
+          "unit": "embryo",
+          "table_value": 21,
+          "result": "direct_source_count_extracted",
+          "note": "Direct source integer; no percentage inversion.",
+          "source_location": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml :: /article/body/sec[2]/sec[1]/p[1]",
+          "verbatim_anchor": "in 6 of 21 chimeric blastocysts",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[1]/p[1]"
+          }
+        }
+      ],
+      "submode_status": {
+        "source_reconciliation": "ready",
+        "batch_decomposition": "applicable_missing_inputs"
+      },
+      "missing_inputs": [
+        "batch-specific embryo denominators and outcomes"
+      ]
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "execution_status": "applicable_missing_inputs",
+      "reason": "The GFP-positive arm is directly 6/21. The comparator numerator/denominator is visibly printed in Supplementary Fig.1f but not available to the frozen literal-PDF reader; D1 is withheld pending independent transcription. D2 lacks outcome-by-phenotype counts.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml :: /article/body/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "in 6 of 21 chimeric blastocysts",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[1]/p[1]"
+      },
+      "submode": "both",
+      "D1_arms": [],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "positive",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "The GFP-positive arm is directly 6/21. The comparator numerator/denominator is visibly printed in Supplementary Fig.1f but not available to the frozen literal-PDF reader; D1 is withheld pending independent transcription. D2 lacks outcome-by-phenotype counts."
+      },
+      "missing_inputs": [
+        "machine-replayable comparator integer pair",
+        "S, F, a, u and failure-phenotype measurement scope"
+      ]
+    }
+  },
+  "count_evidence": [
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/0/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[1]/p[1]",
+      "pattern": "in (\\d+) of \\d+ chimeric blastocysts",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/1/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[1]/p[1]",
+      "pattern": "in \\d+ of (\\d+) chimeric blastocysts",
+      "group": 1,
+      "derived_from_pct": false
+    }
+  ],
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "unreported",
+      "note": "Embryo-level cross-assessment identifiers and lost-linkage totals are not supplied.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml :: /article/body/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "in 6 of 21 chimeric blastocysts",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[1]/p[1]"
+      }
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "unreported",
+      "note": "No explicit count of unknown outcomes; no zero is imputed.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml :: /article/body/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "in 6 of 21 chimeric blastocysts",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[1]/p[1]"
+      }
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "not_applicable",
+      "note": "No uterine transfer-outcome cohort is audited; nuclear transfer or computational label transfer is not embryo transfer.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml :: /article/body/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "in 6 of 21 chimeric blastocysts",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[1]/p[1]"
+      }
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "partly_reported",
+      "note": "Stage attainment is reported, but a direct total for all non-attaining and unobserved embryos is not supplied.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml :: /article/body/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "in 6 of 21 chimeric blastocysts",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[1]/p[1]"
+      }
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "unreported",
+      "note": "No outcome-by-phenotype measurement table is reported; no missing count is converted to zero.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml :: /article/body/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "in 6 of 21 chimeric blastocysts",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[1]/p[1]"
+      }
+    }
+  },
+  "human_verification_flags": [
+    "Independently transcribe the printed Fig.S1f labels from Supplementary Information p.1 before any D1 comparator is admitted; the JATS 6/21 arm is already literal-replayable.",
+    "Request integer embryo denominators behind Source Data Fig.2i, Fig.S6f and Fig.S10f; proportions cannot supply them.",
+    "Keep donor-cell numbers, enhancer counts, replicate counts and embryo denominators separate."
+  ]
+}

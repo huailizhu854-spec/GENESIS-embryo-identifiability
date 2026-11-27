@@ -1,0 +1,393 @@
+[
+  {
+    "pmcid": "PMC13334922",
+    "analysis_unit": "Recipient",
+    "direct_y_over_n": "12/22",
+    "endpoint": "Recipient pregnancy at E18.5",
+    "table_label": "Table 1",
+    "audit_path": "audits/PMC13334922.audit.json",
+    "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[3] ; denominator /article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[3]"
+    },
+    "original_unit_code": "recipient",
+    "original_endpoint": "recipient pregnancy assessed on Day 18.5",
+    "cohort": "Fresh recipients in the post-transfer cohort"
+  },
+  {
+    "pmcid": "PMC9527461",
+    "analysis_unit": "Participant",
+    "direct_y_over_n": "83/243",
+    "endpoint": "Live birth from 22+0 weeks",
+    "table_label": "Table III",
+    "audit_path": "audits/PMC9527461.audit.json",
+    "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2] ; denominator /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]"
+    },
+    "original_unit_code": "participant",
+    "original_endpoint": "live birth from 22+0 weeks of pregnancy",
+    "cohort": "Per-protocol natural-cycle FET participants"
+  },
+  {
+    "pmcid": "PMC10978378",
+    "analysis_unit": "Embryo",
+    "direct_y_over_n": "71/97",
+    "endpoint": "Cavitation at E4.0",
+    "table_label": "Table 4",
+    "audit_path": "audits/PMC10978378.audit.json",
+    "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2] ; denominator /article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]"
+    },
+    "original_unit_code": "embryo",
+    "original_endpoint": "cavitation at E4.0 (96 hours from insemination)",
+    "cohort": "OCM-scanned compacted embryos cultured individually to E4.0"
+  },
+  {
+    "pmcid": "PMC13550666",
+    "analysis_unit": "Embryo",
+    "direct_y_over_n": "72/147",
+    "endpoint": "Blastocyst formation per 2PN embryo",
+    "table_label": "Table 2",
+    "audit_path": "audits/PMC13550666.audit.json",
+    "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[2] ; denominator /article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[2]",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[2]"
+    },
+    "original_unit_code": "embryo",
+    "original_endpoint": "blastocyst formation per two-pronuclear embryo",
+    "cohort": "Sibling control MII-derived two-pronuclear embryos"
+  },
+  {
+    "pmcid": "PMC12835920",
+    "analysis_unit": "Embryo",
+    "direct_y_over_n": "14/42",
+    "endpoint": "Pups obtained per transferred embryo",
+    "table_label": "Table 4",
+    "audit_path": "audits/PMC12835920.audit.json",
+    "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2] ; denominator /article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]"
+    },
+    "original_unit_code": "embryo",
+    "original_endpoint": "pups obtained at birth per embryos transferred",
+    "cohort": "Non-illuminated control blastocysts transferred to pseudopregnant F1 mice"
+  },
+  {
+    "pmcid": "PMC11700900",
+    "analysis_unit": "Transfer cycle",
+    "direct_y_over_n": "34/78",
+    "endpoint": "Clinical pregnancy with heartbeat at 6–8 weeks",
+    "table_label": "Table 4",
+    "audit_path": "audits/PMC11700900.audit.json",
+    "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2] ; denominator /article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]"
+    },
+    "original_unit_code": "transfer_cycle",
+    "original_endpoint": "clinical pregnancy with fetal heartbeat at 6–8 weeks",
+    "cohort": "Growth-hormone fresh embryo-transfer cycles"
+  },
+  {
+    "pmcid": "PMC12848059",
+    "analysis_unit": "Participant",
+    "direct_y_over_n": "154/376",
+    "endpoint": "Live birth after 28 weeks in fresh transfer cycle",
+    "table_label": "Table 4",
+    "audit_path": "audits/PMC12848059.audit.json",
+    "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table[1]/tbody[1]/tr[2]/td[2] ; denominator /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table[1]/thead[1]/tr[1]/th[2]",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table[1]/tbody[1]/tr[2]/td[2]"
+    },
+    "original_unit_code": "participant",
+    "original_endpoint": "live birth after 28 weeks in a fresh embryo-transfer cycle",
+    "cohort": "As-reported per-protocol ZYP participants"
+  },
+  {
+    "pmcid": "PMC12769442",
+    "analysis_unit": "Treatment cycle",
+    "direct_y_over_n": "1715/6170",
+    "endpoint": "Live birth after 24 weeks per fresh IVF/ICSI cycle",
+    "table_label": "Table 3",
+    "audit_path": "audits/PMC12769442.audit.json",
+    "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[2] ; denominator /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[1]",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[2]"
+    },
+    "original_unit_code": "treatment_cycle",
+    "original_endpoint": "live birth event after 24 weeks per fresh IVF/ICSI cycle",
+    "cohort": "Fresh IVF/ICSI cycles with available live-birth outcome in Cyclogest group"
+  },
+  {
+    "pmcid": "PMC9433850",
+    "analysis_unit": "Embryo",
+    "direct_y_over_n": "27/46",
+    "endpoint": "Implantation site at E14.5",
+    "table_label": "Table II",
+    "audit_path": "audits/PMC9433850.audit.json",
+    "source_location": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml :: /article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]"
+    },
+    "original_unit_code": "embryo",
+    "original_endpoint": "Implantation site after transfer, assessed at E14.5",
+    "cohort": "Day 4 control blastocysts transferred contralaterally with treated blastocysts; counts refer to embryos, not recipients"
+  },
+  {
+    "pmcid": "PMC13013832",
+    "analysis_unit": "Participant",
+    "direct_y_over_n": "14/134",
+    "endpoint": "Live birth in efficacy-analysis cohort",
+    "table_label": "Table 2",
+    "audit_path": "audits/PMC13013832.audit.json",
+    "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[2]/p[3]/table-wrap[1]",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/p[3]/table-wrap[1]"
+    },
+    "original_unit_code": "participant",
+    "original_endpoint": "Live birth in the efficacy analysis cohort",
+    "cohort": "Testosterone arm in Table 2; participants rather than births or transferred embryos"
+  },
+  {
+    "pmcid": "PMC11532605",
+    "analysis_unit": "Oocyte-retrieval cycle",
+    "direct_y_over_n": "1953/5983",
+    "endpoint": "Live birth per fresh IVF retrieval cycle",
+    "table_label": "Table 2",
+    "audit_path": "audits/PMC11532605.audit.json",
+    "source_location": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml :: /article[1]/body[1]/sec[3]/table-wrap[2]",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/table-wrap[2]"
+    },
+    "original_unit_code": "oocyte_retrieval_cycle",
+    "original_endpoint": "Live birth per fresh IVF oocyte-retrieval cycle",
+    "cohort": "Female <35 and male <35; male-factor infertility included"
+  },
+  {
+    "pmcid": "PMC9340116",
+    "analysis_unit": "Transferred embryo with recorded pregnancy label",
+    "direct_y_over_n": "92/156",
+    "endpoint": "Fetal heartbeat at first ultrasound",
+    "table_label": "Table I",
+    "audit_path": "audits/PMC9340116.audit.json",
+    "source_location": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml :: /article[1]/body[1]/sec[2]/sec[4]/table-wrap[1]",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[4]/table-wrap[1]"
+    },
+    "original_unit_code": "transferred_embryo_with_recorded_pregnancy_label",
+    "original_endpoint": "Fetal heartbeat at first ultrasound",
+    "cohort": "Uncleansed Day 5 blind test dataset, transferred-embryo subset only"
+  },
+  {
+    "pmcid": "PMC11759129",
+    "analysis_unit": "Participant per started cycle",
+    "direct_y_over_n": "71/202",
+    "endpoint": "Participant with live birth after fresh study cycle",
+    "table_label": "Table 5",
+    "audit_path": "audits/PMC11759129.audit.json",
+    "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]"
+    },
+    "original_unit_code": "participant_per_started_cycle",
+    "original_endpoint": "Participant with live birth after the fresh study cycle",
+    "cohort": "Observed safety set with stimulation started; exclude the separately imputed full-analysis estimates"
+  },
+  {
+    "pmcid": "PMC11629973",
+    "analysis_unit": "Blastocyst",
+    "direct_y_over_n": "146/253",
+    "endpoint": "High-quality day-5 blastocyst",
+    "table_label": "Table 1",
+    "audit_path": "audits/PMC11629973.audit.json",
+    "source_location": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]"
+    },
+    "original_unit_code": "blastocyst",
+    "original_endpoint": "High-quality Day 5 blastocyst",
+    "cohort": "Day 5 morphology-assessed blastocysts in Table 1; not the full biopsied or retained transferred cohort"
+  },
+  {
+    "pmcid": "PMC11176042",
+    "analysis_unit": "Mouse with embryos",
+    "direct_y_over_n": "3/4",
+    "endpoint": "At least one implantation site after LIF rescue",
+    "table_label": "Table 4",
+    "audit_path": "audits/PMC11176042.audit.json",
+    "source_location": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml :: /article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]"
+    },
+    "original_unit_code": "mouse_with_embryos",
+    "original_endpoint": "At least one implantation site after LIF rescue at GD4 1200 h",
+    "cohort": "Intraluminal LIF-treated XER mice with embryos present, as labelled in Table 4"
+  },
+  {
+    "pmcid": "PMC10694400",
+    "analysis_unit": "Embryo-transfer cycle",
+    "direct_y_over_n": "1946/4386",
+    "endpoint": "Live birth after single blastocyst transfer",
+    "table_label": "Table 2",
+    "audit_path": "audits/PMC10694400.audit.json",
+    "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]"
+    },
+    "original_unit_code": "embryo_transfer_cycle",
+    "original_endpoint": "Live birth after single blastocyst transfer",
+    "cohort": "Good overall blastocyst grade; all included fresh/frozen single-blastocyst transfers in that category"
+  },
+  {
+    "pmcid": "PMC9627811",
+    "analysis_unit": "Participant",
+    "direct_y_over_n": "1133/1797",
+    "endpoint": "Live-birth delivery",
+    "table_label": "Table VI",
+    "audit_path": "audits/PMC9627811.audit.json",
+    "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: Table VI, Live birth rate, low-SBP column :: /article[1]/body[1]/sec[3]/table-wrap[6]/caption[1]/p[1]",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/table-wrap[6]/caption[1]/p[1]"
+    },
+    "original_unit_code": "participant",
+    "original_endpoint": "live_birth_delivery",
+    "cohort": "Table VI, fresh-transfer participants with SBP <119.5 mmHg"
+  },
+  {
+    "pmcid": "PMC12137813",
+    "analysis_unit": "Participant",
+    "direct_y_over_n": "37/94",
+    "endpoint": "Live birth",
+    "table_label": "Table 2",
+    "audit_path": "audits/PMC12137813.audit.json",
+    "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: Table 2, Live birth row, clindamycin/LACTIN-V :: /article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/caption[1]/p[1]",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/caption[1]/p[1]"
+    },
+    "original_unit_code": "participant",
+    "original_endpoint": "live_birth",
+    "cohort": "Table 2 mITT, clindamycin/LACTIN-V, transfer within the specified treatment-to-cycle interval"
+  },
+  {
+    "pmcid": "PMC9831660",
+    "analysis_unit": "Recipient",
+    "direct_y_over_n": "31/55",
+    "endpoint": "Clinical pregnancy as reported",
+    "table_label": "Table 5",
+    "audit_path": "audits/PMC9831660.audit.json",
+    "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: Table 5, Clinical pregnancy rate, pre-vaccination column :: /article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/caption[1]/p[1]",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/caption[1]/p[1]"
+    },
+    "original_unit_code": "recipient",
+    "original_endpoint": "clinical_pregnancy_as_reported",
+    "cohort": "Fresh single-blastocyst-transfer recipients using pre-vaccination donor oocytes; recipients are different across donor-vaccination groups"
+  },
+  {
+    "pmcid": "PMC11564097",
+    "analysis_unit": "Randomized participant",
+    "direct_y_over_n": "248/533",
+    "endpoint": "Clinical pregnancy with heartbeat at weeks 7–9",
+    "table_label": "Table 2",
+    "audit_path": "audits/PMC11564097.audit.json",
+    "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: Table 2, ITT row, iDAScore group :: /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/caption[1]/p[1]",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/caption[1]/p[1]"
+    },
+    "original_unit_code": "randomized_participant",
+    "original_endpoint": "clinical_pregnancy_with_fetal_heartbeat_week_7_9",
+    "cohort": "Table 2 intention-to-treat row, first fresh or thawed embryo transfer, iDAScore arm"
+  },
+  {
+    "pmcid": "PMC8872833",
+    "analysis_unit": "Embryo-transfer cycle",
+    "direct_y_over_n": "44/133",
+    "endpoint": "Clinical pregnancy with intrauterine gestational sac",
+    "table_label": "Table 3",
+    "audit_path": "audits/PMC8872833.audit.json",
+    "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: Table 3, Clinical pregnancy rate, unvaccinated group :: /article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/caption[1]/p[1]",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/caption[1]/p[1]"
+    },
+    "original_unit_code": "embryo_transfer_cycle",
+    "original_endpoint": "clinical_pregnancy_intrauterine_gestational_sac",
+    "cohort": "Table 3 fresh-transfer subgroup, unvaccinated column"
+  },
+  {
+    "pmcid": "PMC8719925",
+    "analysis_unit": "Embryo within patient cycle",
+    "direct_y_over_n": "3/4",
+    "endpoint": "Day-3 embryo quality 1 or 2",
+    "table_label": "Table 2",
+    "audit_path": "audits/PMC8719925.audit.json",
+    "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: Table 2, patient 1, day-3 quality / 2PN :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[7]",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[7]"
+    },
+    "original_unit_code": "embryo_within_patient_cycle",
+    "original_endpoint": "quality_1_or_2_embryo_day_3",
+    "cohort": "Table 2 patient 1, SARS-CoV-2-positive retrieval cycle, direct day-3 quality count per 2PN"
+  },
+  {
+    "pmcid": "PMC11139661",
+    "analysis_unit": "Embryo",
+    "direct_y_over_n": "203/238",
+    "endpoint": "Blastulation",
+    "table_label": "TABLE 1",
+    "audit_path": "audits/PMC11139661.audit.json",
+    "source_location": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml :: Table 1, DS1 t4, blastulation row and independently printed n :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[1]",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[1]"
+    },
+    "original_unit_code": "embryo",
+    "original_endpoint": "blastulation",
+    "cohort": "Manually validated DS1 t4 dataset in Table 1"
+  }
+]

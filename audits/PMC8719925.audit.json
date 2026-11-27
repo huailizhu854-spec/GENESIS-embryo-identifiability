@@ -1,0 +1,2000 @@
+{
+  "paper_id": "10.1016/j.fertnstert.2021.12.032",
+  "metadata": {
+    "title": "Undetectable viral RNA in follicular fluid, cumulus cells, and endometrial tissue samples in SARS-CoV-2–positive women",
+    "journal": "Fertility and Sterility",
+    "year": 2022,
+    "species": "human",
+    "primary_claim_direction": "null",
+    "primary_claim_verbatim": "All samples were negative for SARS-CoV-2 viral RNA.",
+    "claim_direction_note": "The primary virology finding is non-detection; embryo developmental and clinical observations are secondary and descriptive, not evidence of an intervention increasing live birth.",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/front[1]/article-meta[1]/abstract[1]/sec[7]/p[1]",
+      "verbatim_anchor": "All samples were negative for SARS-CoV-2 viral RNA.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/front[1]/article-meta[1]/abstract[1]/sec[7]/p[1]"
+      }
+    },
+    "source_files": [
+      {
+        "path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+        "role": "full_text_jats_xml",
+        "sha256": "e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9"
+      }
+    ],
+    "in_original_methodology_paper": false,
+    "evidence_channel": "body_jats_table_wrap",
+    "doi": "10.1016/j.fertnstert.2021.12.032",
+    "pmcid": "PMC8719925",
+    "journal_tier": "Tier 2",
+    "frozen_sampling_species": "human",
+    "frozen_failure_category": "no_verified_numeric_supplement",
+    "frozen_failure_detail": "no_discoverable_numeric_attachment",
+    "recovery_origin": "attachment_gate",
+    "species_verification": {
+      "status": "verified_target_species",
+      "verified_species": "human",
+      "reviewed_cohort": "Table 2 patient 1, SARS-CoV-2-positive retrieval cycle, direct day-3 quality count per 2PN",
+      "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[1]/sec[1]/p[1]",
+      "verbatim_anchor": "SARS-CoV-2–infected women",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[1]/sec[1]/p[1]"
+      }
+    },
+    "body_table_admission": {
+      "endpoint": "quality_1_or_2_embryo_day_3",
+      "unit": "embryo_within_patient_cycle",
+      "cohort": "Table 2 patient 1, SARS-CoV-2-positive retrieval cycle, direct day-3 quality count per 2PN",
+      "n_total": 4,
+      "y_success": 3,
+      "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: Table 2, patient 1, day-3 quality / 2PN :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[7]",
+      "verbatim_anchor": "No. of embryos of quality 1 and 2 on day 3 (% per 2PN)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[7]"
+      },
+      "four_conditions": {
+        "target_endpoint": true,
+        "analysis_unit": true,
+        "same_cohort_integer_numerator": true,
+        "direct_integer_denominator": true
+      },
+      "numerator_evidence": {
+        "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[7]",
+        "verbatim_anchor": "3 (75.0)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[7]"
+        }
+      },
+      "denominator_evidence": {
+        "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[6]",
+        "verbatim_anchor": "4 (100.0)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[6]"
+        }
+      },
+      "cohort_alignment_note": "The numerator and 2PN denominator are printed on the same patient-cycle row. This is an embryo count within one patient cycle, not the number of study participants or a pooled estimate.",
+      "derived_from_pct": false
+    },
+    "audit_scope": {
+      "reviewed_files": [
+        "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml"
+      ],
+      "reviewed_material": "Full cached JATS article, including body tables, text captions, methods, results and data-availability statements.",
+      "not_reviewed": "Linked supplementary attachments and image pixels not embedded as text in this JATS file; no new downloads, relabelling or probes.",
+      "admission_scope": "A directly printed compatible endpoint pair proves body-channel availability; it does not establish completeness of every operator input.",
+      "coding_process": "Single AI-assisted extraction with deterministic source replay; external human adjudication remains pending."
+    }
+  },
+  "checklist_audit": [
+    {
+      "item_id": 1,
+      "item_name": "source_and_version",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[1]/sec[1]/p[2]",
+      "verbatim_anchor": "the study was registered in clinicaltrials.gov (identifier: NCT04425317).",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[1]/sec[1]/p[2]"
+      },
+      "deficiency_note": "研究注册和正文表可定位；未提供原始逐胚胎数据版本、哈希及重建表格的执行入口，本次只使用缓存全文JATS。"
+    },
+    {
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage",
+      "status": "reported",
+      "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[1]/sec[7]/p[1]",
+      "verbatim_anchor": "The fertilization rate was calculated as the number of fertilized oocytes per number of metaphase II oocytes",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[1]/sec[7]/p[1]"
+      },
+      "deficiency_note": "按患者编号逐周期列数，区分COC、MII、2PN和后期胚胎；IVF与ICSI受精分母不同。FET另涉及一受者多次周期，不合并成胚胎独立样本。"
+    },
+    {
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[1]/sec[1]/p[2]",
+      "verbatim_anchor": "Ultimately, 16 patients were considered for the final analysis.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[1]/sec[1]/p[2]"
+      },
+      "deficiency_note": "筛查、纳入及排除的患者流较清楚；部分FET尚在进行且既往/后续周期覆盖不完整，不能视为所有胚胎候选结局已闭合。"
+    },
+    {
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule",
+      "status": "reported",
+      "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[1]/sec[7]/p[1]",
+      "verbatim_anchor": "On day 3, high-quality cleavage stage embryos (grade 1 embryo quality [EQ])",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[1]/sec[7]/p[1]"
+      },
+      "deficiency_note": "质量等级及PCR阳性阈值有定义。感染前、感染中和感染后是不同患者周期，不是随机干预组；保留患者聚类键。"
+    },
+    {
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window",
+      "status": "reported",
+      "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[1]/sec[7]/p[2]",
+      "verbatim_anchor": "Ongoing pregnancy was defined as a positive heartbeat at or beyond 12 weeks of gestation.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[1]/sec[7]/p[2]"
+      },
+      "deficiency_note": "发育质量按day3/day5观察；FET临床妊娠、持续妊娠和已分娩分开，进行中妊娠不能补作活产或失败。"
+    },
+    {
+      "item_id": 6,
+      "item_name": "two_stage_margins",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[8]",
+      "verbatim_anchor": "No. of embryos of quality 1 and 2 on day 5 (% per 2PN)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[8]"
+      },
+      "deficiency_note": "逐周期N/M/B部分可直读；day3冻存/移植导致day5观察集合变化，N/A不是0，脚注扣除已移植胚胎的分母不当作全队列2PN。A保留不完整输入而不计算混合边界。"
+    },
+    {
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[3]",
+      "verbatim_anchor": "One pregnancy is ongoing",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[3]"
+      },
+      "deficiency_note": "FET叙述给出移植、流产、分娩与持续妊娠；没有失败但组身份失联集合，正在随访的结局不属于已知失败。"
+    },
+    {
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[2]",
+      "verbatim_anchor": "34 embryos were vitrified in 12 cycles",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[2]"
+      },
+      "deficiency_note": "公开若干培养与冻存总数和逐患者2PN数；不是全候选胚胎的B型失联容量表。不能把所有未冻存或未移植胚胎当移植失败。"
+    },
+    {
+      "item_id": 9,
+      "item_name": "batch_and_clustering",
+      "status": "reported",
+      "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "the previous and/or subsequent cycle in the same patient",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]"
+      },
+      "deficiency_note": "Tables2–4保留患者号、周期阶段以及部分间隔，明确重复患者与不完整前后周期。此处reported指聚类结构可识别，不代表Kitagawa所需共同分层计数齐全。"
+    },
+    {
+      "item_id": 10,
+      "item_name": "source_reconciliation",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[1]/sec[1]/p[2]",
+      "verbatim_anchor": "Fourteen endometrial samples were analyzed using RT-PCR",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/sec[1]/p[2]"
+      },
+      "deficiency_note": "方法与结果可内部核对样本数，但逐胚胎原始表和Supplemental Table1不在本通道覆盖范围；不同阶段冻存分母不能强制守恒。"
+    },
+    {
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[1]/sec[6]/p[2]",
+      "verbatim_anchor": "sample sizes from 2 patients were too small for analysis",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[1]/sec[6]/p[2]"
+      },
+      "deficiency_note": "明确存在无法完成的内膜样本分析；按胚胎结局交叉的未测感染表型与缺失质量状态未完整报告。不能用样本阴性自动替代所有胚胎表型阴性。"
+    },
+    {
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[1]/sec[6]/p[2]",
+      "verbatim_anchor": "RealStar SARS-CoV-2 RT-PCR Kit 1.0",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[1]/sec[6]/p[2]"
+      },
+      "deficiency_note": "实验方法、试剂版本、患者级描述表和注册号可查；缺完整分析代码及逐胚胎输入版本，不能据此宣称发育对比可全部重放。"
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": true,
+      "execution_status": "applicable_missing_inputs",
+      "reason": "Quality-1/2 day-3 and day-5 observations can define non-nested stage predicates within a patient-cycle, but early freezing/transfer and literal N/A leave full-cohort late-stage margins unresolved. Rows are transcribed without pooling and without assigning zeros.",
+      "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[8]",
+      "verbatim_anchor": "No. of embryos of quality 1 and 2 on day 5 (% per 2PN)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[8]"
+      },
+      "unit": "embryo_within_patient_cycle",
+      "strata": [
+        {
+          "stratum_id": "tbl2_row_1_patient_1",
+          "group": "1",
+          "patient_id": "1",
+          "cohort": "during_infection",
+          "unit": "embryo_within_patient_cycle",
+          "source_table_id": "tbl2",
+          "stage_definitions": {
+            "N_meaning": "Direct number of 2PN embryos in this patient-cycle.",
+            "M_meaning": "Direct number of quality 1/2 day-3 embryos.",
+            "B_meaning": "Direct number of quality 1/2 day-5 embryos only where the original 2PN cohort remained under culture; otherwise unavailable."
+          },
+          "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]",
+          "verbatim_anchor": "138ICSI44 (100.0)4 (100.0)3 (75.0)N/A3 (75.0)Freeze all embryos day 3",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]"
+          },
+          "stage_observation_note": "Day-3 freezing/transfer changes the population observed on day 5; retained as missing full-cohort B.",
+          "N": 4,
+          "M": 3,
+          "B": null,
+          "reported_day5_cell": {
+            "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[8]",
+            "verbatim_anchor": "N/A",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[8]"
+            }
+          }
+        },
+        {
+          "stratum_id": "tbl2_row_2_patient_2",
+          "group": "1",
+          "patient_id": "2",
+          "cohort": "during_infection",
+          "unit": "embryo_within_patient_cycle",
+          "source_table_id": "tbl2",
+          "stage_definitions": {
+            "N_meaning": "Direct number of 2PN embryos in this patient-cycle.",
+            "M_meaning": "Direct number of quality 1/2 day-3 embryos.",
+            "B_meaning": "Direct number of quality 1/2 day-5 embryos only where the original 2PN cohort remained under culture; otherwise unavailable."
+          },
+          "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]",
+          "verbatim_anchor": "237ICSI98 (88.9)5 (62.5)4 (80.0)1 (20.0)0Insufficient quality for freezing day 5/6",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]"
+          },
+          "stage_observation_note": "Literal N/A remains missing. A printed zero is retained only if directly present in the cell.",
+          "N": 5,
+          "M": 4,
+          "B": 1,
+          "reported_day5_cell": {
+            "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[8]",
+            "verbatim_anchor": "1 (20.0)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[8]"
+            }
+          }
+        },
+        {
+          "stratum_id": "tbl2_row_3_patient_3",
+          "group": "1",
+          "patient_id": "3",
+          "cohort": "during_infection",
+          "unit": "embryo_within_patient_cycle",
+          "source_table_id": "tbl2",
+          "stage_definitions": {
+            "N_meaning": "Direct number of 2PN embryos in this patient-cycle.",
+            "M_meaning": "Direct number of quality 1/2 day-3 embryos.",
+            "B_meaning": "Direct number of quality 1/2 day-5 embryos only where the original 2PN cohort remained under culture; otherwise unavailable."
+          },
+          "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[3]",
+          "verbatim_anchor": "338ICSI64 (66.6)4 (100.0)1 (25.0)N/A1 (25.0)Freeze all embryos day 3",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[3]"
+          },
+          "stage_observation_note": "Day-3 freezing/transfer changes the population observed on day 5; retained as missing full-cohort B.",
+          "N": 4,
+          "M": 1,
+          "B": null,
+          "reported_day5_cell": {
+            "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[3]/td[8]",
+            "verbatim_anchor": "N/A",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[3]/td[8]"
+            }
+          }
+        },
+        {
+          "stratum_id": "tbl2_row_4_patient_4",
+          "group": "1",
+          "patient_id": "4",
+          "cohort": "during_infection",
+          "unit": "embryo_within_patient_cycle",
+          "source_table_id": "tbl2",
+          "stage_definitions": {
+            "N_meaning": "Direct number of 2PN embryos in this patient-cycle.",
+            "M_meaning": "Direct number of quality 1/2 day-3 embryos.",
+            "B_meaning": "Direct number of quality 1/2 day-5 embryos only where the original 2PN cohort remained under culture; otherwise unavailable."
+          },
+          "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[4]",
+          "verbatim_anchor": "434ICSI54 (80.0)4 (100.0)1 (25.0)N/A1 (25.0)Freeze all embryos day 3",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[4]"
+          },
+          "stage_observation_note": "Day-3 freezing/transfer changes the population observed on day 5; retained as missing full-cohort B.",
+          "N": 4,
+          "M": 1,
+          "B": null,
+          "reported_day5_cell": {
+            "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[8]",
+            "verbatim_anchor": "N/A",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[8]"
+            }
+          }
+        },
+        {
+          "stratum_id": "tbl2_row_5_patient_5",
+          "group": "1",
+          "patient_id": "5",
+          "cohort": "during_infection",
+          "unit": "embryo_within_patient_cycle",
+          "source_table_id": "tbl2",
+          "stage_definitions": {
+            "N_meaning": "Direct number of 2PN embryos in this patient-cycle.",
+            "M_meaning": "Direct number of quality 1/2 day-3 embryos.",
+            "B_meaning": "Direct number of quality 1/2 day-5 embryos only where the original 2PN cohort remained under culture; otherwise unavailable."
+          },
+          "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[5]",
+          "verbatim_anchor": "537ICSI54 (80.0)3 (75.0)2 (66.7)N/A2 (66.7)Freeze all embryos day 3",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[5]"
+          },
+          "stage_observation_note": "Day-3 freezing/transfer changes the population observed on day 5; retained as missing full-cohort B.",
+          "N": 3,
+          "M": 2,
+          "B": null,
+          "reported_day5_cell": {
+            "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[8]",
+            "verbatim_anchor": "N/A",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[8]"
+            }
+          }
+        },
+        {
+          "stratum_id": "tbl2_row_6_patient_6",
+          "group": "1",
+          "patient_id": "6",
+          "cohort": "during_infection",
+          "unit": "embryo_within_patient_cycle",
+          "source_table_id": "tbl2",
+          "stage_definitions": {
+            "N_meaning": "Direct number of 2PN embryos in this patient-cycle.",
+            "M_meaning": "Direct number of quality 1/2 day-3 embryos.",
+            "B_meaning": "Direct number of quality 1/2 day-5 embryos only where the original 2PN cohort remained under culture; otherwise unavailable."
+          },
+          "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[6]",
+          "verbatim_anchor": "634ICSI88 (100.0)8 (100.0)6 (75.0)3 (37.5)4 (50.0)Freeze all embryos day 5/6",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[6]"
+          },
+          "stage_observation_note": "Literal N/A remains missing. A printed zero is retained only if directly present in the cell.",
+          "N": 8,
+          "M": 6,
+          "B": 3,
+          "reported_day5_cell": {
+            "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[6]/td[8]",
+            "verbatim_anchor": "3 (37.5)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[6]/td[8]"
+            }
+          }
+        },
+        {
+          "stratum_id": "tbl2_row_7_patient_7",
+          "group": "1",
+          "patient_id": "7",
+          "cohort": "during_infection",
+          "unit": "embryo_within_patient_cycle",
+          "source_table_id": "tbl2",
+          "stage_definitions": {
+            "N_meaning": "Direct number of 2PN embryos in this patient-cycle.",
+            "M_meaning": "Direct number of quality 1/2 day-3 embryos.",
+            "B_meaning": "Direct number of quality 1/2 day-5 embryos only where the original 2PN cohort remained under culture; otherwise unavailable."
+          },
+          "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[7]",
+          "verbatim_anchor": "739ICSI159 (60.0)7 (77.8)6 (85.7)5 (71.5)2 (28.6)Freeze all embryos after trophectoderm biopsy",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[7]"
+          },
+          "stage_observation_note": "Literal N/A remains missing. A printed zero is retained only if directly present in the cell.",
+          "N": 7,
+          "M": 6,
+          "B": 5,
+          "reported_day5_cell": {
+            "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[7]/td[8]",
+            "verbatim_anchor": "5 (71.5)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[7]/td[8]"
+            }
+          }
+        },
+        {
+          "stratum_id": "tbl2_row_8_patient_8",
+          "group": "1",
+          "patient_id": "8",
+          "cohort": "during_infection",
+          "unit": "embryo_within_patient_cycle",
+          "source_table_id": "tbl2",
+          "stage_definitions": {
+            "N_meaning": "Direct number of 2PN embryos in this patient-cycle.",
+            "M_meaning": "Direct number of quality 1/2 day-3 embryos.",
+            "B_meaning": "Direct number of quality 1/2 day-5 embryos only where the original 2PN cohort remained under culture; otherwise unavailable."
+          },
+          "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[8]",
+          "verbatim_anchor": "840ICSI109 (90.0)7 (77.8)3 (42.8)00Insufficient quality for freezing day 5/6",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[8]"
+          },
+          "stage_observation_note": "Literal N/A remains missing. A printed zero is retained only if directly present in the cell.",
+          "N": 7,
+          "M": 3,
+          "B": 0,
+          "reported_day5_cell": {
+            "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[8]/td[8]",
+            "verbatim_anchor": "0",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[8]/td[8]"
+            }
+          }
+        },
+        {
+          "stratum_id": "tbl2_row_9_patient_9",
+          "group": "1",
+          "patient_id": "9",
+          "cohort": "during_infection",
+          "unit": "embryo_within_patient_cycle",
+          "source_table_id": "tbl2",
+          "stage_definitions": {
+            "N_meaning": "Direct number of 2PN embryos in this patient-cycle.",
+            "M_meaning": "Direct number of quality 1/2 day-3 embryos.",
+            "B_meaning": "Direct number of quality 1/2 day-5 embryos only where the original 2PN cohort remained under culture; otherwise unavailable."
+          },
+          "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[9]",
+          "verbatim_anchor": "935ICSI1311 (84.6)10 (90.9)9 (90.0)5 (50.0)6 (60.0)Freeze all embryos after trophectoderm biopsy",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[9]"
+          },
+          "stage_observation_note": "Literal N/A remains missing. A printed zero is retained only if directly present in the cell.",
+          "N": 10,
+          "M": 9,
+          "B": 5,
+          "reported_day5_cell": {
+            "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[9]/td[8]",
+            "verbatim_anchor": "5 (50.0)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[9]/td[8]"
+            }
+          }
+        },
+        {
+          "stratum_id": "tbl2_row_10_patient_10",
+          "group": "1",
+          "patient_id": "10",
+          "cohort": "during_infection",
+          "unit": "embryo_within_patient_cycle",
+          "source_table_id": "tbl2",
+          "stage_definitions": {
+            "N_meaning": "Direct number of 2PN embryos in this patient-cycle.",
+            "M_meaning": "Direct number of quality 1/2 day-3 embryos.",
+            "B_meaning": "Direct number of quality 1/2 day-5 embryos only where the original 2PN cohort remained under culture; otherwise unavailable."
+          },
+          "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[10]",
+          "verbatim_anchor": "1040ICSI118 (72.7)8 (100.0)8 (100.0)5 (62.5)4 (50.0)Freeze all embryos day 5/6",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[10]"
+          },
+          "stage_observation_note": "Literal N/A remains missing. A printed zero is retained only if directly present in the cell.",
+          "N": 8,
+          "M": 8,
+          "B": 5,
+          "reported_day5_cell": {
+            "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[10]/td[8]",
+            "verbatim_anchor": "5 (62.5)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[10]/td[8]"
+            }
+          }
+        },
+        {
+          "stratum_id": "tbl2_row_11_patient_11",
+          "group": "1",
+          "patient_id": "11",
+          "cohort": "during_infection",
+          "unit": "embryo_within_patient_cycle",
+          "source_table_id": "tbl2",
+          "stage_definitions": {
+            "N_meaning": "Direct number of 2PN embryos in this patient-cycle.",
+            "M_meaning": "Direct number of quality 1/2 day-3 embryos.",
+            "B_meaning": "Direct number of quality 1/2 day-5 embryos only where the original 2PN cohort remained under culture; otherwise unavailable."
+          },
+          "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[11]",
+          "verbatim_anchor": "1133ICSI11 (100.0)0N/AN/AN/ANo fertilization",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[11]"
+          },
+          "stage_observation_note": "Literal N/A remains missing. A printed zero is retained only if directly present in the cell.",
+          "N": 0,
+          "M": null,
+          "B": null,
+          "reported_day5_cell": {
+            "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[11]/td[8]",
+            "verbatim_anchor": "N/A",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[11]/td[8]"
+            }
+          }
+        },
+        {
+          "stratum_id": "tbl2_row_12_patient_12",
+          "group": "1",
+          "patient_id": "12",
+          "cohort": "during_infection",
+          "unit": "embryo_within_patient_cycle",
+          "source_table_id": "tbl2",
+          "stage_definitions": {
+            "N_meaning": "Direct number of 2PN embryos in this patient-cycle.",
+            "M_meaning": "Direct number of quality 1/2 day-3 embryos.",
+            "B_meaning": "Direct number of quality 1/2 day-5 embryos only where the original 2PN cohort remained under culture; otherwise unavailable."
+          },
+          "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[12]",
+          "verbatim_anchor": "1237ICSI1010 (100.0)6 (60.0)6 (100.0)2 (33.3)5 (83.3)Freeze all embryos day 3/5",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[12]"
+          },
+          "stage_observation_note": "Day-3 freezing/transfer changes the population observed on day 5; retained as missing full-cohort B.",
+          "N": 6,
+          "M": 6,
+          "B": null,
+          "reported_day5_cell": {
+            "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[12]/td[8]",
+            "verbatim_anchor": "2 (33.3)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[12]/td[8]"
+            }
+          }
+        },
+        {
+          "stratum_id": "tbl2_row_13_patient_13",
+          "group": "1",
+          "patient_id": "13",
+          "cohort": "during_infection",
+          "unit": "embryo_within_patient_cycle",
+          "source_table_id": "tbl2",
+          "stage_definitions": {
+            "N_meaning": "Direct number of 2PN embryos in this patient-cycle.",
+            "M_meaning": "Direct number of quality 1/2 day-3 embryos.",
+            "B_meaning": "Direct number of quality 1/2 day-5 embryos only where the original 2PN cohort remained under culture; otherwise unavailable."
+          },
+          "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[13]",
+          "verbatim_anchor": "1331ICSI98 (88.9)6 (75.0)3 (50.0)N/A3 (50.0)Freeze all embryos day 3",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[13]"
+          },
+          "stage_observation_note": "Day-3 freezing/transfer changes the population observed on day 5; retained as missing full-cohort B.",
+          "N": 6,
+          "M": 3,
+          "B": null,
+          "reported_day5_cell": {
+            "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[13]/td[8]",
+            "verbatim_anchor": "N/A",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[13]/td[8]"
+            }
+          }
+        },
+        {
+          "stratum_id": "tbl2_row_14_patient_14",
+          "group": "1",
+          "patient_id": "14",
+          "cohort": "during_infection",
+          "unit": "embryo_within_patient_cycle",
+          "source_table_id": "tbl2",
+          "stage_definitions": {
+            "N_meaning": "Direct number of 2PN embryos in this patient-cycle.",
+            "M_meaning": "Direct number of quality 1/2 day-3 embryos.",
+            "B_meaning": "Direct number of quality 1/2 day-5 embryos only where the original 2PN cohort remained under culture; otherwise unavailable."
+          },
+          "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[14]",
+          "verbatim_anchor": "1428ICSI84 (50.0)3 (75.0)2 (66.7)2 (66.6)1 (33.3)Freeze all embryos day 5",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[14]"
+          },
+          "stage_observation_note": "Literal N/A remains missing. A printed zero is retained only if directly present in the cell.",
+          "N": 3,
+          "M": 2,
+          "B": 2,
+          "reported_day5_cell": {
+            "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[14]/td[8]",
+            "verbatim_anchor": "2 (66.6)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[14]/td[8]"
+            }
+          }
+        },
+        {
+          "stratum_id": "tbl2_row_15_patient_15",
+          "group": "1",
+          "patient_id": "15",
+          "cohort": "during_infection",
+          "unit": "embryo_within_patient_cycle",
+          "source_table_id": "tbl2",
+          "stage_definitions": {
+            "N_meaning": "Direct number of 2PN embryos in this patient-cycle.",
+            "M_meaning": "Direct number of quality 1/2 day-3 embryos.",
+            "B_meaning": "Direct number of quality 1/2 day-5 embryos only where the original 2PN cohort remained under culture; otherwise unavailable."
+          },
+          "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[15]",
+          "verbatim_anchor": "1538ICSI97 (77.8)6 (85.7)2 (33.3)N/A2 (33.3)Freeze all embryos day 3",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[15]"
+          },
+          "stage_observation_note": "Day-3 freezing/transfer changes the population observed on day 5; retained as missing full-cohort B.",
+          "N": 6,
+          "M": 2,
+          "B": null,
+          "reported_day5_cell": {
+            "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[15]/td[8]",
+            "verbatim_anchor": "N/A",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[15]/td[8]"
+            }
+          }
+        },
+        {
+          "stratum_id": "tbl2_row_16_patient_16",
+          "group": "1",
+          "patient_id": "16",
+          "cohort": "during_infection",
+          "unit": "embryo_within_patient_cycle",
+          "source_table_id": "tbl2",
+          "stage_definitions": {
+            "N_meaning": "Direct number of 2PN embryos in this patient-cycle.",
+            "M_meaning": "Direct number of quality 1/2 day-3 embryos.",
+            "B_meaning": "Direct number of quality 1/2 day-5 embryos only where the original 2PN cohort remained under culture; otherwise unavailable."
+          },
+          "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[16]",
+          "verbatim_anchor": "1631IVF28N/A24 (85.7)a4 (16.7)2 (8.3)0Insufficient quality for freezing day 5/6",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[16]"
+          },
+          "stage_observation_note": "Literal N/A remains missing. A printed zero is retained only if directly present in the cell.",
+          "N": 24,
+          "M": 4,
+          "B": 2,
+          "reported_day5_cell": {
+            "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[16]/td[8]",
+            "verbatim_anchor": "2 (8.3)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[16]/td[8]"
+            }
+          }
+        },
+        {
+          "stratum_id": "tbl3_row_1_patient_3",
+          "group": "0",
+          "patient_id": "3",
+          "cohort": "previous_cycle",
+          "unit": "embryo_within_patient_cycle",
+          "source_table_id": "tbl3",
+          "stage_definitions": {
+            "N_meaning": "Direct number of 2PN embryos in this patient-cycle.",
+            "M_meaning": "Direct number of quality 1/2 day-3 embryos.",
+            "B_meaning": "Direct number of quality 1/2 day-5 embryos only where the original 2PN cohort remained under culture; otherwise unavailable."
+          },
+          "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]",
+          "verbatim_anchor": "338IVF/ICSIAgonist9N/A7 (77.8)a5 (71.5)4 (57.1)Embryo transfer day 5",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]"
+          },
+          "stage_observation_note": "Literal N/A remains missing. A printed zero is retained only if directly present in the cell.",
+          "N": 7,
+          "M": 5,
+          "B": 4,
+          "reported_day5_cell": {
+            "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[9]",
+            "verbatim_anchor": "4 (57.1)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[9]"
+            }
+          }
+        },
+        {
+          "stratum_id": "tbl3_row_2_patient_4",
+          "group": "0",
+          "patient_id": "4",
+          "cohort": "previous_cycle",
+          "unit": "embryo_within_patient_cycle",
+          "source_table_id": "tbl3",
+          "stage_definitions": {
+            "N_meaning": "Direct number of 2PN embryos in this patient-cycle.",
+            "M_meaning": "Direct number of quality 1/2 day-3 embryos.",
+            "B_meaning": "Direct number of quality 1/2 day-5 embryos only where the original 2PN cohort remained under culture; otherwise unavailable."
+          },
+          "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]",
+          "verbatim_anchor": "432ICSIAntagonist128 (66.6)6 (75.0)1 (16.7)N/AEmbryo transfer day 3",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]"
+          },
+          "stage_observation_note": "Day-3 freezing/transfer changes the population observed on day 5; retained as missing full-cohort B.",
+          "N": 6,
+          "M": 1,
+          "B": null,
+          "reported_day5_cell": {
+            "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[9]",
+            "verbatim_anchor": "N/A",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[9]"
+            }
+          }
+        },
+        {
+          "stratum_id": "tbl3_row_3_patient_6",
+          "group": "0",
+          "patient_id": "6",
+          "cohort": "previous_cycle",
+          "unit": "embryo_within_patient_cycle",
+          "source_table_id": "tbl3",
+          "stage_definitions": {
+            "N_meaning": "Direct number of 2PN embryos in this patient-cycle.",
+            "M_meaning": "Direct number of quality 1/2 day-3 embryos.",
+            "B_meaning": "Direct number of quality 1/2 day-5 embryos only where the original 2PN cohort remained under culture; otherwise unavailable."
+          },
+          "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[3]",
+          "verbatim_anchor": "631ICSIAntagonist21 (50.0)1 (100.0)1 (100.0)N/AFreeze all embryos day 3",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[3]"
+          },
+          "stage_observation_note": "Day-3 freezing/transfer changes the population observed on day 5; retained as missing full-cohort B.",
+          "N": 1,
+          "M": 1,
+          "B": null,
+          "reported_day5_cell": {
+            "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[3]/td[9]",
+            "verbatim_anchor": "N/A",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[3]/td[9]"
+            }
+          }
+        },
+        {
+          "stratum_id": "tbl3_row_4_patient_7",
+          "group": "0",
+          "patient_id": "7",
+          "cohort": "previous_cycle",
+          "unit": "embryo_within_patient_cycle",
+          "source_table_id": "tbl3",
+          "stage_definitions": {
+            "N_meaning": "Direct number of 2PN embryos in this patient-cycle.",
+            "M_meaning": "Direct number of quality 1/2 day-3 embryos.",
+            "B_meaning": "Direct number of quality 1/2 day-5 embryos only where the original 2PN cohort remained under culture; otherwise unavailable."
+          },
+          "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[4]",
+          "verbatim_anchor": "739ICSIAntagonist1810 (55.5)8 (80.0)7 (87.5)2 (25.0)Freeze all embryos after trophectoderm biopsy",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[4]"
+          },
+          "stage_observation_note": "Literal N/A remains missing. A printed zero is retained only if directly present in the cell.",
+          "N": 8,
+          "M": 7,
+          "B": 2,
+          "reported_day5_cell": {
+            "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[9]",
+            "verbatim_anchor": "2 (25.0)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[9]"
+            }
+          }
+        },
+        {
+          "stratum_id": "tbl3_row_5_patient_8",
+          "group": "0",
+          "patient_id": "8",
+          "cohort": "previous_cycle",
+          "unit": "embryo_within_patient_cycle",
+          "source_table_id": "tbl3",
+          "stage_definitions": {
+            "N_meaning": "Direct number of 2PN embryos in this patient-cycle.",
+            "M_meaning": "Direct number of quality 1/2 day-3 embryos.",
+            "B_meaning": "Direct number of quality 1/2 day-5 embryos only where the original 2PN cohort remained under culture; otherwise unavailable."
+          },
+          "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[5]",
+          "verbatim_anchor": "839ICSIAntagonist1513 (86.7)7 (53.8)2 (28.6)N/AFreeze all embryos day 3",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[5]"
+          },
+          "stage_observation_note": "Day-3 freezing/transfer changes the population observed on day 5; retained as missing full-cohort B.",
+          "N": 7,
+          "M": 2,
+          "B": null,
+          "reported_day5_cell": {
+            "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[9]",
+            "verbatim_anchor": "N/A",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[9]"
+            }
+          }
+        },
+        {
+          "stratum_id": "tbl3_row_6_patient_11",
+          "group": "0",
+          "patient_id": "11",
+          "cohort": "previous_cycle",
+          "unit": "embryo_within_patient_cycle",
+          "source_table_id": "tbl3",
+          "stage_definitions": {
+            "N_meaning": "Direct number of 2PN embryos in this patient-cycle.",
+            "M_meaning": "Direct number of quality 1/2 day-3 embryos.",
+            "B_meaning": "Direct number of quality 1/2 day-5 embryos only where the original 2PN cohort remained under culture; otherwise unavailable."
+          },
+          "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[6]",
+          "verbatim_anchor": "1131ICSIModified natural cycle11 (100.0)1 (100.0)1 (100.0)N/AEmbryo transfer day 3",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[6]"
+          },
+          "stage_observation_note": "Day-3 freezing/transfer changes the population observed on day 5; retained as missing full-cohort B.",
+          "N": 1,
+          "M": 1,
+          "B": null,
+          "reported_day5_cell": {
+            "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[6]/td[9]",
+            "verbatim_anchor": "N/A",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[6]/td[9]"
+            }
+          }
+        },
+        {
+          "stratum_id": "tbl3_row_7_patient_12",
+          "group": "0",
+          "patient_id": "12",
+          "cohort": "previous_cycle",
+          "unit": "embryo_within_patient_cycle",
+          "source_table_id": "tbl3",
+          "stage_definitions": {
+            "N_meaning": "Direct number of 2PN embryos in this patient-cycle.",
+            "M_meaning": "Direct number of quality 1/2 day-3 embryos.",
+            "B_meaning": "Direct number of quality 1/2 day-5 embryos only where the original 2PN cohort remained under culture; otherwise unavailable."
+          },
+          "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[7]",
+          "verbatim_anchor": "1236ICSIAntagonist1110 (90.9)7 (70.0)3 (42.8)N/AFreeze all embryos day 3",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[7]"
+          },
+          "stage_observation_note": "Day-3 freezing/transfer changes the population observed on day 5; retained as missing full-cohort B.",
+          "N": 7,
+          "M": 3,
+          "B": null,
+          "reported_day5_cell": {
+            "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[7]/td[9]",
+            "verbatim_anchor": "N/A",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[7]/td[9]"
+            }
+          }
+        },
+        {
+          "stratum_id": "tbl3_row_8_patient_13",
+          "group": "0",
+          "patient_id": "13",
+          "cohort": "previous_cycle",
+          "unit": "embryo_within_patient_cycle",
+          "source_table_id": "tbl3",
+          "stage_definitions": {
+            "N_meaning": "Direct number of 2PN embryos in this patient-cycle.",
+            "M_meaning": "Direct number of quality 1/2 day-3 embryos.",
+            "B_meaning": "Direct number of quality 1/2 day-5 embryos only where the original 2PN cohort remained under culture; otherwise unavailable."
+          },
+          "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[8]",
+          "verbatim_anchor": "1331ICSIAntagonist66 (100.0)5 (83.3)5 (100.0)0Insufficient quality for freezing day 5/6",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[8]"
+          },
+          "stage_observation_note": "Literal N/A remains missing. A printed zero is retained only if directly present in the cell.",
+          "N": 5,
+          "M": 5,
+          "B": 0,
+          "reported_day5_cell": {
+            "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[8]/td[9]",
+            "verbatim_anchor": "0",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[8]/td[9]"
+            }
+          }
+        },
+        {
+          "stratum_id": "tbl3_row_9_patient_15",
+          "group": "0",
+          "patient_id": "15",
+          "cohort": "previous_cycle",
+          "unit": "embryo_within_patient_cycle",
+          "source_table_id": "tbl3",
+          "stage_definitions": {
+            "N_meaning": "Direct number of 2PN embryos in this patient-cycle.",
+            "M_meaning": "Direct number of quality 1/2 day-3 embryos.",
+            "B_meaning": "Direct number of quality 1/2 day-5 embryos only where the original 2PN cohort remained under culture; otherwise unavailable."
+          },
+          "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[9]",
+          "verbatim_anchor": "1537IVFAntagonist5N/A4 (80.0)a2 (50.0)N/AFreeze all embryos day 3",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[9]"
+          },
+          "stage_observation_note": "Day-3 freezing/transfer changes the population observed on day 5; retained as missing full-cohort B.",
+          "N": 4,
+          "M": 2,
+          "B": null,
+          "reported_day5_cell": {
+            "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[9]/td[9]",
+            "verbatim_anchor": "N/A",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[9]/td[9]"
+            }
+          }
+        },
+        {
+          "stratum_id": "tbl3_row_10_patient_16",
+          "group": "0",
+          "patient_id": "16",
+          "cohort": "previous_cycle",
+          "unit": "embryo_within_patient_cycle",
+          "source_table_id": "tbl3",
+          "stage_definitions": {
+            "N_meaning": "Direct number of 2PN embryos in this patient-cycle.",
+            "M_meaning": "Direct number of quality 1/2 day-3 embryos.",
+            "B_meaning": "Direct number of quality 1/2 day-5 embryos only where the original 2PN cohort remained under culture; otherwise unavailable."
+          },
+          "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[10]",
+          "verbatim_anchor": "1627IVFAntagonist12N/A10 (83.3)a3 (30.0)1 (11.1)bEmbryo transfer day 3 and freezing day 5",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[10]"
+          },
+          "stage_observation_note": "Day-3 freezing/transfer changes the population observed on day 5; retained as missing full-cohort B.",
+          "N": 10,
+          "M": 3,
+          "B": null,
+          "reported_day5_cell": {
+            "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[10]/td[9]",
+            "verbatim_anchor": "1 (11.1)b",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[10]/td[9]"
+            }
+          }
+        }
+      ],
+      "missing_inputs": [
+        "Full original-2PN day-5 margin for rows with day-3 freezing/transfer or N/A.",
+        "Explicit late-stage observation eligibility and individual stage linkage for every retained patient-cycle.",
+        "Complete corresponding reference cycles for the entire infection cohort; the reported previous-cycle subset cannot be treated as a complete matched control group."
+      ],
+      "common_cohort_membership_confirmed": false,
+      "pooling_policy": "No cross-patient, cross-cycle or pre/post-infection sums are formed. Shared patient identifiers remain clustering variables.",
+      "comparison_scope": "During-infection and previous-cycle rows are retained as incomplete inputs. Subsequent cycles are not silently combined with previous cycles."
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "execution_status": "not_applicable",
+      "reason": "The report separates canceled transfer, miscarriage, delivery and an ongoing pregnancy. It does not report known failed transfers with missing group identity. Repeated FET cycles in a patient must not be conflated with embryo or recipient counts.",
+      "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[3]",
+      "verbatim_anchor": "One pregnancy is ongoing",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[3]"
+      },
+      "endpoint": "FET_clinical_pregnancy_or_live_birth",
+      "unit": "transfer_attempt",
+      "H_unlinked_known_failures": null,
+      "groups": []
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "execution_status": "ready",
+      "reason": "Internal Methods/Results sample accounting and table footnotes can be checked. Patient/cycle clustering is known, but incomplete pre/post coverage and stage-dependent selection prevent a complete comparable batch decomposition.",
+      "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[1]/sec[6]/p[2]",
+      "verbatim_anchor": "14 endometrial samples",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[1]/sec[6]/p[2]"
+      },
+      "batch_variable": "patient_and_cycle_phase",
+      "batches_and_strata": [],
+      "source_discrepancies": [],
+      "submode_status": {
+        "source_reconciliation": "ready_internal_text_table_only",
+        "batch_decomposition": "applicable_missing_inputs",
+        "leave_one_batch_out": "applicable_missing_inputs"
+      },
+      "reconciliation_records": [
+        {
+          "metric": "Endometrial RNA-analysis sample count",
+          "result": "matched_direct_reported_count",
+          "comparison": "Methods report 14 endometrial samples and Results spell out Fourteen samples analyzed with RT-PCR; no row-derived count or percentage inversion is used.",
+          "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[1]/sec[6]/p[2]",
+          "verbatim_anchor": "14 endometrial samples",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[1]/sec[6]/p[2]"
+          },
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[1]/sec[1]/p[2]",
+            "verbatim_anchor": "Fourteen endometrial samples were analyzed using RT-PCR",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[1]/sec[1]/p[2]"
+            }
+          }
+        },
+        {
+          "metric": "Day-5 adjusted denominator after day-3 transfer",
+          "result": "not_a_discrepancy_explicit_changed_risk_set",
+          "comparison": "The source footnote states a changed 2PN risk set. Its late-stage value is not inserted as a complete original-cohort B margin.",
+          "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table-wrap-foot[3]",
+          "verbatim_anchor": "Calculated per number of 2PN minus 1embryo transferred on day 3.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table-wrap-foot[3]"
+          },
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[10]/td[10]",
+            "verbatim_anchor": "Embryo transfer day 3 and freezing day 5",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[10]/td[10]"
+            }
+          }
+        }
+      ],
+      "source_reconciliation_status": "internal_reporting_checked_raw_supplement_not_verified",
+      "reconciliation_scope": {
+        "evidence_channel": "body_jats_table_wrap",
+        "scope": "Body table versus matching article text or explicit table header/footnote; no claim of verification against an unreviewed raw spreadsheet.",
+        "limitations": "Reconciliation is internal article text, not a source workbook. Day-3 intervention and known adjusted-denominator footnotes are retained as scope differences, not corrected."
+      }
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "execution_status": "applicable_missing_inputs",
+      "reason": "Descriptive infection-phase comparisons and selective later transfer warrant selection auditing. The body provides patient-cycle rows rather than complete direct group-level binary benchmark totals or an outcome-by-missing-phenotype matrix. No pooled n/y is invented.",
+      "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "Because not all patients had a previous or subsequent ART cycle, comparative analysis was not possible.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]"
+      },
+      "submode": "both",
+      "D1_arms": [],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "null",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "Primary virology claim is null/non-detection, and the developmental comparison has incomplete benchmark inputs; it cannot be a positive-claim-collapse case."
+      },
+      "benchmark_selection": "No complete two-arm benchmark selected.",
+      "submode_status": {
+        "D1_masking": "applicable_missing_complete_two_arm_benchmark",
+        "D2_missing_phenotype": "applicable_missing_cross_classified_counts"
+      },
+      "missing_inputs": [
+        "Two complete comparably defined benchmark arms with directly reported aggregate n/y, preserving patient clustering and observation windows.",
+        "Outcome-positive/outcome-negative cross-classification of measured and unmeasured embryo-level phenotype; tissue viral non-detection is not an embryo phenotype label."
+      ]
+    }
+  },
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "not_reported_as_known_failure_pool",
+      "note": "患者和周期可部分链接，但无B定义的失败身份失联池；Supplemental Table1未在本正文渠道重读。",
+      "unit": "embryo",
+      "endpoint": "FET_outcome",
+      "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[3]",
+      "verbatim_anchor": "From the 12 embryos warmed, 11 were transferred",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[3]"
+      }
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "follow_up_incomplete_at_reporting",
+      "note": "文中有进行中妊娠，不将其当已知失败或活产；未给出所有未完成随访的直接整数表，count保持null。",
+      "unit": "recipient_pregnancy",
+      "endpoint": "live_birth_at_reporting_cutoff",
+      "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[3]",
+      "verbatim_anchor": "One pregnancy is ongoing",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[3]"
+      }
+    },
+    "not_transferred": {
+      "count": 1,
+      "status": "reported_cancelled_FET_cycle_subset",
+      "note": "这是因解冻后质量差取消的单次FET周期，不是未移植胚胎总数，也不属于妊娠失败池。",
+      "unit": "transfer_attempt",
+      "endpoint": "FET_cancelled_before_transfer",
+      "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[3]",
+      "verbatim_anchor": "1 cycle was canceled because of poor embryo quality after warming",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[3]"
+      }
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "failure_and_early_freezing_distinguished",
+      "note": "无受精与质量不足、提前冻存不同；表中N/A不能统一为未达day5或数值0。",
+      "unit": "embryo",
+      "endpoint": "preimplantation_quality_stage",
+      "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[11]/td[10]",
+      "verbatim_anchor": "No fertilization",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[11]/td[10]"
+      }
+    },
+    "phenotype_unmeasured": {
+      "count": 2,
+      "status": "sample_insufficient_for_RNA_analysis",
+      "note": "此直接计数仅为内膜样本量不足的患者，不是胚胎感染表型未知数；不作为D2的u或失败结局。",
+      "unit": "patient_endometrial_sample",
+      "endpoint": "endometrial_SARS_CoV_2_RNA",
+      "source_location": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml :: /article[1]/body[1]/sec[1]/sec[6]/p[2]",
+      "verbatim_anchor": "sample sizes from 2 patients were too small for analysis",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[1]/sec[6]/p[2]"
+      }
+    }
+  },
+  "human_verification_flags": [
+    "逐患者检查day3冻结/移植与day5脚注；保留真实零和N/A的区别，B在原始2PN观察范围不清时为null，不从比率反推。",
+    "Tables3/4是同一患者不同周期且覆盖不完整；不得合并患者或把两次周期当不同独立受体。",
+    "病例进行中妊娠与已分娩分开；两份不足量内膜样本是patient-tissue口径，不可用作胚胎D2表型未知数。"
+  ],
+  "count_evidence": [
+    {
+      "field": "/metadata/body_table_admission/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[6]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/metadata/body_table_admission/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[7]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/0/N",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[6]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/0/M",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[7]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/1/N",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[6]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/1/M",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[7]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/1/B",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[8]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/2/N",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[3]/td[6]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/2/M",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[3]/td[7]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/3/N",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[6]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/3/M",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[7]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/4/N",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[6]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/4/M",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[7]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/5/N",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[6]/td[6]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/5/M",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[6]/td[7]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/5/B",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[6]/td[8]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/6/N",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[7]/td[6]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/6/M",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[7]/td[7]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/6/B",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[7]/td[8]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/7/N",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[8]/td[6]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/7/M",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[8]/td[7]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/7/B",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[8]/td[8]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/8/N",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[9]/td[6]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/8/M",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[9]/td[7]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/8/B",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[9]/td[8]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/9/N",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[10]/td[6]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/9/M",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[10]/td[7]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/9/B",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[10]/td[8]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/10/N",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[11]/td[6]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/11/N",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[12]/td[6]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/11/M",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[12]/td[7]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/12/N",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[13]/td[6]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/12/M",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[13]/td[7]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/13/N",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[14]/td[6]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/13/M",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[14]/td[7]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/13/B",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[14]/td[8]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/14/N",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[15]/td[6]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/14/M",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[15]/td[7]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/15/N",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[16]/td[6]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/15/M",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[16]/td[7]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/15/B",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[16]/td[8]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/16/N",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[7]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/16/M",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[8]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/16/B",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[9]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/17/N",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[7]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/17/M",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[8]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/18/N",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[3]/td[7]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/18/M",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[3]/td[8]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/19/N",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[7]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/19/M",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[8]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/19/B",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[9]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/20/N",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[7]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/20/M",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[8]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/21/N",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[6]/td[7]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/21/M",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[6]/td[8]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/22/N",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[7]/td[7]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/22/M",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[7]/td[8]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/23/N",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[8]/td[7]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/23/M",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[8]/td[8]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/23/B",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[8]/td[9]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/24/N",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[9]/td[7]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/24/M",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[9]/td[8]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/25/N",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[10]/td[7]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/25/M",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[10]/td[8]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/missingness_states/not_transferred/count",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[1]/p[3]",
+      "pattern": "(1) cycle was canceled",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/missingness_states/phenotype_unmeasured/count",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e395c7a456e6a9e963d335c25ebbfc05ad14036db409c80614184b62677134d9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[1]/sec[6]/p[2]",
+      "pattern": "sample sizes from (2) patients",
+      "group": 1,
+      "derived_from_pct": false
+    }
+  ]
+}

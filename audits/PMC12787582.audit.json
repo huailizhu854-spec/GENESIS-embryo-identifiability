@@ -1,0 +1,545 @@
+{
+  "paper_id": "10.1126/sciadv.adq7469",
+  "metadata": {
+    "pmcid": "PMC12787582",
+    "doi": "10.1126/sciadv.adq7469",
+    "title": "Developmental regulation of Erk signaling by mitotic kinases.",
+    "journal": "Science Advances",
+    "year": 2026,
+    "species": "mouse",
+    "frozen_sampling_species": "mouse",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "source_files": [
+      {
+        "path": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml",
+        "sha256": "44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b",
+        "original_filename": "PMC12787582.1.xml",
+        "role": "frozen_article_fulltext_jats",
+        "pmc_version": 1
+      },
+      {
+        "path": "downloads_full/objects/b1b871671e8ce8b927b4b6738d97767ecb3df3a9d2805b00e2f6e5848f34dee6.xlsx",
+        "sha256": "b1b871671e8ce8b927b4b6738d97767ecb3df3a9d2805b00e2f6e5848f34dee6",
+        "original_filename": "adq7469_table_s1.xlsx",
+        "role": "frozen_source_data_workbook",
+        "pmc_version": 1
+      },
+      {
+        "path": "downloads_full/objects/e77ad43a80154450b3c9bff2278d43405fe9d64f7f697edb19d9f5f8b59fdb67.xlsx",
+        "sha256": "e77ad43a80154450b3c9bff2278d43405fe9d64f7f697edb19d9f5f8b59fdb67",
+        "original_filename": "adq7469_table_s2.xlsx",
+        "role": "frozen_source_data_workbook",
+        "pmc_version": 1
+      },
+      {
+        "path": "downloads_full/objects/b8483b2b23233a9a9edabf506b5e37c4202c12a8860bd276bb3f958abb97610e.xlsx",
+        "sha256": "b8483b2b23233a9a9edabf506b5e37c4202c12a8860bd276bb3f958abb97610e",
+        "original_filename": "adq7469_table_s3.xlsx",
+        "role": "frozen_source_data_workbook",
+        "pmc_version": 1
+      },
+      {
+        "path": "downloads_full/objects/007ad5026a6b9378cb1844ea441bfaae2d0dc0ce7502ce80e86463853e44f5a4.xlsx",
+        "sha256": "007ad5026a6b9378cb1844ea441bfaae2d0dc0ce7502ce80e86463853e44f5a4",
+        "original_filename": "adq7469_table_s4.xlsx",
+        "role": "frozen_source_data_workbook",
+        "pmc_version": 1
+      },
+      {
+        "path": "supplemental_fetched_objects/285bf441989d4751c1a5733e91a0905f8dc9ed6f740f7868f5e60e6a84ddcc45.pdf",
+        "sha256": "285bf441989d4751c1a5733e91a0905f8dc9ed6f740f7868f5e60e6a84ddcc45",
+        "original_filename": "sciadv.adq7469_sm.v2.pdf",
+        "role": "round2_supplemental_source_object",
+        "pmc_version": 1
+      },
+      {
+        "path": "supplemental_fetched_objects/08a573e911af438a66e3dca15ec246b46320b31eb65b08a2caaddba006263cca.zip",
+        "sha256": "08a573e911af438a66e3dca15ec246b46320b31eb65b08a2caaddba006263cca",
+        "original_filename": "sciadv.adq7469_tables_s1_to_s5.zip",
+        "role": "round2_supplemental_source_object",
+        "pmc_version": 1
+      },
+      {
+        "path": "supplemental_fetched_objects/d481f57d94116b9d443242b464e7a4bab82054b30d5aeec22fb4010435a8c043.pdf",
+        "sha256": "d481f57d94116b9d443242b464e7a4bab82054b30d5aeec22fb4010435a8c043",
+        "original_filename": "sciadv.adq7469.v1.pdf",
+        "role": "round2_supplemental_source_object",
+        "pmc_version": 1
+      },
+      {
+        "path": "supplemental_fetched_objects/adf991dd8b2f7a39c2f2affeb5f17e001c951fed887ba843b26f5e9eb052438f.xlsx",
+        "sha256": "adf991dd8b2f7a39c2f2affeb5f17e001c951fed887ba843b26f5e9eb052438f",
+        "original_filename": "adq7469_table_s5.xlsx",
+        "role": "round2_supplemental_source_object",
+        "pmc_version": 1
+      }
+    ],
+    "coding_provenance": {
+      "method": "AI-assisted full-text and workbook coding followed by deterministic offline source replay",
+      "independent_human_review_completed": false,
+      "frozen_rules_changed": false
+    },
+    "primary_claim_direction": "positive",
+    "primary_claim_verbatim": "the combination of these two inhibitors allowed us to establish nine ESC lines from a total of 23 embryos",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml :: /article/body/sec[2]/sec[5]/p[4]",
+      "verbatim_anchor": "the combination of these two inhibitors allowed us to establish nine ESC lines from a total of 23 embryos",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[5]/p[4]"
+      }
+    },
+    "claim_direction_note": "The selected quantitative embryo-derived claim concerns establishment of an ESC line, not survival, implantation or live birth. Molecular mitotic-signaling claims and later chimera observations are separate endpoints.",
+    "species_verification": {
+      "status": "target_species_confirmed",
+      "actual_species": "mouse",
+      "cohort_scope": "Mouse E3.5 blastocyst-derived ESC establishment and a separate chimera assay; cultured-cell screens and teratoma assays have different analysis units.",
+      "source_location": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml :: /article/body/sec[4]/sec[14]/p",
+      "verbatim_anchor": "Embryos for experiments were obtained from wild-type B6C3F1 females after superovulation.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[14]/p"
+      }
+    },
+    "audit_scope_note": "The embryo count scope is Fig.5B ESC derivation. The combined Mek/Aurka inhibitor arm is directly reported as nine established lines from 23 embryos; these literals are replayed. Article PDF page 8 Fig.5B was visually inspected: additional comparative segment labels are rasterized and absent from the PDF text, so they are not represented as text-extracted integers. No total is fabricated by reverse-calculating a plotted percentage, and no comparator success zero is imputed. The chimera-transfer assay in Fig.5G/H is distinct and lacks a tabulated candidate/recipient flow. Supplementary PDF v2 includes a published image correction; JATS labels the erratum 19 June 2026 and the PDF labels it 26 June 2026. Both labels are preserved as version provenance, not a novel count discrepancy. Per-sheet coverage: adq7469_table_s1.xlsx :: Epigenetic 1!A1:L8 [header and structure inspection; cell-nucleus or cluster summaries and normalized expression, not embryo outcomes]; adq7469_table_s1.xlsx :: Epigenetic 2!A1:L8 [header and structure inspection; cell-nucleus or cluster summaries and normalized expression, not embryo outcomes]; adq7469_table_s1.xlsx :: Selleck 1!A1:L8 [header and structure inspection; cell-nucleus or cluster summaries and normalized expression, not embryo outcomes]; adq7469_table_s1.xlsx :: Selleck 2!A1:L8 [header and structure inspection; cell-nucleus or cluster summaries and normalized expression, not embryo outcomes]; adq7469_table_s1.xlsx :: Lopac 1!A1:L8 [header and structure inspection; cell-nucleus or cluster summaries and normalized expression, not embryo outcomes]; adq7469_table_s1.xlsx :: Lopac 2!A1:L8 [header and structure inspection; cell-nucleus or cluster summaries and normalized expression, not embryo outcomes]; adq7469_table_s1.xlsx :: Lopac 3!A1:L8 [header and structure inspection; cell-nucleus or cluster summaries and normalized expression, not embryo outcomes]; adq7469_table_s1.xlsx :: Lopac 4!A1:L8 [header and structure inspection; cell-nucleus or cluster summaries and normalized expression, not embryo outcomes]; adq7469_table_s1.xlsx :: Lopac 5!A1:L8 [header and structure inspection; cell-nucleus or cluster summaries and normalized expression, not embryo outcomes]; adq7469_table_s1.xlsx :: Lopac 6!A1:L8 [header and structure inspection; cell-nucleus or cluster summaries and normalized expression, not embryo outcomes]; adq7469_table_s1.xlsx :: Data for Figure 1G!A1:H8 [header and structure inspection; cell-nucleus or cluster summaries and normalized expression, not embryo outcomes]; adq7469_table_s2.xlsx :: 3uM!A1:K8 [header and structure inspection; cell-nucleus or cluster summaries and normalized expression, not embryo outcomes]; adq7469_table_s2.xlsx :: 1.5uM!A1:K8 [header and structure inspection; cell-nucleus or cluster summaries and normalized expression, not embryo outcomes]; adq7469_table_s2.xlsx :: 0.75uM!A1:K8 [header and structure inspection; cell-nucleus or cluster summaries and normalized expression, not embryo outcomes]; adq7469_table_s2.xlsx :: data for Figure 2A!A1:F8 [header and structure inspection; cell-nucleus or cluster summaries and normalized expression, not embryo outcomes]; adq7469_table_s3.xlsx :: PD032 vs DMSO related to Fig 4C!A1:H8 [header and structure inspection; gene-level RNA sequencing statistics]; adq7469_table_s3.xlsx :: A inh vs DMSO related to Fig 4E!A1:H8 [header and structure inspection; gene-level RNA sequencing statistics]; adq7469_table_s3.xlsx :: PD032 vs A in related to FigS7C!A1:H8 [header and structure inspection; gene-level RNA sequencing statistics]; adq7469_table_s4.xlsx :: Sheet1!A1:Q8 [header and structure inspection; protein-level abundance and enrichment]; adq7469_table_s5.xlsx :: Oligonucleotides!A1:D8 [header and structure inspection; primer or assay reagent information]; adq7469_table_s5.xlsx :: Antibodies!A1:D8 [header and structure inspection; primer or assay reagent information]. Large molecular tables were reviewed by header and structure; selected embryo sample sheets were reviewed through their final row. Worksheet dimensions and label-row tallies are structural audit metadata, not directly reported biological counts."
+  },
+  "checklist_audit": [
+    {
+      "item_id": 1,
+      "item_name": "source_and_version",
+      "status": "reported",
+      "deficiency_note": "Article XML/PDF and supplementary sources are versioned and hashed. A published supplementary-image correction is disclosed; JATS and corrected PDF use different erratum date labels, which are retained without adjudication.",
+      "source_location": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml :: /article/front/article-meta/article-id[6]",
+      "verbatim_anchor": "10.1126/sciadv.adq7469",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml",
+        "format": "jats_xml",
+        "xpath": "/article/front/article-meta/article-id[6]"
+      }
+    },
+    {
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage",
+      "status": "partly_reported",
+      "deficiency_note": "Embryos and derived ESC lines are explicitly linked in the derivation-efficiency display. Individual embryo IDs and cross-cohort links to chimera recipients are not provided.",
+      "source_location": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml :: /article/body/sec[2]/sec[5]/fig[2]/caption/p",
+      "verbatim_anchor": "n = number of embryos/ESC lines.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[5]/fig[2]/caption/p"
+      }
+    },
+    {
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow",
+      "status": "partly_reported",
+      "deficiency_note": "The combined-inhibitor embryo denominator and number of established lines are directly stated. Recipient-transfer flow and stage-specific attrition are not given as integer tables.",
+      "source_location": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml :: /article/body/sec[2]/sec[5]/p[4]",
+      "verbatim_anchor": "the combination of these two inhibitors allowed us to establish nine ESC lines from a total of 23 embryos",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[5]/p[4]"
+      }
+    },
+    {
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule",
+      "status": "reported",
+      "deficiency_note": "Culture conditions define groups. Established-line expression and host-embryo chimera assessments are distinct from the derivation grouping.",
+      "source_location": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml :: /article/body/sec[2]/sec[5]/p[4]",
+      "verbatim_anchor": "we isolated E3.5 blastocysts and cultured the embryos on mitotically inactivated fibroblasts in media supplemented with 2i/Lif, DMSO, Aurka, and/or Mek inhibitors",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[5]/p[4]"
+      }
+    },
+    {
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window",
+      "status": "partly_reported",
+      "deficiency_note": "Outgrowth is assessed after the stated culture period and passage continues until colonies emerge; no fixed final derivation observation window is given. E13.5 chimera assessment is a separate endpoint.",
+      "source_location": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml :: /article/body/sec[4]/sec[14]/p",
+      "verbatim_anchor": "After 4 to 6 days of culture, the blastocyst outgrowths were dissociated",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[14]/p"
+      }
+    },
+    {
+      "item_id": 6,
+      "item_name": "two_stage_margins",
+      "status": "partly_reported",
+      "deficiency_note": "Outgrowth precedes line establishment, but no directly printed common-cohort intermediate outgrowth integer margin is supplied.",
+      "source_location": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml :: /article/body/sec[4]/sec[14]/p",
+      "verbatim_anchor": "After 4 to 6 days of culture, the blastocyst outgrowths were dissociated",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[14]/p"
+      }
+    },
+    {
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes",
+      "status": "unreported",
+      "deficiency_note": "Embryo transfer is performed in the chimera experiment, but no known-failure pool, group-linkage loss count, or recipient-level integer outcome table is supplied.",
+      "source_location": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml :: /article/body/sec[2]/sec[5]/fig[2]/caption/p",
+      "verbatim_anchor": "Following transfer into the uteri of recipient mothers, the embryos were isolated at E13.5.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[5]/fig[2]/caption/p"
+      }
+    },
+    {
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals",
+      "status": "partly_reported",
+      "deficiency_note": "A direct combined-inhibitor denominator is present; group capacities for unlinked failures and complete recipient totals are absent.",
+      "source_location": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml :: /article/body/sec[2]/sec[5]/p[4]",
+      "verbatim_anchor": "the combination of these two inhibitors allowed us to establish nine ESC lines from a total of 23 embryos",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[5]/p[4]"
+      }
+    },
+    {
+      "item_id": 9,
+      "item_name": "batch_and_clustering",
+      "status": "partly_reported",
+      "deficiency_note": "Replicate statements are available for cell assays, but embryo-derivation batch IDs and recipient-by-group integer outcomes are not tabulated.",
+      "source_location": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml :: /article/body/sec[4]/sec[18]/p",
+      "verbatim_anchor": "Information about the number of independent repetitions, sample size, and statistical tests is indicated in the figure legends.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[18]/p"
+      }
+    },
+    {
+      "item_id": 10,
+      "item_name": "source_reconciliation",
+      "status": "partly_reported",
+      "deficiency_note": "All workbook sheets are inventoried. Their units are cell/cluster, gene, protein or assay-reagent data, rather than the Fig.5B embryo-count table; extra Fig.5B counts are raster-only in the article PDF.",
+      "source_location": "supplemental_fetched_objects/285bf441989d4751c1a5733e91a0905f8dc9ed6f740f7868f5e60e6a84ddcc45.pdf :: PDF page 12",
+      "verbatim_anchor": "Table S5. List of antibodies and oligos used in this study.",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/285bf441989d4751c1a5733e91a0905f8dc9ed6f740f7868f5e60e6a84ddcc45.pdf",
+        "format": "pdf",
+        "page": 12
+      }
+    },
+    {
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness",
+      "status": "unreported",
+      "deficiency_note": "GFP contribution is shown after selecting established lines and collecting host embryos, without a binary phenotype-measurement table stratified by successful and failed host outcomes.",
+      "source_location": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml :: /article/body/sec[2]/sec[5]/fig[2]/caption/p",
+      "verbatim_anchor": "GFP-labeled ESCs, derived and cultured in the presence of PD0325901 and Aurka inhibitor, were injected into E3.5 blastocysts.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[5]/fig[2]/caption/p"
+      }
+    },
+    {
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification",
+      "status": "partly_reported",
+      "deficiency_note": "Molecular data and code are available; exact comparative embryo derivation counts and full transfer flow do not have a corresponding machine-readable table in the registered files.",
+      "source_location": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml :: /article/back/ack/sec[4]/p",
+      "verbatim_anchor": "All data and code needed to evaluate and reproduce the results in the paper are present in the paper and/or the Supplementary Materials.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml",
+        "format": "jats_xml",
+        "xpath": "/article/back/ack/sec[4]/p"
+      }
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": true,
+      "execution_status": "applicable_missing_inputs",
+      "reason": "The derivation procedure has outgrowth and line-establishment stages, but the intermediate outgrowth margin is not directly tabulated within the same initial embryo cohort.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml :: /article/body/sec[4]/sec[14]/p",
+      "verbatim_anchor": "After 4 to 6 days of culture, the blastocyst outgrowths were dissociated",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[14]/p"
+      },
+      "strata": [],
+      "missing_inputs": [
+        "Same-cohort integer outgrowth margin",
+        "Complete direct treatment/comparator denominators and stage counts"
+      ]
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "execution_status": "not_applicable",
+      "reason": "A chimera transfer experiment is present, but it does not report a documented pool of known failures whose group linkage is lost. Missing reporting alone does not establish the Operator B problem.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml :: /article/body/sec[2]/sec[5]/fig[2]/caption/p",
+      "verbatim_anchor": "Following transfer into the uteri of recipient mothers, the embryos were isolated at E13.5.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[5]/fig[2]/caption/p"
+      },
+      "endpoint": "E13.5 host embryo recovery and GFP contribution",
+      "H_unlinked_known_failures": null,
+      "groups": [],
+      "missing_inputs": []
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "execution_status": "applicable_missing_inputs",
+      "reason": "The combined-inhibitor embryo denominator and established-line count can be extracted from text, but comparator counts are graphic-only and no embryo count spreadsheet is available. Batch decomposition also lacks a batch-by-group outcome table.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml :: /article/body/sec[2]/sec[5]/fig[2]/caption/p",
+      "verbatim_anchor": "n = number of embryos/ESC lines.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[5]/fig[2]/caption/p"
+      },
+      "batch_variable": "embryo collection / ESC derivation experiment",
+      "batches_and_strata": [],
+      "source_discrepancies": [],
+      "reconciliation_records": [
+        {
+          "metric": "Fig.5B combined Mek/Aurka inhibitor: embryos used for ESC-line derivation",
+          "unit": "embryo",
+          "table_value": 23,
+          "result": "direct_source_count_extracted",
+          "note": "Direct Arabic integer in the Results; unit is source embryo for ESC-line establishment, not a transfer attempt or recipient.",
+          "source_location": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml :: /article/body/sec[2]/sec[5]/p[4]",
+          "verbatim_anchor": "the combination of these two inhibitors allowed us to establish nine ESC lines from a total of 23 embryos",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[5]/p[4]"
+          }
+        },
+        {
+          "metric": "Fig.5B combined Mek/Aurka inhibitor: established ESC lines",
+          "unit": "established_ESC_line",
+          "table_value": 9,
+          "result": "direct_source_count_extracted",
+          "note": "The original directly spells the integer nine. The strict cardinal-token parser replays that literal; no percentage inversion or raster transcription is used.",
+          "source_location": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml :: /article/body/sec[2]/sec[5]/p[4]",
+          "verbatim_anchor": "the combination of these two inhibitors allowed us to establish nine ESC lines from a total of 23 embryos",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[5]/p[4]"
+          }
+        },
+        {
+          "metric": "Published supplementary image correction and file version",
+          "result": "published_correction_disclosed_not_new_audit_discrepancy",
+          "note": "The JATS supplementary caption labels the erratum 19 June 2026; corrected PDF v2 page 1 labels it 26 June 2026. Both labels are retained. The correction replaces a duplicated Pdx-DAPI image panel, not an embryo-count entry. No image reannotation or new count-discrepancy claim is made.",
+          "source_location": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml :: /article/back/sec/sec[2]/supplementary-material[2]",
+          "verbatim_anchor": "Erratum published 19 June 2026:",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml",
+            "format": "jats_xml",
+            "xpath": "/article/back/sec/sec[2]/supplementary-material[2]"
+          },
+          "comparison_evidence": {
+            "source_location": "supplemental_fetched_objects/285bf441989d4751c1a5733e91a0905f8dc9ed6f740f7868f5e60e6a84ddcc45.pdf :: PDF page 1",
+            "verbatim_anchor": "Erratum (26 June 2026): The original version of fig. S4C in the Supplementary Materials included errors.",
+            "source_evidence": {
+              "source_path": "supplemental_fetched_objects/285bf441989d4751c1a5733e91a0905f8dc9ed6f740f7868f5e60e6a84ddcc45.pdf",
+              "format": "pdf",
+              "page": 1
+            }
+          }
+        }
+      ],
+      "submode_status": {
+        "source_reconciliation": "applicable_missing_inputs",
+        "batch_decomposition": "applicable_missing_inputs"
+      },
+      "missing_inputs": [
+        "Machine-readable Fig.5B integer-count table",
+        "Embryo derivation or recipient batch identifiers and integer successes"
+      ]
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "execution_status": "applicable_missing_inputs",
+      "reason": "The combined-inhibitor arm has direct text counts, but the comparator has no machine-replayable integer total/success tuple in the available files. No binary host-outcome-by-phenotype missingness table is reported.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml :: /article/body/sec[2]/sec[5]/p[4]",
+      "verbatim_anchor": "the combination of these two inhibitors allowed us to establish nine ESC lines from a total of 23 embryos",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[5]/p[4]"
+      },
+      "submode": "D1_masking",
+      "D1_arms": [
+        {
+          "group_id": "1",
+          "group_label": "PD0325901 plus Aurka inhibitor",
+          "group_role": "intervention",
+          "unit": "embryo-derived ESC establishment",
+          "endpoint": "established ESC line",
+          "cohort": "Fig.5B embryo derivation cohort",
+          "n_total": 23,
+          "y_success": 9,
+          "derived_from_pct": false,
+          "source_location": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml :: /article/body/sec[2]/sec[5]/p[4]",
+          "verbatim_anchor": "the combination of these two inhibitors allowed us to establish nine ESC lines from a total of 23 embryos",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[5]/p[4]"
+          }
+        }
+      ],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "positive",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "The combined-inhibitor arm has direct text counts, but the comparator has no machine-replayable integer total/success tuple in the available files. No binary host-outcome-by-phenotype missingness table is reported."
+      },
+      "missing_inputs": [
+        "Directly recorded comparator total and successes",
+        "Defined fixed line-establishment follow-up window"
+      ]
+    }
+  },
+  "count_evidence": [
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/0/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[4]",
+      "pattern": "nine ESC lines from a total of (23) embryos",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/1/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[4]",
+      "pattern": "establish (nine) ESC lines from a total of 23 embryos",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[4]",
+      "pattern": "nine ESC lines from a total of (23) embryos",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[4]",
+      "pattern": "establish (nine) ESC lines from a total of 23 embryos",
+      "group": 1,
+      "derived_from_pct": false
+    }
+  ],
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "unreported",
+      "note": "No source reports a count of known chimera outcomes with lost treatment or recipient linkage.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml :: /article/body/sec[2]/sec[5]/fig[2]/caption/p",
+      "verbatim_anchor": "Following transfer into the uteri of recipient mothers, the embryos were isolated at E13.5.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[5]/fig[2]/caption/p"
+      }
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "unreported",
+      "note": "The final observation window and incomplete-follow-up counts for derivation or host embryos are not tabulated.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml :: /article/body/sec[4]/sec[14]/p",
+      "verbatim_anchor": "then plated and cultured on fresh MEF-coated wells until ESC colonies emerged.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[14]/p"
+      }
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "unreported",
+      "note": "The core derivation assay and the separate host-transfer experiment are not a single candidate flow; the number of host candidates not transferred is unspecified.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml :: /article/body/sec[2]/sec[5]/fig[2]/caption/p",
+      "verbatim_anchor": "GFP-labeled ESCs, derived and cultured in the presence of PD0325901 and Aurka inhibitor, were injected into E3.5 blastocysts.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[5]/fig[2]/caption/p"
+      }
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "partly_reported",
+      "note": "Unsuccessful derivation is described; comparator zero successes are not fabricated from an unlabelled bar segment or from the absence of a successful line.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml :: /article/body/sec[2]/sec[5]/p[4]",
+      "verbatim_anchor": "We found that inhibiting either Aurka or Mek did not support the derivation of ESCs.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[5]/p[4]"
+      }
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "unreported",
+      "note": "GFP expression in collected host embryos is not tabulated by a binary host-outcome category, so unmeasured phenotype counts cannot be assigned.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml :: /article/body/sec[2]/sec[5]/fig[2]/caption/p",
+      "verbatim_anchor": "GFP-labeled ESCs, derived and cultured in the presence of PD0325901 and Aurka inhibitor, were injected into E3.5 blastocysts.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/44b30b73d1f3cd010a0ed742ea79b609302ddedd355160386040935d4c56a24b.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[5]/fig[2]/caption/p"
+      }
+    }
+  },
+  "human_verification_flags": [
+    "Obtain or independently transcribe the original Fig.5B count table before comparative D1 execution; source PDF p8 raster segment labels are not covered by text-token replay.",
+    "Keep embryo-derived ESC establishment, cultured-cell measurements, teratoma counts and E13.5 host-embryo outcomes in separate analysis units and cohorts.",
+    "Record the published supplementary correction and both erratum date labels; no independent human reannotation or inter-rater reliability statistic has been completed."
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "source_response_path": "References/api_responses/M03.doi.json",
+  "source_sha256": "edd3246e4458b78fa236e81fd912a775ccf4cf5f29f09fbdb21fd08450caebc9",
+  "source_url": "https://api.crossref.org/works/10.2307%2F145818",
+  "http_status": 200,
+  "retrieved_at_utc": "2026-11-26T03:15:46.573591+00:00",
+  "retrieval_mode": "live_official_api"
+}

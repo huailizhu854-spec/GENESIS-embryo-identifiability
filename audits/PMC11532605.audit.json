@@ -1,0 +1,563 @@
+{
+  "paper_id": "10.1093/humrep/deae198",
+  "metadata": {
+    "primary_claim_direction": "negative",
+    "primary_claim_verbatim": "In fresh IVF cycles LBRs decline with male partner’s age ≥40 years when the female partner is aged 35–39 years, irrespective of the presence or absence of male factor; but not when the female partner is <35 years or ≥40 years of age; this decline is not observed in ICSI cycles.",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml :: /article[1]/front[1]/article-meta[1]/abstract[1]",
+      "verbatim_anchor": "In fresh IVF cycles LBRs decline with male partner’s age ≥40 years when the female partner is aged 35–39 years, irrespective of the presence or",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/front[1]/article-meta[1]/abstract[1]"
+      }
+    },
+    "species_verification": {
+      "status": "confirmed_target_species",
+      "verified_species": "human",
+      "scope": "Cohort used in the selected body-table integer endpoint witness",
+      "source_location": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "Only IVF/ICSI cycles with partner’s sperm that had oocyte retrieval with the intention of fresh embryo transfer (ET) in infertile couples who had no ovulatory",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+      }
+    },
+    "body_table_admission": {
+      "endpoint": "Live birth per fresh IVF oocyte-retrieval cycle",
+      "unit": "oocyte_retrieval_cycle",
+      "cohort": "Female <35 and male <35; male-factor infertility included",
+      "n_total": 5983,
+      "y_success": 1953,
+      "derived_from_pct": false,
+      "four_conditions": {
+        "target_endpoint": true,
+        "analysis_unit": true,
+        "same_cohort_integer_numerator": true,
+        "direct_integer_denominator": true
+      },
+      "numerator_evidence": {
+        "source_location": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml :: /article[1]/body[1]/sec[3]/table-wrap[2]/table[1]/tbody[1]/tr[2]/td[2]",
+        "verbatim_anchor": "32.6 (1953/5983)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/table-wrap[2]/table[1]/tbody[1]/tr[2]/td[2]"
+        }
+      },
+      "denominator_evidence": {
+        "source_location": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml :: /article[1]/body[1]/sec[3]/table-wrap[2]/table[1]/tbody[1]/tr[2]/td[2]",
+        "verbatim_anchor": "32.6 (1953/5983)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/table-wrap[2]/table[1]/tbody[1]/tr[2]/td[2]"
+        }
+      },
+      "source_location": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml :: /article[1]/body[1]/sec[3]/table-wrap[2]",
+      "verbatim_anchor": "Table 2.Live birth rate per oocyte retrieval in IVF and ICSI cycles in male and female age-groups—including male infertility.Live birth rate,% (n/N), unadjusted odds-ratio (OR)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/table-wrap[2]"
+      }
+    },
+    "title": "Livebirth rates are influenced by an interaction between male and female partners’ age: analysis of 59 951 fresh IVF/ICSI cycles with and without male infertility",
+    "journal": "Human Reproduction (Oxford, England)",
+    "year": 2024,
+    "pmcid": "PMC11532605",
+    "doi": "10.1093/humrep/deae198",
+    "species": "human",
+    "frozen_sampling_species": "human",
+    "evidence_channel": "body_jats_table_wrap",
+    "in_original_methodology_paper": false,
+    "frozen_failure_category": "no_verified_numeric_supplement",
+    "frozen_failure_detail": "no_discoverable_numeric_attachment",
+    "admission_recovery_type": "attachment_gate_recovery",
+    "recovery_origin": "attachment_gate",
+    "source_files": [
+      {
+        "path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+        "role": "full_text_jats_xml",
+        "sha256": "76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911"
+      }
+    ],
+    "audit_scope": "Cached full JATS article, including text, tables and captions. External supplementary files and original images were not reannotated or re-audited in this evidence channel.",
+    "reporting_status_scope": "Checklist codes assess what is reported in the cached full JATS article; this audit does not attribute its own new crosswalks or source hashes to the original authors.",
+    "audit_schema_version": "2.0.0"
+  },
+  "checklist_audit": [
+    {
+      "status": "partly_reported",
+      "deficiency_note": "注明HFEA公开数据来源，正文未提供用于本分析的固定导出版本、哈希与代码入口。",
+      "source_location": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml :: /article[1]/back[1]/sec[1]",
+      "verbatim_anchor": "Data availability https://www.hfea.gov.uk/about-us/data-research/",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/back[1]/sec[1]"
+      },
+      "item_id": 1,
+      "item_name": "source_and_version"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "明确按取卵周期、移植及首周期分别分析，HFEA不提供患者身份；无法重建重复患者的全部周期链接。",
+      "source_location": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]",
+      "verbatim_anchor": "HFEA database does not provide the identity of individual patients",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]"
+      },
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "纳排与鲜胚周期范围清楚；取卵前取消周期不在数据库，冻结移植也无法追踪，不能补全全治疗流程。",
+      "source_location": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "The cycles cancelled before oocyte retrieval were not reported in the HFEA database.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+      },
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "规定男女年龄分层、合并和参考组；正文存在年龄区间文字笔误风险，正式转录以明确表头为准，不静默修正文句。",
+      "source_location": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[1]",
+      "verbatim_anchor": "As per the HFEA database, women were stratified by age in the following groups: <35, 35–37, 38–39, 40–42, and 43–44 years; and the male ages",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[1]"
+      },
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule"
+    },
+    {
+      "status": "reported",
+      "deficiency_note": "定义活产及流产、每取卵/每移植口径；本见证保持每取卵周期口径。",
+      "source_location": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml :: /article[1]/body[1]/sec[2]/sec[4]/p[1]",
+      "verbatim_anchor": "‘LBR’ was defined as the birth of a viable neonate according to the HFEA (UK) (HFEA, 2020). MR included biochemical pregnancies/miscarriage as defined by International",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[4]/p[1]"
+      },
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window"
+    },
+    {
+      "status": "not_applicable",
+      "deficiency_note": "主要审计为年龄分层的鲜胚周期活产；未设同一胚胎队列的两个固定发育时点计数靶量。",
+      "source_location": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]",
+      "verbatim_anchor": "Our primary outcome measure was the effect of male age on LBR per oocyte retrieval as well as per ET, stratified in different age-groups of",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]"
+      },
+      "item_id": 6,
+      "item_name": "two_stage_margins"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "各年龄格直接n/N，未报告组身份失联的已知失败事件；注册数据缺患者ID不等于胚胎结局组失联。",
+      "source_location": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml :: /article[1]/body[1]/sec[3]/table-wrap[2]",
+      "verbatim_anchor": "Table 2.Live birth rate per oocyte retrieval in IVF and ICSI cycles in male and female age-groups—including male infertility.Live birth rate,% (n/N), unadjusted odds-ratio (OR)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/table-wrap[2]"
+      },
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes"
+    },
+    {
+      "status": "not_applicable",
+      "deficiency_note": "无明确组归属失联失败集合需要分配，年龄格N不是未链接候选容量。",
+      "source_location": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml :: /article[1]/body[1]/sec[3]/table-wrap[2]",
+      "verbatim_anchor": "Table 2.Live birth rate per oocyte retrieval in IVF and ICSI cycles in male and female age-groups—including male infertility.Live birth rate,% (n/N), unadjusted odds-ratio (OR)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/table-wrap[2]"
+      },
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "首周期与单囊胚敏感性分析缓解重复周期问题；无患者ID和日期/中心×年龄×结局整数，无法执行批次遗漏验证。",
+      "source_location": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]",
+      "verbatim_anchor": "Our primary outcome measure was the effect of male age on LBR per oocyte retrieval as well as per ET, stratified in different age-groups of",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]"
+      },
+      "item_id": 9,
+      "item_name": "batch_and_clustering"
+    },
+    {
+      "status": "unreported",
+      "deficiency_note": "未提供表格计数到固定HFEA行的核对日志；本次只核正文表中标定的同队列口径。",
+      "source_location": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml :: /article[1]/back[1]/sec[1]",
+      "verbatim_anchor": "Data availability https://www.hfea.gov.uk/about-us/data-research/",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/back[1]/sec[1]"
+      },
+      "item_id": 10,
+      "item_name": "source_reconciliation"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "指出精液严重程度、卵巢储备等信息欠缺，但未按结局给出未知表型人数。",
+      "source_location": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml :: /article[1]/front[1]/article-meta[1]/abstract[1]",
+      "verbatim_anchor": "Cumulative LBRs could not be determined",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/front[1]/article-meta[1]/abstract[1]"
+      },
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness"
+    },
+    {
+      "status": "unreported",
+      "deficiency_note": "传统回归和软件版本已写明；未给出部分识别约束、计数端点见证及可执行复验脚本。",
+      "source_location": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[1]",
+      "verbatim_anchor": "As per the HFEA database, women were stratified by age in the following groups: <35, 35–37, 38–39, 40–42, and 43–44 years; and the male ages",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[1]"
+      },
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification"
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": false,
+      "reason": "研究计量对象是取卵/移植周期的单一终点与年龄分层，不是同队列非配对两阶段发育边缘。",
+      "execution_status": "not_applicable",
+      "unit": "oocyte_retrieval_cycle",
+      "strata": [],
+      "source_location": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]",
+      "verbatim_anchor": "Our primary outcome measure was the effect of male age on LBR per oocyte retrieval as well as per ET, stratified in different age-groups of",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]"
+      }
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "reason": "年龄分层n/N已给出；无报告已知失败但年龄组失联的H，不能把无患者身份链接当该类H。",
+      "execution_status": "not_applicable",
+      "unit": "oocyte_retrieval_cycle",
+      "endpoint": "Live birth",
+      "H_unlinked_known_failures": null,
+      "groups": [],
+      "source_location": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml :: /article[1]/body[1]/sec[3]/table-wrap[2]",
+      "verbatim_anchor": "Table 2.Live birth rate per oocyte retrieval in IVF and ICSI cycles in male and female age-groups—including male infertility.Live birth rate,% (n/N), unadjusted odds-ratio (OR)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/table-wrap[2]"
+      }
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "reason": "年龄分层表与方法的口径可核读，但定义一致不等于源计数复验。公开本通道没有批次/期间联合输入或同一整数对的独立源交叉表，故C不宣称可完整运行。",
+      "execution_status": "applicable_missing_inputs",
+      "batch_variable": "calendar period / registry centre (cross-classified counts unavailable)",
+      "batches_and_strata": [],
+      "source_discrepancies": [],
+      "submode_status": {
+        "source_reconciliation": "definition_review_only_count_crosswalk_unavailable",
+        "batch_decomposition": "applicable_missing_inputs",
+        "leave_one_batch": "applicable_missing_inputs"
+      },
+      "source_reconciliation_status": "Endpoint/denominator definitions reviewed; no independent count-level reconciliation completed.",
+      "reconciliation_records": [
+        {
+          "metric": "Endpoint and denominator scope",
+          "result": "definition_matched_not_an_independent_numeric_reconciliation",
+          "comparison": "Table 2 specifies live birth per oocyte retrieval including male infertility; Methods specifies analyses separately by IVF/ICSI and male-factor inclusion. No source-workbook equality is asserted.",
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]",
+            "verbatim_anchor": "Our primary outcome measure was the effect of male age on LBR per oocyte retrieval as well as per ET, stratified in different age-groups of",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]"
+            }
+          },
+          "source_location": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml :: /article[1]/body[1]/sec[3]/table-wrap[2]/caption[1]",
+          "verbatim_anchor": "Live birth rate per oocyte retrieval in IVF and ICSI cycles in male and female age-groups—including male infertility.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/table-wrap[2]/caption[1]"
+          }
+        }
+      ],
+      "reconciliation_scope": {
+        "evidence_channel": "body_jats_table_wrap",
+        "scope_note": "No raw workbook agreement is asserted. Batch/period inputs are not replaced by treatment-arm or age-group labels."
+      },
+      "missing_inputs": [
+        "Calendar-period or registry-centre by stratum direct endpoint integers",
+        "Independent source count crosswalk for matching numerator-denominator pairs"
+      ],
+      "source_location": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml :: /article[1]/body[1]/sec[3]/table-wrap[2]",
+      "verbatim_anchor": "Table 2.Live birth rate per oocyte retrieval in IVF and ICSI cycles in male and female age-groups—including male infertility.Live birth rate,% (n/N), unadjusted odds-ratio (OR)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/table-wrap[2]"
+      }
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "reason": "原表给出所选互斥比较组的直接结局分子及分母，可作为固定队列的合成失败标签掩蔽基准；这不估计研究中的实际失联频率。",
+      "execution_status": "ready",
+      "unit": "oocyte_retrieval_cycle",
+      "submode": "D1_masking",
+      "D1_arms": [
+        {
+          "group_id": "1",
+          "group_label": "Male 40–44 years",
+          "group_role": "intervention",
+          "n_total": 3085,
+          "y_success": 708,
+          "unit": "oocyte_retrieval_cycle",
+          "endpoint": "Live birth",
+          "cohort": "Female 35–39, fresh IVF, male-factor infertility included",
+          "derived_from_pct": false,
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml :: /article[1]/body[1]/sec[3]/table-wrap[2]/table[1]/tbody[1]/tr[4]/td[4]",
+              "verbatim_anchor": "22.9 (708/3085)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/table-wrap[2]/table[1]/tbody[1]/tr[4]/td[4]"
+              }
+            }
+          ],
+          "group_role_note": "Formal focal exposure label only; paternal age is observed and not an assigned intervention.",
+          "source_location": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml :: /article[1]/body[1]/sec[3]/table-wrap[2]/table[1]/tbody[1]/tr[4]/td[4]",
+          "verbatim_anchor": "22.9 (708/3085)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/table-wrap[2]/table[1]/tbody[1]/tr[4]/td[4]"
+          }
+        },
+        {
+          "group_id": "0",
+          "group_label": "Male <35 years",
+          "group_role": "control",
+          "n_total": 1738,
+          "y_success": 469,
+          "unit": "oocyte_retrieval_cycle",
+          "endpoint": "Live birth",
+          "cohort": "Female 35–39, fresh IVF, male-factor infertility included",
+          "derived_from_pct": false,
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml :: /article[1]/body[1]/sec[3]/table-wrap[2]/table[1]/tbody[1]/tr[4]/td[2]",
+              "verbatim_anchor": "27.0 (469/1738)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/table-wrap[2]/table[1]/tbody[1]/tr[4]/td[2]"
+              }
+            }
+          ],
+          "group_role_note": "Formal reference-group label only, as specified by the authors; this is not a randomized control arm.",
+          "source_location": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml :: /article[1]/body[1]/sec[3]/table-wrap[2]/table[1]/tbody[1]/tr[4]/td[2]",
+          "verbatim_anchor": "27.0 (469/1738)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/table-wrap[2]/table[1]/tbody[1]/tr[4]/td[2]"
+          }
+        }
+      ],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "negative",
+      "benchmark_selection_reason": "Use the first advanced paternal-age stratum (40–44) covered by the authors’ stated >=40 contrast within the highlighted female 35–39 IVF subgroup; do not select the largest observed decline.",
+      "benchmark_scope": "Selected comparison only; other contrasts were not exhaustively audited.",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "本次仅记录基准；所选终点并非已核验的正向作者主张，不能纳入正向主张坍塌比例。"
+      },
+      "D2_applicability_note": "未得到结局分层的未测表型人数；不把未公开个体表与实际未测表型混同。",
+      "masking_threshold_recheck": {
+        "kappa_id": null,
+        "value_kind": "audit_computation",
+        "reason": "The focal older-age minus reference-age contrast is not strictly positive; no positive-direction masking threshold is reported."
+      },
+      "source_location": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml :: /article[1]/body[1]/sec[3]/table-wrap[2]",
+      "verbatim_anchor": "Table 2.Live birth rate per oocyte retrieval in IVF and ICSI cycles in male and female age-groups—including male infertility.Live birth rate,% (n/N), unadjusted odds-ratio (OR)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/table-wrap[2]"
+      }
+    }
+  },
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "patient_linkage_unavailable_not_known_failure_H",
+      "note": "患者身份不能跨周期追踪；不能将其重新编码为结局已知失败且年龄组失联。",
+      "unit": "patient_cycle_linkage",
+      "source_location": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]",
+      "verbatim_anchor": "Our primary outcome measure was the effect of male age on LBR per oocyte retrieval as well as per ET, stratified in different age-groups of",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]"
+      }
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "out_of_scope_frozen_outcomes_not_followed",
+      "note": "后续冷冻移植不能追踪，与本次鲜胚周期活产结局分开；其缺失人数未报告。",
+      "unit": "subsequent_frozen_transfer",
+      "source_location": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml :: /article[1]/front[1]/article-meta[1]/abstract[1]",
+      "verbatim_anchor": "Cumulative LBRs could not be determined",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/front[1]/article-meta[1]/abstract[1]"
+      }
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "upstream_cycles_not_in_database",
+      "note": "取卵前取消周期被源数据库遗漏；未移植周期的直接总数不在所选见证表。",
+      "unit": "cycle",
+      "source_location": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "Only IVF/ICSI cycles with partner’s sperm that had oocyte retrieval with the intention of fresh embryo transfer (ET) in infertile couples who had no ovulatory",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+      }
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "not_quantified",
+      "note": "取卵前取消不等于植入失败；不以不同分析分母的差额构造阶段未达人数。",
+      "unit": "cycle",
+      "source_location": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "Only IVF/ICSI cycles with partner’s sperm that had oocyte retrieval with the intention of fresh embryo transfer (ET) in infertile couples who had no ovulatory",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+      }
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "covariates_unavailable_not_outcome_cross_tabulated",
+      "note": "卵巢储备、刺激方案及男方异常严重度缺失不等同于阴性，缺少结局分层人数。",
+      "unit": "cycle",
+      "source_location": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml :: /article[1]/front[1]/article-meta[1]/abstract[1]",
+      "verbatim_anchor": "Information on ovarian reserve and stimulation protocols was not available.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/front[1]/article-meta[1]/abstract[1]"
+      }
+    }
+  },
+  "human_verification_flags": [
+    "每取卵周期与每移植、全部周期与首周期、含/不含男性因素不育必须分开。",
+    "所选D1为观察性年龄对比；组角色字段仅形式标签，不能产生年龄因果效应。",
+    "年龄分层并不是母版C的实验期间；不可据此称已执行批次Kitagawa或留一验证。"
+  ],
+  "count_evidence": [
+    {
+      "field": "/metadata/body_table_admission/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/table-wrap[2]/table[1]/tbody[1]/tr[2]/td[2]",
+      "pattern": "\\((\\d+)/(\\d+)\\)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/metadata/body_table_admission/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/table-wrap[2]/table[1]/tbody[1]/tr[2]/td[2]",
+      "pattern": "\\((\\d+)/(\\d+)\\)",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/table-wrap[2]/table[1]/tbody[1]/tr[4]/td[4]",
+      "pattern": "\\((\\d+)/(\\d+)\\)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/table-wrap[2]/table[1]/tbody[1]/tr[4]/td[4]",
+      "pattern": "\\((\\d+)/(\\d+)\\)",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/table-wrap[2]/table[1]/tbody[1]/tr[4]/td[2]",
+      "pattern": "\\((\\d+)/(\\d+)\\)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/table-wrap[2]/table[1]/tbody[1]/tr[4]/td[2]",
+      "pattern": "\\((\\d+)/(\\d+)\\)",
+      "group": 2,
+      "derived_from_pct": false
+    }
+  ]
+}

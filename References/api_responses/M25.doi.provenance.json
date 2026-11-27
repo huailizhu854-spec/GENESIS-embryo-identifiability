@@ -1,0 +1,8 @@
+{
+  "source_response_path": "References/api_responses/M25.doi.json",
+  "source_sha256": "dee6d259503f0c9296e3138270ac62fc558667402633861f1a7f7eec74046519",
+  "source_url": "https://api.crossref.org/works/10.1371%2Fjournal.pbio.3000410",
+  "http_status": 200,
+  "retrieved_at_utc": "2026-11-26T03:16:05.824928+00:00",
+  "retrieval_mode": "live_official_api"
+}

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the GENESIS methodology manuscript and this software version."
+title: "GENESIS: Auditing identifiability in embryo development and transfer research"
+type: software
+authors:
+  - given-names: Huaili
+    family-names: Zhu
+version: "1.0.0"
+license: MIT

@@ -1,0 +1,2386 @@
+[
+  {
+    "pmcid": "PMC11718296",
+    "audit_phase": "v3_original_26",
+    "two_direct_integer_pairs_available": true,
+    "complete_benchmark_qualified_and_executed": true,
+    "raw_D_execution_status": "ready",
+    "raw_arms": [
+      {
+        "group_id": "1",
+        "group_label": "NCS",
+        "unit": "embryo",
+        "endpoint": "Blastocyst present at 72 hours after the two-cell imaging assessment",
+        "n_total": 606,
+        "y_success": 359,
+        "derived_from_pct": false,
+        "source_location": "PMC11718296 full-text JATS XML; Table 1, NCS row; detected and blastocyst columns; XPath .//table-wrap[@id='Tab1']/table/tbody/tr[5]",
+        "verbatim_anchor": "359 (59.2%)c [25%–86%]",
+        "source_evidence": {
+          "source_path": "downloads_run/objects/ec0949d937ff0babfea94301b2aa636b823fa336841c8f096b6124049493290d.xml",
+          "format": "jats_xml",
+          "xpath": ".//table-wrap[@id='Tab1']/table/tbody/tr[5]"
+        },
+        "group_role": "control",
+        "group_role_note": "此二值角色仅用于比较编码；ACS是观察到的表型/暴露组，NCS是参考组，intervention不表示随机分配或实际施加处理。保留NCS-ACS的算术方向。"
+      },
+      {
+        "group_id": "0",
+        "group_label": "ACS_total",
+        "unit": "embryo",
+        "endpoint": "Blastocyst present at 72 hours after the two-cell imaging assessment",
+        "n_total": 503,
+        "y_success": 77,
+        "derived_from_pct": false,
+        "source_location": "PMC11718296 full-text JATS XML; Table 1, ACS_total row; detected and blastocyst columns; XPath .//table-wrap[@id='Tab1']/table/tbody/tr[4]",
+        "verbatim_anchor": "77 (15.3%)",
+        "source_evidence": {
+          "source_path": "downloads_run/objects/ec0949d937ff0babfea94301b2aa636b823fa336841c8f096b6124049493290d.xml",
+          "format": "jats_xml",
+          "xpath": ".//table-wrap[@id='Tab1']/table/tbody/tr[4]"
+        },
+        "group_role": "intervention",
+        "group_role_note": "此二值角色仅用于比较编码；ACS是观察到的表型/暴露组，NCS是参考组，intervention不表示随机分配或实际施加处理。保留NCS-ACS的算术方向。"
+      }
+    ],
+    "qualification_reason": "NCS 与 ACS 的已报告分母和72小时囊胚计数构成固定二元benchmark，可按母版 D1 人为隐藏终点阴性记录的组标签；这不表示原研究实际发生身份失联。D2 所需结局分层的未知表型集合未被报告，不强行填入。",
+    "missing_inputs": [],
+    "source_pointer": "audits/PMC11718296.audit.json#/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC13650144",
+    "audit_phase": "v3_original_26",
+    "two_direct_integer_pairs_available": true,
+    "complete_benchmark_qualified_and_executed": true,
+    "raw_D_execution_status": "ready",
+    "raw_arms": [
+      {
+        "group_id": "1",
+        "group_label": "niPGT-A",
+        "unit": "recipient",
+        "cohort": "Women with an actual first blastocyst transfer, not the full mITT denominator",
+        "endpoint": "ongoing pregnancy",
+        "n_total": 550,
+        "y_success": 221,
+        "derived_from_pct": false,
+        "source_location": "PMC13650144 fulltext.xml; Table 2, body row 2; XPath /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]",
+        "verbatim_anchor": "Ongoing pregnancy, no. (%)",
+        "source_evidence": {
+          "source_path": "downloads_run/objects/bc983e2b1a04b07aa8ffa65b18efa8274196a61e51c02469d8682ebaf1eb9cc8.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]"
+        },
+        "additional_evidence": [
+          {
+            "source_location": "PMC13650144 fulltext.xml; Table 1, body row 43; XPath /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[43]",
+            "verbatim_anchor": "Undergo embryo transfer, no. (%)",
+            "source_evidence": {
+              "source_path": "downloads_run/objects/bc983e2b1a04b07aa8ffa65b18efa8274196a61e51c02469d8682ebaf1eb9cc8.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[43]"
+            }
+          }
+        ],
+        "group_role": "intervention"
+      },
+      {
+        "group_id": "0",
+        "group_label": "Morphology",
+        "unit": "recipient",
+        "cohort": "Women with an actual first blastocyst transfer, not the full mITT denominator",
+        "endpoint": "ongoing pregnancy",
+        "n_total": 562,
+        "y_success": 214,
+        "derived_from_pct": false,
+        "source_location": "PMC13650144 fulltext.xml; Table 2, body row 2; XPath /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]",
+        "verbatim_anchor": "Ongoing pregnancy, no. (%)",
+        "source_evidence": {
+          "source_path": "downloads_run/objects/bc983e2b1a04b07aa8ffa65b18efa8274196a61e51c02469d8682ebaf1eb9cc8.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]"
+        },
+        "additional_evidence": [
+          {
+            "source_location": "PMC13650144 fulltext.xml; Table 1, body row 43; XPath /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[43]",
+            "verbatim_anchor": "Undergo embryo transfer, no. (%)",
+            "source_evidence": {
+              "source_path": "downloads_run/objects/bc983e2b1a04b07aa8ffa65b18efa8274196a61e51c02469d8682ebaf1eb9cc8.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[43]"
+            }
+          }
+        ],
+        "group_role": "control"
+      }
+    ],
+    "qualification_reason": "两臂实际已移植患者的整数分母及持续妊娠成功数可直接从Table1/2读取，适合D1合成标签掩蔽。不是原研究实际发生失联的估计。",
+    "missing_inputs": [],
+    "source_pointer": "audits/PMC13650144.audit.json#/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC13334922",
+    "audit_phase": "v3_original_26",
+    "two_direct_integer_pairs_available": true,
+    "complete_benchmark_qualified_and_executed": true,
+    "raw_D_execution_status": "ready",
+    "raw_arms": [
+      {
+        "unit": "recipient",
+        "endpoint": "recipient pregnancy assessed on Day 18.5",
+        "cohort": "1 Freeze recipients",
+        "n_total": 30,
+        "y_success": 13,
+        "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[3] ; denominator /article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]",
+        "verbatim_anchor": "13 (43.3%)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[3]"
+        },
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]",
+            "verbatim_anchor": "30",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]"
+            }
+          },
+          {
+            "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/caption[1]",
+            "verbatim_anchor": "Pregnancy endpoints–Risk Ratios (RR) with 95% CI (vs Fresh).",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/caption[1]"
+            }
+          }
+        ],
+        "group_id": "1",
+        "group_label": "1 Freeze",
+        "group_role": "intervention",
+        "group_role_note": "The group role records the reported comparison; it does not establish a causal estimand.",
+        "derived_from_pct": false
+      },
+      {
+        "unit": "recipient",
+        "endpoint": "recipient pregnancy assessed on Day 18.5",
+        "cohort": "Fresh recipients in the post-transfer cohort",
+        "n_total": 22,
+        "y_success": 12,
+        "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[3] ; denominator /article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+        "verbatim_anchor": "12 (54.5%)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[3]"
+        },
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+            "verbatim_anchor": "22",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]"
+            }
+          },
+          {
+            "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/caption[1]",
+            "verbatim_anchor": "Pregnancy endpoints–Risk Ratios (RR) with 95% CI (vs Fresh).",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/caption[1]"
+            }
+          }
+        ],
+        "group_id": "0",
+        "group_label": "Fresh",
+        "group_role": "control",
+        "group_role_note": "The group role records the reported comparison; it does not establish a causal estimand.",
+        "derived_from_pct": false
+      }
+    ],
+    "qualification_reason": "两组同单位、同观察窗的原文整数 n/y 可构造已报告结局基准的合成失败标签掩蔽实验；这不是对该研究真实失联频率的估计。",
+    "missing_inputs": [],
+    "source_pointer": "audits/PMC13334922.audit.json#/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC9527461",
+    "audit_phase": "v3_original_26",
+    "two_direct_integer_pairs_available": true,
+    "complete_benchmark_qualified_and_executed": true,
+    "raw_D_execution_status": "ready",
+    "raw_arms": [
+      {
+        "unit": "participant",
+        "endpoint": "live birth from 22+0 weeks of pregnancy",
+        "cohort": "Per-protocol natural-cycle FET participants",
+        "n_total": 243,
+        "y_success": 83,
+        "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2] ; denominator /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]",
+        "verbatim_anchor": "83 of 243 (34.2%)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]"
+        },
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]",
+            "verbatim_anchor": "83 of 243 (34.2%)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]"
+            }
+          },
+          {
+            "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/caption[1]",
+            "verbatim_anchor": "Pregnancy outcomes in treated and control groups (n = 488).",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/caption[1]"
+            }
+          }
+        ],
+        "group_id": "1",
+        "group_label": "Progesterone vaginal tablets",
+        "group_role": "intervention",
+        "group_role_note": "The group role records the reported comparison; it does not establish a causal estimand.",
+        "derived_from_pct": false
+      },
+      {
+        "unit": "participant",
+        "endpoint": "live birth from 22+0 weeks of pregnancy",
+        "cohort": "Per-protocol natural-cycle FET participants",
+        "n_total": 245,
+        "y_success": 59,
+        "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[3] ; denominator /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[3]",
+        "verbatim_anchor": "59 of 245 (24.1%)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[3]"
+        },
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[3]",
+            "verbatim_anchor": "59 of 245 (24.1%)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[3]"
+            }
+          },
+          {
+            "source_location": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/caption[1]",
+            "verbatim_anchor": "Pregnancy outcomes in treated and control groups (n = 488).",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/dd533023a6e444d584f2d5b7681d136a5c31632691419c1190f36e9799ca9f6d.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/caption[1]"
+            }
+          }
+        ],
+        "group_id": "0",
+        "group_label": "No progesterone treatment",
+        "group_role": "control",
+        "group_role_note": "The group role records the reported comparison; it does not establish a causal estimand.",
+        "derived_from_pct": false
+      }
+    ],
+    "qualification_reason": "两组同单位、同观察窗的原文整数 n/y 可构造已报告结局基准的合成失败标签掩蔽实验；这不是对该研究真实失联频率的估计。",
+    "missing_inputs": [],
+    "source_pointer": "audits/PMC9527461.audit.json#/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC11881891",
+    "audit_phase": "v3_original_26",
+    "two_direct_integer_pairs_available": true,
+    "complete_benchmark_qualified_and_executed": true,
+    "raw_D_execution_status": "ready",
+    "raw_arms": [
+      {
+        "group_id": "1",
+        "unit": "embryo",
+        "n_total": 31,
+        "y_success": 26,
+        "derived_from_pct": false,
+        "source_location": "PMC11881891.1.xml; Fig.4C caption, 36-hour endpoint; /article[1]/body[1]/sec[2]/sec[3]/sec[2]/fig[1]/caption[1]/p[1]",
+        "verbatim_anchor": "16 of 33 OT-treated versus 26 of 31 PBS-treated CD-1 blastocysts implanted",
+        "source_evidence": {
+          "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[3]/sec[2]/fig[1]/caption[1]/p[1]"
+        },
+        "group_label": "PBS vehicle",
+        "group_role": "control"
+      },
+      {
+        "group_id": "0",
+        "unit": "embryo",
+        "n_total": 33,
+        "y_success": 16,
+        "derived_from_pct": false,
+        "source_location": "PMC11881891.1.xml; Fig.4C caption, 36-hour endpoint; /article[1]/body[1]/sec[2]/sec[3]/sec[2]/fig[1]/caption[1]/p[1]",
+        "verbatim_anchor": "16 of 33 OT-treated versus 26 of 31 PBS-treated CD-1 blastocysts implanted",
+        "source_evidence": {
+          "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[3]/sec[2]/fig[1]/caption[1]/p[1]"
+        },
+        "group_label": "Oxytocin 1 or 10 micromolar, pooled as reported",
+        "group_role": "intervention"
+      }
+    ],
+    "qualification_reason": "Fig.4C直接给出同一CD-1培养比较的完整已纳入两臂整数，可在固定36小时二元终点上执行母版D1的合成标签掩蔽。D2的结局分层未知表型计数没有报告。",
+    "missing_inputs": [],
+    "source_pointer": "audits/PMC11881891.audit.json#/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC11377718",
+    "audit_phase": "round1_supplement_9",
+    "two_direct_integer_pairs_available": true,
+    "complete_benchmark_qualified_and_executed": false,
+    "raw_D_execution_status": "applicable_missing_inputs",
+    "raw_arms": [
+      {
+        "group_id": "1",
+        "group_label": "Blastocyst-stage single embryo transfer",
+        "group_role": "intervention",
+        "group_role_note": "Randomized experimental strategy (day 5/6 blastocyst-stage SET).",
+        "unit": "participant",
+        "endpoint": "cumulative live birth within 1 year of randomization",
+        "cohort": "Intention-to-treat randomized women",
+        "n_total": 497,
+        "y_success": 372,
+        "derived_from_pct": false,
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]",
+            "verbatim_anchor": "Blastocyst-stage embryo transfer group (n = 497)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]"
+            }
+          }
+        ],
+        "source_location": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]",
+        "verbatim_anchor": "372 (74.8)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]"
+        }
+      },
+      {
+        "group_id": "0",
+        "group_label": "Cleavage-stage single embryo transfer",
+        "group_role": "control",
+        "group_role_note": "Randomized reference strategy (day 3 cleavage-stage SET).",
+        "unit": "participant",
+        "endpoint": "cumulative live birth within 1 year of randomization",
+        "cohort": "Intention-to-treat randomized women",
+        "n_total": 495,
+        "y_success": 328,
+        "derived_from_pct": false,
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[3]",
+            "verbatim_anchor": "Cleavage-stage embryo transfer group (n = 495)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[3]"
+            }
+          },
+          {
+            "source_location": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table-wrap-foot[1]/p[7]",
+            "verbatim_anchor": "One woman in the cleavage-stage group was lost to follow-up after confirmation of an ongoing pregnancy.",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table-wrap-foot[1]/p[7]"
+            }
+          }
+        ],
+        "source_location": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[3]",
+        "verbatim_anchor": "328 (66.3)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[3]"
+        }
+      }
+    ],
+    "qualification_reason": "Table 3 reports direct ITT integers (372/497 vs 328/495), but footnotes e and f report participant loss to follow-up after clinical and ongoing pregnancy confirmation in the cleavage-stage group without confirming whether those footnotes refer to one or two women or whether all remaining non-live-births are verified failures; per frozen v3 rules, imputed/unknown follow-up outcomes are not treated as known failures.",
+    "missing_inputs": [
+      "Arm-specific split of verified known live-birth failures versus lost-to-follow-up / unmeasured delivery outcomes in ITT (and per-protocol) denominators."
+    ],
+    "source_pointer": "audits/PMC11377718.audit.json#/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC10978378",
+    "audit_phase": "v3_original_26",
+    "two_direct_integer_pairs_available": true,
+    "complete_benchmark_qualified_and_executed": true,
+    "raw_D_execution_status": "ready",
+    "raw_arms": [
+      {
+        "unit": "embryo",
+        "endpoint": "cavitation at E4.0 (96 hours from insemination)",
+        "cohort": "OCM-scanned compacted embryos cultured individually to E4.0",
+        "n_total": 97,
+        "y_success": 71,
+        "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2] ; denominator /article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+        "verbatim_anchor": "73.2 (71/97)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]"
+        },
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+            "verbatim_anchor": "73.2 (71/97)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]"
+            }
+          },
+          {
+            "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/caption[1]",
+            "verbatim_anchor": "Cavitation, hatching, implantation in vitro, and live birth rates in scanned and control mouse embryos.",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/caption[1]"
+            }
+          }
+        ],
+        "group_id": "1",
+        "group_label": "OCM-scanned embryos",
+        "group_role": "intervention",
+        "group_role_note": "The group role records the reported comparison; it does not establish a causal estimand.",
+        "derived_from_pct": false
+      },
+      {
+        "unit": "embryo",
+        "endpoint": "cavitation at E4.0 (96 hours from insemination)",
+        "cohort": "Unscanned control embryos cultured to E4.0",
+        "n_total": 103,
+        "y_success": 64,
+        "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[3] ; denominator /article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[3]",
+        "verbatim_anchor": "62.1 (64/103)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[3]"
+        },
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[3]",
+            "verbatim_anchor": "62.1 (64/103)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[3]"
+            }
+          },
+          {
+            "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/caption[1]",
+            "verbatim_anchor": "Cavitation, hatching, implantation in vitro, and live birth rates in scanned and control mouse embryos.",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/caption[1]"
+            }
+          }
+        ],
+        "group_id": "0",
+        "group_label": "Control embryos",
+        "group_role": "control",
+        "group_role_note": "The group role records the reported comparison; it does not establish a causal estimand.",
+        "derived_from_pct": false
+      }
+    ],
+    "qualification_reason": "两组同单位、同观察窗的原文整数 n/y 可构造已报告结局基准的合成失败标签掩蔽实验；这不是对该研究真实失联频率的估计。",
+    "missing_inputs": [],
+    "source_pointer": "audits/PMC10978378.audit.json#/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC13550666",
+    "audit_phase": "v3_original_26",
+    "two_direct_integer_pairs_available": true,
+    "complete_benchmark_qualified_and_executed": true,
+    "raw_D_execution_status": "ready",
+    "raw_arms": [
+      {
+        "unit": "embryo",
+        "endpoint": "blastocyst formation per two-pronuclear embryo",
+        "cohort": "rMII-derived two-pronuclear embryos",
+        "n_total": 84,
+        "y_success": 17,
+        "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[3] ; denominator /article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[3]",
+        "verbatim_anchor": "17/84, 20.2%",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[3]"
+        },
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[3]",
+            "verbatim_anchor": "17/84, 20.2%",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[3]"
+            }
+          },
+          {
+            "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/caption[1]",
+            "verbatim_anchor": "Main embryological and clinical outcomes in control metaphase II (MII) compared to rescue-MII (rMII) oocytes.",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/caption[1]"
+            }
+          }
+        ],
+        "group_id": "1",
+        "group_label": "rMII oocytes / resulting 2PN embryos",
+        "group_role": "intervention",
+        "group_role_note": "Rescued-oocyte exposure; sibling cohorts are observational and clustered within patients.",
+        "derived_from_pct": false
+      },
+      {
+        "unit": "embryo",
+        "endpoint": "blastocyst formation per two-pronuclear embryo",
+        "cohort": "Sibling control MII-derived two-pronuclear embryos",
+        "n_total": 147,
+        "y_success": 72,
+        "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[2] ; denominator /article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[2]",
+        "verbatim_anchor": "72/147, 49.0%",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[2]"
+        },
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[2]",
+            "verbatim_anchor": "72/147, 49.0%",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[2]"
+            }
+          },
+          {
+            "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/caption[1]",
+            "verbatim_anchor": "Main embryological and clinical outcomes in control metaphase II (MII) compared to rescue-MII (rMII) oocytes.",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/caption[1]"
+            }
+          }
+        ],
+        "group_id": "0",
+        "group_label": "Sibling control MII / resulting 2PN embryos",
+        "group_role": "control",
+        "group_role_note": "Sibling reference cohort; not an independent randomized patient arm.",
+        "derived_from_pct": false
+      }
+    ],
+    "qualification_reason": "两组同单位、同观察窗的原文整数 n/y 可构造已报告结局基准的合成失败标签掩蔽实验；这不是对该研究真实失联频率的估计。",
+    "missing_inputs": [],
+    "source_pointer": "audits/PMC13550666.audit.json#/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC12835920",
+    "audit_phase": "v3_original_26",
+    "two_direct_integer_pairs_available": true,
+    "complete_benchmark_qualified_and_executed": true,
+    "raw_D_execution_status": "ready",
+    "raw_arms": [
+      {
+        "unit": "embryo",
+        "endpoint": "pups obtained at birth per embryos transferred",
+        "cohort": "Illuminated blastocysts transferred to pseudopregnant F1 mice",
+        "n_total": 39,
+        "y_success": 13,
+        "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2] ; denominator /article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]",
+        "verbatim_anchor": "33.3 (13/39)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]"
+        },
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]",
+            "verbatim_anchor": "33.3 (13/39)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]"
+            }
+          },
+          {
+            "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/caption[1]",
+            "verbatim_anchor": "Live birth and health monitoring in pups after illumination.",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/caption[1]"
+            }
+          }
+        ],
+        "group_id": "1",
+        "group_label": "Illuminated",
+        "group_role": "intervention",
+        "group_role_note": "The group role records the reported comparison; it does not establish a causal estimand.",
+        "derived_from_pct": false
+      },
+      {
+        "unit": "embryo",
+        "endpoint": "pups obtained at birth per embryos transferred",
+        "cohort": "Non-illuminated control blastocysts transferred to pseudopregnant F1 mice",
+        "n_total": 42,
+        "y_success": 14,
+        "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2] ; denominator /article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+        "verbatim_anchor": "33.3 (14/42)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]"
+        },
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+            "verbatim_anchor": "33.3 (14/42)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]"
+            }
+          },
+          {
+            "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/caption[1]",
+            "verbatim_anchor": "Live birth and health monitoring in pups after illumination.",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/caption[1]"
+            }
+          }
+        ],
+        "group_id": "0",
+        "group_label": "Control",
+        "group_role": "control",
+        "group_role_note": "The group role records the reported comparison; it does not establish a causal estimand.",
+        "derived_from_pct": false
+      }
+    ],
+    "qualification_reason": "两组同单位、同观察窗的原文整数 n/y 可构造已报告结局基准的合成失败标签掩蔽实验；这不是对该研究真实失联频率的估计。",
+    "missing_inputs": [],
+    "source_pointer": "audits/PMC12835920.audit.json#/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC11700900",
+    "audit_phase": "v3_original_26",
+    "two_direct_integer_pairs_available": true,
+    "complete_benchmark_qualified_and_executed": true,
+    "raw_D_execution_status": "ready",
+    "raw_arms": [
+      {
+        "unit": "transfer_cycle",
+        "endpoint": "clinical pregnancy with fetal heartbeat at 6–8 weeks",
+        "cohort": "Growth-hormone fresh embryo-transfer cycles",
+        "n_total": 78,
+        "y_success": 34,
+        "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2] ; denominator /article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]",
+        "verbatim_anchor": "34 (44%)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]"
+        },
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]",
+            "verbatim_anchor": "Growth hormone group (n = 78)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]"
+            }
+          },
+          {
+            "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/caption[1]",
+            "verbatim_anchor": "Reproductive outcomes in fresh embryo transfer cycles.",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/caption[1]"
+            }
+          }
+        ],
+        "group_id": "1",
+        "group_label": "Growth hormone",
+        "group_role": "intervention",
+        "group_role_note": "The group role records the reported comparison; it does not establish a causal estimand.",
+        "derived_from_pct": false
+      },
+      {
+        "unit": "transfer_cycle",
+        "endpoint": "clinical pregnancy with fetal heartbeat at 6–8 weeks",
+        "cohort": "Control fresh embryo-transfer cycles",
+        "n_total": 90,
+        "y_success": 45,
+        "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[3] ; denominator /article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[3]",
+        "verbatim_anchor": "45 (50%)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[3]"
+        },
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[3]",
+            "verbatim_anchor": "Control group (n = 90)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[3]"
+            }
+          },
+          {
+            "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/caption[1]",
+            "verbatim_anchor": "Reproductive outcomes in fresh embryo transfer cycles.",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/caption[1]"
+            }
+          }
+        ],
+        "group_id": "0",
+        "group_label": "Control",
+        "group_role": "control",
+        "group_role_note": "The group role records the reported comparison; it does not establish a causal estimand.",
+        "derived_from_pct": false
+      }
+    ],
+    "qualification_reason": "两组同单位、同观察窗的原文整数 n/y 可构造已报告结局基准的合成失败标签掩蔽实验；这不是对该研究真实失联频率的估计。",
+    "missing_inputs": [],
+    "source_pointer": "audits/PMC11700900.audit.json#/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC9636173",
+    "audit_phase": "round1_supplement_9",
+    "two_direct_integer_pairs_available": true,
+    "complete_benchmark_qualified_and_executed": true,
+    "raw_D_execution_status": "ready",
+    "raw_arms": [
+      {
+        "group_id": "1",
+        "group_label": "siBzw1 zygote microinjection",
+        "group_role": "intervention",
+        "group_role_note": "Bzw1 siRNA knockdown arm reducing blastocyst formation.",
+        "unit": "2_cell_embryo",
+        "endpoint": "blastocyst formation at 84 h post-hCG",
+        "cohort": "Pooled 5-replicate 2-cell embryos in Fig. 2d,f,g",
+        "n_total": 184,
+        "y_success": 42,
+        "derived_from_pct": false,
+        "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: Fig. 2d,f,g!B33:G33",
+        "verbatim_anchor": "Total/Avrg 184 152 109 61 42",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+          "format": "xlsx",
+          "sheet": "Fig. 2d,f,g",
+          "cell_range": "B33:G33"
+        }
+      },
+      {
+        "group_id": "0",
+        "group_label": "siCtrl zygote microinjection",
+        "group_role": "control",
+        "group_role_note": "Negative-control siRNA microinjection arm.",
+        "unit": "2_cell_embryo",
+        "endpoint": "blastocyst formation at 84 h post-hCG",
+        "cohort": "Pooled 5-replicate 2-cell embryos in Fig. 2d,f,g",
+        "n_total": 250,
+        "y_success": 168,
+        "derived_from_pct": false,
+        "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: Fig. 2d,f,g!B24:G24",
+        "verbatim_anchor": "Total/Avrg 250 232 210 188 168",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+          "format": "xlsx",
+          "sheet": "Fig. 2d,f,g",
+          "cell_range": "B24:G24"
+        }
+      }
+    ],
+    "qualification_reason": "Direct pooled integer denominators and blastocyst counts in MOESM6_ESM.xlsx ('Fig. 2d,f,g' Total rows: siBzw1 42/184 vs siCtrl 168/250) support D1 failure-label masking stress testing; excluded from positive-claim collapse aggregation because primary claim direction is negative. The four D1 arm totals in C33, G33, C24 and G24 are source-published cached SUM aggregates, each independently verified against all literal integer replicate cells. They are not four new direct observations and are not reconstructed from percentages; see reports/integer_value_provenance.json.",
+    "missing_inputs": [],
+    "source_pointer": "audits/PMC9636173.audit.json#/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC13168238",
+    "audit_phase": "round1_supplement_9",
+    "two_direct_integer_pairs_available": true,
+    "complete_benchmark_qualified_and_executed": true,
+    "raw_D_execution_status": "ready",
+    "raw_arms": [
+      {
+        "group_id": "1",
+        "group_label": "Modified letrozole protocol (mLP)",
+        "group_role": "intervention",
+        "group_role_note": "Experimental mild/letrozole ovarian stimulation arm.",
+        "unit": "participant_cos_cycle",
+        "endpoint": "cumulative live birth per COS cycle",
+        "cohort": "Per-protocol set (PPS) with fully documented primary efficacy data",
+        "n_total": 153,
+        "y_success": 39,
+        "derived_from_pct": false,
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[4]/sec[7]/p[1]",
+            "verbatim_anchor": "had fully documented case report forms (CRFs) without critical omissions in primary efficacy data.",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[4]/sec[7]/p[1]"
+            }
+          }
+        ],
+        "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[3]",
+        "verbatim_anchor": "25.5 (39/153)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[3]"
+        }
+      },
+      {
+        "group_id": "0",
+        "group_label": "GnRH antagonist protocol (GnRH-ant)",
+        "group_role": "control",
+        "group_role_note": "Conventional GnRH antagonist control stimulation arm.",
+        "unit": "participant_cos_cycle",
+        "endpoint": "cumulative live birth per COS cycle",
+        "cohort": "Per-protocol set (PPS) with fully documented primary efficacy data",
+        "n_total": 150,
+        "y_success": 36,
+        "derived_from_pct": false,
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[4]/sec[7]/p[1]",
+            "verbatim_anchor": "had fully documented case report forms (CRFs) without critical omissions in primary efficacy data.",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[4]/sec[7]/p[1]"
+            }
+          }
+        ],
+        "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[4]",
+        "verbatim_anchor": "24.0 (36/150)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[4]"
+        }
+      }
+    ],
+    "qualification_reason": "Co-primary PPS CLBR per COS cycle (Table 3: mLP 39/153 vs GnRH-ant 36/150) has direct integers and Methods explicitly define PPS as subjects with fully documented CRFs without critical omissions in primary efficacy data; excluded from positive-claim collapse summary because primary claim is null.",
+    "missing_inputs": [],
+    "source_pointer": "audits/PMC13168238.audit.json#/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC12848059",
+    "audit_phase": "v3_original_26",
+    "two_direct_integer_pairs_available": true,
+    "complete_benchmark_qualified_and_executed": false,
+    "raw_D_execution_status": "applicable_missing_inputs",
+    "raw_arms": [
+      {
+        "unit": "participant",
+        "endpoint": "live birth after 28 weeks in a fresh embryo-transfer cycle",
+        "cohort": "As-reported per-protocol ZYP participants",
+        "n_total": 376,
+        "y_success": 154,
+        "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table[1]/tbody[1]/tr[2]/td[2] ; denominator /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table[1]/thead[1]/tr[1]/th[2]",
+        "verbatim_anchor": "154 (41.0)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table[1]/tbody[1]/tr[2]/td[2]"
+        },
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table[1]/thead[1]/tr[1]/th[2]",
+            "verbatim_anchor": "ZYP group (n = 376)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table[1]/thead[1]/tr[1]/th[2]"
+            }
+          },
+          {
+            "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/caption[1]",
+            "verbatim_anchor": "Treatment outcomes in per protocol analyses",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/caption[1]"
+            }
+          }
+        ],
+        "group_id": "1",
+        "group_label": "ZYP",
+        "group_role": "intervention",
+        "group_role_note": "The group role records the reported comparison; it does not establish a causal estimand.",
+        "derived_from_pct": false
+      },
+      {
+        "unit": "participant",
+        "endpoint": "live birth after 28 weeks in a fresh embryo-transfer cycle",
+        "cohort": "As-reported per-protocol placebo participants",
+        "n_total": 374,
+        "y_success": 126,
+        "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table[1]/tbody[1]/tr[2]/td[3] ; denominator /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table[1]/thead[1]/tr[1]/th[3]",
+        "verbatim_anchor": "126 (33.7)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table[1]/tbody[1]/tr[2]/td[3]"
+        },
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table[1]/thead[1]/tr[1]/th[3]",
+            "verbatim_anchor": "Placebo group (n = 374)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table[1]/thead[1]/tr[1]/th[3]"
+            }
+          },
+          {
+            "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/caption[1]",
+            "verbatim_anchor": "Treatment outcomes in per protocol analyses",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/caption[1]"
+            }
+          }
+        ],
+        "group_id": "0",
+        "group_label": "Placebo",
+        "group_role": "control",
+        "group_role_note": "The group role records the reported comparison; it does not establish a causal estimand.",
+        "derived_from_pct": false
+      }
+    ],
+    "qualification_reason": "所选 PP 表提供可作为基准候选的 n/y，但 Methods 将各分析中的未知结局编码为无事件，且未明确失访者在 PP 队列中的归属。母版 D1 要求真实已知失败，不能将 imputed non-events 当作已知失败。",
+    "missing_inputs": [
+      "Whether the participants with unknown outcomes after transfer were retained in the PP denominators; directly reported known failures or a complete-case PP endpoint crosswalk."
+    ],
+    "source_pointer": "audits/PMC12848059.audit.json#/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC12769442",
+    "audit_phase": "v3_original_26",
+    "two_direct_integer_pairs_available": true,
+    "complete_benchmark_qualified_and_executed": true,
+    "raw_D_execution_status": "ready",
+    "raw_arms": [
+      {
+        "unit": "treatment_cycle",
+        "endpoint": "live birth event after 24 weeks per fresh IVF/ICSI cycle",
+        "cohort": "Fresh IVF/ICSI cycles with available live-birth outcome in Utrogestan group",
+        "n_total": 11753,
+        "y_success": 4026,
+        "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[3] ; denominator /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[2]",
+        "verbatim_anchor": "4026 (34.3%)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[3]"
+        },
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[2]",
+            "verbatim_anchor": "(n = 11753)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[2]"
+            }
+          },
+          {
+            "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/caption[1]",
+            "verbatim_anchor": "Clinical outcome data for stimulated IVF/ICSI cycles with fresh embryo transfer in the two luteal support groups.",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/caption[1]"
+            }
+          }
+        ],
+        "group_id": "1",
+        "group_label": "Utrogestan vaginal oil capsules",
+        "group_role": "intervention",
+        "group_role_note": "Exposure group in a retrospective observational comparison; intervention is a schema role only, not randomized assignment or causal identification.",
+        "derived_from_pct": false
+      },
+      {
+        "unit": "treatment_cycle",
+        "endpoint": "live birth event after 24 weeks per fresh IVF/ICSI cycle",
+        "cohort": "Fresh IVF/ICSI cycles with available live-birth outcome in Cyclogest group",
+        "n_total": 6170,
+        "y_success": 1715,
+        "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[2] ; denominator /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[1]",
+        "verbatim_anchor": "1715 (27.8%)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[2]"
+        },
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[1]",
+            "verbatim_anchor": "(n = 6170)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[1]"
+            }
+          },
+          {
+            "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/caption[1]",
+            "verbatim_anchor": "Clinical outcome data for stimulated IVF/ICSI cycles with fresh embryo transfer in the two luteal support groups.",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/caption[1]"
+            }
+          }
+        ],
+        "group_id": "0",
+        "group_label": "Cyclogest pessaries",
+        "group_role": "control",
+        "group_role_note": "Reference exposure group selected by the authors; cycles may be clustered within women and centres.",
+        "derived_from_pct": false
+      }
+    ],
+    "qualification_reason": "两组同单位、同观察窗的原文整数 n/y 可构造已报告结局基准的合成失败标签掩蔽实验；这不是对该研究真实失联频率的估计。",
+    "missing_inputs": [],
+    "source_pointer": "audits/PMC12769442.audit.json#/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC9433850",
+    "audit_phase": "v3_original_26",
+    "two_direct_integer_pairs_available": true,
+    "complete_benchmark_qualified_and_executed": true,
+    "raw_D_execution_status": "ready",
+    "raw_arms": [
+      {
+        "group_id": "1",
+        "group_label": "2 mM βOHB",
+        "group_role": "intervention",
+        "n_total": 45,
+        "y_success": 14,
+        "unit": "embryo",
+        "endpoint": "Implantation at E14.5",
+        "cohort": "Table II post-transfer cohort",
+        "derived_from_pct": false,
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml :: /article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[5]",
+            "verbatim_anchor": "(14/45)*",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[5]"
+            }
+          }
+        ],
+        "source_location": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml :: /article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[5]",
+        "verbatim_anchor": "(14/45)*",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[5]"
+        }
+      },
+      {
+        "group_id": "0",
+        "group_label": "Control (0 mM βOHB)",
+        "group_role": "control",
+        "n_total": 46,
+        "y_success": 27,
+        "unit": "embryo",
+        "endpoint": "Implantation at E14.5",
+        "cohort": "Table II post-transfer cohort",
+        "derived_from_pct": false,
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml :: /article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[3]",
+            "verbatim_anchor": "(27/46)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[3]"
+            }
+          }
+        ],
+        "source_location": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml :: /article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[3]",
+        "verbatim_anchor": "(27/46)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[3]"
+        }
+      }
+    ],
+    "qualification_reason": "原表给出所选互斥比较组的直接结局分子及分母，可作为固定队列的合成失败标签掩蔽基准；这不估计研究中的实际失联频率。",
+    "missing_inputs": [],
+    "source_pointer": "audits/PMC9433850.audit.json#/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC13013832",
+    "audit_phase": "v3_original_26",
+    "two_direct_integer_pairs_available": true,
+    "complete_benchmark_qualified_and_executed": false,
+    "raw_D_execution_status": "applicable_missing_inputs",
+    "raw_arms": [
+      {
+        "group_id": "1",
+        "group_label": "Testosterone",
+        "group_role": "intervention",
+        "n_total": 134,
+        "y_success": 21,
+        "unit": "participant",
+        "endpoint": "Clinical pregnancy at 7 weeks",
+        "cohort": "Published efficacy analysis, including spontaneous conceptions and predefined no-stage pregnancy coding",
+        "derived_from_pct": false,
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[2]/p[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]",
+            "verbatim_anchor": "Testosterone (N = 134)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/p[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]"
+            }
+          }
+        ],
+        "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[2]/p[3]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]",
+        "verbatim_anchor": "21 (15.7)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/p[3]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]"
+        }
+      },
+      {
+        "group_id": "0",
+        "group_label": "Placebo",
+        "group_role": "control",
+        "n_total": 154,
+        "y_success": 23,
+        "unit": "participant",
+        "endpoint": "Clinical pregnancy at 7 weeks",
+        "cohort": "Published efficacy analysis, including spontaneous conceptions and predefined no-stage pregnancy coding",
+        "derived_from_pct": false,
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[2]/p[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[3]",
+            "verbatim_anchor": "Placebo (N = 154)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/p[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[3]"
+            }
+          }
+        ],
+        "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[2]/p[3]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[3]",
+        "verbatim_anchor": "23 (14.9)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/p[3]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[3]"
+        }
+      }
+    ],
+    "qualification_reason": "原表主结局n/y可作为报告值转录，但正文对未达阶段赋阴性且有退出者；缺少逐组区分结构性无事件与实际未观测结局的充分记录，尚不认证为全部已知失败的D1完整基准。",
+    "missing_inputs": [
+      "Reconcile outcome ascertainment of withdrawn participants separately from structural no-event coding for participants who did not reach IVF stages; the public aggregate does not identify these categories per arm."
+    ],
+    "source_pointer": "audits/PMC13013832.audit.json#/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC11532605",
+    "audit_phase": "v3_original_26",
+    "two_direct_integer_pairs_available": true,
+    "complete_benchmark_qualified_and_executed": true,
+    "raw_D_execution_status": "ready",
+    "raw_arms": [
+      {
+        "group_id": "1",
+        "group_label": "Male 40–44 years",
+        "group_role": "intervention",
+        "n_total": 3085,
+        "y_success": 708,
+        "unit": "oocyte_retrieval_cycle",
+        "endpoint": "Live birth",
+        "cohort": "Female 35–39, fresh IVF, male-factor infertility included",
+        "derived_from_pct": false,
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml :: /article[1]/body[1]/sec[3]/table-wrap[2]/table[1]/tbody[1]/tr[4]/td[4]",
+            "verbatim_anchor": "22.9 (708/3085)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/table-wrap[2]/table[1]/tbody[1]/tr[4]/td[4]"
+            }
+          }
+        ],
+        "group_role_note": "Formal focal exposure label only; paternal age is observed and not an assigned intervention.",
+        "source_location": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml :: /article[1]/body[1]/sec[3]/table-wrap[2]/table[1]/tbody[1]/tr[4]/td[4]",
+        "verbatim_anchor": "22.9 (708/3085)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/table-wrap[2]/table[1]/tbody[1]/tr[4]/td[4]"
+        }
+      },
+      {
+        "group_id": "0",
+        "group_label": "Male <35 years",
+        "group_role": "control",
+        "n_total": 1738,
+        "y_success": 469,
+        "unit": "oocyte_retrieval_cycle",
+        "endpoint": "Live birth",
+        "cohort": "Female 35–39, fresh IVF, male-factor infertility included",
+        "derived_from_pct": false,
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml :: /article[1]/body[1]/sec[3]/table-wrap[2]/table[1]/tbody[1]/tr[4]/td[2]",
+            "verbatim_anchor": "27.0 (469/1738)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/table-wrap[2]/table[1]/tbody[1]/tr[4]/td[2]"
+            }
+          }
+        ],
+        "group_role_note": "Formal reference-group label only, as specified by the authors; this is not a randomized control arm.",
+        "source_location": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml :: /article[1]/body[1]/sec[3]/table-wrap[2]/table[1]/tbody[1]/tr[4]/td[2]",
+        "verbatim_anchor": "27.0 (469/1738)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/76f634825e077cccdf591c5ad8a1fce8488e9d4e492604949f4b40283bb89911.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/table-wrap[2]/table[1]/tbody[1]/tr[4]/td[2]"
+        }
+      }
+    ],
+    "qualification_reason": "原表给出所选互斥比较组的直接结局分子及分母，可作为固定队列的合成失败标签掩蔽基准；这不估计研究中的实际失联频率。",
+    "missing_inputs": [],
+    "source_pointer": "audits/PMC11532605.audit.json#/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC13680382",
+    "audit_phase": "round1_supplement_9",
+    "two_direct_integer_pairs_available": true,
+    "complete_benchmark_qualified_and_executed": true,
+    "raw_D_execution_status": "ready",
+    "raw_arms": [
+      {
+        "group_id": "1",
+        "group_label": "Stag1 ASO 1 microinjection",
+        "group_role": "intervention",
+        "group_role_note": "Maternal/zygotic Stag1 knockdown antisense oligonucleotide 1 in Experiment #1 (Fig. 3E).",
+        "unit": "microinjected_embryo",
+        "endpoint": "blastocyst stage three days after ASO microinjection",
+        "cohort": "Day 3 cultured embryos in microinjection experiment #1 (Fig. 3E)",
+        "n_total": 14,
+        "y_success": 10,
+        "derived_from_pct": false,
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]",
+            "verbatim_anchor": "(not MI n = 16; Hprt n = 16; ASO1 n = 14; ASO2 n = 16).",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]"
+            }
+          }
+        ],
+        "source_location": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx :: Figure 3E!C4:G7",
+        "verbatim_anchor": "Not MI Hprt ASO Stag1 ASO 1 Stag1 ASO2 2-cell 0 1 1 0 Morula 1 4 3 3 Blastocyst 15 11 10 13",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx",
+          "format": "xlsx",
+          "sheet": "Figure 3E",
+          "cell_range": "C4:G7"
+        }
+      },
+      {
+        "group_id": "0",
+        "group_label": "Hprt ASO control microinjection",
+        "group_role": "control",
+        "group_role_note": "Control Hprt-targeting antisense oligonucleotide in Experiment #1 (Fig. 3E).",
+        "unit": "microinjected_embryo",
+        "endpoint": "blastocyst stage three days after ASO microinjection",
+        "cohort": "Day 3 cultured embryos in microinjection experiment #1 (Fig. 3E)",
+        "n_total": 16,
+        "y_success": 11,
+        "derived_from_pct": false,
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]",
+            "verbatim_anchor": "(not MI n = 16; Hprt n = 16; ASO1 n = 14; ASO2 n = 16).",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]"
+            }
+          }
+        ],
+        "source_location": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx :: Figure 3E!C4:G7",
+        "verbatim_anchor": "Not MI Hprt ASO Stag1 ASO 1 Stag1 ASO2 2-cell 0 1 1 0 Morula 1 4 3 3 Blastocyst 15 11 10 13",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx",
+          "format": "xlsx",
+          "sheet": "Figure 3E",
+          "cell_range": "C4:G7"
+        }
+      }
+    ],
+    "qualification_reason": "Main-text Fig. 3E caption directly prints Day 3 cohort denominators (Hprt n = 16; ASO1 n = 14) and MOESM6_ESM.xlsx ('Figure 3E'!E7,F7) directly prints integer blastocyst counts (11 and 10), enabling D1 failure-label masking stress testing; excluded from positive-claim collapse summary because primary claim direction is mixed/null for single-STAG1 depletion.",
+    "missing_inputs": [],
+    "source_pointer": "audits/PMC13680382.audit.json#/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC11759129",
+    "audit_phase": "v3_original_26",
+    "two_direct_integer_pairs_available": true,
+    "complete_benchmark_qualified_and_executed": true,
+    "raw_D_execution_status": "ready",
+    "raw_arms": [
+      {
+        "group_id": "1",
+        "group_label": "GnRH agonist protocol",
+        "group_role": "intervention",
+        "n_total": 202,
+        "y_success": 71,
+        "unit": "participant_per_started_cycle",
+        "endpoint": "Participant with live birth",
+        "cohort": "Observed safety set of participants who started ovarian stimulation",
+        "derived_from_pct": false,
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[1]",
+            "verbatim_anchor": "n = 202",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[1]"
+            }
+          }
+        ],
+        "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/tbody[1]/tr[13]/td[2]",
+        "verbatim_anchor": "71 (35.1)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/tbody[1]/tr[13]/td[2]"
+        }
+      },
+      {
+        "group_id": "0",
+        "group_label": "GnRH antagonist protocol",
+        "group_role": "control",
+        "n_total": 204,
+        "y_success": 59,
+        "unit": "participant_per_started_cycle",
+        "endpoint": "Participant with live birth",
+        "cohort": "Observed safety set of participants who started ovarian stimulation",
+        "derived_from_pct": false,
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[2]",
+            "verbatim_anchor": "n = 204",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[2]"
+            }
+          }
+        ],
+        "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/tbody[1]/tr[13]/td[3]",
+        "verbatim_anchor": "59 (28.9)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/tbody[1]/tr[13]/td[3]"
+        }
+      }
+    ],
+    "qualification_reason": "原表给出所选互斥比较组的直接结局分子及分母，可作为固定队列的合成失败标签掩蔽基准；这不估计研究中的实际失联频率。",
+    "missing_inputs": [],
+    "source_pointer": "audits/PMC11759129.audit.json#/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC10694400",
+    "audit_phase": "v3_original_26",
+    "two_direct_integer_pairs_available": true,
+    "complete_benchmark_qualified_and_executed": true,
+    "raw_D_execution_status": "ready",
+    "raw_arms": [
+      {
+        "group_id": "1",
+        "group_label": "Low overall blastocyst grade",
+        "group_role": "intervention",
+        "n_total": 2843,
+        "y_success": 858,
+        "unit": "embryo_transfer_cycle",
+        "endpoint": "Live birth",
+        "cohort": "Overall blastocyst grade, fresh and frozen single-blastocyst transfer cycles",
+        "derived_from_pct": false,
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[3]",
+            "verbatim_anchor": "Low (N = 2843)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[3]"
+            }
+          }
+        ],
+        "group_role_note": "Formal focal phenotype label only; this observational quality category is not an assigned intervention.",
+        "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[4]",
+        "verbatim_anchor": "858 (30.2%)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[4]"
+        }
+      },
+      {
+        "group_id": "0",
+        "group_label": "Good overall blastocyst grade",
+        "group_role": "control",
+        "n_total": 4386,
+        "y_success": 1946,
+        "unit": "embryo_transfer_cycle",
+        "endpoint": "Live birth",
+        "cohort": "Overall blastocyst grade, fresh and frozen single-blastocyst transfer cycles",
+        "derived_from_pct": false,
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[1]",
+            "verbatim_anchor": "Good (N = 4386)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[1]"
+            }
+          }
+        ],
+        "group_role_note": "Formal reference label as defined by the authors; this is not a randomized control arm.",
+        "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+        "verbatim_anchor": "1946 (44.4%)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]"
+        }
+      }
+    ],
+    "qualification_reason": "原表给出所选互斥比较组的直接结局分子及分母，可作为固定队列的合成失败标签掩蔽基准；这不估计研究中的实际失联频率。",
+    "missing_inputs": [],
+    "source_pointer": "audits/PMC10694400.audit.json#/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC9627811",
+    "audit_phase": "v3_original_26",
+    "two_direct_integer_pairs_available": true,
+    "complete_benchmark_qualified_and_executed": true,
+    "raw_D_execution_status": "ready",
+    "raw_arms": [
+      {
+        "group_id": "1",
+        "group_label": "SBP <119.5 mmHg",
+        "group_role": "control",
+        "group_role_note": "Formal focal/reference role required by the v2 interface for an observational comparison; it is not a randomized treatment assignment or a causal effect.",
+        "n_total": 1797,
+        "y_success": 1133,
+        "unit": "participant",
+        "endpoint": "live_birth_delivery",
+        "cohort": "Fresh embryo transfer; low-SBP stratum",
+        "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/tbody[1]/tr[7]/td[2]",
+        "verbatim_anchor": "63.05 (1133/1797)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/tbody[1]/tr[7]/td[2]"
+        },
+        "derived_from_pct": false,
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/tbody[1]/tr[7]/td[2]",
+            "verbatim_anchor": "63.05 (1133/1797)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/tbody[1]/tr[7]/td[2]"
+            }
+          },
+          {
+            "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/thead[1]/tr[1]/th[2]",
+            "verbatim_anchor": "SBP < 119.5 mmHg (n = 1797)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/thead[1]/tr[1]/th[2]"
+            }
+          }
+        ]
+      },
+      {
+        "group_id": "0",
+        "group_label": "119.5 ≤ SBP <140 mmHg",
+        "group_role": "intervention",
+        "group_role_note": "Formal focal/reference role required by the v2 interface for an observational comparison; it is not a randomized treatment assignment or a causal effect.",
+        "n_total": 621,
+        "y_success": 354,
+        "unit": "participant",
+        "endpoint": "live_birth_delivery",
+        "cohort": "Fresh embryo transfer; high-normal-SBP stratum",
+        "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/tbody[1]/tr[7]/td[3]",
+        "verbatim_anchor": "57.00 (354/621)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/tbody[1]/tr[7]/td[3]"
+        },
+        "derived_from_pct": false,
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/tbody[1]/tr[7]/td[3]",
+            "verbatim_anchor": "57.00 (354/621)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/tbody[1]/tr[7]/td[3]"
+            }
+          },
+          {
+            "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/thead[1]/tr[1]/th[3]",
+            "verbatim_anchor": "119.5 ≤ SBP < 140 mmHg (n = 621)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/thead[1]/tr[1]/th[3]"
+            }
+          }
+        ]
+      }
+    ],
+    "qualification_reason": "The directly printed Table VI SBP live-birth n/N pairs provide a two-group finite-cohort benchmark for synthetic D1 masking. Its low-minus-high sign is distinct from the author claim that higher BP predicts poorer outcome. No outcome-by-missing-phenotype inputs support D2.",
+    "missing_inputs": [],
+    "source_pointer": "audits/PMC9627811.audit.json#/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC8217501",
+    "audit_phase": "round2_supplement_9",
+    "two_direct_integer_pairs_available": true,
+    "complete_benchmark_qualified_and_executed": true,
+    "raw_D_execution_status": "ready",
+    "raw_arms": [
+      {
+        "group_id": "1",
+        "group_label": "129/Sv-J-eGFP+ ahES, normal Pb2/2pn",
+        "group_role": "intervention",
+        "group_role_note": "First normal-Pb2/2pn ahES row is retained as intervention; no reversal to manufacture a positive contrast.",
+        "n_total": 132,
+        "y_success": 0,
+        "unit": "embryo",
+        "endpoint": "pups obtained per two-cell embryo transferred",
+        "cohort": "Supplementary Dataset 4c row 3",
+        "derived_from_pct": false,
+        "additional_evidence": [
+          {
+            "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!A11",
+            "verbatim_anchor": "§oviductal embryo transfer (ET) was at the 2-cell stage",
+            "source_evidence": {
+              "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+              "format": "xlsx",
+              "sheet": "Supplementary_Dataset_4c",
+              "cell_range": "A11"
+            }
+          },
+          {
+            "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!A2:H2",
+            "verbatim_anchor": "Donor No. Pb2, 2pn* abnormal* 2-cell ET§ pregnant implants pups",
+            "source_evidence": {
+              "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+              "format": "xlsx",
+              "sheet": "Supplementary_Dataset_4c",
+              "cell_range": "A2:H2"
+            }
+          }
+        ],
+        "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!A3:H3",
+        "verbatim_anchor": "129/Sv-J-eGFP+ ahES 171 132 0 132 5/6 24 0",
+        "source_evidence": {
+          "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+          "format": "xlsx",
+          "sheet": "Supplementary_Dataset_4c",
+          "cell_range": "A3:H3"
+        }
+      },
+      {
+        "group_id": "0",
+        "group_label": "129/Sv-J-eGFP+/- ICSI",
+        "group_role": "control",
+        "group_role_note": "ICSI is the comparator under the same Table 4c transfer-to-pups definition.",
+        "n_total": 32,
+        "y_success": 18,
+        "unit": "embryo",
+        "endpoint": "pups obtained per two-cell embryo transferred",
+        "cohort": "Supplementary Dataset 4c row 7",
+        "derived_from_pct": false,
+        "additional_evidence": [
+          {
+            "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!A11",
+            "verbatim_anchor": "§oviductal embryo transfer (ET) was at the 2-cell stage",
+            "source_evidence": {
+              "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+              "format": "xlsx",
+              "sheet": "Supplementary_Dataset_4c",
+              "cell_range": "A11"
+            }
+          },
+          {
+            "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!A2:H2",
+            "verbatim_anchor": "Donor No. Pb2, 2pn* abnormal* 2-cell ET§ pregnant implants pups",
+            "source_evidence": {
+              "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+              "format": "xlsx",
+              "sheet": "Supplementary_Dataset_4c",
+              "cell_range": "A2:H2"
+            }
+          }
+        ],
+        "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!A7:H7",
+        "verbatim_anchor": "129/Sv-J-eGFP+/- ICSI¶ 32 32 0 32 3/4 24 18",
+        "source_evidence": {
+          "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+          "format": "xlsx",
+          "sheet": "Supplementary_Dataset_4c",
+          "cell_range": "A7:H7"
+        }
+      }
+    ],
+    "qualification_reason": "D1 can be evaluated for the complete reported ahES+ normal-Pb2/2pn versus ICSI embryo-to-pups benchmark, keeping intervention/control orientation. Its contrast is nonpositive, so a positive-direction-loss threshold is undefined. D2 is only partially specified: the ICSI pup count and eGFP-positive offspring count are direct, but F and u are not directly reported.",
+    "missing_inputs": [
+      "D2: direct F_neg count of transferred embryos without pups",
+      "D2: direct u_unknown_in_S count among the ICSI pups",
+      "D2: known phenotype-positive/negative counts among unsuccessful transferred embryos"
+    ],
+    "source_pointer": "audits/PMC8217501.audit.json#/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC12137813",
+    "audit_phase": "v3_original_26",
+    "two_direct_integer_pairs_available": true,
+    "complete_benchmark_qualified_and_executed": true,
+    "raw_D_execution_status": "ready",
+    "raw_arms": [
+      {
+        "group_id": "1",
+        "group_label": "Clindamycin/LACTIN-V (CLLA)",
+        "group_role": "intervention",
+        "group_role_note": "Treatment role is taken from the randomized allocation described in the article.",
+        "n_total": 94,
+        "y_success": 39,
+        "unit": "participant",
+        "endpoint": "clinical_pregnancy_week_7_9",
+        "cohort": "mITT CLLA arm",
+        "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]",
+        "verbatim_anchor": "39 (41%)42% (32–52%)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]"
+        },
+        "derived_from_pct": false,
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]",
+            "verbatim_anchor": "Clindamycin/LACTIN-V (N = 94)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]"
+            }
+          },
+          {
+            "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[4]/sec[3]/p[1]",
+            "verbatim_anchor": "The first active treatment arm (CLLA)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[4]/sec[3]/p[1]"
+            }
+          }
+        ]
+      },
+      {
+        "group_id": "0",
+        "group_label": "Placebo/Placebo (PLPL)",
+        "group_role": "control",
+        "group_role_note": "Treatment role is taken from the randomized allocation described in the article.",
+        "n_total": 84,
+        "y_success": 38,
+        "unit": "participant",
+        "endpoint": "clinical_pregnancy_week_7_9",
+        "cohort": "mITT PLPL arm",
+        "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[4]",
+        "verbatim_anchor": "38 (45%)45% (35–56%)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[4]"
+        },
+        "derived_from_pct": false,
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[4]",
+            "verbatim_anchor": "Placebo/Placebo (N = 84)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[4]"
+            }
+          },
+          {
+            "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[4]/sec[3]/p[3]",
+            "verbatim_anchor": "the inactive treatment arm (PLPL)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[4]/sec[3]/p[3]"
+            }
+          }
+        ]
+      }
+    ],
+    "qualification_reason": "Two directly reported mITT clinical-pregnancy benchmarks are available. This is a synthetic hidden-failure stress test of reported transferred-patient outcomes, not an attribution of original exclusions to failure. The author primary claim is null.",
+    "missing_inputs": [],
+    "source_pointer": "audits/PMC12137813.audit.json#/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC9831660",
+    "audit_phase": "v3_original_26",
+    "two_direct_integer_pairs_available": true,
+    "complete_benchmark_qualified_and_executed": true,
+    "raw_D_execution_status": "ready",
+    "raw_arms": [
+      {
+        "group_id": "1",
+        "group_label": "Recipients of pre-vaccination donor oocytes",
+        "group_role": "control",
+        "group_role_note": "Formal focal/reference role required by the v2 interface for an observational comparison; it is not a randomized treatment assignment or a causal effect.",
+        "n_total": 55,
+        "y_success": 31,
+        "unit": "recipient",
+        "endpoint": "clinical_pregnancy_as_reported",
+        "cohort": "Fresh single-blastocyst transfer, pre-vaccination donor-oocyte group",
+        "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]",
+        "verbatim_anchor": "31/55 (56%)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]"
+        },
+        "derived_from_pct": false,
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]",
+            "verbatim_anchor": "31/55 (56%)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]"
+            }
+          },
+          {
+            "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table-wrap-foot[1]",
+            "verbatim_anchor": "The women included in the pre- and post- vaccination groups were different.",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table-wrap-foot[1]"
+            }
+          }
+        ]
+      },
+      {
+        "group_id": "0",
+        "group_label": "Recipients of post-vaccination donor oocytes",
+        "group_role": "intervention",
+        "group_role_note": "Formal focal/reference role required by the v2 interface for an observational comparison; it is not a randomized treatment assignment or a causal effect.",
+        "n_total": 55,
+        "y_success": 25,
+        "unit": "recipient",
+        "endpoint": "clinical_pregnancy_as_reported",
+        "cohort": "Fresh single-blastocyst transfer, post-vaccination donor-oocyte group",
+        "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[4]",
+        "verbatim_anchor": "25/55 (45%)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[4]"
+        },
+        "derived_from_pct": false,
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[4]",
+            "verbatim_anchor": "25/55 (45%)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[4]"
+            }
+          },
+          {
+            "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table-wrap-foot[1]",
+            "verbatim_anchor": "The women included in the pre- and post- vaccination groups were different.",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table-wrap-foot[1]"
+            }
+          }
+        ]
+      }
+    ],
+    "qualification_reason": "Table 5 reports direct n/N clinical-pregnancy counts for two separate recipient groups. Synthetic D1 masking can use that reported outcome cohort; it does not assert vaccine benefit or identify unmeasured recipient vaccination status.",
+    "missing_inputs": [],
+    "source_pointer": "audits/PMC9831660.audit.json#/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC11564097",
+    "audit_phase": "v3_original_26",
+    "two_direct_integer_pairs_available": true,
+    "complete_benchmark_qualified_and_executed": false,
+    "raw_D_execution_status": "applicable_missing_inputs",
+    "raw_arms": [
+      {
+        "group_id": "1",
+        "group_label": "iDAScore",
+        "group_role": "intervention",
+        "group_role_note": "Treatment role is taken from the randomized allocation described in the article.",
+        "n_total": 533,
+        "y_success": 248,
+        "unit": "randomized_participant",
+        "endpoint": "clinical_pregnancy_with_fetal_heartbeat_week_7_9",
+        "cohort": "Published Table 2 ITT arm; completeness unresolved",
+        "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+        "verbatim_anchor": "248 of 533 (46.5%) (42.2%–50.9%)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]"
+        },
+        "derived_from_pct": false,
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+            "verbatim_anchor": "248 of 533 (46.5%) (42.2%–50.9%)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]"
+            }
+          },
+          {
+            "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[4]/sec[2]/p[4]",
+            "verbatim_anchor": "If the patient was randomized into the study arm",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[4]/sec[2]/p[4]"
+            }
+          }
+        ]
+      },
+      {
+        "group_id": "0",
+        "group_label": "Standard morphology",
+        "group_role": "control",
+        "group_role_note": "Treatment role is taken from the randomized allocation described in the article.",
+        "n_total": 533,
+        "y_success": 257,
+        "unit": "randomized_participant",
+        "endpoint": "clinical_pregnancy_with_fetal_heartbeat_week_7_9",
+        "cohort": "Published Table 2 ITT control arm; completeness unresolved",
+        "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[3]",
+        "verbatim_anchor": "257 of 533 (48.2%) (43.9%–52.6%)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[3]"
+        },
+        "derived_from_pct": false,
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[3]",
+            "verbatim_anchor": "257 of 533 (48.2%) (43.9%–52.6%)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[3]"
+            }
+          },
+          {
+            "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[4]/sec[2]/p[4]",
+            "verbatim_anchor": "If the patient was randomized into the control arm",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[4]/sec[2]/p[4]"
+            }
+          }
+        ]
+      }
+    ],
+    "qualification_reason": "D1 is conceptually relevant and the reported ITT n/y pairs are transcribed. However, the reviewed text does not establish whether all ITT non-successes are observed failures or include unmeasured/imputed outcomes. A complete known-outcome benchmark is not asserted.",
+    "missing_inputs": [
+      "Arm-specific measured versus unmeasured primary outcomes in the selected ITT population.",
+      "Explicit treatment of missing/untransferred cases establishing that every n-y benchmark record is a known failure; no subtraction is transcribed as a source count."
+    ],
+    "source_pointer": "audits/PMC11564097.audit.json#/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC8872833",
+    "audit_phase": "v3_original_26",
+    "two_direct_integer_pairs_available": true,
+    "complete_benchmark_qualified_and_executed": true,
+    "raw_D_execution_status": "ready",
+    "raw_arms": [
+      {
+        "group_id": "1",
+        "group_label": "Unvaccinated",
+        "group_role": "control",
+        "group_role_note": "Formal focal/reference role required by the v2 interface for an observational comparison; it is not a randomized treatment assignment or a causal effect.",
+        "n_total": 133,
+        "y_success": 44,
+        "unit": "embryo_transfer_cycle",
+        "endpoint": "clinical_pregnancy_intrauterine_gestational_sac",
+        "cohort": "Fresh-transfer subgroup; unvaccinated",
+        "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/tbody[1]/tr[41]/td[2]",
+        "verbatim_anchor": "44.0 (33.1)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/tbody[1]/tr[41]/td[2]"
+        },
+        "derived_from_pct": false,
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]",
+            "verbatim_anchor": "Unvaccinated (N=133)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]"
+            }
+          },
+          {
+            "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]",
+            "verbatim_anchor": "Unvaccinated (N=133)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]"
+            }
+          }
+        ]
+      },
+      {
+        "group_id": "0",
+        "group_label": "Vaccinated",
+        "group_role": "intervention",
+        "group_role_note": "Formal focal/reference role required by the v2 interface for an observational comparison; it is not a randomized treatment assignment or a causal effect.",
+        "n_total": 128,
+        "y_success": 42,
+        "unit": "embryo_transfer_cycle",
+        "endpoint": "clinical_pregnancy_intrauterine_gestational_sac",
+        "cohort": "Fresh-transfer subgroup; vaccinated",
+        "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/tbody[1]/tr[41]/td[3]",
+        "verbatim_anchor": "42.0 (32.8)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/tbody[1]/tr[41]/td[3]"
+        },
+        "derived_from_pct": false,
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[3]",
+            "verbatim_anchor": "Vaccinated (N=128)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[3]"
+            }
+          },
+          {
+            "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[3]",
+            "verbatim_anchor": "Vaccinated (N=128)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[3]"
+            }
+          }
+        ]
+      }
+    ],
+    "qualification_reason": "The reported fresh-transfer clinical-pregnancy counts and valid-data denominators provide a D1 synthetic benchmark; no-imputation handling is explicit. Missing baseline covariates in regression are not failed clinical outcomes.",
+    "missing_inputs": [],
+    "source_pointer": "audits/PMC8872833.audit.json#/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC13009206",
+    "audit_phase": "round3_supplement_9",
+    "two_direct_integer_pairs_available": true,
+    "complete_benchmark_qualified_and_executed": true,
+    "raw_D_execution_status": "ready",
+    "raw_arms": [
+      {
+        "group_id": "1",
+        "group_label": "Tyr gRNA1 (higher predicted precision)",
+        "group_role": "intervention",
+        "group_role_note": "Operational comparison roles between two active CRISPR guides; gRNA9 is not untreated or randomized control.",
+        "unit": "recovered_E11.5_embryo",
+        "endpoint": "Author-reported no retinal pigmentation",
+        "cohort": "Tyr-edited E11.5 embryos recovered after transfer; distinct from Fgf10 and pooled blastocyst cohorts",
+        "n_total": 8,
+        "y_success": 5,
+        "derived_from_pct": false,
+        "source_location": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/body/sec[2]/sec[3]/p[2]",
+        "verbatim_anchor": "For gRNA1, five of eight embryos exhibited no pigmentation, one showed partial pigmentation, and two displayed full pigmentation.",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+          "format": "jats_xml",
+          "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+        }
+      },
+      {
+        "group_id": "0",
+        "group_label": "Tyr gRNA9 (comparison guide)",
+        "group_role": "control",
+        "group_role_note": "Operational comparison roles between two active CRISPR guides; gRNA9 is not untreated or randomized control.",
+        "unit": "recovered_E11.5_embryo",
+        "endpoint": "Author-reported no retinal pigmentation",
+        "cohort": "Tyr-edited E11.5 embryos recovered after transfer; distinct from Fgf10 and pooled blastocyst cohorts",
+        "n_total": 8,
+        "y_success": 5,
+        "derived_from_pct": false,
+        "source_location": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/body/sec[2]/sec[3]/p[2]",
+        "verbatim_anchor": "For gRNA9, all eight embryos exhibited high editing efficiencies approaching 100%, among which five showed no pigmentation and three showed partial pigmentation.",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+          "format": "jats_xml",
+          "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+        }
+      }
+    ],
+    "qualification_reason": "D1 is an explicitly scoped descriptive pigmentation benchmark among recovered E11.5 embryos. D2 lacks a directly enumerated failed-outcome cohort and its phenotype ascertainment. Positive precision-claim collapse is ineligible.",
+    "missing_inputs": [],
+    "source_pointer": "audits/PMC13009206.audit.json#/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC13153255",
+    "audit_phase": "round3_supplement_9",
+    "two_direct_integer_pairs_available": true,
+    "complete_benchmark_qualified_and_executed": true,
+    "raw_D_execution_status": "ready",
+    "raw_arms": [
+      {
+        "group_id": "1",
+        "group_label": "mzKO",
+        "group_role": "intervention",
+        "group_role_note": "Genetic maternal/zygotic loss-of-function group; negative claim direction is retained.",
+        "n_total": 39,
+        "y_success": 0,
+        "unit": "embryo",
+        "endpoint": "blastocyst morphology at 96 hours post-insemination",
+        "cohort": "same IVF genotype cohort followed across time",
+        "derived_from_pct": false,
+        "source_location": "downloads_full/objects/ef8eb77931163b524c75a2ce28c778adc872c560848c6e95711c77bd455b7555.xlsx :: Fig. 4r!A30:I30",
+        "verbatim_anchor": "mzKO 96hpi 0 9 12 4 0 0 14",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/ef8eb77931163b524c75a2ce28c778adc872c560848c6e95711c77bd455b7555.xlsx",
+          "format": "xlsx",
+          "sheet": "Fig. 4r",
+          "cell_range": "A30:I30"
+        },
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/b0c3dd6decef1d5f810edff278587642f861f935fd0115638743b8be7a269116.xml :: /article/body/sec[2]/sec[6]/p[1]/fig/caption/p",
+            "verbatim_anchor": "26 (CTR), 55 (matKO), 28 (patKO), and 39 (mzKO) embryos were analyzed.",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/b0c3dd6decef1d5f810edff278587642f861f935fd0115638743b8be7a269116.xml",
+              "format": "jats_xml",
+              "xpath": "/article/body/sec[2]/sec[6]/p[1]/fig/caption/p"
+            }
+          }
+        ]
+      },
+      {
+        "group_id": "0",
+        "group_label": "CTR",
+        "group_role": "control",
+        "group_role_note": "Genetic control group; negative claim direction is retained.",
+        "n_total": 26,
+        "y_success": 23,
+        "unit": "embryo",
+        "endpoint": "blastocyst morphology at 96 hours post-insemination",
+        "cohort": "same IVF genotype cohort followed across time",
+        "derived_from_pct": false,
+        "source_location": "downloads_full/objects/ef8eb77931163b524c75a2ce28c778adc872c560848c6e95711c77bd455b7555.xlsx :: Fig. 4r!A5:I5",
+        "verbatim_anchor": "CTR 96hpi 0 0 0 1 23 0 2",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/ef8eb77931163b524c75a2ce28c778adc872c560848c6e95711c77bd455b7555.xlsx",
+          "format": "xlsx",
+          "sheet": "Fig. 4r",
+          "cell_range": "A5:I5"
+        },
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/b0c3dd6decef1d5f810edff278587642f861f935fd0115638743b8be7a269116.xml :: /article/body/sec[2]/sec[6]/p[1]/fig/caption/p",
+            "verbatim_anchor": "26 (CTR), 55 (matKO), 28 (patKO), and 39 (mzKO) embryos were analyzed.",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/b0c3dd6decef1d5f810edff278587642f861f935fd0115638743b8be7a269116.xml",
+              "format": "jats_xml",
+              "xpath": "/article/body/sec[2]/sec[6]/p[1]/fig/caption/p"
+            }
+          }
+        ]
+      }
+    ],
+    "qualification_reason": "D1 executes the printed mzKO versus CTR 96 hpi blastocyst contrast as a negative-claim diagnostic. D2 is relevant to selection of morphologically normal embryos, but destructive continuous histone measurements do not supply a binary phenotype rule, a shared later-outcome cohort, or measured/unmeasured phenotype counts in failed embryos.",
+    "missing_inputs": [
+      "D2 binary phenotype definition",
+      "D2 common outcome-positive and outcome-negative cohort totals",
+      "D2 phenotype measurement counts among failed embryos"
+    ],
+    "source_pointer": "audits/PMC13153255.audit.json#/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC13065755",
+    "audit_phase": "round3_supplement_9",
+    "two_direct_integer_pairs_available": true,
+    "complete_benchmark_qualified_and_executed": true,
+    "raw_D_execution_status": "ready",
+    "raw_arms": [
+      {
+        "group_id": "1",
+        "group_label": "Validation metabolic score 3",
+        "group_role": "intervention",
+        "group_role_note": "Operational higher-score comparison role required by the fixed schema; not an assigned intervention or causal control group.",
+        "n_total": 40,
+        "y_success": 33,
+        "unit": "embryo",
+        "endpoint": "clinical pregnancy at 30 days after single-blastocyst transfer",
+        "cohort": "prospective validation cohort",
+        "derived_from_pct": false,
+        "source_location": "downloads_full/objects/7e91ca19b44374261487ca54f1517dc2eca352d763f71aa8ee30f9bb8bdcabe4.xlsx :: Figure 7f!A2:D2",
+        "verbatim_anchor": "3 33 29 40",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/7e91ca19b44374261487ca54f1517dc2eca352d763f71aa8ee30f9bb8bdcabe4.xlsx",
+          "format": "xlsx",
+          "sheet": "Figure 7f",
+          "cell_range": "A2:D2"
+        }
+      },
+      {
+        "group_id": "0",
+        "group_label": "Validation metabolic score 0",
+        "group_role": "control",
+        "group_role_note": "Operational lower-score comparison role required by the fixed schema; not an assigned intervention or causal control group.",
+        "n_total": 8,
+        "y_success": 0,
+        "unit": "embryo",
+        "endpoint": "clinical pregnancy at 30 days after single-blastocyst transfer",
+        "cohort": "prospective validation cohort",
+        "derived_from_pct": false,
+        "source_location": "downloads_full/objects/7e91ca19b44374261487ca54f1517dc2eca352d763f71aa8ee30f9bb8bdcabe4.xlsx :: Figure 7f!A5:D5",
+        "verbatim_anchor": "0 0 0 8",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/7e91ca19b44374261487ca54f1517dc2eca352d763f71aa8ee30f9bb8bdcabe4.xlsx",
+          "format": "xlsx",
+          "sheet": "Figure 7f",
+          "cell_range": "A5:D5"
+        }
+      }
+    ],
+    "qualification_reason": "D1 is a descriptive validation-score-3 versus score-0 clinical-pregnancy stress test, not a test of AUC or a treatment-effect claim. D2 is not applicable to these measured metabolic scores because individual values and outcome labels are available in both outcome groups; destructive molecular phenotype missingness is not asserted.",
+    "missing_inputs": [],
+    "source_pointer": "audits/PMC13065755.audit.json#/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC13737210",
+    "audit_phase": "round3_supplement_9",
+    "two_direct_integer_pairs_available": true,
+    "complete_benchmark_qualified_and_executed": true,
+    "raw_D_execution_status": "ready",
+    "raw_arms": [
+      {
+        "group_id": "1",
+        "group_label": "CMRL1066 with 10% FBS and 10% HCS",
+        "group_role": "intervention",
+        "group_role_note": "Audit-defined descriptive benchmark role, not a randomized primary trial assignment.",
+        "unit": "embryo-origin culture",
+        "endpoint": "eYS formation",
+        "cohort": "Supplementary Data1 matched-supplement basal-medium formulations",
+        "n_total": 312,
+        "y_success": 148,
+        "derived_from_pct": false,
+        "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F3",
+        "verbatim_anchor": "47.4 (148/312)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+          "format": "xlsx",
+          "sheet": "Sheet1",
+          "cell_range": "F3"
+        }
+      },
+      {
+        "group_id": "0",
+        "group_label": "DMEM/F12 with 10% FBS and 10% HCS",
+        "group_role": "control",
+        "group_role_note": "Audit-defined descriptive benchmark role, not a randomized primary trial assignment.",
+        "unit": "embryo-origin culture",
+        "endpoint": "eYS formation",
+        "cohort": "Supplementary Data1 matched-supplement basal-medium formulations",
+        "n_total": 16,
+        "y_success": 4,
+        "derived_from_pct": false,
+        "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F26",
+        "verbatim_anchor": "25 （4/16）",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+          "format": "xlsx",
+          "sheet": "Sheet1",
+          "cell_range": "F26"
+        }
+      }
+    ],
+    "qualification_reason": "D1 uses a post-hoc descriptive contrast between matched supplement formulations: CMRL1066 row3 versus DMEM/F12 row26. Both have identical supplementary components. D2 remains incomplete despite explicit morphology-based selection.",
+    "missing_inputs": [
+      "D2: selected and failed embryo-phenotype counts"
+    ],
+    "source_pointer": "audits/PMC13737210.audit.json#/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC12828018",
+    "audit_phase": "round3_supplement_9",
+    "two_direct_integer_pairs_available": true,
+    "complete_benchmark_qualified_and_executed": true,
+    "raw_D_execution_status": "ready",
+    "raw_arms": [
+      {
+        "group_id": "1",
+        "group_label": "CPI",
+        "group_role": "intervention",
+        "group_role_note": "CPI-455 treatment",
+        "n_total": 108,
+        "y_success": 55,
+        "unit": "embryo",
+        "endpoint": "mouse live birth per transferred embryo, literal Table1 counts",
+        "cohort": "mouse blastocyst transfer Table1",
+        "derived_from_pct": false,
+        "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[3]",
+        "verbatim_anchor": "CPI10866 (100%)55b (50.93%)55e (50.93%)0 (0)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+          "format": "jats_xml",
+          "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[3]"
+        },
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table-wrap-foot/p",
+            "verbatim_anchor": "The live birth rate is calculated as the number of live births divided by the total number of embryos transferred.",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+              "format": "jats_xml",
+              "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table-wrap-foot/p"
+            }
+          }
+        ]
+      },
+      {
+        "group_id": "0",
+        "group_label": "IVF",
+        "group_role": "control",
+        "group_role_note": "IVF control; displayed denominator/rate discrepancy remains unresolved",
+        "n_total": 198,
+        "y_success": 63,
+        "unit": "embryo",
+        "endpoint": "mouse live birth per transferred embryo, literal Table1 counts",
+        "cohort": "mouse blastocyst transfer Table1",
+        "derived_from_pct": false,
+        "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]",
+        "verbatim_anchor": "IVF1981110 (90.90%)65 (36.11%)63 (35.00%)2 (1.11%)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+          "format": "jats_xml",
+          "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]"
+        },
+        "additional_evidence": [
+          {
+            "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table-wrap-foot/p",
+            "verbatim_anchor": "The live birth rate is calculated as the number of live births divided by the total number of embryos transferred.",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+              "format": "jats_xml",
+              "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table-wrap-foot/p"
+            }
+          }
+        ]
+      }
+    ],
+    "qualification_reason": "D1 executes the literal printed mouse CPI live-birth 55/108 versus IVF 63/198 comparison conditionally. The IVF denominator/percentage definition is unresolved; positiveclaim_candidate_pending_adjudication is excluded from positive-claim-collapse aggregation. D2 lacks a shared embryo cohort linking a binary measured phenotype to success/failure: histone assays are destructive and the article explicitly requests same-embryo epigenetic/clinical data.",
+    "missing_inputs": [
+      "D2 shared phenotype/outcome cohort",
+      "D2 binary phenotype measurement rule",
+      "D2 measured/unmeasured phenotype counts among failed embryos"
+    ],
+    "source_pointer": "audits/PMC12828018.audit.json#/operator_inputs/operator_D_selection_and_missing_phenotype"
+  }
+]

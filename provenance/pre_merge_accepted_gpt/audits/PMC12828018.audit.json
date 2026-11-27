@@ -1,0 +1,1408 @@
+{
+  "paper_id": "10.1038/s41467-025-67560-4",
+  "metadata": {
+    "pmcid": "PMC12828018",
+    "doi": "10.1038/s41467-025-67560-4",
+    "title": "Crosstalk between H3K4me3 and oxidative stress is a potential target for the improvement of ART-derived embryos",
+    "journal": "Nature Communications",
+    "year": 2025,
+    "species": "mouse",
+    "frozen_sampling_species": "mouse",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "primary_claim_direction": "positive",
+    "primary_claim_verbatim": "CPI-455 and NMN improved the rates of birth and live-birth to similar levels",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]",
+      "verbatim_anchor": "CPI-455 and NMN improved the rates of birth and live-birth to similar levels",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[5]/p[8]"
+      }
+    },
+    "claim_direction_note": "The frozen mouse stratum is retained. Primary mouse embryo-transfer counts and separate human clinical/laboratory cohorts are both documented without pooling species or units. The primary CPI-455 claim is positive. The printed mouse IVF denominator and displayed birth percentages are unresolved; D1 uses literal 55/108 versus 63/198 only as a conditional benchmark, ineligible for positive-claim-collapse aggregation pending denominator adjudication.",
+    "audit_scope_note": "The frozen mouse stratum is retained. Primary mouse embryo-transfer counts and separate human clinical/laboratory cohorts are both documented without pooling species or units. The primary CPI-455 claim is positive. The printed mouse IVF denominator and displayed birth percentages are unresolved; D1 uses literal 55/108 versus 63/198 only as a conditional benchmark, ineligible for positive-claim-collapse aggregation pending denominator adjudication. All numeric workbook sheets were inspected: 41467_2025_67560_MOESM4_ESM.xlsx :: Figure 2; 41467_2025_67560_MOESM4_ESM.xlsx :: Figure 3; 41467_2025_67560_MOESM4_ESM.xlsx :: Figure 5; 41467_2025_67560_MOESM4_ESM.xlsx :: Figure 6; 41467_2025_67560_MOESM4_ESM.xlsx :: Supplementary Figure 2; 41467_2025_67560_MOESM4_ESM.xlsx :: Supplementary Figure 3; 41467_2025_67560_MOESM4_ESM.xlsx :: Supplementary Figure 5; 41467_2025_67560_MOESM4_ESM.xlsx :: Supplementary Figure 6; 41467_2025_67560_MOESM4_ESM.xlsx :: Supplementary Figure 7; 41467_2025_67560_MOESM4_ESM.xlsx :: Supplementary Figure 8. Supplementary PDF scope: 41467_2025_67560_MOESM1_ESM.pdf :: PDF pp.1–17 Supplementary Figures1–8: developmental percentages, molecular/cell measurements and assay illustrations; pp.18–19 Supplementary Table1 directly printed human pre/post-PSM transfer counts; p.20 Table2 regression; p.21 Table3 human laboratory sampling Ns (MI oocytes distinguished from embryos); pp.22–26 medium/antibody/primer/sequencing tables. No same-embryo phenotype-by-failure table or mouse recipient-level transfer linkage..",
+    "source_files": [
+      {
+        "path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+        "sha256": "7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac",
+        "original_filename": "PMC12828018.1.xml",
+        "role": "article_fulltext"
+      },
+      {
+        "path": "downloads_full/objects/f7989acae07487377763b6cfe9e688b8367b647fb0b4692a531db214b2673945.xlsx",
+        "sha256": "f7989acae07487377763b6cfe9e688b8367b647fb0b4692a531db214b2673945",
+        "original_filename": "41467_2025_67560_MOESM4_ESM.xlsx",
+        "role": "numeric_supplement"
+      },
+      {
+        "path": "supplemental_fetched_objects/6eaa7f163f1f565ab002707f42322258b7a8527eb4a7d7777695557005ef0f7e.pdf",
+        "sha256": "6eaa7f163f1f565ab002707f42322258b7a8527eb4a7d7777695557005ef0f7e",
+        "original_filename": "41467_2025_67560_MOESM1_ESM.pdf",
+        "role": "supplemental_fetched_source"
+      }
+    ],
+    "coding_provenance": {
+      "method": "AI-assisted whole-JATS, complete numeric-workbook and relevant supplementary-PDF review; deterministic literal source replay",
+      "independent_human_review_completed": false,
+      "frozen_rules_changed": false
+    },
+    "species_verification": {
+      "status": "target_species_confirmed",
+      "actual_species": "mouse and human",
+      "cohort_scope": "Frozen sampling species mouse retained. Mouse transfer Table1 and human retrospective single-transfer Supplementary Table1/assay Table3 are explicitly separate.",
+      "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/caption/p",
+      "verbatim_anchor": "Pregnancy outcomes following the transplantation of mouse blastocysts subjected to different treatments",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/caption/p"
+      }
+    }
+  },
+  "checklist_audit": [
+    {
+      "item_id": 1,
+      "item_name": "source_and_version",
+      "status": "reported",
+      "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[4]/sec[21]/p",
+      "verbatim_anchor": "All the experiments carried out in human gametes and embryos were approved by the Ethic Committee of Reproductive Medicine of Reproductive Hospital",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[21]/p"
+      },
+      "deficiency_note": "JATS, complete source workbook and full supplementary-information PDF are hashed; human and mouse sources are distinguished."
+    },
+    {
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]",
+      "verbatim_anchor": "IVF1981110 (90.90%)65 (36.11%)63 (35.00%)2 (1.11%)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]"
+      },
+      "deficiency_note": "Transferred embryos, recipients, pregnant recipients and births are separate units; per-recipient embryo outcome linkage is not supplied."
+    },
+    {
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[4]/sec[4]/p[1]",
+      "verbatim_anchor": "This was a retrospective cohort study based on data collected from the Reproductive Hospital of Shandong University. We investigated the embryo development",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[4]/p[1]"
+      },
+      "deficiency_note": "Mouse transfer totals and human flow exclusions are direct. Pre-transfer mouse candidates and linked embryo-level loss trajectories are not fully enumerated."
+    },
+    {
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule",
+      "status": "reported",
+      "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[4]/sec[1]/p[6]",
+      "verbatim_anchor": "To investigate the influence of H3K4me3 on embryo development, zygotes derived from IVF were cultured in G-1 PLUS medium supplemented with the",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[1]/p[6]"
+      },
+      "deficiency_note": "IVO, IVF, CPI-455 and NMN treatments are defined. Continuous H3K4me3 is not converted into a binary phenotype without a published rule."
+    },
+    {
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table-wrap-foot/p",
+      "verbatim_anchor": "The live birth rate is calculated as the number of live births divided by the total number of embryos transferred.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table-wrap-foot/p"
+      },
+      "deficiency_note": "Birth and live-birth denominators are defined, but a full mouse transfer-to-follow-up flow and explicit missing-outcome inventory are absent."
+    },
+    {
+      "item_id": 6,
+      "item_name": "two_stage_margins",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/f7989acae07487377763b6cfe9e688b8367b647fb0b4692a531db214b2673945.xlsx :: Figure 5!A1:I7",
+      "verbatim_anchor": "Fig. 5c The blastocyst formation rate under several conditions with different concentrations of CPI-455. Blastocyst (%) Ctl 1 μM CPI 5 μM",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/f7989acae07487377763b6cfe9e688b8367b647fb0b4692a531db214b2673945.xlsx",
+        "format": "xlsx",
+        "sheet": "Figure 5",
+        "cell_range": "A1:I7"
+      },
+      "deficiency_note": "Stage percentages and molecular assays are given without direct shared cohort N/M/B for the A model; percentages are not inverted."
+    },
+    {
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]",
+      "verbatim_anchor": "IVF1981110 (90.90%)65 (36.11%)63 (35.00%)2 (1.11%)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]"
+      },
+      "deficiency_note": "Treatment-level outcomes are linked in aggregate. A distinct pool of known failures with lost embryo/group linkage is not reported."
+    },
+    {
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]",
+      "verbatim_anchor": "IVF1981110 (90.90%)65 (36.11%)63 (35.00%)2 (1.11%)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]"
+      },
+      "deficiency_note": "Embryo and recipient totals are literal. Allocation capacities for unlinked failures are unavailable; recipient counts do not substitute for embryo capacities."
+    },
+    {
+      "item_id": 9,
+      "item_name": "batch_and_clustering",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[4]/sec[19]/p",
+      "verbatim_anchor": "No statistical method was used to predetermine sample size. No data were excluded from the analyses. During experiments and outcome assessment, all",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[19]/p"
+      },
+      "deficiency_note": "Replicates and recipients are described, but no binary embryo outcome table crossed by treatment and common replicate/recipient strata supports C."
+    },
+    {
+      "item_id": 10,
+      "item_name": "source_reconciliation",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table-wrap-foot/p",
+      "verbatim_anchor": "The live birth rate is calculated as the number of live births divided by the total number of embryos transferred.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table-wrap-foot/p"
+      },
+      "deficiency_note": "Table1 IVF row prints 198 transferred embryos and 63 live births with 35.00%; the stated total-embryo denominator does not resolve these displays. Both retained without inferring another denominator."
+    },
+    {
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[6]/p[4]",
+      "verbatim_anchor": "more data taking into account both epigenetic information and clinical outcomes from the same embryo are needed",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[6]/p[4]"
+      },
+      "deficiency_note": "Selected/fixed embryos carry continuous chromatin measurements, without a shared future transfer-outcome phenotype table; D2 cannot be completed."
+    },
+    {
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[4]/sec[21]/p",
+      "verbatim_anchor": "All the experiments carried out in human gametes and embryos were approved by the Ethic Committee of Reproductive Medicine of Reproductive Hospital",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[21]/p"
+      },
+      "deficiency_note": "Source measurements and supplementary tables permit literal reconstruction; partial-identification rules and independent human audit are not supplied by the article."
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": false,
+      "execution_status": "not_applicable",
+      "reason": "Developmental experiments provide percentages and destructive assay samples, not a common direct integer N/M/B cross-time cohort. Human pregnancy/live-birth stages are nested and directly linked at cohort level, not the A unpaired-margin design.",
+      "unit": "embryo",
+      "strata": [],
+      "source_location": "downloads_full/objects/f7989acae07487377763b6cfe9e688b8367b647fb0b4692a531db214b2673945.xlsx :: Figure 5!A1:I7",
+      "verbatim_anchor": "Fig. 5c The blastocyst formation rate under several conditions with different concentrations of CPI-455. Blastocyst (%) Ctl 1 μM CPI 5 μM",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/f7989acae07487377763b6cfe9e688b8367b647fb0b4692a531db214b2673945.xlsx",
+        "format": "xlsx",
+        "sheet": "Figure 5",
+        "cell_range": "A1:I7"
+      }
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": true,
+      "execution_status": "applicable_missing_inputs",
+      "reason": "Multiple embryos and recipient counts are reported per treatment, but no known-failure pool with lost treatment linkage, linked group totals or group-specific unlinked capacities is reported. Recipient pregnancy counts cannot be converted into embryo failures.",
+      "unit": "embryo",
+      "endpoint": "mouse live birth per transferred embryo (reported Table1 definition)",
+      "H_unlinked_known_failures": null,
+      "groups": [],
+      "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]",
+      "verbatim_anchor": "IVF1981110 (90.90%)65 (36.11%)63 (35.00%)2 (1.11%)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]"
+      },
+      "missing_inputs": [
+        "known group-unlinked embryo failure total H",
+        "linked embryo totals per treatment",
+        "group-specific unlinked capacities"
+      ]
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "execution_status": "applicable_missing_inputs",
+      "reason": "Source reconciliation is executable. Biological replicates and recipient counts are described, but no common treatment-by-batch binary embryo numerator/denominator matrix permits Kitagawa decomposition. Before/after-PSM human cohorts overlap and are not independent batches.",
+      "unit": "embryo",
+      "batch_variable": "reported experimental groups and clustered embryos; no complete batch-by-binary-outcome matrix",
+      "batches_and_strata": [],
+      "source_discrepancies": [
+        {
+          "discrepancy_type": "internal_reporting",
+          "metric": "Mouse IVF transferred-embryo denominator versus printed live-birth count/rate",
+          "value_a": {
+            "number_embryos_transferred": 198
+          },
+          "value_b": {
+            "live_birth_count": 63,
+            "printed_live_birth_rate": "35.00%"
+          },
+          "locations": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]/td[2] | downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]/td[6]",
+          "status": "unresolved_pending_human_adjudication",
+          "note": "The footnote defines live births divided by total transferred embryos. Literal 63/198 does not reproduce the displayed35.00%; no alternative denominator is inferred from this percentage. Possible cohort/denominator scope requires author clarification. Birth65(36.11%) and stillbirth2(1.11%) are retained in the same row; this is one unresolved row-level record, not three adjudicated errors.",
+          "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]/td[2]",
+          "verbatim_anchor": "198",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]/td[2]"
+          },
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]/td[6]",
+            "verbatim_anchor": "63 (35.00%)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+              "format": "jats_xml",
+              "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]/td[6]"
+            }
+          },
+          "evidence_sides": [
+            {
+              "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]",
+              "verbatim_anchor": "IVF1981110 (90.90%)65 (36.11%)63 (35.00%)2 (1.11%)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+                "format": "jats_xml",
+                "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table-wrap-foot/p",
+              "verbatim_anchor": "The live birth rate is calculated as the number of live births divided by the total number of embryos transferred.",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+                "format": "jats_xml",
+                "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table-wrap-foot/p"
+              }
+            }
+          ]
+        }
+      ],
+      "submode_status": {
+        "source_reconciliation": "performed_with_discrepancies",
+        "batch_decomposition": "applicable_missing_inputs"
+      },
+      "reconciliation_records": [
+        {
+          "metric": "mouse_IVF_transferred",
+          "unit": "embryo",
+          "table_value": 198,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Literal integer preceding any printed percentage/superscript. Embryos, recipients and pups remain distinct; no percentage inversion.",
+          "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]/td[2]",
+          "verbatim_anchor": "198",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]/td[2]"
+          }
+        },
+        {
+          "metric": "mouse_IVF_recipients",
+          "unit": "recipient",
+          "table_value": 11,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Literal integer preceding any printed percentage/superscript. Embryos, recipients and pups remain distinct; no percentage inversion.",
+          "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]/td[3]",
+          "verbatim_anchor": "11",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]/td[3]"
+          }
+        },
+        {
+          "metric": "mouse_IVF_pregnant_recipients",
+          "unit": "recipient",
+          "table_value": 10,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Literal integer preceding any printed percentage/superscript. Embryos, recipients and pups remain distinct; no percentage inversion.",
+          "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]/td[4]",
+          "verbatim_anchor": "10",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]/td[4]"
+          }
+        },
+        {
+          "metric": "mouse_IVF_births",
+          "unit": "pup",
+          "table_value": 65,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Literal integer preceding any printed percentage/superscript. Embryos, recipients and pups remain distinct; no percentage inversion.",
+          "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]/td[5]",
+          "verbatim_anchor": "65",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]/td[5]"
+          }
+        },
+        {
+          "metric": "mouse_IVF_live_births",
+          "unit": "pup",
+          "table_value": 63,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Literal integer preceding any printed percentage/superscript. Embryos, recipients and pups remain distinct; no percentage inversion.",
+          "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]/td[6]",
+          "verbatim_anchor": "63",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]/td[6]"
+          }
+        },
+        {
+          "metric": "mouse_IVF_stillbirths",
+          "unit": "pup",
+          "table_value": 2,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Literal integer preceding any printed percentage/superscript. Embryos, recipients and pups remain distinct; no percentage inversion.",
+          "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]/td[7]",
+          "verbatim_anchor": "2",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]/td[7]"
+          }
+        },
+        {
+          "metric": "mouse_IVO_transferred",
+          "unit": "embryo",
+          "table_value": 126,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Literal integer preceding any printed percentage/superscript. Embryos, recipients and pups remain distinct; no percentage inversion.",
+          "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[2]/td[2]",
+          "verbatim_anchor": "126",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[2]/td[2]"
+          }
+        },
+        {
+          "metric": "mouse_IVO_recipients",
+          "unit": "recipient",
+          "table_value": 7,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Literal integer preceding any printed percentage/superscript. Embryos, recipients and pups remain distinct; no percentage inversion.",
+          "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[2]/td[3]",
+          "verbatim_anchor": "7",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[2]/td[3]"
+          }
+        },
+        {
+          "metric": "mouse_IVO_pregnant_recipients",
+          "unit": "recipient",
+          "table_value": 7,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Literal integer preceding any printed percentage/superscript. Embryos, recipients and pups remain distinct; no percentage inversion.",
+          "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[2]/td[4]",
+          "verbatim_anchor": "7",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[2]/td[4]"
+          }
+        },
+        {
+          "metric": "mouse_IVO_births",
+          "unit": "pup",
+          "table_value": 79,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Literal integer preceding any printed percentage/superscript. Embryos, recipients and pups remain distinct; no percentage inversion.",
+          "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[2]/td[5]",
+          "verbatim_anchor": "79",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[2]/td[5]"
+          }
+        },
+        {
+          "metric": "mouse_IVO_live_births",
+          "unit": "pup",
+          "table_value": 79,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Literal integer preceding any printed percentage/superscript. Embryos, recipients and pups remain distinct; no percentage inversion.",
+          "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[2]/td[6]",
+          "verbatim_anchor": "79",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[2]/td[6]"
+          }
+        },
+        {
+          "metric": "mouse_IVO_stillbirths",
+          "unit": "pup",
+          "table_value": 0,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Literal integer preceding any printed percentage/superscript. Embryos, recipients and pups remain distinct; no percentage inversion.",
+          "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[2]/td[7]",
+          "verbatim_anchor": "0",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[2]/td[7]"
+          }
+        },
+        {
+          "metric": "mouse_CPI_transferred",
+          "unit": "embryo",
+          "table_value": 108,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Literal integer preceding any printed percentage/superscript. Embryos, recipients and pups remain distinct; no percentage inversion.",
+          "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[3]/td[2]",
+          "verbatim_anchor": "108",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[3]/td[2]"
+          }
+        },
+        {
+          "metric": "mouse_CPI_recipients",
+          "unit": "recipient",
+          "table_value": 6,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Literal integer preceding any printed percentage/superscript. Embryos, recipients and pups remain distinct; no percentage inversion.",
+          "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[3]/td[3]",
+          "verbatim_anchor": "6",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[3]/td[3]"
+          }
+        },
+        {
+          "metric": "mouse_CPI_pregnant_recipients",
+          "unit": "recipient",
+          "table_value": 6,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Literal integer preceding any printed percentage/superscript. Embryos, recipients and pups remain distinct; no percentage inversion.",
+          "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[3]/td[4]",
+          "verbatim_anchor": "6",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[3]/td[4]"
+          }
+        },
+        {
+          "metric": "mouse_CPI_births",
+          "unit": "pup",
+          "table_value": 55,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Literal integer preceding any printed percentage/superscript. Embryos, recipients and pups remain distinct; no percentage inversion.",
+          "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[3]/td[5]",
+          "verbatim_anchor": "55",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[3]/td[5]"
+          }
+        },
+        {
+          "metric": "mouse_CPI_live_births",
+          "unit": "pup",
+          "table_value": 55,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Literal integer preceding any printed percentage/superscript. Embryos, recipients and pups remain distinct; no percentage inversion.",
+          "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[3]/td[6]",
+          "verbatim_anchor": "55",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[3]/td[6]"
+          }
+        },
+        {
+          "metric": "mouse_CPI_stillbirths",
+          "unit": "pup",
+          "table_value": 0,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Literal integer preceding any printed percentage/superscript. Embryos, recipients and pups remain distinct; no percentage inversion.",
+          "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[3]/td[7]",
+          "verbatim_anchor": "0",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[3]/td[7]"
+          }
+        },
+        {
+          "metric": "mouse_NMN_transferred",
+          "unit": "embryo",
+          "table_value": 90,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Literal integer preceding any printed percentage/superscript. Embryos, recipients and pups remain distinct; no percentage inversion.",
+          "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[4]/td[2]",
+          "verbatim_anchor": "90",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[4]/td[2]"
+          }
+        },
+        {
+          "metric": "mouse_NMN_recipients",
+          "unit": "recipient",
+          "table_value": 5,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Literal integer preceding any printed percentage/superscript. Embryos, recipients and pups remain distinct; no percentage inversion.",
+          "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[4]/td[3]",
+          "verbatim_anchor": "5",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[4]/td[3]"
+          }
+        },
+        {
+          "metric": "mouse_NMN_pregnant_recipients",
+          "unit": "recipient",
+          "table_value": 5,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Literal integer preceding any printed percentage/superscript. Embryos, recipients and pups remain distinct; no percentage inversion.",
+          "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[4]/td[4]",
+          "verbatim_anchor": "5",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[4]/td[4]"
+          }
+        },
+        {
+          "metric": "mouse_NMN_births",
+          "unit": "pup",
+          "table_value": 46,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Literal integer preceding any printed percentage/superscript. Embryos, recipients and pups remain distinct; no percentage inversion.",
+          "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[4]/td[5]",
+          "verbatim_anchor": "46",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[4]/td[5]"
+          }
+        },
+        {
+          "metric": "mouse_NMN_live_births",
+          "unit": "pup",
+          "table_value": 44,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Literal integer preceding any printed percentage/superscript. Embryos, recipients and pups remain distinct; no percentage inversion.",
+          "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[4]/td[6]",
+          "verbatim_anchor": "44",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[4]/td[6]"
+          }
+        },
+        {
+          "metric": "mouse_NMN_stillbirths",
+          "unit": "pup",
+          "table_value": 2,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Literal integer preceding any printed percentage/superscript. Embryos, recipients and pups remain distinct; no percentage inversion.",
+          "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[4]/td[7]",
+          "verbatim_anchor": "2",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[4]/td[7]"
+          }
+        },
+        {
+          "metric": "human_before_D5_N",
+          "unit": "single_blastocyst_transfer",
+          "table_value": 11218,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct Supplementary Table1 N; post-PSM is a matched subset, not independent of pre-PSM.",
+          "source_location": "supplemental_fetched_objects/6eaa7f163f1f565ab002707f42322258b7a8527eb4a7d7777695557005ef0f7e.pdf :: page 18",
+          "verbatim_anchor": "blastocysts 11218 2988 2515 2515",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/6eaa7f163f1f565ab002707f42322258b7a8527eb4a7d7777695557005ef0f7e.pdf",
+            "format": "pdf",
+            "page": 18
+          }
+        },
+        {
+          "metric": "human_before_D6_N",
+          "unit": "single_blastocyst_transfer",
+          "table_value": 2988,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct Supplementary Table1 N; post-PSM is a matched subset, not independent of pre-PSM.",
+          "source_location": "supplemental_fetched_objects/6eaa7f163f1f565ab002707f42322258b7a8527eb4a7d7777695557005ef0f7e.pdf :: page 18",
+          "verbatim_anchor": "blastocysts 11218 2988 2515 2515",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/6eaa7f163f1f565ab002707f42322258b7a8527eb4a7d7777695557005ef0f7e.pdf",
+            "format": "pdf",
+            "page": 18
+          }
+        },
+        {
+          "metric": "human_after_D5_N",
+          "unit": "single_blastocyst_transfer",
+          "table_value": 2515,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct Supplementary Table1 N; post-PSM is a matched subset, not independent of pre-PSM.",
+          "source_location": "supplemental_fetched_objects/6eaa7f163f1f565ab002707f42322258b7a8527eb4a7d7777695557005ef0f7e.pdf :: page 18",
+          "verbatim_anchor": "blastocysts 11218 2988 2515 2515",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/6eaa7f163f1f565ab002707f42322258b7a8527eb4a7d7777695557005ef0f7e.pdf",
+            "format": "pdf",
+            "page": 18
+          }
+        },
+        {
+          "metric": "human_after_D6_N",
+          "unit": "single_blastocyst_transfer",
+          "table_value": 2515,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct Supplementary Table1 N; post-PSM is a matched subset, not independent of pre-PSM.",
+          "source_location": "supplemental_fetched_objects/6eaa7f163f1f565ab002707f42322258b7a8527eb4a7d7777695557005ef0f7e.pdf :: page 18",
+          "verbatim_anchor": "blastocysts 11218 2988 2515 2515",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/6eaa7f163f1f565ab002707f42322258b7a8527eb4a7d7777695557005ef0f7e.pdf",
+            "format": "pdf",
+            "page": 18
+          }
+        },
+        {
+          "metric": "human_before_D5_live_birth",
+          "unit": "single_blastocyst_transfer",
+          "table_value": 5631,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct printed human live-birth integer in Supplementary Table1; never pooled with mouse births or with an overlapping PSM cohort.",
+          "source_location": "supplemental_fetched_objects/6eaa7f163f1f565ab002707f42322258b7a8527eb4a7d7777695557005ef0f7e.pdf :: page 19",
+          "verbatim_anchor": "Live birth rate , n (%) 5631 (50.20) 891 (29.82)",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/6eaa7f163f1f565ab002707f42322258b7a8527eb4a7d7777695557005ef0f7e.pdf",
+            "format": "pdf",
+            "page": 19
+          }
+        },
+        {
+          "metric": "human_before_D5_clinical_pregnancy",
+          "unit": "single_blastocyst_transfer",
+          "table_value": 6784,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct printed human clinical-pregnancy integer in Supplementary Table1; separate endpoint from live birth.",
+          "source_location": "supplemental_fetched_objects/6eaa7f163f1f565ab002707f42322258b7a8527eb4a7d7777695557005ef0f7e.pdf :: page 19",
+          "verbatim_anchor": "Clinical pregnancy rate , n (%) 6784 (60.47) 1192 (39.89)",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/6eaa7f163f1f565ab002707f42322258b7a8527eb4a7d7777695557005ef0f7e.pdf",
+            "format": "pdf",
+            "page": 19
+          }
+        },
+        {
+          "metric": "human_before_D6_live_birth",
+          "unit": "single_blastocyst_transfer",
+          "table_value": 891,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct printed human live-birth integer in Supplementary Table1; never pooled with mouse births or with an overlapping PSM cohort.",
+          "source_location": "supplemental_fetched_objects/6eaa7f163f1f565ab002707f42322258b7a8527eb4a7d7777695557005ef0f7e.pdf :: page 19",
+          "verbatim_anchor": "Live birth rate , n (%) 5631 (50.20) 891 (29.82)",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/6eaa7f163f1f565ab002707f42322258b7a8527eb4a7d7777695557005ef0f7e.pdf",
+            "format": "pdf",
+            "page": 19
+          }
+        },
+        {
+          "metric": "human_before_D6_clinical_pregnancy",
+          "unit": "single_blastocyst_transfer",
+          "table_value": 1192,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct printed human clinical-pregnancy integer in Supplementary Table1; separate endpoint from live birth.",
+          "source_location": "supplemental_fetched_objects/6eaa7f163f1f565ab002707f42322258b7a8527eb4a7d7777695557005ef0f7e.pdf :: page 19",
+          "verbatim_anchor": "Clinical pregnancy rate , n (%) 6784 (60.47) 1192 (39.89)",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/6eaa7f163f1f565ab002707f42322258b7a8527eb4a7d7777695557005ef0f7e.pdf",
+            "format": "pdf",
+            "page": 19
+          }
+        },
+        {
+          "metric": "human_after_D5_live_birth",
+          "unit": "single_blastocyst_transfer",
+          "table_value": 1116,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct printed human live-birth integer in Supplementary Table1; never pooled with mouse births or with an overlapping PSM cohort.",
+          "source_location": "supplemental_fetched_objects/6eaa7f163f1f565ab002707f42322258b7a8527eb4a7d7777695557005ef0f7e.pdf :: page 19",
+          "verbatim_anchor": "394.524 1116 (44.37) 797 (31.69)",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/6eaa7f163f1f565ab002707f42322258b7a8527eb4a7d7777695557005ef0f7e.pdf",
+            "format": "pdf",
+            "page": 19
+          }
+        },
+        {
+          "metric": "human_after_D5_clinical_pregnancy",
+          "unit": "single_blastocyst_transfer",
+          "table_value": 1407,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct printed human clinical-pregnancy integer in Supplementary Table1; separate endpoint from live birth.",
+          "source_location": "supplemental_fetched_objects/6eaa7f163f1f565ab002707f42322258b7a8527eb4a7d7777695557005ef0f7e.pdf :: page 19",
+          "verbatim_anchor": "405.921 1407 (55.94) 1050 (41.75)",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/6eaa7f163f1f565ab002707f42322258b7a8527eb4a7d7777695557005ef0f7e.pdf",
+            "format": "pdf",
+            "page": 19
+          }
+        },
+        {
+          "metric": "human_after_D6_live_birth",
+          "unit": "single_blastocyst_transfer",
+          "table_value": 797,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct printed human live-birth integer in Supplementary Table1; never pooled with mouse births or with an overlapping PSM cohort.",
+          "source_location": "supplemental_fetched_objects/6eaa7f163f1f565ab002707f42322258b7a8527eb4a7d7777695557005ef0f7e.pdf :: page 19",
+          "verbatim_anchor": "394.524 1116 (44.37) 797 (31.69)",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/6eaa7f163f1f565ab002707f42322258b7a8527eb4a7d7777695557005ef0f7e.pdf",
+            "format": "pdf",
+            "page": 19
+          }
+        },
+        {
+          "metric": "human_after_D6_clinical_pregnancy",
+          "unit": "single_blastocyst_transfer",
+          "table_value": 1050,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct printed human clinical-pregnancy integer in Supplementary Table1; separate endpoint from live birth.",
+          "source_location": "supplemental_fetched_objects/6eaa7f163f1f565ab002707f42322258b7a8527eb4a7d7777695557005ef0f7e.pdf :: page 19",
+          "verbatim_anchor": "405.921 1407 (55.94) 1050 (41.75)",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/6eaa7f163f1f565ab002707f42322258b7a8527eb4a7d7777695557005ef0f7e.pdf",
+            "format": "pdf",
+            "page": 19
+          }
+        }
+      ],
+      "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]",
+      "verbatim_anchor": "IVF1981110 (90.90%)65 (36.11%)63 (35.00%)2 (1.11%)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]"
+      }
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "execution_status": "ready",
+      "reason": "D1 executes the literal printed mouse CPI live-birth 55/108 versus IVF 63/198 comparison conditionally. The IVF denominator/percentage definition is unresolved; positiveclaim_candidate_pending_adjudication is excluded from positive-claim-collapse aggregation. D2 lacks a shared embryo cohort linking a binary measured phenotype to success/failure: histone assays are destructive and the article explicitly requests same-embryo epigenetic/clinical data.",
+      "unit": "embryo",
+      "submode": "D1_masking",
+      "missing_inputs": [
+        "D2 shared phenotype/outcome cohort",
+        "D2 binary phenotype measurement rule",
+        "D2 measured/unmeasured phenotype counts among failed embryos"
+      ],
+      "D1_arms": [
+        {
+          "group_id": "1",
+          "group_label": "CPI",
+          "group_role": "intervention",
+          "group_role_note": "CPI-455 treatment",
+          "n_total": 108,
+          "y_success": 55,
+          "unit": "embryo",
+          "endpoint": "mouse live birth per transferred embryo, literal Table1 counts",
+          "cohort": "mouse blastocyst transfer Table1",
+          "derived_from_pct": false,
+          "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[3]",
+          "verbatim_anchor": "CPI10866 (100%)55b (50.93%)55e (50.93%)0 (0)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[3]"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table-wrap-foot/p",
+              "verbatim_anchor": "The live birth rate is calculated as the number of live births divided by the total number of embryos transferred.",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+                "format": "jats_xml",
+                "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table-wrap-foot/p"
+              }
+            }
+          ]
+        },
+        {
+          "group_id": "0",
+          "group_label": "IVF",
+          "group_role": "control",
+          "group_role_note": "IVF control; displayed denominator/rate discrepancy remains unresolved",
+          "n_total": 198,
+          "y_success": 63,
+          "unit": "embryo",
+          "endpoint": "mouse live birth per transferred embryo, literal Table1 counts",
+          "cohort": "mouse blastocyst transfer Table1",
+          "derived_from_pct": false,
+          "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]",
+          "verbatim_anchor": "IVF1981110 (90.90%)65 (36.11%)63 (35.00%)2 (1.11%)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table-wrap-foot/p",
+              "verbatim_anchor": "The live birth rate is calculated as the number of live births divided by the total number of embryos transferred.",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+                "format": "jats_xml",
+                "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table-wrap-foot/p"
+              }
+            }
+          ]
+        }
+      ],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "positive",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "positiveclaim_candidate_pending_adjudication: primary CPI claim is positive, but Table1 IVF total198/live63 and displayed35.00% have unresolved denominator/rate scope. Conditional literal-count D1 is not counted as positive-claim collapse until human adjudication."
+      },
+      "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[6]/p[4]",
+      "verbatim_anchor": "more data taking into account both epigenetic information and clinical outcomes from the same embryo are needed",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[6]/p[4]"
+      }
+    }
+  },
+  "human_verification_flags": [
+    "Adjudicate mouse Table1 IVF198 transferred embryos with63live births and35.00%; preserve all printed values and footnote. Positive-claim-collapse eligibility remains false.",
+    "Human PSM and laboratory cohorts are separate from mouse transfers; pre/post-PSM observations overlap and cannot be treated as independent batches.",
+    "Destructive histone assays cannot be joined to later embryo failure without explicit same-embryo linkage and binary phenotype totals."
+  ],
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "known_unlinked_failure_pool_unreported",
+      "note": "Aggregate treatment outcomes are known; no separately reported pool has known failure but lost group linkage.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]",
+      "verbatim_anchor": "IVF1981110 (90.90%)65 (36.11%)63 (35.00%)2 (1.11%)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]"
+      }
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "separate_count_unreported",
+      "note": "No unknown embryo-outcome count is stated; the recipient pregnancy denominator is a different unit.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]",
+      "verbatim_anchor": "IVF1981110 (90.90%)65 (36.11%)63 (35.00%)2 (1.11%)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]"
+      }
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "outside_reported_transfer_table",
+      "note": "Mouse candidate embryos not transferred are not counted in Table1; neither unknown outcome nor failed transfer is imputed.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]",
+      "verbatim_anchor": "IVF1981110 (90.90%)65 (36.11%)63 (35.00%)2 (1.11%)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]"
+      }
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "percentages_not_integer_failures",
+      "note": "Stage-failure counts cannot be recovered from the reported blastocyst percentages without direct denominators.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/f7989acae07487377763b6cfe9e688b8367b647fb0b4692a531db214b2673945.xlsx :: Figure 5!A1:I7",
+      "verbatim_anchor": "Fig. 5c The blastocyst formation rate under several conditions with different concentrations of CPI-455. Blastocyst (%) Ctl 1 μM CPI 5 μM",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/f7989acae07487377763b6cfe9e688b8367b647fb0b4692a531db214b2673945.xlsx",
+        "format": "xlsx",
+        "sheet": "Figure 5",
+        "cell_range": "A1:I7"
+      }
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "failed_embryo_phenotype_table_missing",
+      "note": "Histone/ROS assays and later transfer outcomes are not jointly measured in the same embryos; no observed zero is assigned to failure phenotypes.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[6]/p[4]",
+      "verbatim_anchor": "more data taking into account both epigenetic information and clinical outcomes from the same embryo are needed",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[6]/p[4]"
+      }
+    }
+  },
+  "count_evidence": [
+    {
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]/td[2]",
+      "pattern": "^\\s*(\\d+)",
+      "group": 1,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/0/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]/td[3]",
+      "pattern": "^\\s*(\\d+)",
+      "group": 1,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/1/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]/td[4]",
+      "pattern": "^\\s*(\\d+)",
+      "group": 1,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/2/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]/td[5]",
+      "pattern": "^\\s*(\\d+)",
+      "group": 1,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/3/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]/td[6]",
+      "pattern": "^\\s*(\\d+)",
+      "group": 1,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/4/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]/td[7]",
+      "pattern": "^\\s*(\\d+)",
+      "group": 1,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/5/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[2]/td[2]",
+      "pattern": "^\\s*(\\d+)",
+      "group": 1,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/6/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[2]/td[3]",
+      "pattern": "^\\s*(\\d+)",
+      "group": 1,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/7/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[2]/td[4]",
+      "pattern": "^\\s*(\\d+)",
+      "group": 1,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/8/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[2]/td[5]",
+      "pattern": "^\\s*(\\d+)",
+      "group": 1,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/9/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[2]/td[6]",
+      "pattern": "^\\s*(\\d+)",
+      "group": 1,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/10/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[2]/td[7]",
+      "pattern": "^\\s*(\\d+)",
+      "group": 1,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/11/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[3]/td[2]",
+      "pattern": "^\\s*(\\d+)",
+      "group": 1,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/12/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[3]/td[3]",
+      "pattern": "^\\s*(\\d+)",
+      "group": 1,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/13/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[3]/td[4]",
+      "pattern": "^\\s*(\\d+)",
+      "group": 1,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/14/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[3]/td[5]",
+      "pattern": "^\\s*(\\d+)",
+      "group": 1,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/15/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[3]/td[6]",
+      "pattern": "^\\s*(\\d+)",
+      "group": 1,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/16/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[3]/td[7]",
+      "pattern": "^\\s*(\\d+)",
+      "group": 1,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/17/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[4]/td[2]",
+      "pattern": "^\\s*(\\d+)",
+      "group": 1,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/18/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[4]/td[3]",
+      "pattern": "^\\s*(\\d+)",
+      "group": 1,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/19/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[4]/td[4]",
+      "pattern": "^\\s*(\\d+)",
+      "group": 1,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/20/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[4]/td[5]",
+      "pattern": "^\\s*(\\d+)",
+      "group": 1,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/21/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[4]/td[6]",
+      "pattern": "^\\s*(\\d+)",
+      "group": 1,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/22/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[4]/td[7]",
+      "pattern": "^\\s*(\\d+)",
+      "group": 1,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/23/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/6eaa7f163f1f565ab002707f42322258b7a8527eb4a7d7777695557005ef0f7e.pdf",
+      "format": "pdf",
+      "page": 18,
+      "pattern": "blastocysts\\s+(\\d+)\\s+(\\d+)\\s+(\\d+)\\s+(\\d+)",
+      "group": 1,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/24/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/6eaa7f163f1f565ab002707f42322258b7a8527eb4a7d7777695557005ef0f7e.pdf",
+      "format": "pdf",
+      "page": 18,
+      "pattern": "blastocysts\\s+(\\d+)\\s+(\\d+)\\s+(\\d+)\\s+(\\d+)",
+      "group": 2,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/25/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/6eaa7f163f1f565ab002707f42322258b7a8527eb4a7d7777695557005ef0f7e.pdf",
+      "format": "pdf",
+      "page": 18,
+      "pattern": "blastocysts\\s+(\\d+)\\s+(\\d+)\\s+(\\d+)\\s+(\\d+)",
+      "group": 3,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/26/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/6eaa7f163f1f565ab002707f42322258b7a8527eb4a7d7777695557005ef0f7e.pdf",
+      "format": "pdf",
+      "page": 18,
+      "pattern": "blastocysts\\s+(\\d+)\\s+(\\d+)\\s+(\\d+)\\s+(\\d+)",
+      "group": 4,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/27/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/6eaa7f163f1f565ab002707f42322258b7a8527eb4a7d7777695557005ef0f7e.pdf",
+      "format": "pdf",
+      "page": 19,
+      "pattern": "Live birth\\s+rate\\s*,\\s*n\\s*\\(%\\)\\s*(\\d+)\\s*\\([^)]*\\)\\s*(\\d+)\\s*\\([^)]*\\).*?394\\.524\\s+(\\d+)\\s*\\([^)]*\\)\\s*(\\d+)\\s*\\([^)]*\\)",
+      "group": 1,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/28/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/6eaa7f163f1f565ab002707f42322258b7a8527eb4a7d7777695557005ef0f7e.pdf",
+      "format": "pdf",
+      "page": 19,
+      "pattern": "Clinical\\s+pregnancy\\s+rate\\s*,\\s*n\\s*\\(%\\)\\s*(\\d+)\\s*\\([^)]*\\)\\s*(\\d+)\\s*\\([^)]*\\).*?405\\.921\\s+(\\d+)\\s*\\([^)]*\\)\\s*(\\d+)\\s*\\([^)]*\\)",
+      "group": 1,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/29/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/6eaa7f163f1f565ab002707f42322258b7a8527eb4a7d7777695557005ef0f7e.pdf",
+      "format": "pdf",
+      "page": 19,
+      "pattern": "Live birth\\s+rate\\s*,\\s*n\\s*\\(%\\)\\s*(\\d+)\\s*\\([^)]*\\)\\s*(\\d+)\\s*\\([^)]*\\).*?394\\.524\\s+(\\d+)\\s*\\([^)]*\\)\\s*(\\d+)\\s*\\([^)]*\\)",
+      "group": 2,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/30/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/6eaa7f163f1f565ab002707f42322258b7a8527eb4a7d7777695557005ef0f7e.pdf",
+      "format": "pdf",
+      "page": 19,
+      "pattern": "Clinical\\s+pregnancy\\s+rate\\s*,\\s*n\\s*\\(%\\)\\s*(\\d+)\\s*\\([^)]*\\)\\s*(\\d+)\\s*\\([^)]*\\).*?405\\.921\\s+(\\d+)\\s*\\([^)]*\\)\\s*(\\d+)\\s*\\([^)]*\\)",
+      "group": 2,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/31/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/6eaa7f163f1f565ab002707f42322258b7a8527eb4a7d7777695557005ef0f7e.pdf",
+      "format": "pdf",
+      "page": 19,
+      "pattern": "Live birth\\s+rate\\s*,\\s*n\\s*\\(%\\)\\s*(\\d+)\\s*\\([^)]*\\)\\s*(\\d+)\\s*\\([^)]*\\).*?394\\.524\\s+(\\d+)\\s*\\([^)]*\\)\\s*(\\d+)\\s*\\([^)]*\\)",
+      "group": 3,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/32/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/6eaa7f163f1f565ab002707f42322258b7a8527eb4a7d7777695557005ef0f7e.pdf",
+      "format": "pdf",
+      "page": 19,
+      "pattern": "Clinical\\s+pregnancy\\s+rate\\s*,\\s*n\\s*\\(%\\)\\s*(\\d+)\\s*\\([^)]*\\)\\s*(\\d+)\\s*\\([^)]*\\).*?405\\.921\\s+(\\d+)\\s*\\([^)]*\\)\\s*(\\d+)\\s*\\([^)]*\\)",
+      "group": 3,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/33/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/6eaa7f163f1f565ab002707f42322258b7a8527eb4a7d7777695557005ef0f7e.pdf",
+      "format": "pdf",
+      "page": 19,
+      "pattern": "Live birth\\s+rate\\s*,\\s*n\\s*\\(%\\)\\s*(\\d+)\\s*\\([^)]*\\)\\s*(\\d+)\\s*\\([^)]*\\).*?394\\.524\\s+(\\d+)\\s*\\([^)]*\\)\\s*(\\d+)\\s*\\([^)]*\\)",
+      "group": 4,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/34/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/6eaa7f163f1f565ab002707f42322258b7a8527eb4a7d7777695557005ef0f7e.pdf",
+      "format": "pdf",
+      "page": 19,
+      "pattern": "Clinical\\s+pregnancy\\s+rate\\s*,\\s*n\\s*\\(%\\)\\s*(\\d+)\\s*\\([^)]*\\)\\s*(\\d+)\\s*\\([^)]*\\).*?405\\.921\\s+(\\d+)\\s*\\([^)]*\\)\\s*(\\d+)\\s*\\([^)]*\\)",
+      "group": 4,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/35/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[3]/td[2]",
+      "pattern": "^\\s*(\\d+)",
+      "group": 1,
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/n_total",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[3]/td[6]",
+      "pattern": "^\\s*(\\d+)",
+      "group": 1,
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/y_success",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]/td[2]",
+      "pattern": "^\\s*(\\d+)",
+      "group": 1,
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/n_total",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]/td[6]",
+      "pattern": "^\\s*(\\d+)",
+      "group": 1,
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/y_success",
+      "derived_from_pct": false
+    }
+  ]
+}

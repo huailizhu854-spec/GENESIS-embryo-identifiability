@@ -1,0 +1,166 @@
+<oor:items xmlns:oor="http://openoffice.org/2001/registry">
+  <item oor:path="/org.openoffice.Office.Common/Font/Substitution">
+    <prop oor:name="Replacement" oor:op="fuse">
+      <value>true</value>
+    </prop>
+  </item>
+  <item oor:path="/org.openoffice.Office.Common/Font/Substitution/FontPairs">
+    <node oor:name="R7Symbol0" oor:op="replace">
+      <prop oor:name="ReplaceFont">
+        <value>OpenSymbol</value>
+      </prop>
+      <prop oor:name="SubstituteFont">
+        <value>Cambria Math</value>
+      </prop>
+      <prop oor:name="OnScreenOnly">
+        <value>false</value>
+      </prop>
+      <prop oor:name="Always">
+        <value>true</value>
+      </prop>
+    </node>
+    <node oor:name="R7Symbol1" oor:op="replace">
+      <prop oor:name="ReplaceFont">
+        <value>StarSymbol</value>
+      </prop>
+      <prop oor:name="SubstituteFont">
+        <value>Cambria Math</value>
+      </prop>
+      <prop oor:name="OnScreenOnly">
+        <value>false</value>
+      </prop>
+      <prop oor:name="Always">
+        <value>true</value>
+      </prop>
+    </node>
+    <node oor:name="R7Symbol2" oor:op="replace">
+      <prop oor:name="ReplaceFont">
+        <value>Wingdings</value>
+      </prop>
+      <prop oor:name="SubstituteFont">
+        <value>Cambria Math</value>
+      </prop>
+      <prop oor:name="OnScreenOnly">
+        <value>false</value>
+      </prop>
+      <prop oor:name="Always">
+        <value>true</value>
+      </prop>
+    </node>
+    <node oor:name="R7Symbol3" oor:op="replace">
+      <prop oor:name="ReplaceFont">
+        <value>Symbol</value>
+      </prop>
+      <prop oor:name="SubstituteFont">
+        <value>Cambria Math</value>
+      </prop>
+      <prop oor:name="OnScreenOnly">
+        <value>false</value>
+      </prop>
+      <prop oor:name="Always">
+        <value>true</value>
+      </prop>
+    </node>
+    <node oor:name="R7Symbol4" oor:op="replace">
+      <prop oor:name="ReplaceFont">
+        <value>Wingdings 2</value>
+      </prop>
+      <prop oor:name="SubstituteFont">
+        <value>Cambria Math</value>
+      </prop>
+      <prop oor:name="OnScreenOnly">
+        <value>false</value>
+      </prop>
+      <prop oor:name="Always">
+        <value>true</value>
+      </prop>
+    </node>
+    <node oor:name="R7Symbol5" oor:op="replace">
+      <prop oor:name="ReplaceFont">
+        <value>Wingdings 3</value>
+      </prop>
+      <prop oor:name="SubstituteFont">
+        <value>Cambria Math</value>
+      </prop>
+      <prop oor:name="OnScreenOnly">
+        <value>false</value>
+      </prop>
+      <prop oor:name="Always">
+        <value>true</value>
+      </prop>
+    </node>
+    <node oor:name="R7Symbol6" oor:op="replace">
+      <prop oor:name="ReplaceFont">
+        <value>Latin Modern Math</value>
+      </prop>
+      <prop oor:name="SubstituteFont">
+        <value>Cambria Math</value>
+      </prop>
+      <prop oor:name="OnScreenOnly">
+        <value>false</value>
+      </prop>
+      <prop oor:name="Always">
+        <value>true</value>
+      </prop>
+    </node>
+  </item>
+  <item oor:path="/org.openoffice.Office.Math/FontFormatList">
+    <node oor:name="R7MathRoman" oor:op="replace">
+      <prop oor:name="Name">
+        <value>Cambria Math</value>
+      </prop>
+      <prop oor:name="CharSet">
+        <value>-1</value>
+      </prop>
+      <prop oor:name="Family">
+        <value>0</value>
+      </prop>
+      <prop oor:name="Pitch">
+        <value>0</value>
+      </prop>
+      <prop oor:name="Weight">
+        <value>0</value>
+      </prop>
+      <prop oor:name="Italic">
+        <value>0</value>
+      </prop>
+    </node>
+    <node oor:name="R7MathItalic" oor:op="replace">
+      <prop oor:name="Name">
+        <value>Cambria Math</value>
+      </prop>
+      <prop oor:name="CharSet">
+        <value>-1</value>
+      </prop>
+      <prop oor:name="Family">
+        <value>0</value>
+      </prop>
+      <prop oor:name="Pitch">
+        <value>0</value>
+      </prop>
+      <prop oor:name="Weight">
+        <value>0</value>
+      </prop>
+      <prop oor:name="Italic">
+        <value>2</value>
+      </prop>
+    </node>
+  </item>
+  <item oor:path="/org.openoffice.Office.Math/StandardFormat">
+    <prop oor:name="VariableFont" oor:op="fuse">
+      <value>R7MathItalic</value>
+    </prop>
+    <prop oor:name="FunctionFont" oor:op="fuse">
+      <value>R7MathRoman</value>
+    </prop>
+    <prop oor:name="NumberFont" oor:op="fuse">
+      <value>R7MathRoman</value>
+    </prop>
+    <prop oor:name="TextFont" oor:op="fuse">
+      <value>R7MathRoman</value>
+    </prop>
+    <prop oor:name="SerifFont" oor:op="fuse">
+      <value>R7MathRoman</value>
+    </prop>
+  </item>
+</oor:items>

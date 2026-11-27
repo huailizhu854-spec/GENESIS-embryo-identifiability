@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "embryo-piaudit"
+version = "0.2.0"
+description = "Exact rational partial-identification audit solvers for embryo development and transfer studies with incomplete linkage (GENESIS framework)"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "Huaili Zhu", email = "huailizhu854@gmail.com"}
+]
+dependencies = [
+  "numpy>=1.24",
+  "scipy>=1.11",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=7.4",
+  "jsonschema>=4.20",
+  "openpyxl>=3.1",
+]
+
+[project.scripts]
+embryo-piaudit = "embryo_piaudit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

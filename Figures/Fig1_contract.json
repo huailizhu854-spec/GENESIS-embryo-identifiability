@@ -1,0 +1,129 @@
+{
+  "analysis_unit": "Specified separately for each series; never pooled across studies or units.",
+  "assumptions": [
+    "The evidence-availability registry is fully audited; registry membership still does not imply operator execution.",
+    "One formal audit per distinct PMCID.",
+    "The two assigned evidence channels are kept distinct.",
+    "The lower panel is a conceptual method map, not a causal or empirical effect diagram."
+  ],
+  "confidence_level": null,
+  "data_origin": "Verified published aggregate counts and exact audit reconstructions; Fig5 is a separate synthetic computation benchmark.",
+  "figure": "Fig1",
+  "format_scope": {
+    "checked_date": "2026-11-27",
+    "compliance_claim": "No blanket journal-compliance claim. The 180-mm manuscript-layout width and documented type sizes are draft choices; the guide lists 183-mm double-column width and 5–7-pt text for final Nature figures.",
+    "figure_role": "main figure",
+    "guideline_url": "https://research-figure-guide.nature.com/figures/building-and-exporting-figure-panels/",
+    "journal_context": "Nature / Nature Communications manuscript planning",
+    "official_guide_read": true,
+    "official_guide_retrieval": "Official research figure guide retrieved during merged-final figure preparation; editable text, vector export, and maximum-height requirements reviewed.",
+    "submission_stage": "manuscript draft"
+  },
+  "height_mm": 150,
+  "interval_type": "not_a_statistical_interval_figure",
+  "numeric_policy": "Read source JSON; retain exact rational endpoints and signed near-zero labels; no percentage reverse-calculation; no smoothing across uncomputed Gamma values.",
+  "plotted_values": [
+    {
+      "count": 53,
+      "figure": 1,
+      "json_pointer": "/corpus/candidate_n",
+      "panel": "a",
+      "series": "candidate_n",
+      "source_path": "reports/corpus_summary_round3.json",
+      "unit": "unique_paper"
+    },
+    {
+      "count": 53,
+      "figure": 1,
+      "json_pointer": "/corpus/formal_completed_n",
+      "panel": "a",
+      "series": "formal_completed_n",
+      "source_path": "reports/corpus_summary_round3.json",
+      "unit": "unique_paper"
+    },
+    {
+      "count": 0,
+      "figure": 1,
+      "json_pointer": "/corpus/pending_n",
+      "panel": "a",
+      "series": "pending_n",
+      "source_path": "reports/corpus_summary_round3.json",
+      "unit": "unique_paper"
+    },
+    {
+      "count": 51,
+      "figure": 1,
+      "json_pointer": "/corpus/external_completed_n",
+      "panel": "a",
+      "series": "external_completed_n",
+      "source_path": "reports/corpus_summary_round3.json",
+      "unit": "unique_paper"
+    },
+    {
+      "count": 2,
+      "figure": 1,
+      "json_pointer": "/corpus/original_methodology_overlap_n",
+      "panel": "a",
+      "series": "original_methodology_overlap_n",
+      "source_path": "reports/corpus_summary_round3.json",
+      "unit": "unique_paper"
+    },
+    {
+      "count": 23,
+      "evidence_channel": "body_jats_table_wrap",
+      "figure": 1,
+      "json_pointer": "/corpus/candidate_channels/body_jats_table_wrap",
+      "panel": "a",
+      "series": "candidate_channels body_jats_table_wrap",
+      "source_path": "reports/corpus_summary_round3.json",
+      "unit": "unique_paper"
+    },
+    {
+      "count": 30,
+      "evidence_channel": "supplement_xlsx_csv",
+      "figure": 1,
+      "json_pointer": "/corpus/candidate_channels/supplement_xlsx_csv",
+      "panel": "a",
+      "series": "candidate_channels supplement_xlsx_csv",
+      "source_path": "reports/corpus_summary_round3.json",
+      "unit": "unique_paper"
+    },
+    {
+      "count": 23,
+      "evidence_channel": "body_jats_table_wrap",
+      "figure": 1,
+      "json_pointer": "/corpus/completed_channels/body_jats_table_wrap",
+      "panel": "a",
+      "series": "completed_channels body_jats_table_wrap",
+      "source_path": "reports/corpus_summary_round3.json",
+      "unit": "unique_paper"
+    },
+    {
+      "count": 30,
+      "evidence_channel": "supplement_xlsx_csv",
+      "figure": 1,
+      "json_pointer": "/corpus/completed_channels/supplement_xlsx_csv",
+      "panel": "a",
+      "series": "completed_channels supplement_xlsx_csv",
+      "source_path": "reports/corpus_summary_round3.json",
+      "unit": "unique_paper"
+    },
+    {
+      "count": 12,
+      "figure": 1,
+      "json_pointer": "/checklist/items_per_audit",
+      "panel": "b",
+      "series": "Minimum Auditable Reporting Checklist",
+      "source_path": "reports/corpus_summary_round3.json",
+      "unit": "checklist_item"
+    }
+  ],
+  "source_base": "delivery_root",
+  "sources": [
+    {
+      "path": "reports/corpus_summary_round3.json",
+      "sha256": "a0aa5db0b5c40541f7a73e3ff849355406059c70f512415ed895db7c0b799fce"
+    }
+  ],
+  "width_mm": 180
+}

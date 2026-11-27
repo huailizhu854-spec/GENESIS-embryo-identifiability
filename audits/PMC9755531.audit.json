@@ -1,0 +1,3326 @@
+{
+  "paper_id": "10.1038/s41467-022-34549-2",
+  "metadata": {
+    "pmcid": "PMC9755531",
+    "doi": "10.1038/s41467-022-34549-2",
+    "title": "Microencapsulation and nanowarming enables vitrification cryopreservation of mouse preantral follicles",
+    "journal": "Nature Communications",
+    "year": 2022,
+    "species": "mouse",
+    "frozen_sampling_species": "mouse",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "primary_claim_direction": "positive",
+    "primary_claim_verbatim": "We find that compared with conventional water bath warming, the viability of preantral follicles is increased by 33%.",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/069edf89c70139f5e957e6e98fee6a2ef1163031226e4d5f23345ccbf65ed2ee.xml :: /article[1]/front[1]/article-meta[1]/abstract[1]/p[1]",
+      "verbatim_anchor": "We find that compared with conventional water bath warming, the viability of preantral follicles is increased by 33%.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/069edf89c70139f5e957e6e98fee6a2ef1163031226e4d5f23345ccbf65ed2ee.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/front[1]/article-meta[1]/abstract[1]/p[1]"
+      }
+    },
+    "claim_direction_note": "Primary claim is positive for PAF survival and antral maturation via hydrogel microencapsulation + MIH/LIH nanowarming versus conventional warming, with comparable downstream embryo development and live birth versus fresh/unvitrified controls.",
+    "species_verification": {
+      "status": "target_species_confirmed",
+      "actual_species": "mouse",
+      "cohort_scope": "Mouse preantral follicles (PAFs) vitrified/nanowarmed in alginate microcapsules, matured in vitro to MII oocytes, fertilized in vitro, and transferred at 2-cell stage into pseudopregnant mice.",
+      "source_location": "downloads_full/objects/069edf89c70139f5e957e6e98fee6a2ef1163031226e4d5f23345ccbf65ed2ee.xml :: /article[1]/body[1]/sec[4]/sec[20]/p[2]",
+      "verbatim_anchor": "An incision was made in the fallopian tube, and embryos (9–16) were injected into the fallopian tube through a microtubule",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/069edf89c70139f5e957e6e98fee6a2ef1163031226e4d5f23345ccbf65ed2ee.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[20]/p[2]"
+      }
+    },
+    "source_files": [
+      {
+        "path": "downloads_full/objects/069edf89c70139f5e957e6e98fee6a2ef1163031226e4d5f23345ccbf65ed2ee.xml",
+        "role": "frozen_article_fulltext_jats",
+        "sha256": "069edf89c70139f5e957e6e98fee6a2ef1163031226e4d5f23345ccbf65ed2ee",
+        "original_filename": "PMC9755531.1.xml",
+        "pmc_version": 1
+      },
+      {
+        "path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+        "role": "source_data_workbook_xlsx",
+        "sha256": "d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70",
+        "original_filename": "41467_2022_34549_MOESM10_ESM.xlsx",
+        "pmc_version": 1
+      }
+    ],
+    "coding_provenance": {
+      "method": "AI-assisted full-text and workbook coding followed by deterministic offline source replay",
+      "independent_human_review_completed": false,
+      "frozen_rules_changed": false
+    },
+    "audit_scope_note": "Every registered workbook sheet was inspected. Fig.2!A1:J48 contains warming curves/thermal quantities; Fig.3!A1:L34 contains PAF denominators, survivor counts and rates; Fig.4!A1:Q56 contains follicle diameters/secretion and direct denominators/numerators for antral maturation, MII maturation and spindle outcomes; Fig. 5!A1:M36 contains IVF 2-PN and stage-specific development counts with nonidentical denominators across stages; Fig.7!A1:J12 contains transplanted zygote/newborn counts per recipient; Supporting information!A1:AB56 contains size-histogram counts, PAF-survival percentages, expression and biochemical/fluorescence measurements. Fig.2 statistics!A1:E18, Fig.3 statistics!A1:E47, Fig.4 statistics!A1:G48, Fig.5 statistics!A1:H34, Fig.7 statistics!A1:H15, and Supporting information statisti!A1:L159 contain inferential summaries; no new paired batch identifiers were inferred from these tables. All Fig.3d PAF survival replicate counts, all Fig.7b transfer/newborn counts, and Fig.5c morula/blastocyst stage-specific counts are now explicitly mapped in count_evidence. No pooled sum is represented as a directly printed source cell; no percentage is reverse-converted. Existing unresolved source discrepancies are unchanged."
+  },
+  "checklist_audit": [
+    {
+      "item_id": 1,
+      "item_name": "source_and_version",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7!B7:J10",
+      "verbatim_anchor": "Fresh oocyte W/O VTF W/ MIH+LIH Number of zygotes for transplantation Number of newborn mice",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig.7",
+        "cell_range": "B7:J10"
+      },
+      "deficiency_note": "DOI/PMCID and Source Data workbook MOESM10_ESM.xlsx are provided, without file hashes or extraction specification."
+    },
+    {
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7!B7:J10",
+      "verbatim_anchor": "Fresh oocyte W/O VTF W/ MIH+LIH Number of zygotes for transplantation Number of newborn mice",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig.7",
+        "cell_range": "B7:J10"
+      },
+      "deficiency_note": "MOESM10_ESM.xlsx separates PAFs ('Fig.3'), COCs/MII oocytes ('Fig.4'), 2-PN zygotes ('Fig. 5'), and transplanted 2-cell embryos per surrogate ('Fig.7'), whereas Fig. 5 and Fig. 7 captions misstate n as 'number of follicles'."
+    },
+    {
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!B19:M20",
+      "verbatim_anchor": "Number of 2-Pronucleus Number of 4-cells 4-cell formation rate (%) Number of 2-Pronucleus Number of 8-cells",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig. 5",
+        "cell_range": "B19:M20"
+      },
+      "deficiency_note": "Stage-specific replicate denominators are listed across 'Fig.3'–'Fig.7', without a single conserved cohort flow from encapsulated PAFs through live pups."
+    },
+    {
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7 statistics!B12:D15",
+      "verbatim_anchor": "Fresh vs. W/ VTF ns 0.9906 Fresh vs. W/ MIH + LIH ns 0.9905 W/ VTF vs. W/ MIH + LIH",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig.7 statistics",
+        "cell_range": "B12:D15"
+      },
+      "deficiency_note": "Fresh, W/O VTF (encapsulated unvitrified), and W/ MIH+LIH nanowarmed groups are defined in captions, though 'Fig.7 statistics' mislabels 'W/O VTF' as 'W/ VTF'."
+    },
+    {
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window",
+      "status": "reported",
+      "source_location": "downloads_full/objects/069edf89c70139f5e957e6e98fee6a2ef1163031226e4d5f23345ccbf65ed2ee.xml :: /article[1]/body[1]/sec[4]/sec[20]/p[2]",
+      "verbatim_anchor": "An incision was made in the fallopian tube, and embryos (9–16) were injected into the fallopian tube through a microtubule",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/069edf89c70139f5e957e6e98fee6a2ef1163031226e4d5f23345ccbf65ed2ee.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[20]/p[2]"
+      },
+      "deficiency_note": "Post-warming PAF viability, 13-day antral cavity formation, MII maturation, 4-cell to blastocyst development, and live pup birth ~3 weeks after oviductal 2-cell transfer are defined."
+    },
+    {
+      "item_id": 6,
+      "item_name": "two_stage_margins",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!B19:M20",
+      "verbatim_anchor": "Number of 2-Pronucleus Number of 4-cells 4-cell formation rate (%) Number of 2-Pronucleus Number of 8-cells",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig. 5",
+        "cell_range": "B19:M20"
+      },
+      "deficiency_note": "In 'Fig. 5' (5c), 4-cell, 8-cell, morula, and blastocyst columns within the same row use different 'Number of 2-Pronucleus' denominators (e.g., 14, 16, 13, 14 in row 20), indicating separate zygote cohorts per stage rather than common-cohort margins."
+    },
+    {
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes",
+      "status": "not_applicable",
+      "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7!B7:J10",
+      "verbatim_anchor": "Fresh oocyte W/O VTF W/ MIH+LIH Number of zygotes for transplantation Number of newborn mice",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig.7",
+        "cell_range": "B7:J10"
+      },
+      "deficiency_note": "Each surrogate mouse in 'Fig.7' (7b) received single-group 2-cell embryos (13–16 per surrogate) and delivered 7–10 pups; there are no carrier co-transfers or unlinked failed recipients."
+    },
+    {
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J15:L19",
+      "verbatim_anchor": "W/ Encap, W/O MIH or LIH 19 12 63.1578947368421 23 12",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig.3",
+        "cell_range": "J15:L19"
+      },
+      "deficiency_note": "Replicate-level counts are given in 'Fig.3'–'Fig.7', whereas pooled group denominators/numerators are not printed as summary integer cells."
+    },
+    {
+      "item_id": 9,
+      "item_name": "batch_and_clustering",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7!B7:J10",
+      "verbatim_anchor": "Fresh oocyte W/O VTF W/ MIH+LIH Number of zygotes for transplantation Number of newborn mice",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig.7",
+        "cell_range": "B7:J10"
+      },
+      "deficiency_note": "Four surrogate transfers per group appear in 'Fig.7' (7b) and 3–5 replicates in 'Fig.3'–'Fig. 5', without cross-group date or ovary-pool batch IDs."
+    },
+    {
+      "item_id": 10,
+      "item_name": "source_reconciliation",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/069edf89c70139f5e957e6e98fee6a2ef1163031226e4d5f23345ccbf65ed2ee.xml :: /article[1]/body[1]/sec[2]/sec[7]/p[1]",
+      "verbatim_anchor": "n = 10–20 for four replicates (b). n: number of follicles used in each experiment.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/069edf89c70139f5e957e6e98fee6a2ef1163031226e4d5f23345ccbf65ed2ee.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[7]/p[1]"
+      },
+      "deficiency_note": "Reconciliation identifies unit/range conflicts between Fig. 5/7 captions ('n = 10–20 ... number of follicles') and MOESM10_ESM.xlsx ('Number of MII oocytes' with E9=7; 'Number of zygotes for transplantation'), plus 'W/ VTF' vs 'W/O VTF' in 'Fig.7 statistics'."
+    },
+    {
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness",
+      "status": "not_applicable",
+      "source_location": "downloads_full/objects/069edf89c70139f5e957e6e98fee6a2ef1163031226e4d5f23345ccbf65ed2ee.xml :: /article[1]/front[1]/article-meta[1]/abstract[1]/p[1]",
+      "verbatim_anchor": "We find that compared with conventional water bath warming, the viability of preantral follicles is increased by 33%.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/069edf89c70139f5e957e6e98fee6a2ef1163031226e4d5f23345ccbf65ed2ee.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/front[1]/article-meta[1]/abstract[1]/p[1]"
+      },
+      "deficiency_note": "Arms are experimental cryopreservation/warming protocols rather than endogenous embryo phenotypes."
+    },
+    {
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification",
+      "status": "unreported",
+      "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7 statistics!B12:D15",
+      "verbatim_anchor": "Fresh vs. W/ VTF ns 0.9906 Fresh vs. W/ MIH + LIH ns 0.9905 W/ VTF vs. W/ MIH + LIH",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig.7 statistics",
+        "cell_range": "B12:D15"
+      },
+      "deficiency_note": "ANOVA/Tukey p-value tables are provided without pooled integer summaries, batch keys, or partial-identification scripts."
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": true,
+      "reason": "MOESM10_ESM.xlsx ('Fig. 5' panel 5c) tabulates morula and blastocyst counts across three replicates per arm, but each stage column specifies a distinct 'Number of 2-Pronucleus' denominator (e.g., Fresh row 20: H20=13 for morula vs K20=14 for blastocyst; W/O VTF row 27: H27=15 vs K27=13), violating common-cohort margin membership.",
+      "execution_status": "applicable_missing_inputs",
+      "unit": "2_pronucleus_zygote",
+      "strata": [],
+      "missing_inputs": [
+        "Same-cohort 2-PN denominator shared between morula and blastocyst assessments within each replicate."
+      ],
+      "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!B19:M20",
+      "verbatim_anchor": "Number of 2-Pronucleus Number of 4-cells 4-cell formation rate (%) Number of 2-Pronucleus Number of 8-cells",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig. 5",
+        "cell_range": "B19:M20"
+      }
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "reason": "Oviductal transfers in 'Fig.7' (7b) transferred single-group 2-cell embryos (13–16 per surrogate) into 4 fertile surrogates per arm without unlinked failed recipients.",
+      "execution_status": "not_applicable",
+      "unit": "transplanted_2_cell_embryo",
+      "endpoint": "newborn mouse birth",
+      "H_unlinked_known_failures": null,
+      "groups": [],
+      "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7!B7:J10",
+      "verbatim_anchor": "Fresh oocyte W/O VTF W/ MIH+LIH Number of zygotes for transplantation Number of newborn mice",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig.7",
+        "cell_range": "B7:J10"
+      }
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "reason": "Workbook-to-caption reconciliation identifies unit/range discrepancies in Fig. 5 and Fig. 7 captions and a group-label contradiction in 'Fig.7 statistics', while replicate rows lack shared experimental batch keys across arms.",
+      "execution_status": "applicable_missing_inputs",
+      "unit": "experimental_replicate",
+      "batch_variable": "unlinked_replicate_rows_in_MOESM10",
+      "batches_and_strata": [],
+      "source_discrepancies": [
+        {
+          "discrepancy_type": "source_vs_text",
+          "metric": "Analysis unit and range of replicate denominators in Fig. 5 and Fig. 7 captions vs MOESM10_ESM.xlsx headers/cells",
+          "unit": "oocyte_or_zygote_vs_follicle",
+          "table_value": "Fig.5b MII oocytes n=7..15 (E9=7); Fig.5c 2-PN zygotes n=10..17; Fig.7b zygotes for transplantation n=13..16",
+          "text_value": "n = 10–20 ... n: number of follicles used in each experiment",
+          "locations": "MOESM10_ESM.xlsx :: 'Fig. 5'!B8:J13, B19:M36 & 'Fig.7'!B8:J12 vs JATS Fig. 5 and Fig. 7 captions",
+          "status": "unresolved_pending_adjudication",
+          "note": "Both Fig. 5 and Fig. 7 captions define n as 'number of follicles used in each experiment' with range n = 10–20, whereas MOESM10_ESM.xlsx explicitly labels the denominators as MII oocytes (down to E9=7 in Fig. 5b), 2-PN zygotes (Fig. 5c), and transplanted zygotes (Fig. 7b).",
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/069edf89c70139f5e957e6e98fee6a2ef1163031226e4d5f23345ccbf65ed2ee.xml :: /article[1]/body[1]/sec[2]/sec[7]/p[1]",
+            "verbatim_anchor": "n = 10–20 for four replicates (b). n: number of follicles used in each experiment.",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/069edf89c70139f5e957e6e98fee6a2ef1163031226e4d5f23345ccbf65ed2ee.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[7]/p[1]"
+            }
+          },
+          "evidence_sides": [
+            {
+              "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!B8:J10",
+              "verbatim_anchor": "Number of MII oocytes for IVF Number of 2-Pronucleus Pronuclear formation rate (%)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 5",
+                "cell_range": "B8:J10"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7!B7:J10",
+              "verbatim_anchor": "Fresh oocyte W/O VTF W/ MIH+LIH Number of zygotes for transplantation Number of newborn mice",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig.7",
+                "cell_range": "B7:J10"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/069edf89c70139f5e957e6e98fee6a2ef1163031226e4d5f23345ccbf65ed2ee.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[1]",
+              "verbatim_anchor": "n = 10–20 for five replicates (b); n = 10–20 for three replicates (c). n: number of follicles used in each experiment.",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/069edf89c70139f5e957e6e98fee6a2ef1163031226e4d5f23345ccbf65ed2ee.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[1]"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/069edf89c70139f5e957e6e98fee6a2ef1163031226e4d5f23345ccbf65ed2ee.xml :: /article[1]/body[1]/sec[2]/sec[7]/p[1]",
+              "verbatim_anchor": "n = 10–20 for four replicates (b). n: number of follicles used in each experiment.",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/069edf89c70139f5e957e6e98fee6a2ef1163031226e4d5f23345ccbf65ed2ee.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[2]/sec[7]/p[1]"
+              }
+            }
+          ],
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!B8:J10",
+          "verbatim_anchor": "Number of MII oocytes for IVF Number of 2-Pronucleus Pronuclear formation rate (%)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 5",
+            "cell_range": "B8:J10"
+          }
+        },
+        {
+          "discrepancy_type": "internal_reporting",
+          "metric": "Control group label 'W/O VTF' in Fig.7 data sheet vs 'W/ VTF' in Fig.7 statistics sheet",
+          "unit": "group_label",
+          "value_a": "W/O VTF",
+          "value_b": "W/ VTF",
+          "locations": "MOESM10_ESM.xlsx :: 'Fig.7'!E7 vs 'Fig.7 statistics'!B13,B15",
+          "status": "unresolved_pending_adjudication",
+          "note": "'Fig.7'!E7 and main text label the encapsulated unvitrified control as 'W/O VTF', whereas 'Fig.7 statistics'!B13 and B15 print 'Fresh vs. W/ VTF' and 'W/ VTF vs. W/ MIH + LIH'.",
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7!B7:J10",
+            "verbatim_anchor": "Fresh oocyte W/O VTF W/ MIH+LIH Number of zygotes for transplantation Number of newborn mice",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+              "format": "xlsx",
+              "sheet": "Fig.7",
+              "cell_range": "B7:J10"
+            }
+          },
+          "evidence_sides": [
+            {
+              "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7 statistics!B12:D15",
+              "verbatim_anchor": "Fresh vs. W/ VTF ns 0.9906 Fresh vs. W/ MIH + LIH ns 0.9905 W/ VTF vs. W/ MIH + LIH",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig.7 statistics",
+                "cell_range": "B12:D15"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7!B7:J10",
+              "verbatim_anchor": "Fresh oocyte W/O VTF W/ MIH+LIH Number of zygotes for transplantation Number of newborn mice",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig.7",
+                "cell_range": "B7:J10"
+              }
+            }
+          ],
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7 statistics!B12:D15",
+          "verbatim_anchor": "Fresh vs. W/ VTF ns 0.9906 Fresh vs. W/ MIH + LIH ns 0.9905 W/ VTF vs. W/ MIH + LIH",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.7 statistics",
+            "cell_range": "B12:D15"
+          }
+        }
+      ],
+      "submode_status": {
+        "source_reconciliation": "performed_with_discrepancies",
+        "batch_decomposition": "applicable_missing_inputs"
+      },
+      "missing_inputs": [
+        "Shared experimental batch/date identifiers linking replicate rows across treatment arms."
+      ],
+      "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7 statistics!B12:D15",
+      "verbatim_anchor": "Fresh vs. W/ VTF ns 0.9906 Fresh vs. W/ MIH + LIH ns 0.9905 W/ VTF vs. W/ MIH + LIH",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig.7 statistics",
+        "cell_range": "B12:D15"
+      },
+      "reconciliation_records": [
+        {
+          "metric": "Fig.3d: Fresh; source replicate row 6; PAFs used",
+          "unit": "preantral_follicle",
+          "table_value": 18,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J6:K6",
+          "verbatim_anchor": "18 18",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J6:K6"
+          }
+        },
+        {
+          "metric": "Fig.3d: Fresh; source replicate row 6; survivors after cryopreservation",
+          "unit": "preantral_follicle",
+          "table_value": 18,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J6:K6",
+          "verbatim_anchor": "18 18",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J6:K6"
+          }
+        },
+        {
+          "metric": "Fig.3d: Fresh; source replicate row 7; PAFs used",
+          "unit": "preantral_follicle",
+          "table_value": 20,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J7:K7",
+          "verbatim_anchor": "20 20",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J7:K7"
+          }
+        },
+        {
+          "metric": "Fig.3d: Fresh; source replicate row 7; survivors after cryopreservation",
+          "unit": "preantral_follicle",
+          "table_value": 20,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J7:K7",
+          "verbatim_anchor": "20 20",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J7:K7"
+          }
+        },
+        {
+          "metric": "Fig.3d: Fresh; source replicate row 8; PAFs used",
+          "unit": "preantral_follicle",
+          "table_value": 21,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J8:K8",
+          "verbatim_anchor": "21 20",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J8:K8"
+          }
+        },
+        {
+          "metric": "Fig.3d: Fresh; source replicate row 8; survivors after cryopreservation",
+          "unit": "preantral_follicle",
+          "table_value": 20,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J8:K8",
+          "verbatim_anchor": "21 20",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J8:K8"
+          }
+        },
+        {
+          "metric": "Fig.3d: Fresh; source replicate row 9; PAFs used",
+          "unit": "preantral_follicle",
+          "table_value": 19,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J9:K9",
+          "verbatim_anchor": "19 19",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J9:K9"
+          }
+        },
+        {
+          "metric": "Fig.3d: Fresh; source replicate row 9; survivors after cryopreservation",
+          "unit": "preantral_follicle",
+          "table_value": 19,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J9:K9",
+          "verbatim_anchor": "19 19",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J9:K9"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/O Encap, MIH or LIH; source replicate row 11; PAFs used",
+          "unit": "preantral_follicle",
+          "table_value": 18,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J11:K11",
+          "verbatim_anchor": "18 8",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J11:K11"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/O Encap, MIH or LIH; source replicate row 11; survivors after cryopreservation",
+          "unit": "preantral_follicle",
+          "table_value": 8,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J11:K11",
+          "verbatim_anchor": "18 8",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J11:K11"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/O Encap, MIH or LIH; source replicate row 12; PAFs used",
+          "unit": "preantral_follicle",
+          "table_value": 21,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J12:K12",
+          "verbatim_anchor": "21 9",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J12:K12"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/O Encap, MIH or LIH; source replicate row 12; survivors after cryopreservation",
+          "unit": "preantral_follicle",
+          "table_value": 9,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J12:K12",
+          "verbatim_anchor": "21 9",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J12:K12"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/O Encap, MIH or LIH; source replicate row 13; PAFs used",
+          "unit": "preantral_follicle",
+          "table_value": 22,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J13:K13",
+          "verbatim_anchor": "22 9",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J13:K13"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/O Encap, MIH or LIH; source replicate row 13; survivors after cryopreservation",
+          "unit": "preantral_follicle",
+          "table_value": 9,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J13:K13",
+          "verbatim_anchor": "22 9",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J13:K13"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/O Encap, MIH or LIH; source replicate row 14; PAFs used",
+          "unit": "preantral_follicle",
+          "table_value": 19,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J14:K14",
+          "verbatim_anchor": "19 8",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J14:K14"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/O Encap, MIH or LIH; source replicate row 14; survivors after cryopreservation",
+          "unit": "preantral_follicle",
+          "table_value": 8,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J14:K14",
+          "verbatim_anchor": "19 8",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J14:K14"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/ Encap, W/O MIH or LIH; source replicate row 16; PAFs used",
+          "unit": "preantral_follicle",
+          "table_value": 19,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J16:K16",
+          "verbatim_anchor": "19 12",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J16:K16"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/ Encap, W/O MIH or LIH; source replicate row 16; survivors after cryopreservation",
+          "unit": "preantral_follicle",
+          "table_value": 12,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J16:K16",
+          "verbatim_anchor": "19 12",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J16:K16"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/ Encap, W/O MIH or LIH; source replicate row 17; PAFs used",
+          "unit": "preantral_follicle",
+          "table_value": 23,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J17:K17",
+          "verbatim_anchor": "23 12",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J17:K17"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/ Encap, W/O MIH or LIH; source replicate row 17; survivors after cryopreservation",
+          "unit": "preantral_follicle",
+          "table_value": 12,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J17:K17",
+          "verbatim_anchor": "23 12",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J17:K17"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/ Encap, W/O MIH or LIH; source replicate row 18; PAFs used",
+          "unit": "preantral_follicle",
+          "table_value": 21,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J18:K18",
+          "verbatim_anchor": "21 12",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J18:K18"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/ Encap, W/O MIH or LIH; source replicate row 18; survivors after cryopreservation",
+          "unit": "preantral_follicle",
+          "table_value": 12,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J18:K18",
+          "verbatim_anchor": "21 12",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J18:K18"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/ Encap, W/O MIH or LIH; source replicate row 19; PAFs used",
+          "unit": "preantral_follicle",
+          "table_value": 18,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J19:K19",
+          "verbatim_anchor": "18 10",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J19:K19"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/ Encap, W/O MIH or LIH; source replicate row 19; survivors after cryopreservation",
+          "unit": "preantral_follicle",
+          "table_value": 10,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J19:K19",
+          "verbatim_anchor": "18 10",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J19:K19"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/ Encap and MIH, W/O LIH; source replicate row 21; PAFs used",
+          "unit": "preantral_follicle",
+          "table_value": 18,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J21:K21",
+          "verbatim_anchor": "18 13",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J21:K21"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/ Encap and MIH, W/O LIH; source replicate row 21; survivors after cryopreservation",
+          "unit": "preantral_follicle",
+          "table_value": 13,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J21:K21",
+          "verbatim_anchor": "18 13",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J21:K21"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/ Encap and MIH, W/O LIH; source replicate row 22; PAFs used",
+          "unit": "preantral_follicle",
+          "table_value": 24,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J22:K22",
+          "verbatim_anchor": "24 17",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J22:K22"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/ Encap and MIH, W/O LIH; source replicate row 22; survivors after cryopreservation",
+          "unit": "preantral_follicle",
+          "table_value": 17,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J22:K22",
+          "verbatim_anchor": "24 17",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J22:K22"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/ Encap and MIH, W/O LIH; source replicate row 23; PAFs used",
+          "unit": "preantral_follicle",
+          "table_value": 19,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J23:K23",
+          "verbatim_anchor": "19 13",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J23:K23"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/ Encap and MIH, W/O LIH; source replicate row 23; survivors after cryopreservation",
+          "unit": "preantral_follicle",
+          "table_value": 13,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J23:K23",
+          "verbatim_anchor": "19 13",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J23:K23"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/ Encap and MIH, W/O LIH; source replicate row 24; PAFs used",
+          "unit": "preantral_follicle",
+          "table_value": 23,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J24:K24",
+          "verbatim_anchor": "23 16",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J24:K24"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/ Encap and MIH, W/O LIH; source replicate row 24; survivors after cryopreservation",
+          "unit": "preantral_follicle",
+          "table_value": 16,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J24:K24",
+          "verbatim_anchor": "23 16",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J24:K24"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/ Encap and LIH, W/O MIH; source replicate row 26; PAFs used",
+          "unit": "preantral_follicle",
+          "table_value": 22,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J26:K26",
+          "verbatim_anchor": "22 17",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J26:K26"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/ Encap and LIH, W/O MIH; source replicate row 26; survivors after cryopreservation",
+          "unit": "preantral_follicle",
+          "table_value": 17,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J26:K26",
+          "verbatim_anchor": "22 17",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J26:K26"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/ Encap and LIH, W/O MIH; source replicate row 27; PAFs used",
+          "unit": "preantral_follicle",
+          "table_value": 21,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J27:K27",
+          "verbatim_anchor": "21 16",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J27:K27"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/ Encap and LIH, W/O MIH; source replicate row 27; survivors after cryopreservation",
+          "unit": "preantral_follicle",
+          "table_value": 16,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J27:K27",
+          "verbatim_anchor": "21 16",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J27:K27"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/ Encap and LIH, W/O MIH; source replicate row 28; PAFs used",
+          "unit": "preantral_follicle",
+          "table_value": 24,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J28:K28",
+          "verbatim_anchor": "24 19",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J28:K28"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/ Encap and LIH, W/O MIH; source replicate row 28; survivors after cryopreservation",
+          "unit": "preantral_follicle",
+          "table_value": 19,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J28:K28",
+          "verbatim_anchor": "24 19",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J28:K28"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/ Encap and LIH, W/O MIH; source replicate row 29; PAFs used",
+          "unit": "preantral_follicle",
+          "table_value": 18,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J29:K29",
+          "verbatim_anchor": "18 15",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J29:K29"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/ Encap and LIH, W/O MIH; source replicate row 29; survivors after cryopreservation",
+          "unit": "preantral_follicle",
+          "table_value": 15,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J29:K29",
+          "verbatim_anchor": "18 15",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J29:K29"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/ MIH+LIH; source replicate row 31; PAFs used",
+          "unit": "preantral_follicle",
+          "table_value": 22,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J31:K31",
+          "verbatim_anchor": "22 20",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J31:K31"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/ MIH+LIH; source replicate row 31; survivors after cryopreservation",
+          "unit": "preantral_follicle",
+          "table_value": 20,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J31:K31",
+          "verbatim_anchor": "22 20",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J31:K31"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/ MIH+LIH; source replicate row 32; PAFs used",
+          "unit": "preantral_follicle",
+          "table_value": 21,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J32:K32",
+          "verbatim_anchor": "21 18",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J32:K32"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/ MIH+LIH; source replicate row 32; survivors after cryopreservation",
+          "unit": "preantral_follicle",
+          "table_value": 18,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J32:K32",
+          "verbatim_anchor": "21 18",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J32:K32"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/ MIH+LIH; source replicate row 33; PAFs used",
+          "unit": "preantral_follicle",
+          "table_value": 24,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J33:K33",
+          "verbatim_anchor": "24 22",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J33:K33"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/ MIH+LIH; source replicate row 33; survivors after cryopreservation",
+          "unit": "preantral_follicle",
+          "table_value": 22,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J33:K33",
+          "verbatim_anchor": "24 22",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J33:K33"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/ MIH+LIH; source replicate row 34; PAFs used",
+          "unit": "preantral_follicle",
+          "table_value": 18,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J34:K34",
+          "verbatim_anchor": "18 17",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J34:K34"
+          }
+        },
+        {
+          "metric": "Fig.3d: W/ MIH+LIH; source replicate row 34; survivors after cryopreservation",
+          "unit": "preantral_follicle",
+          "table_value": 17,
+          "result": "direct_source_count_extracted",
+          "note": "Direct replicate count. Source row index is not a shared batch identifier across arms; PAFs are not embryos or recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J34:K34",
+          "verbatim_anchor": "18 17",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.3",
+            "cell_range": "J34:K34"
+          }
+        },
+        {
+          "metric": "Fig.7b: Fresh oocyte; source recipient row 9; zygotes for transplantation",
+          "unit": "transplanted_2_cell_embryo",
+          "table_value": 14,
+          "result": "direct_source_count_extracted",
+          "note": "Direct count within a recipient row. Recipient-level clustering is retained; corresponding row numbers across groups do not identify paired recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7!B9:C9",
+          "verbatim_anchor": "14 9",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.7",
+            "cell_range": "B9:C9"
+          }
+        },
+        {
+          "metric": "Fig.7b: Fresh oocyte; source recipient row 9; newborn mice",
+          "unit": "transplanted_2_cell_embryo",
+          "table_value": 9,
+          "result": "direct_source_count_extracted",
+          "note": "Direct count within a recipient row. Recipient-level clustering is retained; corresponding row numbers across groups do not identify paired recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7!B9:C9",
+          "verbatim_anchor": "14 9",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.7",
+            "cell_range": "B9:C9"
+          }
+        },
+        {
+          "metric": "Fig.7b: Fresh oocyte; source recipient row 10; zygotes for transplantation",
+          "unit": "transplanted_2_cell_embryo",
+          "table_value": 13,
+          "result": "direct_source_count_extracted",
+          "note": "Direct count within a recipient row. Recipient-level clustering is retained; corresponding row numbers across groups do not identify paired recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7!B10:C10",
+          "verbatim_anchor": "13 7",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.7",
+            "cell_range": "B10:C10"
+          }
+        },
+        {
+          "metric": "Fig.7b: Fresh oocyte; source recipient row 10; newborn mice",
+          "unit": "transplanted_2_cell_embryo",
+          "table_value": 7,
+          "result": "direct_source_count_extracted",
+          "note": "Direct count within a recipient row. Recipient-level clustering is retained; corresponding row numbers across groups do not identify paired recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7!B10:C10",
+          "verbatim_anchor": "13 7",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.7",
+            "cell_range": "B10:C10"
+          }
+        },
+        {
+          "metric": "Fig.7b: Fresh oocyte; source recipient row 11; zygotes for transplantation",
+          "unit": "transplanted_2_cell_embryo",
+          "table_value": 14,
+          "result": "direct_source_count_extracted",
+          "note": "Direct count within a recipient row. Recipient-level clustering is retained; corresponding row numbers across groups do not identify paired recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7!B11:C11",
+          "verbatim_anchor": "14 8",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.7",
+            "cell_range": "B11:C11"
+          }
+        },
+        {
+          "metric": "Fig.7b: Fresh oocyte; source recipient row 11; newborn mice",
+          "unit": "transplanted_2_cell_embryo",
+          "table_value": 8,
+          "result": "direct_source_count_extracted",
+          "note": "Direct count within a recipient row. Recipient-level clustering is retained; corresponding row numbers across groups do not identify paired recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7!B11:C11",
+          "verbatim_anchor": "14 8",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.7",
+            "cell_range": "B11:C11"
+          }
+        },
+        {
+          "metric": "Fig.7b: Fresh oocyte; source recipient row 12; zygotes for transplantation",
+          "unit": "transplanted_2_cell_embryo",
+          "table_value": 15,
+          "result": "direct_source_count_extracted",
+          "note": "Direct count within a recipient row. Recipient-level clustering is retained; corresponding row numbers across groups do not identify paired recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7!B12:C12",
+          "verbatim_anchor": "15 10",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.7",
+            "cell_range": "B12:C12"
+          }
+        },
+        {
+          "metric": "Fig.7b: Fresh oocyte; source recipient row 12; newborn mice",
+          "unit": "transplanted_2_cell_embryo",
+          "table_value": 10,
+          "result": "direct_source_count_extracted",
+          "note": "Direct count within a recipient row. Recipient-level clustering is retained; corresponding row numbers across groups do not identify paired recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7!B12:C12",
+          "verbatim_anchor": "15 10",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.7",
+            "cell_range": "B12:C12"
+          }
+        },
+        {
+          "metric": "Fig.7b: W/O VTF; source recipient row 9; zygotes for transplantation",
+          "unit": "transplanted_2_cell_embryo",
+          "table_value": 14,
+          "result": "direct_source_count_extracted",
+          "note": "Direct count within a recipient row. Recipient-level clustering is retained; corresponding row numbers across groups do not identify paired recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7!E9:F9",
+          "verbatim_anchor": "14 9",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.7",
+            "cell_range": "E9:F9"
+          }
+        },
+        {
+          "metric": "Fig.7b: W/O VTF; source recipient row 9; newborn mice",
+          "unit": "transplanted_2_cell_embryo",
+          "table_value": 9,
+          "result": "direct_source_count_extracted",
+          "note": "Direct count within a recipient row. Recipient-level clustering is retained; corresponding row numbers across groups do not identify paired recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7!E9:F9",
+          "verbatim_anchor": "14 9",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.7",
+            "cell_range": "E9:F9"
+          }
+        },
+        {
+          "metric": "Fig.7b: W/O VTF; source recipient row 10; zygotes for transplantation",
+          "unit": "transplanted_2_cell_embryo",
+          "table_value": 16,
+          "result": "direct_source_count_extracted",
+          "note": "Direct count within a recipient row. Recipient-level clustering is retained; corresponding row numbers across groups do not identify paired recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7!E10:F10",
+          "verbatim_anchor": "16 10",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.7",
+            "cell_range": "E10:F10"
+          }
+        },
+        {
+          "metric": "Fig.7b: W/O VTF; source recipient row 10; newborn mice",
+          "unit": "transplanted_2_cell_embryo",
+          "table_value": 10,
+          "result": "direct_source_count_extracted",
+          "note": "Direct count within a recipient row. Recipient-level clustering is retained; corresponding row numbers across groups do not identify paired recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7!E10:F10",
+          "verbatim_anchor": "16 10",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.7",
+            "cell_range": "E10:F10"
+          }
+        },
+        {
+          "metric": "Fig.7b: W/O VTF; source recipient row 11; zygotes for transplantation",
+          "unit": "transplanted_2_cell_embryo",
+          "table_value": 15,
+          "result": "direct_source_count_extracted",
+          "note": "Direct count within a recipient row. Recipient-level clustering is retained; corresponding row numbers across groups do not identify paired recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7!E11:F11",
+          "verbatim_anchor": "15 9",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.7",
+            "cell_range": "E11:F11"
+          }
+        },
+        {
+          "metric": "Fig.7b: W/O VTF; source recipient row 11; newborn mice",
+          "unit": "transplanted_2_cell_embryo",
+          "table_value": 9,
+          "result": "direct_source_count_extracted",
+          "note": "Direct count within a recipient row. Recipient-level clustering is retained; corresponding row numbers across groups do not identify paired recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7!E11:F11",
+          "verbatim_anchor": "15 9",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.7",
+            "cell_range": "E11:F11"
+          }
+        },
+        {
+          "metric": "Fig.7b: W/O VTF; source recipient row 12; zygotes for transplantation",
+          "unit": "transplanted_2_cell_embryo",
+          "table_value": 14,
+          "result": "direct_source_count_extracted",
+          "note": "Direct count within a recipient row. Recipient-level clustering is retained; corresponding row numbers across groups do not identify paired recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7!E12:F12",
+          "verbatim_anchor": "14 8",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.7",
+            "cell_range": "E12:F12"
+          }
+        },
+        {
+          "metric": "Fig.7b: W/O VTF; source recipient row 12; newborn mice",
+          "unit": "transplanted_2_cell_embryo",
+          "table_value": 8,
+          "result": "direct_source_count_extracted",
+          "note": "Direct count within a recipient row. Recipient-level clustering is retained; corresponding row numbers across groups do not identify paired recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7!E12:F12",
+          "verbatim_anchor": "14 8",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.7",
+            "cell_range": "E12:F12"
+          }
+        },
+        {
+          "metric": "Fig.7b: W/ MIH+LIH; source recipient row 9; zygotes for transplantation",
+          "unit": "transplanted_2_cell_embryo",
+          "table_value": 13,
+          "result": "direct_source_count_extracted",
+          "note": "Direct count within a recipient row. Recipient-level clustering is retained; corresponding row numbers across groups do not identify paired recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7!H9:I9",
+          "verbatim_anchor": "13 7",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.7",
+            "cell_range": "H9:I9"
+          }
+        },
+        {
+          "metric": "Fig.7b: W/ MIH+LIH; source recipient row 9; newborn mice",
+          "unit": "transplanted_2_cell_embryo",
+          "table_value": 7,
+          "result": "direct_source_count_extracted",
+          "note": "Direct count within a recipient row. Recipient-level clustering is retained; corresponding row numbers across groups do not identify paired recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7!H9:I9",
+          "verbatim_anchor": "13 7",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.7",
+            "cell_range": "H9:I9"
+          }
+        },
+        {
+          "metric": "Fig.7b: W/ MIH+LIH; source recipient row 10; zygotes for transplantation",
+          "unit": "transplanted_2_cell_embryo",
+          "table_value": 15,
+          "result": "direct_source_count_extracted",
+          "note": "Direct count within a recipient row. Recipient-level clustering is retained; corresponding row numbers across groups do not identify paired recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7!H10:I10",
+          "verbatim_anchor": "15 9",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.7",
+            "cell_range": "H10:I10"
+          }
+        },
+        {
+          "metric": "Fig.7b: W/ MIH+LIH; source recipient row 10; newborn mice",
+          "unit": "transplanted_2_cell_embryo",
+          "table_value": 9,
+          "result": "direct_source_count_extracted",
+          "note": "Direct count within a recipient row. Recipient-level clustering is retained; corresponding row numbers across groups do not identify paired recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7!H10:I10",
+          "verbatim_anchor": "15 9",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.7",
+            "cell_range": "H10:I10"
+          }
+        },
+        {
+          "metric": "Fig.7b: W/ MIH+LIH; source recipient row 11; zygotes for transplantation",
+          "unit": "transplanted_2_cell_embryo",
+          "table_value": 14,
+          "result": "direct_source_count_extracted",
+          "note": "Direct count within a recipient row. Recipient-level clustering is retained; corresponding row numbers across groups do not identify paired recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7!H11:I11",
+          "verbatim_anchor": "14 9",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.7",
+            "cell_range": "H11:I11"
+          }
+        },
+        {
+          "metric": "Fig.7b: W/ MIH+LIH; source recipient row 11; newborn mice",
+          "unit": "transplanted_2_cell_embryo",
+          "table_value": 9,
+          "result": "direct_source_count_extracted",
+          "note": "Direct count within a recipient row. Recipient-level clustering is retained; corresponding row numbers across groups do not identify paired recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7!H11:I11",
+          "verbatim_anchor": "14 9",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.7",
+            "cell_range": "H11:I11"
+          }
+        },
+        {
+          "metric": "Fig.7b: W/ MIH+LIH; source recipient row 12; zygotes for transplantation",
+          "unit": "transplanted_2_cell_embryo",
+          "table_value": 13,
+          "result": "direct_source_count_extracted",
+          "note": "Direct count within a recipient row. Recipient-level clustering is retained; corresponding row numbers across groups do not identify paired recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7!H12:I12",
+          "verbatim_anchor": "13 8",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.7",
+            "cell_range": "H12:I12"
+          }
+        },
+        {
+          "metric": "Fig.7b: W/ MIH+LIH; source recipient row 12; newborn mice",
+          "unit": "transplanted_2_cell_embryo",
+          "table_value": 8,
+          "result": "direct_source_count_extracted",
+          "note": "Direct count within a recipient row. Recipient-level clustering is retained; corresponding row numbers across groups do not identify paired recipients.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7!H12:I12",
+          "verbatim_anchor": "13 8",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig.7",
+            "cell_range": "H12:I12"
+          }
+        },
+        {
+          "metric": "Fig.5c: Fresh oocyte; source replicate row 20; morula-assay 2-PN denominator",
+          "unit": "2_pronucleus_zygote",
+          "table_value": 13,
+          "result": "direct_source_count_extracted",
+          "note": "Direct stage-specific count; morula and blastocyst denominators are preserved separately and are not forced into a common-cohort A tuple.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!H20:I20",
+          "verbatim_anchor": "13 12",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 5",
+            "cell_range": "H20:I20"
+          }
+        },
+        {
+          "metric": "Fig.5c: Fresh oocyte; source replicate row 20; morulas",
+          "unit": "2_pronucleus_zygote",
+          "table_value": 12,
+          "result": "direct_source_count_extracted",
+          "note": "Direct stage-specific count; morula and blastocyst denominators are preserved separately and are not forced into a common-cohort A tuple.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!H20:I20",
+          "verbatim_anchor": "13 12",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 5",
+            "cell_range": "H20:I20"
+          }
+        },
+        {
+          "metric": "Fig.5c: Fresh oocyte; source replicate row 20; blastocyst-assay 2-PN denominator",
+          "unit": "2_pronucleus_zygote",
+          "table_value": 14,
+          "result": "direct_source_count_extracted",
+          "note": "Direct stage-specific count; morula and blastocyst denominators are preserved separately and are not forced into a common-cohort A tuple.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!K20:L20",
+          "verbatim_anchor": "14 13",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 5",
+            "cell_range": "K20:L20"
+          }
+        },
+        {
+          "metric": "Fig.5c: Fresh oocyte; source replicate row 20; blastocysts",
+          "unit": "2_pronucleus_zygote",
+          "table_value": 13,
+          "result": "direct_source_count_extracted",
+          "note": "Direct stage-specific count; morula and blastocyst denominators are preserved separately and are not forced into a common-cohort A tuple.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!K20:L20",
+          "verbatim_anchor": "14 13",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 5",
+            "cell_range": "K20:L20"
+          }
+        },
+        {
+          "metric": "Fig.5c: Fresh oocyte; source replicate row 21; morula-assay 2-PN denominator",
+          "unit": "2_pronucleus_zygote",
+          "table_value": 15,
+          "result": "direct_source_count_extracted",
+          "note": "Direct stage-specific count; morula and blastocyst denominators are preserved separately and are not forced into a common-cohort A tuple.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!H21:I21",
+          "verbatim_anchor": "15 14",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 5",
+            "cell_range": "H21:I21"
+          }
+        },
+        {
+          "metric": "Fig.5c: Fresh oocyte; source replicate row 21; morulas",
+          "unit": "2_pronucleus_zygote",
+          "table_value": 14,
+          "result": "direct_source_count_extracted",
+          "note": "Direct stage-specific count; morula and blastocyst denominators are preserved separately and are not forced into a common-cohort A tuple.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!H21:I21",
+          "verbatim_anchor": "15 14",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 5",
+            "cell_range": "H21:I21"
+          }
+        },
+        {
+          "metric": "Fig.5c: Fresh oocyte; source replicate row 21; blastocyst-assay 2-PN denominator",
+          "unit": "2_pronucleus_zygote",
+          "table_value": 15,
+          "result": "direct_source_count_extracted",
+          "note": "Direct stage-specific count; morula and blastocyst denominators are preserved separately and are not forced into a common-cohort A tuple.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!K21:L21",
+          "verbatim_anchor": "15 13",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 5",
+            "cell_range": "K21:L21"
+          }
+        },
+        {
+          "metric": "Fig.5c: Fresh oocyte; source replicate row 21; blastocysts",
+          "unit": "2_pronucleus_zygote",
+          "table_value": 13,
+          "result": "direct_source_count_extracted",
+          "note": "Direct stage-specific count; morula and blastocyst denominators are preserved separately and are not forced into a common-cohort A tuple.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!K21:L21",
+          "verbatim_anchor": "15 13",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 5",
+            "cell_range": "K21:L21"
+          }
+        },
+        {
+          "metric": "Fig.5c: Fresh oocyte; source replicate row 22; morula-assay 2-PN denominator",
+          "unit": "2_pronucleus_zygote",
+          "table_value": 12,
+          "result": "direct_source_count_extracted",
+          "note": "Direct stage-specific count; morula and blastocyst denominators are preserved separately and are not forced into a common-cohort A tuple.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!H22:I22",
+          "verbatim_anchor": "12 11",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 5",
+            "cell_range": "H22:I22"
+          }
+        },
+        {
+          "metric": "Fig.5c: Fresh oocyte; source replicate row 22; morulas",
+          "unit": "2_pronucleus_zygote",
+          "table_value": 11,
+          "result": "direct_source_count_extracted",
+          "note": "Direct stage-specific count; morula and blastocyst denominators are preserved separately and are not forced into a common-cohort A tuple.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!H22:I22",
+          "verbatim_anchor": "12 11",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 5",
+            "cell_range": "H22:I22"
+          }
+        },
+        {
+          "metric": "Fig.5c: Fresh oocyte; source replicate row 22; blastocyst-assay 2-PN denominator",
+          "unit": "2_pronucleus_zygote",
+          "table_value": 14,
+          "result": "direct_source_count_extracted",
+          "note": "Direct stage-specific count; morula and blastocyst denominators are preserved separately and are not forced into a common-cohort A tuple.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!K22:L22",
+          "verbatim_anchor": "14 13",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 5",
+            "cell_range": "K22:L22"
+          }
+        },
+        {
+          "metric": "Fig.5c: Fresh oocyte; source replicate row 22; blastocysts",
+          "unit": "2_pronucleus_zygote",
+          "table_value": 13,
+          "result": "direct_source_count_extracted",
+          "note": "Direct stage-specific count; morula and blastocyst denominators are preserved separately and are not forced into a common-cohort A tuple.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!K22:L22",
+          "verbatim_anchor": "14 13",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 5",
+            "cell_range": "K22:L22"
+          }
+        },
+        {
+          "metric": "Fig.5c: W/O VTF; source replicate row 27; morula-assay 2-PN denominator",
+          "unit": "2_pronucleus_zygote",
+          "table_value": 15,
+          "result": "direct_source_count_extracted",
+          "note": "Direct stage-specific count; morula and blastocyst denominators are preserved separately and are not forced into a common-cohort A tuple.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!H27:I27",
+          "verbatim_anchor": "15 13",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 5",
+            "cell_range": "H27:I27"
+          }
+        },
+        {
+          "metric": "Fig.5c: W/O VTF; source replicate row 27; morulas",
+          "unit": "2_pronucleus_zygote",
+          "table_value": 13,
+          "result": "direct_source_count_extracted",
+          "note": "Direct stage-specific count; morula and blastocyst denominators are preserved separately and are not forced into a common-cohort A tuple.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!H27:I27",
+          "verbatim_anchor": "15 13",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 5",
+            "cell_range": "H27:I27"
+          }
+        },
+        {
+          "metric": "Fig.5c: W/O VTF; source replicate row 27; blastocyst-assay 2-PN denominator",
+          "unit": "2_pronucleus_zygote",
+          "table_value": 13,
+          "result": "direct_source_count_extracted",
+          "note": "Direct stage-specific count; morula and blastocyst denominators are preserved separately and are not forced into a common-cohort A tuple.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!K27:L27",
+          "verbatim_anchor": "13 12",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 5",
+            "cell_range": "K27:L27"
+          }
+        },
+        {
+          "metric": "Fig.5c: W/O VTF; source replicate row 27; blastocysts",
+          "unit": "2_pronucleus_zygote",
+          "table_value": 12,
+          "result": "direct_source_count_extracted",
+          "note": "Direct stage-specific count; morula and blastocyst denominators are preserved separately and are not forced into a common-cohort A tuple.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!K27:L27",
+          "verbatim_anchor": "13 12",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 5",
+            "cell_range": "K27:L27"
+          }
+        },
+        {
+          "metric": "Fig.5c: W/O VTF; source replicate row 28; morula-assay 2-PN denominator",
+          "unit": "2_pronucleus_zygote",
+          "table_value": 15,
+          "result": "direct_source_count_extracted",
+          "note": "Direct stage-specific count; morula and blastocyst denominators are preserved separately and are not forced into a common-cohort A tuple.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!H28:I28",
+          "verbatim_anchor": "15 14",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 5",
+            "cell_range": "H28:I28"
+          }
+        },
+        {
+          "metric": "Fig.5c: W/O VTF; source replicate row 28; morulas",
+          "unit": "2_pronucleus_zygote",
+          "table_value": 14,
+          "result": "direct_source_count_extracted",
+          "note": "Direct stage-specific count; morula and blastocyst denominators are preserved separately and are not forced into a common-cohort A tuple.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!H28:I28",
+          "verbatim_anchor": "15 14",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 5",
+            "cell_range": "H28:I28"
+          }
+        },
+        {
+          "metric": "Fig.5c: W/O VTF; source replicate row 28; blastocyst-assay 2-PN denominator",
+          "unit": "2_pronucleus_zygote",
+          "table_value": 12,
+          "result": "direct_source_count_extracted",
+          "note": "Direct stage-specific count; morula and blastocyst denominators are preserved separately and are not forced into a common-cohort A tuple.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!K28:L28",
+          "verbatim_anchor": "12 11",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 5",
+            "cell_range": "K28:L28"
+          }
+        },
+        {
+          "metric": "Fig.5c: W/O VTF; source replicate row 28; blastocysts",
+          "unit": "2_pronucleus_zygote",
+          "table_value": 11,
+          "result": "direct_source_count_extracted",
+          "note": "Direct stage-specific count; morula and blastocyst denominators are preserved separately and are not forced into a common-cohort A tuple.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!K28:L28",
+          "verbatim_anchor": "12 11",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 5",
+            "cell_range": "K28:L28"
+          }
+        },
+        {
+          "metric": "Fig.5c: W/O VTF; source replicate row 29; morula-assay 2-PN denominator",
+          "unit": "2_pronucleus_zygote",
+          "table_value": 10,
+          "result": "direct_source_count_extracted",
+          "note": "Direct stage-specific count; morula and blastocyst denominators are preserved separately and are not forced into a common-cohort A tuple.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!H29:I29",
+          "verbatim_anchor": "10 9",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 5",
+            "cell_range": "H29:I29"
+          }
+        },
+        {
+          "metric": "Fig.5c: W/O VTF; source replicate row 29; morulas",
+          "unit": "2_pronucleus_zygote",
+          "table_value": 9,
+          "result": "direct_source_count_extracted",
+          "note": "Direct stage-specific count; morula and blastocyst denominators are preserved separately and are not forced into a common-cohort A tuple.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!H29:I29",
+          "verbatim_anchor": "10 9",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 5",
+            "cell_range": "H29:I29"
+          }
+        },
+        {
+          "metric": "Fig.5c: W/O VTF; source replicate row 29; blastocyst-assay 2-PN denominator",
+          "unit": "2_pronucleus_zygote",
+          "table_value": 14,
+          "result": "direct_source_count_extracted",
+          "note": "Direct stage-specific count; morula and blastocyst denominators are preserved separately and are not forced into a common-cohort A tuple.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!K29:L29",
+          "verbatim_anchor": "14 12",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 5",
+            "cell_range": "K29:L29"
+          }
+        },
+        {
+          "metric": "Fig.5c: W/O VTF; source replicate row 29; blastocysts",
+          "unit": "2_pronucleus_zygote",
+          "table_value": 12,
+          "result": "direct_source_count_extracted",
+          "note": "Direct stage-specific count; morula and blastocyst denominators are preserved separately and are not forced into a common-cohort A tuple.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!K29:L29",
+          "verbatim_anchor": "14 12",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 5",
+            "cell_range": "K29:L29"
+          }
+        },
+        {
+          "metric": "Fig.5c: W/ MIH+LIH; source replicate row 34; morula-assay 2-PN denominator",
+          "unit": "2_pronucleus_zygote",
+          "table_value": 14,
+          "result": "direct_source_count_extracted",
+          "note": "Direct stage-specific count; morula and blastocyst denominators are preserved separately and are not forced into a common-cohort A tuple.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!H34:I34",
+          "verbatim_anchor": "14 12",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 5",
+            "cell_range": "H34:I34"
+          }
+        },
+        {
+          "metric": "Fig.5c: W/ MIH+LIH; source replicate row 34; morulas",
+          "unit": "2_pronucleus_zygote",
+          "table_value": 12,
+          "result": "direct_source_count_extracted",
+          "note": "Direct stage-specific count; morula and blastocyst denominators are preserved separately and are not forced into a common-cohort A tuple.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!H34:I34",
+          "verbatim_anchor": "14 12",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 5",
+            "cell_range": "H34:I34"
+          }
+        },
+        {
+          "metric": "Fig.5c: W/ MIH+LIH; source replicate row 34; blastocyst-assay 2-PN denominator",
+          "unit": "2_pronucleus_zygote",
+          "table_value": 14,
+          "result": "direct_source_count_extracted",
+          "note": "Direct stage-specific count; morula and blastocyst denominators are preserved separately and are not forced into a common-cohort A tuple.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!K34:L34",
+          "verbatim_anchor": "14 12",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 5",
+            "cell_range": "K34:L34"
+          }
+        },
+        {
+          "metric": "Fig.5c: W/ MIH+LIH; source replicate row 34; blastocysts",
+          "unit": "2_pronucleus_zygote",
+          "table_value": 12,
+          "result": "direct_source_count_extracted",
+          "note": "Direct stage-specific count; morula and blastocyst denominators are preserved separately and are not forced into a common-cohort A tuple.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!K34:L34",
+          "verbatim_anchor": "14 12",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 5",
+            "cell_range": "K34:L34"
+          }
+        },
+        {
+          "metric": "Fig.5c: W/ MIH+LIH; source replicate row 35; morula-assay 2-PN denominator",
+          "unit": "2_pronucleus_zygote",
+          "table_value": 15,
+          "result": "direct_source_count_extracted",
+          "note": "Direct stage-specific count; morula and blastocyst denominators are preserved separately and are not forced into a common-cohort A tuple.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!H35:I35",
+          "verbatim_anchor": "15 13",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 5",
+            "cell_range": "H35:I35"
+          }
+        },
+        {
+          "metric": "Fig.5c: W/ MIH+LIH; source replicate row 35; morulas",
+          "unit": "2_pronucleus_zygote",
+          "table_value": 13,
+          "result": "direct_source_count_extracted",
+          "note": "Direct stage-specific count; morula and blastocyst denominators are preserved separately and are not forced into a common-cohort A tuple.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!H35:I35",
+          "verbatim_anchor": "15 13",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 5",
+            "cell_range": "H35:I35"
+          }
+        },
+        {
+          "metric": "Fig.5c: W/ MIH+LIH; source replicate row 35; blastocyst-assay 2-PN denominator",
+          "unit": "2_pronucleus_zygote",
+          "table_value": 13,
+          "result": "direct_source_count_extracted",
+          "note": "Direct stage-specific count; morula and blastocyst denominators are preserved separately and are not forced into a common-cohort A tuple.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!K35:L35",
+          "verbatim_anchor": "13 11",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 5",
+            "cell_range": "K35:L35"
+          }
+        },
+        {
+          "metric": "Fig.5c: W/ MIH+LIH; source replicate row 35; blastocysts",
+          "unit": "2_pronucleus_zygote",
+          "table_value": 11,
+          "result": "direct_source_count_extracted",
+          "note": "Direct stage-specific count; morula and blastocyst denominators are preserved separately and are not forced into a common-cohort A tuple.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!K35:L35",
+          "verbatim_anchor": "13 11",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 5",
+            "cell_range": "K35:L35"
+          }
+        },
+        {
+          "metric": "Fig.5c: W/ MIH+LIH; source replicate row 36; morula-assay 2-PN denominator",
+          "unit": "2_pronucleus_zygote",
+          "table_value": 11,
+          "result": "direct_source_count_extracted",
+          "note": "Direct stage-specific count; morula and blastocyst denominators are preserved separately and are not forced into a common-cohort A tuple.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!H36:I36",
+          "verbatim_anchor": "11 10",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 5",
+            "cell_range": "H36:I36"
+          }
+        },
+        {
+          "metric": "Fig.5c: W/ MIH+LIH; source replicate row 36; morulas",
+          "unit": "2_pronucleus_zygote",
+          "table_value": 10,
+          "result": "direct_source_count_extracted",
+          "note": "Direct stage-specific count; morula and blastocyst denominators are preserved separately and are not forced into a common-cohort A tuple.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!H36:I36",
+          "verbatim_anchor": "11 10",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 5",
+            "cell_range": "H36:I36"
+          }
+        },
+        {
+          "metric": "Fig.5c: W/ MIH+LIH; source replicate row 36; blastocyst-assay 2-PN denominator",
+          "unit": "2_pronucleus_zygote",
+          "table_value": 12,
+          "result": "direct_source_count_extracted",
+          "note": "Direct stage-specific count; morula and blastocyst denominators are preserved separately and are not forced into a common-cohort A tuple.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!K36:L36",
+          "verbatim_anchor": "12 11",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 5",
+            "cell_range": "K36:L36"
+          }
+        },
+        {
+          "metric": "Fig.5c: W/ MIH+LIH; source replicate row 36; blastocysts",
+          "unit": "2_pronucleus_zygote",
+          "table_value": 11,
+          "result": "direct_source_count_extracted",
+          "note": "Direct stage-specific count; morula and blastocyst denominators are preserved separately and are not forced into a common-cohort A tuple.",
+          "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!K36:L36",
+          "verbatim_anchor": "12 11",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 5",
+            "cell_range": "K36:L36"
+          }
+        }
+      ]
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "reason": "Replicate-level survival ('Fig.3' 3d: 4 replicates per arm) and birth ('Fig.7' 7b: 4 surrogates per arm) counts are printed in MOESM10_ESM.xlsx, but pooled arm totals (n_total, y_success) are not printed as single cells in JATS or XLSX, and surrogate-level embryo clustering in 'Fig.7' lacks pooled denominator cells under strict single-cell count_evidence rules.",
+      "execution_status": "applicable_missing_inputs",
+      "unit": "paf_or_transplanted_zygote",
+      "submode": "D1_masking",
+      "D1_arms": [],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "positive",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "MOESM10_ESM.xlsx prints per-replicate rows (e.g., 19,23,21,18 and 22,21,24,18 in Fig.3d) without a single printed pooled n_total / y_success cell in JATS or XLSX."
+      },
+      "missing_inputs": [
+        "Directly printed pooled single-cell integer n_total and y_success for the primary PAF survival or post-transfer birth contrast."
+      ],
+      "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J15:L19",
+      "verbatim_anchor": "W/ Encap, W/O MIH or LIH 19 12 63.1578947368421 23 12",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig.3",
+        "cell_range": "J15:L19"
+      }
+    }
+  },
+  "human_verification_flags": [
+    "Fig. 5 and Fig. 7 captions define n = 10–20 as 'number of follicles used in each experiment', whereas MOESM10_ESM.xlsx labels those denominators as MII oocytes (including E9 = 7 < 10), 2-PN zygotes, and transplanted zygotes.",
+    "In MOESM10_ESM.xlsx 'Fig. 5' (5c), 4-cell, 8-cell, morula, and blastocyst columns within each row have unequal 2-PN denominators, indicating distinct zygote cohorts per developmental stage.",
+    "'Fig.7 statistics'!B13,B15 prints 'W/ VTF' instead of 'W/O VTF'."
+  ],
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "unlinked_across_follicle_oocyte_embryo_stages",
+      "note": "Separate replicate tables are reported for PAF survival ('Fig.3'), MII maturation ('Fig.4'), IVF cleavage ('Fig. 5'), and surrogate birth ('Fig.7') without cross-stage linkage.",
+      "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7!B7:J10",
+      "verbatim_anchor": "Fresh oocyte W/O VTF W/ MIH+LIH Number of zygotes for transplantation Number of newborn mice",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig.7",
+        "cell_range": "B7:J10"
+      },
+      "unit": "follicle_to_embryo"
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "none_reported_within_assayed_replicates",
+      "note": "All PAFs in 'Fig.3' and all transplanted zygotes in 'Fig.7' have binary survival or birth counts recorded per replicate.",
+      "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.3!J15:L19",
+      "verbatim_anchor": "W/ Encap, W/O MIH or LIH 19 12 63.1578947368421 23 12",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig.3",
+        "cell_range": "J15:L19"
+      },
+      "unit": "paf_or_zygote"
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "unreported_selection_into_transfer",
+      "note": "Total 2-cell embryos generated versus selected (13–16 per surrogate across 4 surrogates per arm) is not tabulated.",
+      "source_location": "downloads_full/objects/069edf89c70139f5e957e6e98fee6a2ef1163031226e4d5f23345ccbf65ed2ee.xml :: /article[1]/body[1]/sec[4]/sec[20]/p[2]",
+      "verbatim_anchor": "An incision was made in the fallopian tube, and embryos (9–16) were injected into the fallopian tube through a microtubule",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/069edf89c70139f5e957e6e98fee6a2ef1163031226e4d5f23345ccbf65ed2ee.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[20]/p[2]"
+      },
+      "unit": "2_cell_embryo"
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "stage_specific_separate_cohorts_in_fig5c",
+      "note": "Stage arrest is reported across separate 2-PN cohorts per stage in 'Fig. 5' (5c) without a single longitudinal cohort total.",
+      "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!B19:M20",
+      "verbatim_anchor": "Number of 2-Pronucleus Number of 4-cells 4-cell formation rate (%) Number of 2-Pronucleus Number of 8-cells",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig. 5",
+        "cell_range": "B19:M20"
+      },
+      "unit": "2_pronucleus_zygote"
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "not_applicable_experimental_protocol_arms",
+      "note": "Groups are defined by experimental vitrification/nanowarming protocols; spindle and epigenetic assays use separate fixed subsets.",
+      "source_location": "downloads_full/objects/069edf89c70139f5e957e6e98fee6a2ef1163031226e4d5f23345ccbf65ed2ee.xml :: /article[1]/front[1]/article-meta[1]/abstract[1]/p[1]",
+      "verbatim_anchor": "We find that compared with conventional water bath warming, the viability of preantral follicles is increased by 33%.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/069edf89c70139f5e957e6e98fee6a2ef1163031226e4d5f23345ccbf65ed2ee.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/front[1]/article-meta[1]/abstract[1]/p[1]"
+      },
+      "unit": "oocyte_or_embryo"
+    }
+  },
+  "count_evidence": [
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/0/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J6:K6",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "J6"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/1/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J6:K6",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "K6"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/2/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J7:K7",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "J7"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/3/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J7:K7",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "K7"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/4/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J8:K8",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "J8"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/5/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J8:K8",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "K8"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/6/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J9:K9",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "J9"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/7/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J9:K9",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "K9"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/8/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J11:K11",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "J11"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/9/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J11:K11",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "K11"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/10/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J12:K12",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "J12"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/11/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J12:K12",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "K12"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/12/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J13:K13",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "J13"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/13/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J13:K13",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "K13"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/14/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J14:K14",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "J14"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/15/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J14:K14",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "K14"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/16/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J16:K16",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "J16"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/17/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J16:K16",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "K16"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/18/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J17:K17",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "J17"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/19/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J17:K17",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "K17"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/20/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J18:K18",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "J18"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/21/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J18:K18",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "K18"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/22/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J19:K19",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "J19"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/23/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J19:K19",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "K19"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/24/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J21:K21",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "J21"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/25/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J21:K21",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "K21"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/26/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J22:K22",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "J22"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/27/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J22:K22",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "K22"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/28/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J23:K23",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "J23"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/29/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J23:K23",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "K23"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/30/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J24:K24",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "J24"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/31/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J24:K24",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "K24"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/32/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J26:K26",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "J26"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/33/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J26:K26",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "K26"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/34/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J27:K27",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "J27"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/35/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J27:K27",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "K27"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/36/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J28:K28",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "J28"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/37/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J28:K28",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "K28"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/38/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J29:K29",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "J29"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/39/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J29:K29",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "K29"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/40/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J31:K31",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "J31"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/41/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J31:K31",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "K31"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/42/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J32:K32",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "J32"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/43/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J32:K32",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "K32"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/44/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J33:K33",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "J33"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/45/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J33:K33",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "K33"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/46/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J34:K34",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "J34"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/47/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.3",
+      "cell_range": "J34:K34",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "K34"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/48/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.7",
+      "cell_range": "B9:C9",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "B9"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/49/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.7",
+      "cell_range": "B9:C9",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "C9"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/50/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.7",
+      "cell_range": "B10:C10",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "B10"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/51/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.7",
+      "cell_range": "B10:C10",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "C10"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/52/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.7",
+      "cell_range": "B11:C11",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "B11"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/53/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.7",
+      "cell_range": "B11:C11",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "C11"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/54/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.7",
+      "cell_range": "B12:C12",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "B12"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/55/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.7",
+      "cell_range": "B12:C12",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "C12"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/56/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.7",
+      "cell_range": "E9:F9",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "E9"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/57/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.7",
+      "cell_range": "E9:F9",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "F9"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/58/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.7",
+      "cell_range": "E10:F10",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "E10"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/59/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.7",
+      "cell_range": "E10:F10",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "F10"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/60/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.7",
+      "cell_range": "E11:F11",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "E11"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/61/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.7",
+      "cell_range": "E11:F11",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "F11"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/62/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.7",
+      "cell_range": "E12:F12",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "E12"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/63/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.7",
+      "cell_range": "E12:F12",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "F12"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/64/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.7",
+      "cell_range": "H9:I9",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "H9"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/65/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.7",
+      "cell_range": "H9:I9",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "I9"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/66/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.7",
+      "cell_range": "H10:I10",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "H10"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/67/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.7",
+      "cell_range": "H10:I10",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "I10"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/68/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.7",
+      "cell_range": "H11:I11",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "H11"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/69/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.7",
+      "cell_range": "H11:I11",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "I11"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/70/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.7",
+      "cell_range": "H12:I12",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "H12"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/71/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.7",
+      "cell_range": "H12:I12",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "I12"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/72/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 5",
+      "cell_range": "H20:I20",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "H20"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/73/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 5",
+      "cell_range": "H20:I20",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "I20"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/74/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 5",
+      "cell_range": "K20:L20",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "K20"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/75/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 5",
+      "cell_range": "K20:L20",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "L20"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/76/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 5",
+      "cell_range": "H21:I21",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "H21"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/77/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 5",
+      "cell_range": "H21:I21",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "I21"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/78/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 5",
+      "cell_range": "K21:L21",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "K21"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/79/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 5",
+      "cell_range": "K21:L21",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "L21"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/80/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 5",
+      "cell_range": "H22:I22",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "H22"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/81/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 5",
+      "cell_range": "H22:I22",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "I22"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/82/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 5",
+      "cell_range": "K22:L22",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "K22"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/83/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 5",
+      "cell_range": "K22:L22",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "L22"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/84/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 5",
+      "cell_range": "H27:I27",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "H27"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/85/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 5",
+      "cell_range": "H27:I27",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "I27"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/86/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 5",
+      "cell_range": "K27:L27",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "K27"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/87/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 5",
+      "cell_range": "K27:L27",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "L27"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/88/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 5",
+      "cell_range": "H28:I28",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "H28"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/89/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 5",
+      "cell_range": "H28:I28",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "I28"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/90/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 5",
+      "cell_range": "K28:L28",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "K28"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/91/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 5",
+      "cell_range": "K28:L28",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "L28"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/92/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 5",
+      "cell_range": "H29:I29",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "H29"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/93/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 5",
+      "cell_range": "H29:I29",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "I29"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/94/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 5",
+      "cell_range": "K29:L29",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "K29"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/95/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 5",
+      "cell_range": "K29:L29",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "L29"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/96/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 5",
+      "cell_range": "H34:I34",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "H34"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/97/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 5",
+      "cell_range": "H34:I34",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "I34"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/98/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 5",
+      "cell_range": "K34:L34",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "K34"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/99/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 5",
+      "cell_range": "K34:L34",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "L34"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/100/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 5",
+      "cell_range": "H35:I35",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "H35"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/101/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 5",
+      "cell_range": "H35:I35",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "I35"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/102/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 5",
+      "cell_range": "K35:L35",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "K35"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/103/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 5",
+      "cell_range": "K35:L35",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "L35"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/104/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 5",
+      "cell_range": "H36:I36",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "H36"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/105/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 5",
+      "cell_range": "H36:I36",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "I36"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/106/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 5",
+      "cell_range": "K36:L36",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "K36"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/107/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 5",
+      "cell_range": "K36:L36",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "L36"
+    }
+  ]
+}

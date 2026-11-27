@@ -1,0 +1,1440 @@
+{
+  "data_type": "synthetic_computational_benchmark_not_empirical_paper_data",
+  "clock": "perf_counter_ns",
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "platform": "Linux",
+    "machine": "x86_64"
+  },
+  "repeats": 3,
+  "fixed_subtotal_comparison": {
+    "scope": "fixed_period_subtotals_only",
+    "N_completed": 10000,
+    "N_linked": 9500,
+    "K_strata": 10,
+    "H": 500,
+    "U1": 250,
+    "U0": 250,
+    "N1": 5000,
+    "N0": 5000,
+    "strata": [
+      {
+        "stratum_id": "0",
+        "l0": 475,
+        "y0": 180,
+        "c0": 50,
+        "l1": 475,
+        "y1": 200,
+        "c1": 50
+      },
+      {
+        "stratum_id": "1",
+        "l0": 475,
+        "y0": 191,
+        "c0": 50,
+        "l1": 475,
+        "y1": 213,
+        "c1": 50
+      },
+      {
+        "stratum_id": "2",
+        "l0": 475,
+        "y0": 202,
+        "c0": 50,
+        "l1": 475,
+        "y1": 226,
+        "c1": 50
+      },
+      {
+        "stratum_id": "3",
+        "l0": 475,
+        "y0": 213,
+        "c0": 50,
+        "l1": 475,
+        "y1": 239,
+        "c1": 50
+      },
+      {
+        "stratum_id": "4",
+        "l0": 475,
+        "y0": 224,
+        "c0": 50,
+        "l1": 475,
+        "y1": 252,
+        "c1": 50
+      },
+      {
+        "stratum_id": "5",
+        "l0": 475,
+        "y0": 235,
+        "c0": 50,
+        "l1": 475,
+        "y1": 265,
+        "c1": 50
+      },
+      {
+        "stratum_id": "6",
+        "l0": 475,
+        "y0": 246,
+        "c0": 50,
+        "l1": 475,
+        "y1": 278,
+        "c1": 50
+      },
+      {
+        "stratum_id": "7",
+        "l0": 475,
+        "y0": 257,
+        "c0": 50,
+        "l1": 475,
+        "y1": 291,
+        "c1": 50
+      },
+      {
+        "stratum_id": "8",
+        "l0": 475,
+        "y0": 268,
+        "c0": 50,
+        "l1": 475,
+        "y1": 304,
+        "c1": 50
+      },
+      {
+        "stratum_id": "9",
+        "l0": 475,
+        "y0": 279,
+        "c0": 50,
+        "l1": 475,
+        "y1": 317,
+        "c1": 50
+      }
+    ],
+    "n_variables": 26010,
+    "constraint_shape": [
+      12,
+      26010
+    ],
+    "nnz": 77010,
+    "common_exact_coefficient_and_sparse_program_build_ms": 124.804279,
+    "runs": [
+      {
+        "repeat": 1,
+        "matrix_format": "dense",
+        "assembly_ms": 11.36351,
+        "matrix_storage_bytes": 2496960,
+        "solves": [
+          {
+            "direction": "minimize_W",
+            "elapsed_ms": 3789.91632,
+            "status_code": 0,
+            "success": true,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "mip_gap": 0.0,
+            "witness": {
+              "u1": [
+                0,
+                0,
+                0,
+                0,
+                15,
+                35,
+                50,
+                50,
+                50,
+                50
+              ],
+              "u0": [
+                50,
+                50,
+                50,
+                50,
+                50,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "exact_evaluation": {
+              "Delta": "29/500",
+              "W": "35329243/678300000",
+              "Q": "4012157/678300000"
+            }
+          },
+          {
+            "direction": "maximize_W",
+            "elapsed_ms": 4509.716446,
+            "status_code": 0,
+            "success": true,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "mip_gap": 0.0,
+            "witness": {
+              "u1": [
+                50,
+                50,
+                50,
+                50,
+                50,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "u0": [
+                0,
+                0,
+                0,
+                0,
+                10,
+                40,
+                50,
+                50,
+                50,
+                50
+              ]
+            },
+            "exact_evaluation": {
+              "Delta": "29/500",
+              "W": "3198102889/49830112500",
+              "Q": "-76989091/12457528125"
+            }
+          }
+        ],
+        "two_solve_ms": 8299.632766
+      },
+      {
+        "repeat": 1,
+        "matrix_format": "sparse",
+        "assembly_ms": 26.816506,
+        "matrix_storage_bytes": 1028164,
+        "solves": [
+          {
+            "direction": "minimize_W",
+            "elapsed_ms": 3581.116075,
+            "status_code": 0,
+            "success": true,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "mip_gap": 0.0,
+            "witness": {
+              "u1": [
+                0,
+                0,
+                0,
+                0,
+                15,
+                35,
+                50,
+                50,
+                50,
+                50
+              ],
+              "u0": [
+                50,
+                50,
+                50,
+                50,
+                50,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "exact_evaluation": {
+              "Delta": "29/500",
+              "W": "35329243/678300000",
+              "Q": "4012157/678300000"
+            }
+          },
+          {
+            "direction": "maximize_W",
+            "elapsed_ms": 4481.350413,
+            "status_code": 0,
+            "success": true,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "mip_gap": 0.0,
+            "witness": {
+              "u1": [
+                50,
+                50,
+                50,
+                50,
+                50,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "u0": [
+                0,
+                0,
+                0,
+                0,
+                10,
+                40,
+                50,
+                50,
+                50,
+                50
+              ]
+            },
+            "exact_evaluation": {
+              "Delta": "29/500",
+              "W": "3198102889/49830112500",
+              "Q": "-76989091/12457528125"
+            }
+          }
+        ],
+        "two_solve_ms": 8062.466488
+      },
+      {
+        "repeat": 2,
+        "matrix_format": "sparse",
+        "assembly_ms": 53.049704,
+        "matrix_storage_bytes": 1028164,
+        "solves": [
+          {
+            "direction": "minimize_W",
+            "elapsed_ms": 4400.333898,
+            "status_code": 0,
+            "success": true,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "mip_gap": 0.0,
+            "witness": {
+              "u1": [
+                0,
+                0,
+                0,
+                0,
+                15,
+                35,
+                50,
+                50,
+                50,
+                50
+              ],
+              "u0": [
+                50,
+                50,
+                50,
+                50,
+                50,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "exact_evaluation": {
+              "Delta": "29/500",
+              "W": "35329243/678300000",
+              "Q": "4012157/678300000"
+            }
+          },
+          {
+            "direction": "maximize_W",
+            "elapsed_ms": 4225.646986,
+            "status_code": 0,
+            "success": true,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "mip_gap": 0.0,
+            "witness": {
+              "u1": [
+                50,
+                50,
+                50,
+                50,
+                50,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "u0": [
+                0,
+                0,
+                0,
+                0,
+                10,
+                40,
+                50,
+                50,
+                50,
+                50
+              ]
+            },
+            "exact_evaluation": {
+              "Delta": "29/500",
+              "W": "3198102889/49830112500",
+              "Q": "-76989091/12457528125"
+            }
+          }
+        ],
+        "two_solve_ms": 8625.980884
+      },
+      {
+        "repeat": 2,
+        "matrix_format": "dense",
+        "assembly_ms": 6.987122,
+        "matrix_storage_bytes": 2496960,
+        "solves": [
+          {
+            "direction": "minimize_W",
+            "elapsed_ms": 3611.957135,
+            "status_code": 0,
+            "success": true,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "mip_gap": 0.0,
+            "witness": {
+              "u1": [
+                0,
+                0,
+                0,
+                0,
+                15,
+                35,
+                50,
+                50,
+                50,
+                50
+              ],
+              "u0": [
+                50,
+                50,
+                50,
+                50,
+                50,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "exact_evaluation": {
+              "Delta": "29/500",
+              "W": "35329243/678300000",
+              "Q": "4012157/678300000"
+            }
+          },
+          {
+            "direction": "maximize_W",
+            "elapsed_ms": 4263.463687,
+            "status_code": 0,
+            "success": true,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "mip_gap": 0.0,
+            "witness": {
+              "u1": [
+                50,
+                50,
+                50,
+                50,
+                50,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "u0": [
+                0,
+                0,
+                0,
+                0,
+                10,
+                40,
+                50,
+                50,
+                50,
+                50
+              ]
+            },
+            "exact_evaluation": {
+              "Delta": "29/500",
+              "W": "3198102889/49830112500",
+              "Q": "-76989091/12457528125"
+            }
+          }
+        ],
+        "two_solve_ms": 7875.420822
+      },
+      {
+        "repeat": 3,
+        "matrix_format": "dense",
+        "assembly_ms": 8.353942,
+        "matrix_storage_bytes": 2496960,
+        "solves": [
+          {
+            "direction": "minimize_W",
+            "elapsed_ms": 3827.192365,
+            "status_code": 0,
+            "success": true,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "mip_gap": 0.0,
+            "witness": {
+              "u1": [
+                0,
+                0,
+                0,
+                0,
+                15,
+                35,
+                50,
+                50,
+                50,
+                50
+              ],
+              "u0": [
+                50,
+                50,
+                50,
+                50,
+                50,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "exact_evaluation": {
+              "Delta": "29/500",
+              "W": "35329243/678300000",
+              "Q": "4012157/678300000"
+            }
+          },
+          {
+            "direction": "maximize_W",
+            "elapsed_ms": 4671.08104,
+            "status_code": 0,
+            "success": true,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "mip_gap": 0.0,
+            "witness": {
+              "u1": [
+                50,
+                50,
+                50,
+                50,
+                50,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "u0": [
+                0,
+                0,
+                0,
+                0,
+                10,
+                40,
+                50,
+                50,
+                50,
+                50
+              ]
+            },
+            "exact_evaluation": {
+              "Delta": "29/500",
+              "W": "3198102889/49830112500",
+              "Q": "-76989091/12457528125"
+            }
+          }
+        ],
+        "two_solve_ms": 8498.273405
+      },
+      {
+        "repeat": 3,
+        "matrix_format": "sparse",
+        "assembly_ms": 32.738536,
+        "matrix_storage_bytes": 1028164,
+        "solves": [
+          {
+            "direction": "minimize_W",
+            "elapsed_ms": 3426.310201,
+            "status_code": 0,
+            "success": true,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "mip_gap": 0.0,
+            "witness": {
+              "u1": [
+                0,
+                0,
+                0,
+                0,
+                15,
+                35,
+                50,
+                50,
+                50,
+                50
+              ],
+              "u0": [
+                50,
+                50,
+                50,
+                50,
+                50,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "exact_evaluation": {
+              "Delta": "29/500",
+              "W": "35329243/678300000",
+              "Q": "4012157/678300000"
+            }
+          },
+          {
+            "direction": "maximize_W",
+            "elapsed_ms": 4271.642567,
+            "status_code": 0,
+            "success": true,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "mip_gap": 0.0,
+            "witness": {
+              "u1": [
+                50,
+                50,
+                50,
+                50,
+                50,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "u0": [
+                0,
+                0,
+                0,
+                0,
+                10,
+                40,
+                50,
+                50,
+                50,
+                50
+              ]
+            },
+            "exact_evaluation": {
+              "Delta": "29/500",
+              "W": "3198102889/49830112500",
+              "Q": "-76989091/12457528125"
+            }
+          }
+        ],
+        "two_solve_ms": 7697.952767999999
+      }
+    ],
+    "summary": {
+      "dense": {
+        "median_assembly_ms": 8.353942,
+        "median_two_solve_ms": 8299.632766,
+        "matrix_storage_bytes": 2496960,
+        "all_solves_successful": true
+      },
+      "sparse": {
+        "median_assembly_ms": 32.738536,
+        "median_two_solve_ms": 8062.466488,
+        "matrix_storage_bytes": 1028164,
+        "all_solves_successful": true
+      }
+    },
+    "dense_sparse_exact_objective_agreement": true
+  },
+  "full_union_comparison": {
+    "scope": "full_union_over_all_feasible_subtotals",
+    "N_completed": 10000,
+    "K_strata": 10,
+    "H": 20,
+    "strata": [
+      {
+        "stratum_id": "0",
+        "l0": 499,
+        "y0": 180,
+        "c0": 3,
+        "l1": 499,
+        "y1": 200,
+        "c1": 3
+      },
+      {
+        "stratum_id": "1",
+        "l0": 499,
+        "y0": 191,
+        "c0": 3,
+        "l1": 499,
+        "y1": 213,
+        "c1": 3
+      },
+      {
+        "stratum_id": "2",
+        "l0": 499,
+        "y0": 202,
+        "c0": 3,
+        "l1": 499,
+        "y1": 226,
+        "c1": 3
+      },
+      {
+        "stratum_id": "3",
+        "l0": 499,
+        "y0": 213,
+        "c0": 3,
+        "l1": 499,
+        "y1": 239,
+        "c1": 3
+      },
+      {
+        "stratum_id": "4",
+        "l0": 499,
+        "y0": 224,
+        "c0": 3,
+        "l1": 499,
+        "y1": 252,
+        "c1": 3
+      },
+      {
+        "stratum_id": "5",
+        "l0": 499,
+        "y0": 235,
+        "c0": 3,
+        "l1": 499,
+        "y1": 265,
+        "c1": 3
+      },
+      {
+        "stratum_id": "6",
+        "l0": 499,
+        "y0": 246,
+        "c0": 3,
+        "l1": 499,
+        "y1": 278,
+        "c1": 3
+      },
+      {
+        "stratum_id": "7",
+        "l0": 499,
+        "y0": 257,
+        "c0": 3,
+        "l1": 499,
+        "y1": 291,
+        "c1": 3
+      },
+      {
+        "stratum_id": "8",
+        "l0": 499,
+        "y0": 268,
+        "c0": 3,
+        "l1": 499,
+        "y1": 304,
+        "c1": 3
+      },
+      {
+        "stratum_id": "9",
+        "l0": 499,
+        "y0": 279,
+        "c0": 3,
+        "l1": 499,
+        "y1": 317,
+        "c1": 3
+      }
+    ],
+    "runs": [
+      {
+        "repeat": 1,
+        "method": "dp",
+        "elapsed_ms": 333.68395
+      },
+      {
+        "repeat": 1,
+        "method": "milp",
+        "elapsed_ms": 212.078788
+      },
+      {
+        "repeat": 2,
+        "method": "milp",
+        "elapsed_ms": 190.430438
+      },
+      {
+        "repeat": 2,
+        "method": "dp",
+        "elapsed_ms": 406.696688
+      },
+      {
+        "repeat": 3,
+        "method": "dp",
+        "elapsed_ms": 321.800148
+      },
+      {
+        "repeat": 3,
+        "method": "milp",
+        "elapsed_ms": 197.264931
+      }
+    ],
+    "summary": {
+      "dp": {
+        "median_ms": 333.68395
+      },
+      "milp": {
+        "median_ms": 197.264931
+      }
+    },
+    "results": {
+      "dp": {
+        "operator": "C_kitagawa",
+        "feasible": true,
+        "defined": true,
+        "conditional_on_defined_denominators": false,
+        "solver_method": "dp",
+        "optimization_certification": "exact_rational_optimization",
+        "n_scenarios": 1,
+        "H_unlinked_known_failures": 20,
+        "total_allocations_across_scenarios": 12049586631,
+        "total_defined_allocations": 12049586631,
+        "linked_only": {
+          "scenario_id": "synthetic_N10000_K10_H20",
+          "Delta_C": {
+            "proportion_rational": "29/499",
+            "pp_rational": "2900/499",
+            "pp_float": 5.811623246492986,
+            "pp_rounded": "+5.81"
+          },
+          "W_C": {
+            "proportion_rational": "29/499",
+            "pp_rational": "2900/499",
+            "pp_float": 5.811623246492986,
+            "pp_rounded": "+5.81"
+          },
+          "Q_C": {
+            "proportion_rational": "0/1",
+            "pp_rational": "0/1",
+            "pp_float": 0.0,
+            "pp_rounded": "0.00"
+          }
+        },
+        "within_stratum_W_hull": {
+          "lower": {
+            "proportion_rational": "140288017/2509989960",
+            "pp_rational": "701440085/125499498",
+            "pp_float": 5.589186380649905,
+            "pp_rounded": "+5.59"
+          },
+          "upper": {
+            "proportion_rational": "50290859/836663320",
+            "pp_rational": "251454295/41833166",
+            "pp_float": 6.010883684969003,
+            "pp_rounded": "+6.01"
+          },
+          "width_pp_rational": "26461400/62749749",
+          "width_pp_rounded": "0.42",
+          "direction": "strictly_positive",
+          "direction_identified": true,
+          "witness_min": {
+            "scenario_id": "synthetic_N10000_K10_H20",
+            "u1": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 2,
+              "4": 3,
+              "5": 3,
+              "6": 3,
+              "7": 3,
+              "8": 3,
+              "9": 3
+            },
+            "u0": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0,
+              "9": 0
+            },
+            "u_external": 0,
+            "joint_triple_pp_rounded": {
+              "Delta_C": "+5.60",
+              "W_C": "+5.59",
+              "Q_C": "+0.02"
+            },
+            "joint_triple_proportion_rational": {
+              "Delta_C": "14012/249999",
+              "W_C": "140288017/2509989960",
+              "Q_C": "130821/836663320"
+            }
+          },
+          "witness_max": {
+            "scenario_id": "synthetic_N10000_K10_H20",
+            "u1": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0,
+              "9": 0
+            },
+            "u0": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 2,
+              "4": 3,
+              "5": 3,
+              "6": 3,
+              "7": 3,
+              "8": 3,
+              "9": 3
+            },
+            "u_external": 0,
+            "joint_triple_pp_rounded": {
+              "Delta_C": "+6.00",
+              "W_C": "+6.01",
+              "Q_C": "-0.02"
+            },
+            "joint_triple_proportion_rational": {
+              "Delta_C": "4996/83333",
+              "W_C": "50290859/836663320",
+              "Q_C": "-131019/836663320"
+            }
+          }
+        },
+        "composition_Q_hull": {
+          "lower": {
+            "proportion_rational": "-198418993/626245000000",
+            "pp_rational": "-198418993/6262450000",
+            "pp_float": -0.031683924502391235,
+            "pp_rounded": "-0.03"
+          },
+          "upper": {
+            "proportion_rational": "39602587/125249000000",
+            "pp_rational": "39602587/1252490000",
+            "pp_float": 0.03161908438390726,
+            "pp_rounded": "+0.03"
+          },
+          "width_pp_rational": "49553991/782806250",
+          "width_pp_rounded": "0.06",
+          "direction": "unidentified_spans_zero",
+          "direction_identified": false,
+          "witness_min": {
+            "scenario_id": "synthetic_N10000_K10_H20",
+            "u1": {
+              "0": 3,
+              "1": 3,
+              "2": 3,
+              "3": 1,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0,
+              "9": 0
+            },
+            "u0": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 1,
+              "7": 3,
+              "8": 3,
+              "9": 3
+            },
+            "u_external": 0,
+            "joint_triple_pp_rounded": {
+              "Delta_C": "+5.80",
+              "W_C": "+5.83",
+              "Q_C": "-0.03"
+            },
+            "joint_triple_proportion_rational": {
+              "Delta_C": "29/500",
+              "W_C": "36520628993/626245000000",
+              "Q_C": "-198418993/626245000000"
+            }
+          },
+          "witness_max": {
+            "scenario_id": "synthetic_N10000_K10_H20",
+            "u1": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 1,
+              "7": 3,
+              "8": 3,
+              "9": 3
+            },
+            "u0": {
+              "0": 3,
+              "1": 3,
+              "2": 3,
+              "3": 1,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0,
+              "9": 0
+            },
+            "u_external": 0,
+            "joint_triple_pp_rounded": {
+              "Delta_C": "+5.80",
+              "W_C": "+5.77",
+              "Q_C": "+0.03"
+            },
+            "joint_triple_proportion_rational": {
+              "Delta_C": "29/500",
+              "W_C": "7224839413/125249000000",
+              "Q_C": "39602587/125249000000"
+            }
+          }
+        },
+        "total_Delta_hull": {
+          "lower": {
+            "proportion_rational": "14012/249999",
+            "pp_rational": "1401200/249999",
+            "pp_float": 5.604822419289677,
+            "pp_rounded": "+5.60"
+          },
+          "upper": {
+            "proportion_rational": "4996/83333",
+            "pp_rational": "499600/83333",
+            "pp_float": 5.995223980895924,
+            "pp_rounded": "+6.00"
+          },
+          "width_pp_rational": "97600/249999",
+          "width_pp_rounded": "0.39",
+          "direction": "strictly_positive",
+          "direction_identified": true,
+          "witness_min": {
+            "scenario_id": "synthetic_N10000_K10_H20",
+            "u1": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 2,
+              "4": 3,
+              "5": 3,
+              "6": 3,
+              "7": 3,
+              "8": 3,
+              "9": 3
+            },
+            "u0": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0,
+              "9": 0
+            },
+            "u_external": 0,
+            "joint_triple_pp_rounded": {
+              "Delta_C": "+5.60",
+              "W_C": "+5.59",
+              "Q_C": "+0.02"
+            },
+            "joint_triple_proportion_rational": {
+              "Delta_C": "14012/249999",
+              "W_C": "140288017/2509989960",
+              "Q_C": "130821/836663320"
+            }
+          },
+          "witness_max": {
+            "scenario_id": "synthetic_N10000_K10_H20",
+            "u1": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0,
+              "9": 0
+            },
+            "u0": {
+              "0": 3,
+              "1": 3,
+              "2": 3,
+              "3": 3,
+              "4": 3,
+              "5": 3,
+              "6": 2,
+              "7": 0,
+              "8": 0,
+              "9": 0
+            },
+            "u_external": 0,
+            "joint_triple_pp_rounded": {
+              "Delta_C": "+6.00",
+              "W_C": "+5.98",
+              "Q_C": "+0.02"
+            },
+            "joint_triple_proportion_rational": {
+              "Delta_C": "4996/83333",
+              "W_C": "50026067/836663320",
+              "Q_C": "133773/836663320"
+            }
+          }
+        }
+      },
+      "milp": {
+        "operator": "C_kitagawa",
+        "feasible": true,
+        "defined": true,
+        "conditional_on_defined_denominators": false,
+        "solver_method": "milp",
+        "optimization_certification": "numerical_milp_exact_witness_only",
+        "n_scenarios": 1,
+        "H_unlinked_known_failures": 20,
+        "total_allocations_across_scenarios": 12049586631,
+        "total_defined_allocations": 12049586631,
+        "linked_only": {
+          "scenario_id": "synthetic_N10000_K10_H20",
+          "Delta_C": {
+            "proportion_rational": "29/499",
+            "pp_rational": "2900/499",
+            "pp_float": 5.811623246492986,
+            "pp_rounded": "+5.81"
+          },
+          "W_C": {
+            "proportion_rational": "29/499",
+            "pp_rational": "2900/499",
+            "pp_float": 5.811623246492986,
+            "pp_rounded": "+5.81"
+          },
+          "Q_C": {
+            "proportion_rational": "0/1",
+            "pp_rational": "0/1",
+            "pp_float": 0.0,
+            "pp_rounded": "0.00"
+          }
+        },
+        "within_stratum_W_hull": {
+          "lower": {
+            "proportion_rational": "140288017/2509989960",
+            "pp_rational": "701440085/125499498",
+            "pp_float": 5.589186380649905,
+            "pp_rounded": "+5.59"
+          },
+          "upper": {
+            "proportion_rational": "50290859/836663320",
+            "pp_rational": "251454295/41833166",
+            "pp_float": 6.010883684969003,
+            "pp_rounded": "+6.01"
+          },
+          "width_pp_rational": "26461400/62749749",
+          "width_pp_rounded": "0.42",
+          "direction": "strictly_positive",
+          "direction_identified": true,
+          "witness_min": {
+            "scenario_id": "synthetic_N10000_K10_H20",
+            "u1": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 2,
+              "4": 3,
+              "5": 3,
+              "6": 3,
+              "7": 3,
+              "8": 3,
+              "9": 3
+            },
+            "u0": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0,
+              "9": 0
+            },
+            "u_external": 0,
+            "joint_triple_pp_rounded": {
+              "Delta_C": "+5.60",
+              "W_C": "+5.59",
+              "Q_C": "+0.02"
+            },
+            "joint_triple_proportion_rational": {
+              "Delta_C": "14012/249999",
+              "W_C": "140288017/2509989960",
+              "Q_C": "130821/836663320"
+            }
+          },
+          "witness_max": {
+            "scenario_id": "synthetic_N10000_K10_H20",
+            "u1": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0,
+              "9": 0
+            },
+            "u0": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 2,
+              "4": 3,
+              "5": 3,
+              "6": 3,
+              "7": 3,
+              "8": 3,
+              "9": 3
+            },
+            "u_external": 0,
+            "joint_triple_pp_rounded": {
+              "Delta_C": "+6.00",
+              "W_C": "+6.01",
+              "Q_C": "-0.02"
+            },
+            "joint_triple_proportion_rational": {
+              "Delta_C": "4996/83333",
+              "W_C": "50290859/836663320",
+              "Q_C": "-131019/836663320"
+            }
+          }
+        },
+        "composition_Q_hull": {
+          "lower": {
+            "proportion_rational": "-198418993/626245000000",
+            "pp_rational": "-198418993/6262450000",
+            "pp_float": -0.031683924502391235,
+            "pp_rounded": "-0.03"
+          },
+          "upper": {
+            "proportion_rational": "39602587/125249000000",
+            "pp_rational": "39602587/1252490000",
+            "pp_float": 0.03161908438390726,
+            "pp_rounded": "+0.03"
+          },
+          "width_pp_rational": "49553991/782806250",
+          "width_pp_rounded": "0.06",
+          "direction": "unidentified_spans_zero",
+          "direction_identified": false,
+          "witness_min": {
+            "scenario_id": "synthetic_N10000_K10_H20",
+            "u1": {
+              "0": 3,
+              "1": 3,
+              "2": 3,
+              "3": 1,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0,
+              "9": 0
+            },
+            "u0": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 1,
+              "7": 3,
+              "8": 3,
+              "9": 3
+            },
+            "u_external": 0,
+            "joint_triple_pp_rounded": {
+              "Delta_C": "+5.80",
+              "W_C": "+5.83",
+              "Q_C": "-0.03"
+            },
+            "joint_triple_proportion_rational": {
+              "Delta_C": "29/500",
+              "W_C": "36520628993/626245000000",
+              "Q_C": "-198418993/626245000000"
+            }
+          },
+          "witness_max": {
+            "scenario_id": "synthetic_N10000_K10_H20",
+            "u1": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 1,
+              "7": 3,
+              "8": 3,
+              "9": 3
+            },
+            "u0": {
+              "0": 3,
+              "1": 3,
+              "2": 3,
+              "3": 1,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0,
+              "9": 0
+            },
+            "u_external": 0,
+            "joint_triple_pp_rounded": {
+              "Delta_C": "+5.80",
+              "W_C": "+5.77",
+              "Q_C": "+0.03"
+            },
+            "joint_triple_proportion_rational": {
+              "Delta_C": "29/500",
+              "W_C": "7224839413/125249000000",
+              "Q_C": "39602587/125249000000"
+            }
+          }
+        },
+        "total_Delta_hull": {
+          "lower": {
+            "proportion_rational": "14012/249999",
+            "pp_rational": "1401200/249999",
+            "pp_float": 5.604822419289677,
+            "pp_rounded": "+5.60"
+          },
+          "upper": {
+            "proportion_rational": "4996/83333",
+            "pp_rational": "499600/83333",
+            "pp_float": 5.995223980895924,
+            "pp_rounded": "+6.00"
+          },
+          "width_pp_rational": "97600/249999",
+          "width_pp_rounded": "0.39",
+          "direction": "strictly_positive",
+          "direction_identified": true,
+          "witness_min": {
+            "scenario_id": "synthetic_N10000_K10_H20",
+            "u1": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 2,
+              "4": 3,
+              "5": 3,
+              "6": 3,
+              "7": 3,
+              "8": 3,
+              "9": 3
+            },
+            "u0": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0,
+              "9": 0
+            },
+            "u_external": 0,
+            "joint_triple_pp_rounded": {
+              "Delta_C": "+5.60",
+              "W_C": "+5.59",
+              "Q_C": "+0.02"
+            },
+            "joint_triple_proportion_rational": {
+              "Delta_C": "14012/249999",
+              "W_C": "140288017/2509989960",
+              "Q_C": "130821/836663320"
+            }
+          },
+          "witness_max": {
+            "scenario_id": "synthetic_N10000_K10_H20",
+            "u1": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0,
+              "9": 0
+            },
+            "u0": {
+              "0": 3,
+              "1": 3,
+              "2": 3,
+              "3": 3,
+              "4": 3,
+              "5": 3,
+              "6": 2,
+              "7": 0,
+              "8": 0,
+              "9": 0
+            },
+            "u_external": 0,
+            "joint_triple_pp_rounded": {
+              "Delta_C": "+6.00",
+              "W_C": "+5.98",
+              "Q_C": "+0.02"
+            },
+            "joint_triple_proportion_rational": {
+              "Delta_C": "4996/83333",
+              "W_C": "50026067/836663320",
+              "Q_C": "133773/836663320"
+            }
+          }
+        }
+      }
+    },
+    "exact_dp_agreement_for_this_fixture": true
+  },
+  "limitations": [
+    "Elapsed times vary by machine and concurrent workload.",
+    "Dense and sparse timings include scipy conversion and HiGHS optimization, not only linear algebra.",
+    "Matrix-storage bytes are array storage only, not process peak RAM.",
+    "The large problem fixes U1=250 and U0=250; its time is not a full-union bound for H=500.",
+    "MILP witness feasibility/objectives are exact; global exact optimality is not certified by HiGHS.",
+    "The N=10000,K=10,H=500 full union and its exact DP were not timed in this bounded benchmark."
+  ]
+}

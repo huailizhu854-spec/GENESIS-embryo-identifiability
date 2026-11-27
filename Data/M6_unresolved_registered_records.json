@@ -1,0 +1,1839 @@
+[
+  {
+    "pmcid": "PMC13650144",
+    "audit_phase": "v3_original_26",
+    "audit_batch": "prior_supplement_3",
+    "record_index": 0,
+    "source_audit_pointer": "audits/PMC13650144.audit.json#/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/0",
+    "adjudicated": false,
+    "eligible_for_error_prevalence": false,
+    "record_unit": "registered_unresolved_case_not_confirmed_error",
+    "discrepancy_type": "internal_reporting",
+    "metric": "Ongoing-pregnancy observation-window wording: Results versus Methods",
+    "text_value": "beyond 12 weeks of gestation",
+    "methods_value": "12 weeks after the blastocyst transfer",
+    "locations": "Results Par10 versus Methods Outcomes Par44; exact XPath anchors below",
+    "status": "unresolved_no_silent_correction",
+    "source_location": "PMC13650144 Results, primary outcome, Par10; XPath .//p[@id='Par10']",
+    "verbatim_anchor": "a pregnancy that continues beyond 12 weeks of gestation",
+    "source_evidence": {
+      "source_path": "downloads_run/objects/bc983e2b1a04b07aa8ffa65b18efa8274196a61e51c02469d8682ebaf1eb9cc8.xml",
+      "format": "jats_xml",
+      "xpath": ".//p[@id='Par10']"
+    },
+    "evidence_sides": [
+      {
+        "source_location": "PMC13650144 Results, primary outcome, Par10; XPath .//p[@id='Par10']",
+        "verbatim_anchor": "a pregnancy that continues beyond 12 weeks of gestation",
+        "source_evidence": {
+          "source_path": "downloads_run/objects/bc983e2b1a04b07aa8ffa65b18efa8274196a61e51c02469d8682ebaf1eb9cc8.xml",
+          "format": "jats_xml",
+          "xpath": ".//p[@id='Par10']"
+        }
+      },
+      {
+        "source_location": "PMC13650144 Methods, Outcomes, Par44; XPath .//p[@id='Par44']",
+        "verbatim_anchor": "a fetal heartbeat occurring 12 weeks after the blastocyst transfer.",
+        "source_evidence": {
+          "source_path": "downloads_run/objects/bc983e2b1a04b07aa8ffa65b18efa8274196a61e51c02469d8682ebaf1eb9cc8.xml",
+          "format": "jats_xml",
+          "xpath": ".//p[@id='Par44']"
+        }
+      }
+    ],
+    "note": "保留时间起点差异；未将16项一致的整数核对伪造为分歧，原reconciliation_file外链仍保留。",
+    "aggregation_class": "unresolved_internal_reporting"
+  },
+  {
+    "pmcid": "PMC11881891",
+    "audit_phase": "v3_original_26",
+    "audit_batch": "prior_supplement_3",
+    "record_index": 0,
+    "source_audit_pointer": "audits/PMC11881891.audit.json#/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/0",
+    "adjudicated": false,
+    "eligible_for_error_prevalence": false,
+    "record_unit": "registered_unresolved_case_not_confirmed_error",
+    "metric": "Fig.2J saline-control dams with normal pregnancy",
+    "unit": "dam in text/caption; table cell unit unresolved",
+    "figure_value": "4/6",
+    "table_value": "B4=6; E4=N=6; A1=% of dams; B2=Implanted",
+    "locations": "JATS Fig.2 caption panel J and Results versus Data S1 'Fig 2 OT or DREADDs' B4 and E4",
+    "status": "unresolved_no_silent_correction",
+    "header_ambiguity_note": "若B4解释为计数则对应6/6，但A1原样写% of dams。这里只记录直接单元格值与标注的N，不确认计数读法，也不将其输入结局率算子。",
+    "source_location": "PMC11881891.1.xml; Fig.2 caption, panel J; /article[1]/body[1]/sec[2]/sec[2]/fig[1]/caption[1]/p[1]",
+    "verbatim_anchor": "four of six wild-types with normal pregnancies receiving saline injections i.p.",
+    "source_evidence": {
+      "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/fig[1]/caption[1]/p[1]"
+    },
+    "evidence_sides": [
+      {
+        "source_location": "PMC11881891.1.xml; Results, Fig.2J discussion; /article[1]/body[1]/sec[2]/sec[2]/p[5]",
+        "verbatim_anchor": "N = 4/6 saline-injected dams with normal pregnancy progression",
+        "source_evidence": {
+          "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[5]"
+        }
+      },
+      {
+        "source_location": "adt1763_data_s1.xlsx; worksheet 'Fig 2 OT or DREADDs'; A4:E4",
+        "verbatim_anchor": "Control | 6 | 0 | 0 | N=6",
+        "source_evidence": {
+          "source_path": "downloads_run/objects/0764b0284ecedd106b3ec6ec63928b04ad8b12f7220efedfe26030dc74b9c121.xlsx",
+          "format": "xlsx",
+          "sheet": "Fig 2 OT or DREADDs",
+          "cell_range": "A4:E4"
+        }
+      },
+      {
+        "source_location": "adt1763_data_s1.xlsx; worksheet 'Fig 2 OT or DREADDs'; A1:E2",
+        "verbatim_anchor": "% of dams",
+        "source_evidence": {
+          "source_path": "downloads_run/objects/0764b0284ecedd106b3ec6ec63928b04ad8b12f7220efedfe26030dc74b9c121.xlsx",
+          "format": "xlsx",
+          "sheet": "Fig 2 OT or DREADDs",
+          "cell_range": "A1:E2"
+        }
+      }
+    ],
+    "figure_success_count": 4,
+    "figure_denominator": 6,
+    "table_cell_value": 6,
+    "table_denominator": 6,
+    "discrepancy_type": "source_vs_text",
+    "aggregation_class": "unresolved_source_vs_text"
+  },
+  {
+    "pmcid": "PMC11881891",
+    "audit_phase": "v3_original_26",
+    "audit_batch": "prior_supplement_3",
+    "record_index": 1,
+    "source_audit_pointer": "audits/PMC11881891.audit.json#/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/1",
+    "adjudicated": false,
+    "eligible_for_error_prevalence": false,
+    "record_unit": "registered_unresolved_case_not_confirmed_error",
+    "metric": "First-litter count for genotype comparison in Fig.1E",
+    "unit": "litter",
+    "figure_value": "Fig.1E caption N=10",
+    "text_value": "Results text N=7",
+    "locations": "JATS Fig.1E caption versus first Results subsection; related observations in Data S1 'Fig 1 OXTR Het Geno' A3:E12",
+    "status": "unresolved_text_figure_disagreement",
+    "figure_litter_count": 10,
+    "text_litter_count": 7,
+    "source_location": "PMC11881891.1.xml; Fig.1 caption, panel E, first litter; /article[1]/body[1]/sec[2]/sec[1]/fig[1]/caption[1]/p[1]",
+    "verbatim_anchor": "N = 10 litters, 67 pups",
+    "source_evidence": {
+      "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[1]/fig[1]/caption[1]/p[1]"
+    },
+    "evidence_sides": [
+      {
+        "source_location": "PMC11881891.1.xml; Results, Fewer OXTR KO pups are born in litters that experienced diapause; /article[1]/body[1]/sec[2]/sec[1]/sec[1]/p[1]",
+        "verbatim_anchor": "N = 7 litters, 67 pups",
+        "source_evidence": {
+          "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[1]/sec[1]/p[1]"
+        }
+      },
+      {
+        "source_location": "adt1763_data_s1.xlsx; worksheet 'Fig 1 OXTR Het Geno'; A2:E3",
+        "verbatim_anchor": "1st Litter | WT | HET | KO | Total",
+        "source_evidence": {
+          "source_path": "downloads_run/objects/0764b0284ecedd106b3ec6ec63928b04ad8b12f7220efedfe26030dc74b9c121.xlsx",
+          "format": "xlsx",
+          "sheet": "Fig 1 OXTR Het Geno",
+          "cell_range": "A2:E3"
+        }
+      }
+    ],
+    "table_row_range": "A3:E12",
+    "note": "本记录比较正文与图注直接报告的整数。工作表A3:E12仅为相关逐窝记录定位；没有将行数计数冒充原文报告的分母，也未据此改写正文。",
+    "discrepancy_type": "internal_reporting",
+    "aggregation_class": "unresolved_internal_reporting"
+  },
+  {
+    "pmcid": "PMC9643329",
+    "audit_phase": "round1_supplement_9",
+    "audit_batch": "round1_supplement_9",
+    "record_index": 0,
+    "source_audit_pointer": "audits/PMC9643329.audit.json#/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/0",
+    "adjudicated": false,
+    "eligible_for_error_prevalence": false,
+    "record_unit": "registered_unresolved_case_not_confirmed_error",
+    "discrepancy_type": "source_vs_text",
+    "metric": "Number of heartbeat-positive embryos with scored 2-cell nuclear phenotype (Figure 6E non-N/A rows vs Results text n = 72 and Figure 6B Embryo 19 blank nuclei)",
+    "unit": "singly_transferred_embryo",
+    "table_value": 73,
+    "text_value": 72,
+    "locations": "MOESM17_ESM.xlsx :: Figure 6E!A4:D83 & Figure 6B!B40:F41 vs JATS Results sec[2]/sec[5]/p[1]",
+    "status": "unresolved_pending_adjudication",
+    "note": "In Figure 6B (B40:F41) and Figure 6C+6D (A40:E41), Embryo 19 has blank nuclear diameters in both blastomeres like the 7 N/A embryos, yet Figure 6E (D22) codes Embryo 19 as 'NO', yielding 28 YES + 45 NO = 73 scored rows (4/45 = 8.89% miscarriage) vs text n = 72.",
+    "comparison_evidence": {
+      "source_location": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[1]",
+      "verbatim_anchor": "cohort of clinical embryos where nuclei were visible in both blastomeres (n = 72), finding that five pregnancies resulted in miscarriage",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[1]"
+      }
+    },
+    "evidence_sides": [
+      {
+        "source_location": "downloads_full/objects/2f4d9fc82da94a5b37b950d30f6f748bded67f80b1377f552f525a184cc6f827.xlsx :: Figure 6E!A22:D22",
+        "verbatim_anchor": "Live birth 19 cell 1 NO",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/2f4d9fc82da94a5b37b950d30f6f748bded67f80b1377f552f525a184cc6f827.xlsx",
+          "format": "xlsx",
+          "sheet": "Figure 6E",
+          "cell_range": "A22:D22"
+        }
+      },
+      {
+        "source_location": "downloads_full/objects/2f4d9fc82da94a5b37b950d30f6f748bded67f80b1377f552f525a184cc6f827.xlsx :: Figure 6B!B40:C41",
+        "verbatim_anchor": "19 cell 1 19 cell 2",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/2f4d9fc82da94a5b37b950d30f6f748bded67f80b1377f552f525a184cc6f827.xlsx",
+          "format": "xlsx",
+          "sheet": "Figure 6B",
+          "cell_range": "B40:C41"
+        }
+      },
+      {
+        "source_location": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[1]",
+        "verbatim_anchor": "cohort of clinical embryos where nuclei were visible in both blastomeres (n = 72), finding that five pregnancies resulted in miscarriage",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[1]"
+        }
+      }
+    ],
+    "source_location": "downloads_full/objects/2f4d9fc82da94a5b37b950d30f6f748bded67f80b1377f552f525a184cc6f827.xlsx :: Figure 6E!A22:D22",
+    "verbatim_anchor": "Live birth 19 cell 1 NO",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/2f4d9fc82da94a5b37b950d30f6f748bded67f80b1377f552f525a184cc6f827.xlsx",
+      "format": "xlsx",
+      "sheet": "Figure 6E",
+      "cell_range": "A22:D22"
+    },
+    "aggregation_class": "unresolved_source_vs_text"
+  },
+  {
+    "pmcid": "PMC11700900",
+    "audit_phase": "v3_original_26",
+    "audit_batch": "new_body_23",
+    "record_index": 0,
+    "source_audit_pointer": "audits/PMC11700900.audit.json#/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/0",
+    "adjudicated": false,
+    "eligible_for_error_prevalence": false,
+    "record_unit": "registered_unresolved_case_not_confirmed_error",
+    "discrepancy_type": "internal_reporting",
+    "metric": "Live-birth denominator definition: Methods versus fresh-cycle table context",
+    "value_a": "Methods: percentage of live births out of the number of embryos transferred",
+    "value_b": "Table 4: Reproductive outcomes in fresh embryo transfer cycles; group characteristics as n (%)",
+    "status": "unresolved_definition_difference",
+    "note": "No integer or denominator is corrected. The admission and D1 endpoint use clinical pregnancy, whose unit and time window are directly defined.",
+    "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[2]/sec[2]/list[1]/list-item[3]/p[1]",
+    "verbatim_anchor": "live birth rate (percentage of live births out of the number of embryos transferred)",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/list[1]/list-item[3]/p[1]"
+    },
+    "comparison_evidence": {
+      "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/caption[1]",
+      "verbatim_anchor": "Reproductive outcomes in fresh embryo transfer cycles.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/caption[1]"
+      }
+    },
+    "locations": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[2]/sec[2]/list[1]/list-item[3]/p[1] ; downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/caption[1]",
+    "aggregation_class": "unresolved_internal_reporting"
+  },
+  {
+    "pmcid": "PMC9636173",
+    "audit_phase": "round1_supplement_9",
+    "audit_batch": "round1_supplement_9",
+    "record_index": 0,
+    "source_audit_pointer": "audits/PMC9636173.audit.json#/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/0",
+    "adjudicated": false,
+    "eligible_for_error_prevalence": false,
+    "record_unit": "registered_unresolved_case_not_confirmed_error",
+    "discrepancy_type": "internal_reporting",
+    "metric": "siBzw2+cBzw1 Total embryo and blastocyst counts vs sum of Rep1 + Rep2 in S Fig. 2c-e",
+    "unit": "embryo",
+    "value_a": "Total row B51:F51 = 149 (2-cell), 27 (blastocyst)",
+    "value_b": "Rep1 + Rep2 sum (B49:F50) = 57 (21+36 2-cell), 25 (8+17 blastocyst)",
+    "locations": "MOESM6_ESM.xlsx :: 'S Fig. 2c-e'!A49:F51",
+    "status": "unresolved_pending_adjudication",
+    "note": "In 'S Fig. 2c-e', only two replicates (Rep1=21, Rep2=36; sum=57) are listed for siBzw2+cBzw1, but the Total row prints 149 (matching 3-replicate sizes of earlier groups) and 27 blastocysts instead of 8+17=25.",
+    "comparison_evidence": {
+      "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: S Fig. 2c-e!A48:F51",
+      "verbatim_anchor": "siBzw2+cBzw1 2 cell 4 cell 8 cell morula blastocyst Rep1 21 16 12 9 8",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+        "format": "xlsx",
+        "sheet": "S Fig. 2c-e",
+        "cell_range": "A48:F51"
+      }
+    },
+    "evidence_sides": [
+      {
+        "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: S Fig. 2c-e!A48:F51",
+        "verbatim_anchor": "siBzw2+cBzw1 2 cell 4 cell 8 cell morula blastocyst Rep1 21 16 12 9 8",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+          "format": "xlsx",
+          "sheet": "S Fig. 2c-e",
+          "cell_range": "A48:F51"
+        }
+      }
+    ],
+    "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: S Fig. 2c-e!A48:F51",
+    "verbatim_anchor": "siBzw2+cBzw1 2 cell 4 cell 8 cell morula blastocyst Rep1 21 16 12 9 8",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "format": "xlsx",
+      "sheet": "S Fig. 2c-e",
+      "cell_range": "A48:F51"
+    },
+    "aggregation_class": "unresolved_internal_reporting"
+  },
+  {
+    "pmcid": "PMC9636173",
+    "audit_phase": "round1_supplement_9",
+    "audit_batch": "round1_supplement_9",
+    "record_index": 1,
+    "source_audit_pointer": "audits/PMC9636173.audit.json#/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/1",
+    "adjudicated": false,
+    "eligible_for_error_prevalence": false,
+    "record_unit": "registered_unresolved_case_not_confirmed_error",
+    "discrepancy_type": "internal_reporting",
+    "metric": "EIF5 overexpression Total row vs Rep1..Rep11 stage sums and duplicated Rep9..Rep11 rows in Fig5.d",
+    "unit": "embryo",
+    "value_a": "Total row B32:G32 = 303 (2-cell), 132 (4-cell), 95 (8-cell), 74 (morula), 41 (early blastocyst), 25 (blastocyst)",
+    "value_b": "Rep1..Rep11 sum = 303 (2-cell) but 294, 211, 160, 102, 62 for later stages (132, 95, 74, 41, 25 equals Rep1..Rep5 only)",
+    "locations": "MOESM6_ESM.xlsx :: 'Fig5.d'!A21:G32",
+    "status": "unresolved_pending_adjudication",
+    "note": "In 'Fig5.d', cell B32 sums all 11 replicates (303), whereas C32:G32 sum only Rep1..Rep5, and stage counts in Rep9..Rep11 duplicate Rep1..Rep3.",
+    "comparison_evidence": {
+      "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: Fig5.d!A21:G32",
+      "verbatim_anchor": "Rep1 25 25 20 12 7 5 Rep2 20 20 17 10 5 4",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig5.d",
+        "cell_range": "A21:G32"
+      }
+    },
+    "evidence_sides": [
+      {
+        "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: Fig5.d!A21:G32",
+        "verbatim_anchor": "Rep1 25 25 20 12 7 5 Rep2 20 20 17 10 5 4",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+          "format": "xlsx",
+          "sheet": "Fig5.d",
+          "cell_range": "A21:G32"
+        }
+      }
+    ],
+    "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: Fig5.d!A21:G32",
+    "verbatim_anchor": "Rep1 25 25 20 12 7 5 Rep2 20 20 17 10 5 4",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig5.d",
+      "cell_range": "A21:G32"
+    },
+    "aggregation_class": "unresolved_internal_reporting"
+  },
+  {
+    "pmcid": "PMC13168238",
+    "audit_phase": "round1_supplement_9",
+    "audit_batch": "round1_supplement_9",
+    "record_index": 0,
+    "source_audit_pointer": "audits/PMC13168238.audit.json#/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/0",
+    "adjudicated": false,
+    "eligible_for_error_prevalence": false,
+    "record_unit": "registered_unresolved_case_not_confirmed_error",
+    "discrepancy_type": "source_vs_text",
+    "metric": "Sample size in MOESM4_ESM.xlsx 'Fig2.D-F data' vs randomized FAS and PPS totals in text/Table 1/Fig. 2",
+    "unit": "participant",
+    "table_value": 321,
+    "text_value": 318,
+    "locations": "MOESM4_ESM.xlsx :: 'Fig2.D-F data'!A2:C2 (Overall n=321: GnRH-anta n=163, mLP n=158) vs JATS Table 1/Table 3 FAS n=318 (159+159) and Fig. 2 caption PPS Total n=303 (153+150)",
+    "status": "unresolved_pending_adjudication",
+    "note": "MOESM4_ESM.xlsx 'Fig2.D-F data' header prints Overall (n=321), GnRH-anta (n=163), mLP (n=158), exceeding randomized FAS (159+159=318) and Fig. 2 caption Total n=303 (153+150).",
+    "comparison_evidence": {
+      "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[2]/sec[4]/p[1]",
+      "verbatim_anchor": "Total n = 303, including mLP Group (n = 153) and GnRH-ant Group (n = 150).",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[4]/p[1]"
+      }
+    },
+    "evidence_sides": [
+      {
+        "source_location": "downloads_full/objects/08d4fcbd8ce613e68296919e250c2a70a6105fbe48d76b2097d7e3c67347fa5f.xlsx :: Fig2.D-F data!A1:C2",
+        "verbatim_anchor": "Overall GnRH-anta group mLP group 321 163 158",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/08d4fcbd8ce613e68296919e250c2a70a6105fbe48d76b2097d7e3c67347fa5f.xlsx",
+          "format": "xlsx",
+          "sheet": "Fig2.D-F data",
+          "cell_range": "A1:C2"
+        }
+      },
+      {
+        "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[2]/sec[4]/p[1]",
+        "verbatim_anchor": "Total n = 303, including mLP Group (n = 153) and GnRH-ant Group (n = 150).",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[4]/p[1]"
+        }
+      },
+      {
+        "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]",
+        "verbatim_anchor": "Main outcomes of the mLP and GnRH-ant group (FAS and PPS)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]"
+        }
+      }
+    ],
+    "source_location": "downloads_full/objects/08d4fcbd8ce613e68296919e250c2a70a6105fbe48d76b2097d7e3c67347fa5f.xlsx :: Fig2.D-F data!A1:C2",
+    "verbatim_anchor": "Overall GnRH-anta group mLP group 321 163 158",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/08d4fcbd8ce613e68296919e250c2a70a6105fbe48d76b2097d7e3c67347fa5f.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig2.D-F data",
+      "cell_range": "A1:C2"
+    },
+    "aggregation_class": "unresolved_source_vs_text"
+  },
+  {
+    "pmcid": "PMC13168238",
+    "audit_phase": "round1_supplement_9",
+    "audit_batch": "round1_supplement_9",
+    "record_index": 1,
+    "source_audit_pointer": "audits/PMC13168238.audit.json#/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/1",
+    "adjudicated": false,
+    "eligible_for_error_prevalence": false,
+    "record_unit": "registered_unresolved_case_not_confirmed_error",
+    "discrepancy_type": "internal_reporting",
+    "metric": "GnRH-ant pregnancy loss rate among biochemical pregnancies in fresh ET (Table 3 row 12)",
+    "unit": "biochemical_pregnancy",
+    "value_a": "34.3 (13/35)",
+    "value_b": "13/35 = 37.14% (whereas 12/35 = 34.29%, and reported difference -15.19 equals 9/41 - 13/35 = 21.95% - 37.14%)",
+    "locations": "JATS Table 3 :: /article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[12]/td[4] and Results sec[2]/sec[3]/p[1]",
+    "status": "unresolved_pending_adjudication",
+    "note": "Table 3 and Results print 34.3% alongside fraction 13/35 (=37.14%), while the adjacent risk difference -15.19 pp corresponds to 9/41 (21.95%) minus 13/35 (37.14%).",
+    "comparison_evidence": {
+      "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[12]/td[4]",
+      "verbatim_anchor": "34.3 (13/35)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[12]/td[4]"
+      }
+    },
+    "evidence_sides": [
+      {
+        "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[12]/td[4]",
+        "verbatim_anchor": "34.3 (13/35)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[12]/td[4]"
+        }
+      }
+    ],
+    "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[12]/td[4]",
+    "verbatim_anchor": "34.3 (13/35)",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[12]/td[4]"
+    },
+    "aggregation_class": "unresolved_internal_reporting"
+  },
+  {
+    "pmcid": "PMC12848059",
+    "audit_phase": "v3_original_26",
+    "audit_batch": "new_body_23",
+    "record_index": 0,
+    "source_audit_pointer": "audits/PMC12848059.audit.json#/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/0",
+    "adjudicated": false,
+    "eligible_for_error_prevalence": false,
+    "record_unit": "registered_unresolved_case_not_confirmed_error",
+    "discrepancy_type": "internal_reporting",
+    "metric": "ITT table header/primary-result denominator versus exclusion footnote",
+    "value_a": "Tab3 headers and primary Results retain ZYP n = 734 and placebo n = 733.",
+    "value_b": "Tab3 footnote states six pre-ET pregnancies per arm were excluded from denominators of fresh-cycle live-birth and other pregnancy-related outcomes.",
+    "status": "unresolved_denominator_scope",
+    "note": "Both statements are retained. No corrected denominator is calculated, and the PP table supplies admission instead.",
+    "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]",
+    "verbatim_anchor": "ZYP group (n = 734)",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]"
+    },
+    "comparison_evidence": {
+      "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table-wrap-foot[1]",
+      "verbatim_anchor": "six pregnancies occurred after randomization but before embryo transfer (ET) in each arm",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table-wrap-foot[1]"
+      }
+    },
+    "locations": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2] ; downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table-wrap-foot[1]",
+    "aggregation_class": "unresolved_internal_reporting"
+  },
+  {
+    "pmcid": "PMC12769442",
+    "audit_phase": "v3_original_26",
+    "audit_batch": "new_body_23",
+    "record_index": 0,
+    "source_audit_pointer": "audits/PMC12769442.audit.json#/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/0",
+    "adjudicated": false,
+    "eligible_for_error_prevalence": false,
+    "record_unit": "registered_unresolved_case_not_confirmed_error",
+    "discrepancy_type": "internal_reporting",
+    "metric": "Clinical-pregnancy definition: fetal cardiac activity versus gestational sac",
+    "value_a": "Methods: any viable pregnancy with demonstrable foetal heart pulsations on transvaginal ultrasound.",
+    "value_b": "Table 3 footnote: presence of a gestational sac by ultrasound during the first trimester.",
+    "status": "unresolved_endpoint_definition",
+    "note": "No integer is altered. The selected live-birth benchmark is not redefined using the clinical-pregnancy row.",
+    "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[2]/sec[6]/p[1]",
+    "verbatim_anchor": "Clinical pregnancy was defined as any viable pregnancy with demonstrable foetal heart pulsations on transvaginal ultrasound.",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[6]/p[1]"
+    },
+    "comparison_evidence": {
+      "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table-wrap-foot[1]",
+      "verbatim_anchor": "Defined as the presence of a gestational sac by ultrasound during the first trimester.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table-wrap-foot[1]"
+      }
+    },
+    "locations": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[2]/sec[6]/p[1] ; downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table-wrap-foot[1]",
+    "aggregation_class": "unresolved_internal_reporting"
+  },
+  {
+    "pmcid": "PMC10866708",
+    "audit_phase": "round1_supplement_9",
+    "audit_batch": "round1_supplement_9",
+    "record_index": 0,
+    "source_audit_pointer": "audits/PMC10866708.audit.json#/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/0",
+    "adjudicated": false,
+    "eligible_for_error_prevalence": false,
+    "record_unit": "registered_unresolved_case_not_confirmed_error",
+    "discrepancy_type": "internal_reporting",
+    "metric": "Exact duplication of per-embryo Oct4+ and Oct4- cell counts between 'D8 mTORi reactivated' and 'D8 mTORi + carnitine reactivated' in EDF6D and EDF6E",
+    "unit": "blastocyst",
+    "value_a": "D8 mTORi reactivated: EDF6D Oct4+ = [2, 3, 6, 15, 11]; EDF6E Oct4- = [146, 191, 98, 108, 116, 73]",
+    "value_b": "D8 mTORi + carnitine reactivated: EDF6D Oct4+ = [2, 3, 6, 15, 11]; EDF6E Oct4- = [146, 191, 98, 108, 116, 73]",
+    "locations": "MOESM27_ESM.xlsx :: 'EDF6D'!A40:D49 and 'EDF6E'!A48:D59",
+    "status": "unresolved_pending_adjudication",
+    "note": "All 5 embryo counts in EDF6D (rows 40–44 vs 45–49) and all 6 embryo counts in EDF6E (rows 48–53 vs 54–59) are 100% identical between the carnitine-free and carnitine-supplemented D8 reactivated groups.",
+    "comparison_evidence": {
+      "source_location": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx :: EDF6E!A48:D59",
+      "verbatim_anchor": "D8 mTORi reactivated embryo1 Oct4_negative 146 D8 mTORi reactivated embryo2 Oct4_negative 191",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+        "format": "xlsx",
+        "sheet": "EDF6E",
+        "cell_range": "A48:D59"
+      }
+    },
+    "evidence_sides": [
+      {
+        "source_location": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx :: EDF6D!A40:D49",
+        "verbatim_anchor": "D8 mTORi reactivated embryo1 Oct4_positive 2 D8 mTORi reactivated embryo3 Oct4_positive 3",
+        "source_evidence": {
+          "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+          "format": "xlsx",
+          "sheet": "EDF6D",
+          "cell_range": "A40:D49"
+        }
+      },
+      {
+        "source_location": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx :: EDF6E!A48:D59",
+        "verbatim_anchor": "D8 mTORi reactivated embryo1 Oct4_negative 146 D8 mTORi reactivated embryo2 Oct4_negative 191",
+        "source_evidence": {
+          "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+          "format": "xlsx",
+          "sheet": "EDF6E",
+          "cell_range": "A48:D59"
+        }
+      }
+    ],
+    "source_location": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx :: EDF6D!A40:D49",
+    "verbatim_anchor": "D8 mTORi reactivated embryo1 Oct4_positive 2 D8 mTORi reactivated embryo3 Oct4_positive 3",
+    "source_evidence": {
+      "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+      "format": "xlsx",
+      "sheet": "EDF6D",
+      "cell_range": "A40:D49"
+    },
+    "aggregation_class": "unresolved_internal_reporting"
+  },
+  {
+    "pmcid": "PMC13013832",
+    "audit_phase": "v3_original_26",
+    "audit_batch": "new_body_23",
+    "record_index": 0,
+    "source_audit_pointer": "audits/PMC13013832.audit.json#/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/0",
+    "adjudicated": false,
+    "eligible_for_error_prevalence": false,
+    "record_unit": "registered_unresolved_case_not_confirmed_error",
+    "discrepancy_type": "internal_reporting",
+    "metric": "Testosterone arm age >=40 subgroup denominator",
+    "locations": "Table 1: >=40 age row; Table 2: >=40 clinical-pregnancy row",
+    "status": "unresolved",
+    "note": "两表组表头均为同一效能分析集。已核Methods年龄分层定义及两表脚注，未找到解释该年龄层分母变化的说明；无法判定原因或哪边应更正。未使用百分比推回人数。",
+    "value_a": {
+      "value": 58,
+      "label": "Table 1 baseline age >=40 count",
+      "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]",
+      "verbatim_anchor": "58 (43.3)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]"
+      }
+    },
+    "value_b": {
+      "value": 52,
+      "label": "Table 2 clinical-pregnancy age >=40 denominator",
+      "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[2]/p[3]/table-wrap[1]/table[1]/tbody[1]/tr[8]/td[2]",
+      "verbatim_anchor": "6/52 (10.3)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/p[3]/table-wrap[1]/table[1]/tbody[1]/tr[8]/td[2]"
+      }
+    },
+    "comparison_evidence": {
+      "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]",
+      "verbatim_anchor": "58 (43.3)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]"
+      }
+    },
+    "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[2]/p[3]/table-wrap[1]/table[1]/tbody[1]/tr[8]/td[2]",
+    "verbatim_anchor": "6/52 (10.3)",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/p[3]/table-wrap[1]/table[1]/tbody[1]/tr[8]/td[2]"
+    },
+    "aggregation_class": "unresolved_internal_reporting"
+  },
+  {
+    "pmcid": "PMC9755531",
+    "audit_phase": "round1_supplement_9",
+    "audit_batch": "round1_supplement_9",
+    "record_index": 0,
+    "source_audit_pointer": "audits/PMC9755531.audit.json#/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/0",
+    "adjudicated": false,
+    "eligible_for_error_prevalence": false,
+    "record_unit": "registered_unresolved_case_not_confirmed_error",
+    "discrepancy_type": "source_vs_text",
+    "metric": "Analysis unit and range of replicate denominators in Fig. 5 and Fig. 7 captions vs MOESM10_ESM.xlsx headers/cells",
+    "unit": "oocyte_or_zygote_vs_follicle",
+    "table_value": "Fig.5b MII oocytes n=7..15 (E9=7); Fig.5c 2-PN zygotes n=10..17; Fig.7b zygotes for transplantation n=13..16",
+    "text_value": "n = 10–20 ... n: number of follicles used in each experiment",
+    "locations": "MOESM10_ESM.xlsx :: 'Fig. 5'!B8:J13, B19:M36 & 'Fig.7'!B8:J12 vs JATS Fig. 5 and Fig. 7 captions",
+    "status": "unresolved_pending_adjudication",
+    "note": "Both Fig. 5 and Fig. 7 captions define n as 'number of follicles used in each experiment' with range n = 10–20, whereas MOESM10_ESM.xlsx explicitly labels the denominators as MII oocytes (down to E9=7 in Fig. 5b), 2-PN zygotes (Fig. 5c), and transplanted zygotes (Fig. 7b).",
+    "comparison_evidence": {
+      "source_location": "downloads_full/objects/069edf89c70139f5e957e6e98fee6a2ef1163031226e4d5f23345ccbf65ed2ee.xml :: /article[1]/body[1]/sec[2]/sec[7]/p[1]",
+      "verbatim_anchor": "n = 10–20 for four replicates (b). n: number of follicles used in each experiment.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/069edf89c70139f5e957e6e98fee6a2ef1163031226e4d5f23345ccbf65ed2ee.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[7]/p[1]"
+      }
+    },
+    "evidence_sides": [
+      {
+        "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!B8:J10",
+        "verbatim_anchor": "Number of MII oocytes for IVF Number of 2-Pronucleus Pronuclear formation rate (%)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+          "format": "xlsx",
+          "sheet": "Fig. 5",
+          "cell_range": "B8:J10"
+        }
+      },
+      {
+        "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7!B7:J10",
+        "verbatim_anchor": "Fresh oocyte W/O VTF W/ MIH+LIH Number of zygotes for transplantation Number of newborn mice",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+          "format": "xlsx",
+          "sheet": "Fig.7",
+          "cell_range": "B7:J10"
+        }
+      },
+      {
+        "source_location": "downloads_full/objects/069edf89c70139f5e957e6e98fee6a2ef1163031226e4d5f23345ccbf65ed2ee.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[1]",
+        "verbatim_anchor": "n = 10–20 for five replicates (b); n = 10–20 for three replicates (c). n: number of follicles used in each experiment.",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/069edf89c70139f5e957e6e98fee6a2ef1163031226e4d5f23345ccbf65ed2ee.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[1]"
+        }
+      },
+      {
+        "source_location": "downloads_full/objects/069edf89c70139f5e957e6e98fee6a2ef1163031226e4d5f23345ccbf65ed2ee.xml :: /article[1]/body[1]/sec[2]/sec[7]/p[1]",
+        "verbatim_anchor": "n = 10–20 for four replicates (b). n: number of follicles used in each experiment.",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/069edf89c70139f5e957e6e98fee6a2ef1163031226e4d5f23345ccbf65ed2ee.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[7]/p[1]"
+        }
+      }
+    ],
+    "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig. 5!B8:J10",
+    "verbatim_anchor": "Number of MII oocytes for IVF Number of 2-Pronucleus Pronuclear formation rate (%)",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 5",
+      "cell_range": "B8:J10"
+    },
+    "aggregation_class": "unresolved_source_vs_text"
+  },
+  {
+    "pmcid": "PMC9755531",
+    "audit_phase": "round1_supplement_9",
+    "audit_batch": "round1_supplement_9",
+    "record_index": 1,
+    "source_audit_pointer": "audits/PMC9755531.audit.json#/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/1",
+    "adjudicated": false,
+    "eligible_for_error_prevalence": false,
+    "record_unit": "registered_unresolved_case_not_confirmed_error",
+    "discrepancy_type": "internal_reporting",
+    "metric": "Control group label 'W/O VTF' in Fig.7 data sheet vs 'W/ VTF' in Fig.7 statistics sheet",
+    "unit": "group_label",
+    "value_a": "W/O VTF",
+    "value_b": "W/ VTF",
+    "locations": "MOESM10_ESM.xlsx :: 'Fig.7'!E7 vs 'Fig.7 statistics'!B13,B15",
+    "status": "unresolved_pending_adjudication",
+    "note": "'Fig.7'!E7 and main text label the encapsulated unvitrified control as 'W/O VTF', whereas 'Fig.7 statistics'!B13 and B15 print 'Fresh vs. W/ VTF' and 'W/ VTF vs. W/ MIH + LIH'.",
+    "comparison_evidence": {
+      "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7!B7:J10",
+      "verbatim_anchor": "Fresh oocyte W/O VTF W/ MIH+LIH Number of zygotes for transplantation Number of newborn mice",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig.7",
+        "cell_range": "B7:J10"
+      }
+    },
+    "evidence_sides": [
+      {
+        "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7 statistics!B12:D15",
+        "verbatim_anchor": "Fresh vs. W/ VTF ns 0.9906 Fresh vs. W/ MIH + LIH ns 0.9905 W/ VTF vs. W/ MIH + LIH",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+          "format": "xlsx",
+          "sheet": "Fig.7 statistics",
+          "cell_range": "B12:D15"
+        }
+      },
+      {
+        "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7!B7:J10",
+        "verbatim_anchor": "Fresh oocyte W/O VTF W/ MIH+LIH Number of zygotes for transplantation Number of newborn mice",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+          "format": "xlsx",
+          "sheet": "Fig.7",
+          "cell_range": "B7:J10"
+        }
+      }
+    ],
+    "source_location": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx :: Fig.7 statistics!B12:D15",
+    "verbatim_anchor": "Fresh vs. W/ VTF ns 0.9906 Fresh vs. W/ MIH + LIH ns 0.9905 W/ VTF vs. W/ MIH + LIH",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/d64f5ba2708fe7d783365224280c4e4eb2c9c447cbc33eccd690b350ba72aa70.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig.7 statistics",
+      "cell_range": "B12:D15"
+    },
+    "aggregation_class": "unresolved_internal_reporting"
+  },
+  {
+    "pmcid": "PMC11711444",
+    "audit_phase": "round1_supplement_9",
+    "audit_batch": "round1_supplement_9",
+    "record_index": 0,
+    "source_audit_pointer": "audits/PMC11711444.audit.json#/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/0",
+    "adjudicated": false,
+    "eligible_for_error_prevalence": false,
+    "record_unit": "registered_unresolved_case_not_confirmed_error",
+    "discrepancy_type": "internal_reporting",
+    "metric": "Total patient cohort size in Methods model-comparison sentence vs Abstract/Results/Table 2",
+    "unit": "patient_first_cycle",
+    "text_value": 19082,
+    "methods_value": 19092,
+    "locations": "JATS Methods :: sec[4]/sec[4]/sec[2]/p[2] ('19,092 patients') vs Abstract / Results / Table 2 ('19,082')",
+    "status": "unresolved_pending_adjudication",
+    "note": "Methods sec[4]/sec[4]/sec[2]/p[2] prints '19,092 patients of which 14,140 had ICSI treatment', whereas all other sections and Table 2 report 19,082.",
+    "comparison_evidence": {
+      "source_location": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml :: /article[1]/body[1]/sec[4]/sec[1]/p[1]",
+      "verbatim_anchor": "multi-ethnic cohort of 19,082 female participants who had treatment in one of eleven clinics geographically distributed across the United Kingdom",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[1]/p[1]"
+      }
+    },
+    "evidence_sides": [
+      {
+        "source_location": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml :: /article[1]/body[1]/sec[4]/sec[4]/sec[2]/p[2]",
+        "verbatim_anchor": "compare the results for all oocytes collected in both cohorts (i.e., 19,092 patients of which 14,140 had ICSI treatment).",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[4]/sec[4]/sec[2]/p[2]"
+        }
+      },
+      {
+        "source_location": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml :: /article[1]/body[1]/sec[4]/sec[1]/p[1]",
+        "verbatim_anchor": "multi-ethnic cohort of 19,082 female participants who had treatment in one of eleven clinics geographically distributed across the United Kingdom",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[4]/sec[1]/p[1]"
+        }
+      }
+    ],
+    "source_location": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml :: /article[1]/body[1]/sec[4]/sec[4]/sec[2]/p[2]",
+    "verbatim_anchor": "compare the results for all oocytes collected in both cohorts (i.e., 19,092 patients of which 14,140 had ICSI treatment).",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[4]/sec[4]/sec[2]/p[2]"
+    },
+    "aggregation_class": "unresolved_internal_reporting"
+  },
+  {
+    "pmcid": "PMC11711444",
+    "audit_phase": "round1_supplement_9",
+    "audit_batch": "round1_supplement_9",
+    "record_index": 1,
+    "source_audit_pointer": "audits/PMC11711444.audit.json#/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/1",
+    "adjudicated": false,
+    "eligible_for_error_prevalence": false,
+    "record_unit": "registered_unresolved_case_not_confirmed_error",
+    "discrepancy_type": "internal_reporting",
+    "metric": "Logistic regression sample size for LBR (Results text n = 9209 vs Fig. 5 caption and Methods n = 9843)",
+    "unit": "patient_first_cycle",
+    "value_a": "n = 9209 (Results sec[2]/sec[6]/p[1])",
+    "value_b": "n = 9843 (Fig. 5 caption and Methods sec[4]/sec[4]/sec[6]/p[1])",
+    "locations": "JATS Results sec[2]/sec[6]/p[1] vs Fig. 5 caption and Methods sec[4]/sec[4]/sec[6]/p[1]",
+    "status": "unresolved_pending_adjudication",
+    "note": "Results prose states 'Using a logistic regression model (n = 9209)' immediately before Fig. 5 caption and Methods which both state 'under logistic regression modeling (n = 9843)' for the same OR 1.03 (1.00–1.06), p = 0.048 model.",
+    "comparison_evidence": {
+      "source_location": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml :: /article[1]/body[1]/sec[2]/sec[6]/p[1]",
+      "verbatim_anchor": "LBR was 30.48% (95% CI: 29.68%–31.29%) in the patient cohort (n = 12,724).",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[6]/p[1]"
+      }
+    },
+    "evidence_sides": [
+      {
+        "source_location": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml :: /article[1]/body[1]/sec[2]/sec[6]/p[1]",
+        "verbatim_anchor": "LBR was 30.48% (95% CI: 29.68%–31.29%) in the patient cohort (n = 12,724).",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[6]/p[1]"
+        }
+      }
+    ],
+    "source_location": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml :: /article[1]/body[1]/sec[2]/sec[6]/p[1]",
+    "verbatim_anchor": "LBR was 30.48% (95% CI: 29.68%–31.29%) in the patient cohort (n = 12,724).",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[6]/p[1]"
+    },
+    "aggregation_class": "unresolved_internal_reporting"
+  },
+  {
+    "pmcid": "PMC13680382",
+    "audit_phase": "round1_supplement_9",
+    "audit_batch": "round1_supplement_9",
+    "record_index": 0,
+    "source_audit_pointer": "audits/PMC13680382.audit.json#/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/0",
+    "adjudicated": false,
+    "eligible_for_error_prevalence": false,
+    "record_unit": "registered_unresolved_case_not_confirmed_error",
+    "discrepancy_type": "internal_reporting",
+    "metric": "Hprt ASO Day 3 blastocyst percentage in MOESM6_ESM.xlsx 'Sup. Fig 4B'!K16 vs count E16 and Day 3 stage sum",
+    "unit": "embryo_percentage",
+    "value_a": "K16 = 82.3529411764706% (with K13 = 2.941176% and K15 = 26.470588%, summing to 111.76%)",
+    "value_b": "E16 = 24 blastocysts out of 1 + 9 + 24 = 34 Day 3 embryos (70.588235%; 82.352941% corresponds to 28/34)",
+    "locations": "MOESM6_ESM.xlsx :: 'Sup. Fig 4B'!E13:E16 and K13:K16",
+    "status": "unresolved_pending_adjudication",
+    "note": "In 'Sup. Fig 4B', Hprt ASO Day 3 stage counts are E13=1, E15=9, E16=24 (total 34), and K13=1/34=2.94%, K15=9/34=26.47%, but K16 prints 82.35294% (=28/34) rather than 24/34=70.58824%, causing Day 3 percentages to sum to 111.76%.",
+    "comparison_evidence": {
+      "source_location": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx :: Sup. Fig 4B!B5:L16",
+      "verbatim_anchor": "DAY 1 2-cell to 4-cell 19 37 27 DAY 1 2-cell to 4-cell 100 100 100",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx",
+        "format": "xlsx",
+        "sheet": "Sup. Fig 4B",
+        "cell_range": "B5:L16"
+      }
+    },
+    "evidence_sides": [
+      {
+        "source_location": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx :: Sup. Fig 4B!C13:L16",
+        "verbatim_anchor": "2-cell to 4-cell 1 5 DAY 3 2-cell to 4-cell 2.9411764705882355 20.833333333333332",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx",
+          "format": "xlsx",
+          "sheet": "Sup. Fig 4B",
+          "cell_range": "C13:L16"
+        }
+      },
+      {
+        "source_location": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx :: Sup. Fig 4B!B5:L16",
+        "verbatim_anchor": "DAY 1 2-cell to 4-cell 19 37 27 DAY 1 2-cell to 4-cell 100 100 100",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx",
+          "format": "xlsx",
+          "sheet": "Sup. Fig 4B",
+          "cell_range": "B5:L16"
+        }
+      }
+    ],
+    "source_location": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx :: Sup. Fig 4B!C13:L16",
+    "verbatim_anchor": "2-cell to 4-cell 1 5 DAY 3 2-cell to 4-cell 2.9411764705882355 20.833333333333332",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx",
+      "format": "xlsx",
+      "sheet": "Sup. Fig 4B",
+      "cell_range": "C13:L16"
+    },
+    "aggregation_class": "unresolved_internal_reporting"
+  },
+  {
+    "pmcid": "PMC11759129",
+    "audit_phase": "v3_original_26",
+    "audit_batch": "new_body_23",
+    "record_index": 0,
+    "source_audit_pointer": "audits/PMC11759129.audit.json#/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/0",
+    "adjudicated": false,
+    "eligible_for_error_prevalence": false,
+    "record_unit": "registered_unresolved_case_not_confirmed_error",
+    "discrepancy_type": "internal_reporting",
+    "metric": "GnRH antagonist ongoing pregnancy total versus singleton/twin categories",
+    "locations": "Table 5: ongoing pregnancy all participants; Singleton; Twins",
+    "status": "unresolved",
+    "note": "同一列总妊娠数与单胎/双胎分类不能直接对上；保留三个原文整数，不选择哪格正确。该问题不改变另行明确的参与者活产计数。",
+    "value_a": {
+      "value": 60,
+      "label": "All ongoing pregnancies",
+      "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[3]",
+      "verbatim_anchor": "60 (29.4)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[3]"
+      }
+    },
+    "value_b": {
+      "singleton": {
+        "value": 60,
+        "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/tbody[1]/tr[6]/td[3]",
+        "verbatim_anchor": "60",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/tbody[1]/tr[6]/td[3]"
+        }
+      },
+      "twin": {
+        "value": 1,
+        "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/tbody[1]/tr[7]/td[3]",
+        "verbatim_anchor": "1",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/tbody[1]/tr[7]/td[3]"
+        }
+      }
+    },
+    "comparison_evidence": {
+      "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/tbody[1]/tr[6]",
+      "verbatim_anchor": "Singleton6960 –",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/tbody[1]/tr[6]"
+      }
+    },
+    "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[3]",
+    "verbatim_anchor": "60 (29.4)",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[3]"
+    },
+    "aggregation_class": "unresolved_internal_reporting"
+  },
+  {
+    "pmcid": "PMC9388523",
+    "audit_phase": "round2_supplement_9",
+    "audit_batch": "round2_supplement_9",
+    "record_index": 0,
+    "source_audit_pointer": "audits/PMC9388523.audit.json#/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/0",
+    "adjudicated": false,
+    "eligible_for_error_prevalence": false,
+    "record_unit": "registered_unresolved_case_not_confirmed_error",
+    "discrepancy_type": "internal_reporting",
+    "metric": "RNA-seq endometrial sample allocation to RIF versus control in Results and Methods",
+    "unit": "human_endometrial_sample",
+    "text_value": "seven RIF and six control samples",
+    "methods_value": "seven non-reproductive-disorder subjects and six repeated-implantation-failure subjects",
+    "locations": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml :: /article/body/sec[2]/sec[2]/p; downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml :: /article/body/sec[4]/sec[2]/p",
+    "status": "unresolved_pending_adjudication",
+    "note": "Supplementary Table 3 on PDF page 1 gives control n=6 and RIF n=7, agreeing with Results; the workbook header has seven Ctr columns and six RIF columns, agreeing with Methods. All sides are preserved without deciding which cohort labels are correct. The cohort is the endometrial RNA-seq subset, not the serum-transfer cohort.",
+    "comparison_evidence": {
+      "source_location": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml :: /article/body/sec[4]/sec[2]/p",
+      "verbatim_anchor": "seven subjects did not report any reproductive disorders, and the cause of infertility in them was tubal obstruction or male azoospermia",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[2]/p"
+      }
+    },
+    "evidence_sides": [
+      {
+        "source_location": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml :: /article/body/sec[2]/sec[2]/p",
+        "verbatim_anchor": "seven endometrial samples with RIF and six control samples",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml",
+          "format": "jats_xml",
+          "xpath": "/article/body/sec[2]/sec[2]/p"
+        }
+      },
+      {
+        "source_location": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml :: /article/body/sec[4]/sec[2]/p",
+        "verbatim_anchor": "seven subjects did not report any reproductive disorders, and the cause of infertility in them was tubal obstruction or male azoospermia",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml",
+          "format": "jats_xml",
+          "xpath": "/article/body/sec[4]/sec[2]/p"
+        }
+      },
+      {
+        "source_location": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml :: /article/body/sec[4]/sec[2]/p",
+        "verbatim_anchor": "another six subjects reported failure of repeated embryo implantation.",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml",
+          "format": "jats_xml",
+          "xpath": "/article/body/sec[4]/sec[2]/p"
+        }
+      },
+      {
+        "source_location": "downloads_full/objects/4ae8069d4ad99f010767efa688a3b6abf443f7f3857ab2cf385bb7b9c615a309.xlsx :: RNA-Seq gene fpkm!C1:O1",
+        "verbatim_anchor": "Ctr Ctr Ctr Ctr Ctr Ctr Ctr RIF RIF RIF RIF RIF RIF",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/4ae8069d4ad99f010767efa688a3b6abf443f7f3857ab2cf385bb7b9c615a309.xlsx",
+          "format": "xlsx",
+          "sheet": "RNA-Seq gene fpkm",
+          "cell_range": "C1:O1"
+        }
+      },
+      {
+        "source_location": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf :: page 1",
+        "verbatim_anchor": "control (n=6) RIF (n=7)",
+        "source_evidence": {
+          "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+          "format": "pdf",
+          "page": 1
+        }
+      }
+    ],
+    "source_location": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml :: /article/body/sec[2]/sec[2]/p",
+    "verbatim_anchor": "seven endometrial samples with RIF and six control samples",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[2]/p"
+    },
+    "aggregation_class": "unresolved_internal_reporting"
+  },
+  {
+    "pmcid": "PMC11176042",
+    "audit_phase": "v3_original_26",
+    "audit_batch": "new_body_23",
+    "record_index": 0,
+    "source_audit_pointer": "audits/PMC11176042.audit.json#/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/0",
+    "adjudicated": false,
+    "eligible_for_error_prevalence": false,
+    "record_unit": "registered_unresolved_case_not_confirmed_error",
+    "discrepancy_type": "internal_reporting",
+    "metric": "LIF route labels associated with reported rescue outcomes",
+    "locations": "Results LIF-rescue paragraph versus Table 4 route headers and % Rescue row",
+    "status": "unresolved",
+    "note": "正文先列i.p.再列intraluminal并用respectively连接百分比；Table4两路线对应顺序相反。只保留双边标签及直接n/N，不用百分比推整数，无法判定哪边正确。",
+    "value_a": "Result paragraph: i.p. and intraluminal routes, followed by 75% and 67%, respectively.",
+    "value_b": [
+      {
+        "route": "Intraluminal",
+        "y_success": 3,
+        "n_total": 4,
+        "source_location": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml :: /article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[2]",
+        "verbatim_anchor": "75% (3/4)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[2]"
+        }
+      },
+      {
+        "route": "Intraperitoneal",
+        "y_success": 4,
+        "n_total": 6,
+        "source_location": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml :: /article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[4]",
+        "verbatim_anchor": "67% (4/6)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[4]"
+        }
+      }
+    ],
+    "comparison_evidence": {
+      "source_location": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml :: /article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]",
+      "verbatim_anchor": "Table 4.Implantation rescue in mice with embryonic epithelial deletion of estrogen receptor 1 supplemented with leukemia inhibitory factor.IntraluminalIntraperitonealNo. of miceNo. of embryos/ISNo. of miceNo. of",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]"
+      }
+    },
+    "evidence_sides": [
+      {
+        "source_location": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml :: /article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]/table[1]/thead[1]/tr[1]",
+        "verbatim_anchor": "IntraluminalIntraperitoneal",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]/table[1]/thead[1]/tr[1]"
+        }
+      }
+    ],
+    "source_location": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml :: /article[1]/body[1]/sec[3]/sec[6]/p[1]",
+    "verbatim_anchor": "We observed almost no Lif expression in XERs, therefore we assessed whether recombinant Lif administration at GD3 could rescue implantation in XER mice at GD4",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[6]/p[1]"
+    },
+    "aggregation_class": "unresolved_internal_reporting"
+  },
+  {
+    "pmcid": "PMC9627811",
+    "audit_phase": "v3_original_26",
+    "audit_batch": "new_body_23",
+    "record_index": 0,
+    "source_audit_pointer": "audits/PMC9627811.audit.json#/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/0",
+    "adjudicated": false,
+    "eligible_for_error_prevalence": false,
+    "record_unit": "registered_unresolved_case_not_confirmed_error",
+    "discrepancy_type": "internal_reporting",
+    "metric": "Low-SBP live-birth percentage: Discussion versus Table VI",
+    "value_a": "Discussion: 63.5%",
+    "value_b": "Table VI: 63.05 (1133/1797)",
+    "status": "unresolved",
+    "resolution": "No value changed. The source statements are retained verbatim for author adjudication.",
+    "locations": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[4]/p[2] ; downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/tbody[1]/tr[7]/td[2]",
+    "note": "Same SBP cutoff and live-birth endpoint are named. The Discussion value is retained unresolved; no percentage is used to reconstruct a count. Results 63.1% is compatible with ordinary rounding of the printed Table VI percentage and is not a separate discrepancy.",
+    "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[4]/p[2]",
+    "verbatim_anchor": "(63.5% versus 57.00%, p = 0.01)",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[4]/p[2]"
+    },
+    "comparison_evidence": {
+      "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/tbody[1]/tr[7]/td[2]",
+      "verbatim_anchor": "63.05 (1133/1797)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/tbody[1]/tr[7]/td[2]"
+      }
+    },
+    "aggregation_class": "unresolved_internal_reporting"
+  },
+  {
+    "pmcid": "PMC12807875",
+    "audit_phase": "round2_supplement_9",
+    "audit_batch": "round2_supplement_9",
+    "record_index": 0,
+    "source_audit_pointer": "audits/PMC12807875.audit.json#/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/0",
+    "adjudicated": false,
+    "eligible_for_error_prevalence": false,
+    "record_unit": "registered_unresolved_case_not_confirmed_error",
+    "discrepancy_type": "source_vs_text",
+    "metric": "Shared Fig.8e/f E8.5 rtTA-positive untreated cohort denominator",
+    "unit": "embryo",
+    "figure_value": "Caption: +rtTA, −Dox n = 8 embryos",
+    "table_value": "Figure 8e rows 2,3,5,6,7,8,10,12,14 are labelled Rtta+ Dox-; Figure 8f and Extended Figure 10i the same row indices are labelled +rtTA -Dox.",
+    "locations": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml :: /article/body/sec[2]/sec[7]/p[3]/fig/caption/p[1]; downloads_full/objects/5dbaadbb529d1ed6493e2760eaa277155898b46140df4c3e32b6b1739fc386a7.xlsx :: Figure 8e!A1:B18; downloads_full/objects/5dbaadbb529d1ed6493e2760eaa277155898b46140df4c3e32b6b1739fc386a7.xlsx :: Figure 8f!A1:C18; supplemental_fetched_objects/6364c8787fb35864fb9f6e2388493b93f5b748886227cd31f4568ed52a40a027.xlsx :: Extended Figure 10i!A1:D18",
+    "status": "unresolved_requires_author_or_independent_source_review",
+    "resolution": "No source count is silently corrected. Labelled rows are not assumed to represent unique eligible embryos without sample identifiers and an exclusion record.",
+    "note": "This is one shared cohort-denominator issue reproduced across related panels, not independent discrepancies. Row-list cardinality is an audit operation and is not used as a directly printed biological count or solver input.",
+    "cohort_denominator_equivalence_confirmed": false,
+    "source_location": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml :: /article/body/sec[2]/sec[7]/p[3]/fig/caption/p[1]",
+    "verbatim_anchor": "+rtTA, −Dox n = 8 embryos.",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[7]/p[3]/fig/caption/p[1]"
+    },
+    "evidence_sides": [
+      {
+        "source_location": "downloads_full/objects/5dbaadbb529d1ed6493e2760eaa277155898b46140df4c3e32b6b1739fc386a7.xlsx :: Figure 8e!A1:B18",
+        "verbatim_anchor": "Condition Fold Change Xist expression",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/5dbaadbb529d1ed6493e2760eaa277155898b46140df4c3e32b6b1739fc386a7.xlsx",
+          "format": "xlsx",
+          "sheet": "Figure 8e",
+          "cell_range": "A1:B18"
+        }
+      },
+      {
+        "source_location": "downloads_full/objects/5dbaadbb529d1ed6493e2760eaa277155898b46140df4c3e32b6b1739fc386a7.xlsx :: Figure 8f!A1:C18",
+        "verbatim_anchor": "Genotype PC1 Average allelic ratio",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/5dbaadbb529d1ed6493e2760eaa277155898b46140df4c3e32b6b1739fc386a7.xlsx",
+          "format": "xlsx",
+          "sheet": "Figure 8f",
+          "cell_range": "A1:C18"
+        }
+      },
+      {
+        "source_location": "supplemental_fetched_objects/6364c8787fb35864fb9f6e2388493b93f5b748886227cd31f4568ed52a40a027.xlsx :: Extended Figure 10i!A1:D18",
+        "verbatim_anchor": "Genotype PC1 Average allelic ratio Xist expression",
+        "source_evidence": {
+          "source_path": "supplemental_fetched_objects/6364c8787fb35864fb9f6e2388493b93f5b748886227cd31f4568ed52a40a027.xlsx",
+          "format": "xlsx",
+          "sheet": "Extended Figure 10i",
+          "cell_range": "A1:D18"
+        }
+      }
+    ],
+    "aggregation_class": "unresolved_cohort_coverage"
+  },
+  {
+    "pmcid": "PMC12807875",
+    "audit_phase": "round2_supplement_9",
+    "audit_batch": "round2_supplement_9",
+    "record_index": 1,
+    "source_audit_pointer": "audits/PMC12807875.audit.json#/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/1",
+    "adjudicated": false,
+    "eligible_for_error_prevalence": false,
+    "record_unit": "registered_unresolved_case_not_confirmed_error",
+    "discrepancy_type": "source_vs_text",
+    "metric": "Extended Fig.10b/c/d preimplantation cohort coverage relative to caption Ns",
+    "unit": "embryo",
+    "figure_value": "Caption E4.5: -rtTA n=17 embryos; +rtTA n=20 embryos",
+    "table_value": "Extended Figure 10b: rows 8-29 label -rtTA E4.5; rows 30-51 label +rtTA E4.5. Extended Figure 10c,d: E4.5 -rtTA rows 11,14,15,16,17,19,20,24,25,28,30,32,33,35,37,38,39,40,42,43,50,53,54; E4.5 +rtTA rows 7,10,18,21,22,23,26,27,29,31,34,36,41,44,45,46,47,48,49,51,52; additional Morula-labelled rows 3-5.",
+    "locations": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml :: /article/back/app-group/app/sec/p[10]/fig/caption/p[1]; supplemental_fetched_objects/6364c8787fb35864fb9f6e2388493b93f5b748886227cd31f4568ed52a40a027.xlsx :: Extended Figure 10b!A1:C51; supplemental_fetched_objects/6364c8787fb35864fb9f6e2388493b93f5b748886227cd31f4568ed52a40a027.xlsx :: Extended Figure 10c,d!A1:D54",
+    "status": "unresolved_requires_author_or_independent_source_review",
+    "resolution": "No count is corrected or converted to a solver input. Reconciliation requires the source selection/QC rules and unique embryo identifiers.",
+    "note": "The labelled source rows span a broader or differently classified set than the stated analysis Ns. Stage classification, QC exclusions or repeated measurements may explain this; source-row cardinalities are not treated as observed biological totals. Related preimplantation panels are grouped into one unresolved cohort-coverage record.",
+    "cohort_denominator_equivalence_confirmed": false,
+    "source_location": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml :: /article/back/app-group/app/sec/p[10]/fig/caption/p[1]",
+    "verbatim_anchor": "For E4.5, -rtTA n = 17 embryos, +rtTA n = 20 embryos.",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/df2213b4422df2c5cb86c28968181a39bb2a04a6b55fee0eef63bb634da9a7f9.xml",
+      "format": "jats_xml",
+      "xpath": "/article/back/app-group/app/sec/p[10]/fig/caption/p[1]"
+    },
+    "evidence_sides": [
+      {
+        "source_location": "supplemental_fetched_objects/6364c8787fb35864fb9f6e2388493b93f5b748886227cd31f4568ed52a40a027.xlsx :: Extended Figure 10b!A1:C51",
+        "verbatim_anchor": "Genotype Stage Xist expression (CPM)",
+        "source_evidence": {
+          "source_path": "supplemental_fetched_objects/6364c8787fb35864fb9f6e2388493b93f5b748886227cd31f4568ed52a40a027.xlsx",
+          "format": "xlsx",
+          "sheet": "Extended Figure 10b",
+          "cell_range": "A1:C51"
+        }
+      },
+      {
+        "source_location": "supplemental_fetched_objects/6364c8787fb35864fb9f6e2388493b93f5b748886227cd31f4568ed52a40a027.xlsx :: Extended Figure 10c,d!A1:D54",
+        "verbatim_anchor": "Developmental Stage Genotype PC1 Average allelic ratio",
+        "source_evidence": {
+          "source_path": "supplemental_fetched_objects/6364c8787fb35864fb9f6e2388493b93f5b748886227cd31f4568ed52a40a027.xlsx",
+          "format": "xlsx",
+          "sheet": "Extended Figure 10c,d",
+          "cell_range": "A1:D54"
+        }
+      }
+    ],
+    "aggregation_class": "unresolved_cohort_coverage"
+  },
+  {
+    "pmcid": "PMC9831660",
+    "audit_phase": "v3_original_26",
+    "audit_batch": "new_body_23",
+    "record_index": 0,
+    "source_audit_pointer": "audits/PMC9831660.audit.json#/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/0",
+    "adjudicated": false,
+    "eligible_for_error_prevalence": false,
+    "record_unit": "registered_unresolved_case_not_confirmed_error",
+    "discrepancy_type": "internal_reporting",
+    "metric": "Post-vaccination clinical outcome denominator unit label",
+    "value_a": "Results: 55 oocytes from the post-vaccination group",
+    "value_b": "Table 5: Clinical outcomes in recipients",
+    "status": "unresolved",
+    "resolution": "No value changed. The source statements are retained verbatim for author adjudication.",
+    "locations": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2] ; downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/caption[1]/p[1]",
+    "note": "The paragraph first names recipients and cycles, then uses oocytes for the post-vaccination group; the table and Methods identify recipient outcomes. This is an unresolved internal unit wording inconsistency, not a count correction.",
+    "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]",
+    "verbatim_anchor": "55 oocytes from the post-vaccination group",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]"
+    },
+    "comparison_evidence": {
+      "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/caption[1]/p[1]",
+      "verbatim_anchor": "Clinical outcomes in recipients undergoing a fresh single-embryo transfer",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/caption[1]/p[1]"
+      }
+    },
+    "aggregation_class": "unresolved_internal_reporting"
+  },
+  {
+    "pmcid": "PMC13009206",
+    "audit_phase": "round3_supplement_9",
+    "audit_batch": "round3_supplement_9",
+    "record_index": 0,
+    "source_audit_pointer": "audits/PMC13009206.audit.json#/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/0",
+    "adjudicated": false,
+    "eligible_for_error_prevalence": false,
+    "record_unit": "registered_unresolved_case_not_confirmed_error",
+    "discrepancy_type": "internal_reporting",
+    "metric": "Scope of partial-pigmentation count following the gRNA1 category sentence",
+    "unit": "recovered_E11.5_embryo",
+    "value_a": "one gRNA1 embryo with partial pigmentation",
+    "value_b": "the following sentence refers to three embryos with partial pigmentation",
+    "locations": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/body/sec[2]/sec[3]/p[2]; downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/body/sec[2]/sec[3]/p[2]",
+    "status": "unresolved_pending_adjudication",
+    "note": "The three may refer to a wider or different scope, or the sentence may include fully pigmented embryos. Neither hypothesis is adopted; gRNA1 no-pigmentation numerator and total remain direct 5/8.",
+    "comparison_evidence": {
+      "source_location": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/body/sec[2]/sec[3]/p[2]",
+      "verbatim_anchor": "The three embryos with partial pigmentation showed comparatively lower editing efficiencies (61.6%, 79.8%, and 50.5%)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+      }
+    },
+    "evidence_sides": [
+      {
+        "source_location": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/body/sec[2]/sec[3]/p[2]",
+        "verbatim_anchor": "For gRNA1, five of eight embryos exhibited no pigmentation, one showed partial pigmentation, and two displayed full pigmentation.",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+          "format": "jats_xml",
+          "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+        }
+      },
+      {
+        "source_location": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/body/sec[2]/sec[3]/p[2]",
+        "verbatim_anchor": "The three embryos with partial pigmentation showed comparatively lower editing efficiencies (61.6%, 79.8%, and 50.5%)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+          "format": "jats_xml",
+          "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+        }
+      }
+    ],
+    "source_location": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/body/sec[2]/sec[3]/p[2]",
+    "verbatim_anchor": "For gRNA1, five of eight embryos exhibited no pigmentation, one showed partial pigmentation, and two displayed full pigmentation.",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+    },
+    "aggregation_class": "unresolved_internal_reporting"
+  },
+  {
+    "pmcid": "PMC13009206",
+    "audit_phase": "round3_supplement_9",
+    "audit_batch": "round3_supplement_9",
+    "record_index": 1,
+    "source_audit_pointer": "audits/PMC13009206.audit.json#/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/1",
+    "adjudicated": false,
+    "eligible_for_error_prevalence": false,
+    "record_unit": "registered_unresolved_case_not_confirmed_error",
+    "discrepancy_type": "source_vs_text",
+    "metric": "Pooled blastocyst count cited in Tyr 14-gRNA screening section vs Supplementary Table 1 gene-specific rows",
+    "unit": "electroporated_mouse_embryo",
+    "text_value": "530 out of 1364 in Results sec 2.1 (Tyr exon 1 14-gRNA screening paragraph)",
+    "table_value": "Supplementary Table 1 lists 494/1294 across Tyr gRNAs 1-14 and 36/70 across two Fgf10 Exon 3 experiments (sum = 530/1364)",
+    "locations": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[2]; supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf :: page 15; supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf :: page 15",
+    "status": "unresolved_pending_human_adjudication",
+    "cohort_denominator_equivalence_confirmed": false,
+    "note": "Forward addition of the directly printed Table S1 row integers gives Tyr 494/1294 and Fgf10 36/70, jointly 530/1364. These are audit sums, not printed gene-specific subtotals. The overall ratio is arithmetically consistent with both genes although it is cited within the Tyr exon 1 14-gRNA section and Fgf10 is introduced in sec 2.4. AI preliminary category: Cat_A_Cohort_Or_Scope_Difference; cohort labelling remains unresolved pending human adjudication. The existing one-versus-three pigmentation record is retained separately.",
+    "comparison_evidence": {
+      "source_location": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf :: page 15",
+      "verbatim_anchor": "Fgf10 Exon3 35 16 45.7",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+        "format": "pdf",
+        "page": 15
+      }
+    },
+    "evidence_sides": [
+      {
+        "source_location": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[2]",
+        "verbatim_anchor": "approximately 40% (530 out of 1364) in CRISPR-edited mouse embryos (Supplementary Table 1).",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[2]"
+        }
+      },
+      {
+        "source_location": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf :: page 15",
+        "verbatim_anchor": "Supplementary Table 1 Gene gRNA Electroporated embryo (n) Blastocyst (n)",
+        "source_evidence": {
+          "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+          "format": "pdf",
+          "page": 15
+        }
+      },
+      {
+        "source_location": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf :: page 15",
+        "verbatim_anchor": "Fgf10 Exon3 35 16 45.7",
+        "source_evidence": {
+          "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+          "format": "pdf",
+          "page": 15
+        }
+      }
+    ],
+    "source_location": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[2]",
+    "verbatim_anchor": "approximately 40% (530 out of 1364) in CRISPR-edited mouse embryos (Supplementary Table 1).",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[2]"
+    },
+    "aggregation_class": "unresolved_cohort_coverage"
+  },
+  {
+    "pmcid": "PMC13065755",
+    "audit_phase": "round3_supplement_9",
+    "audit_batch": "round3_supplement_9",
+    "record_index": 0,
+    "source_audit_pointer": "audits/PMC13065755.audit.json#/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/0",
+    "adjudicated": false,
+    "eligible_for_error_prevalence": false,
+    "record_unit": "registered_unresolved_case_not_confirmed_error",
+    "discrepancy_type": "internal_reporting",
+    "metric": "Training clinical-pregnancy/nonpregnancy split",
+    "value_a": {
+      "clinical_pregnancy": 34,
+      "nonpregnancy": 27
+    },
+    "value_b": {
+      "clinical_pregnancy": 33,
+      "nonpregnancy": 28
+    },
+    "locations": "downloads_full/objects/920dff401746d8b55234ac4e35c70ecf61e2a338066abcd1367935e164580a49.xml :: /article/body/sec[3]/sec[1]/p | downloads_full/objects/920dff401746d8b55234ac4e35c70ecf61e2a338066abcd1367935e164580a49.xml :: /article/body/sec[2]/sec[5]/p[1]/fig/caption/p",
+    "status": "unresolved_pending_human_adjudication",
+    "note": "Methods retrospective selection and Fig5 caption name the training cohort but give different splits. Source tables and SI S11 support the latter values; neither side is silently corrected. C is conditional on the source-table split; author confirmation is required.",
+    "source_location": "downloads_full/objects/920dff401746d8b55234ac4e35c70ecf61e2a338066abcd1367935e164580a49.xml :: /article/body/sec[3]/sec[1]/p",
+    "verbatim_anchor": "included 34 samples from embryos resulting in clinical pregnancy and 27 samples from embryos that did not",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/920dff401746d8b55234ac4e35c70ecf61e2a338066abcd1367935e164580a49.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[3]/sec[1]/p"
+    },
+    "comparison_evidence": {
+      "source_location": "downloads_full/objects/920dff401746d8b55234ac4e35c70ecf61e2a338066abcd1367935e164580a49.xml :: /article/body/sec[2]/sec[5]/p[1]/fig/caption/p",
+      "verbatim_anchor": "The pregnancy and non-pregnancy groups comprised 33 and 28 embryos, respectively.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/920dff401746d8b55234ac4e35c70ecf61e2a338066abcd1367935e164580a49.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[5]/p[1]/fig/caption/p"
+      }
+    },
+    "aggregation_class": "unresolved_internal_reporting"
+  },
+  {
+    "pmcid": "PMC13065755",
+    "audit_phase": "round3_supplement_9",
+    "audit_batch": "round3_supplement_9",
+    "record_index": 1,
+    "source_audit_pointer": "audits/PMC13065755.audit.json#/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/1",
+    "adjudicated": false,
+    "eligible_for_error_prevalence": false,
+    "record_unit": "registered_unresolved_case_not_confirmed_error",
+    "discrepancy_type": "internal_reporting",
+    "metric": "Conditioning denominator of reported clinical pregnancy rates by score in training and validation sets",
+    "unit": "human_single_blastocyst_transfer",
+    "value_a": "JATS sec 2.6 and Table S7 label 66.67%, 27.27%, 6.06%, 0% as metabolic-score clinical pregnancy rates, with 93.94% for score above 1; Table S10 prints 47.83%, 43.48%, 8.69%, 0% in validation.",
+    "value_b": "Direct Figure 6d/Table S7 integers give 22/24, 9/14, 2/17, 0/6 within-score pregnancy fractions. Forward sums give 31/38 for scores above 1. By contrast, 22/33=66.67% and 31/33=93.94% use all training pregnancies as denominator. Direct Figure 7f/Table S10 validation fractions are 33/40, 30/33, 6/27, 0/8.",
+    "locations": "downloads_full/objects/920dff401746d8b55234ac4e35c70ecf61e2a338066abcd1367935e164580a49.xml :: /article[1]/body[1]/sec[2]/sec[6]/p[4]; downloads_full/objects/7e91ca19b44374261487ca54f1517dc2eca352d763f71aa8ee30f9bb8bdcabe4.xlsx :: Figure 6d!A1:D5; supplemental_fetched_objects/381f01b152377a1bd0e22ec9b6d09c64dc1b302eeb7fc2a8dc43a014b3998795.pdf :: page 32; supplemental_fetched_objects/381f01b152377a1bd0e22ec9b6d09c64dc1b302eeb7fc2a8dc43a014b3998795.pdf :: page 35",
+    "status": "unresolved_pending_human_adjudication",
+    "cohort_denominator_equivalence_confirmed": false,
+    "note": "AI preliminary category: Cat_B_Arithmetic_Or_Data_Inconsistency. The specified printed training examples describe P(Score=s | Pregnant), whereas the within-score clinical pregnancy proportion is P(Pregnant | Score=s): 22/33 rounds to 66.67% and 31/33 to 93.94%, while 22/24 rounds to 91.67% and 31/38 to 81.58%. All counts originate in printed integer rows; grouped totals are forward sums. Table S10 similarly supports checking the direction of conditioning; its printed 8.69% is retained and is not silently changed to the 8.70% obtained from 6/69. This record remains unresolved pending human adjudication, including the separate Methods-versus-source training split conflict. The numerical C decomposition remains conditional on the printed source tables.",
+    "comparison_evidence": {
+      "source_location": "downloads_full/objects/7e91ca19b44374261487ca54f1517dc2eca352d763f71aa8ee30f9bb8bdcabe4.xlsx :: Figure 6d!A1:D5",
+      "verbatim_anchor": "Metabolism scores Clinical pregnancy Live births Total emboyos",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7e91ca19b44374261487ca54f1517dc2eca352d763f71aa8ee30f9bb8bdcabe4.xlsx",
+        "format": "xlsx",
+        "sheet": "Figure 6d",
+        "cell_range": "A1:D5"
+      }
+    },
+    "evidence_sides": [
+      {
+        "source_location": "downloads_full/objects/920dff401746d8b55234ac4e35c70ecf61e2a338066abcd1367935e164580a49.xml :: /article[1]/body[1]/sec[2]/sec[6]/p[4]",
+        "verbatim_anchor": "a cumulative metabolic score of 3-0 correlated with clinical pregnancy rates of 66.67, 27.27, 6.06, and 0%",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/920dff401746d8b55234ac4e35c70ecf61e2a338066abcd1367935e164580a49.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[6]/p[4]"
+        }
+      },
+      {
+        "source_location": "downloads_full/objects/920dff401746d8b55234ac4e35c70ecf61e2a338066abcd1367935e164580a49.xml :: /article[1]/body[1]/sec[2]/sec[6]/p[3]",
+        "verbatim_anchor": "22/24 and 20/22 for metabolic score 3, 9/14 and 8/9 for score 2",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/920dff401746d8b55234ac4e35c70ecf61e2a338066abcd1367935e164580a49.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[6]/p[3]"
+        }
+      },
+      {
+        "source_location": "downloads_full/objects/7e91ca19b44374261487ca54f1517dc2eca352d763f71aa8ee30f9bb8bdcabe4.xlsx :: Figure 6d!A1:D5",
+        "verbatim_anchor": "Metabolism scores Clinical pregnancy Live births Total emboyos",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/7e91ca19b44374261487ca54f1517dc2eca352d763f71aa8ee30f9bb8bdcabe4.xlsx",
+          "format": "xlsx",
+          "sheet": "Figure 6d",
+          "cell_range": "A1:D5"
+        }
+      },
+      {
+        "source_location": "supplemental_fetched_objects/381f01b152377a1bd0e22ec9b6d09c64dc1b302eeb7fc2a8dc43a014b3998795.pdf :: page 32",
+        "verbatim_anchor": "Supplementary Table S7: Comparison of prediction models for embryo selection in training set",
+        "source_evidence": {
+          "source_path": "supplemental_fetched_objects/381f01b152377a1bd0e22ec9b6d09c64dc1b302eeb7fc2a8dc43a014b3998795.pdf",
+          "format": "pdf",
+          "page": 32
+        }
+      },
+      {
+        "source_location": "downloads_full/objects/920dff401746d8b55234ac4e35c70ecf61e2a338066abcd1367935e164580a49.xml :: /article[1]/body[1]/sec[2]/sec[7]/p[4]",
+        "verbatim_anchor": "33/40 and 29/33 for metabolic score 3, 30/33 and 24/30 for score 2",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/920dff401746d8b55234ac4e35c70ecf61e2a338066abcd1367935e164580a49.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[7]/p[4]"
+        }
+      },
+      {
+        "source_location": "downloads_full/objects/7e91ca19b44374261487ca54f1517dc2eca352d763f71aa8ee30f9bb8bdcabe4.xlsx :: Figure 7f!A1:D5",
+        "verbatim_anchor": "Metabolism scores Clinical pregnancy Live births Total emboyos",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/7e91ca19b44374261487ca54f1517dc2eca352d763f71aa8ee30f9bb8bdcabe4.xlsx",
+          "format": "xlsx",
+          "sheet": "Figure 7f",
+          "cell_range": "A1:D5"
+        }
+      },
+      {
+        "source_location": "supplemental_fetched_objects/381f01b152377a1bd0e22ec9b6d09c64dc1b302eeb7fc2a8dc43a014b3998795.pdf :: page 35",
+        "verbatim_anchor": "Supplementary Table S10. Comparison of prediction models for embryo selection in validation set",
+        "source_evidence": {
+          "source_path": "supplemental_fetched_objects/381f01b152377a1bd0e22ec9b6d09c64dc1b302eeb7fc2a8dc43a014b3998795.pdf",
+          "format": "pdf",
+          "page": 35
+        }
+      }
+    ],
+    "source_location": "downloads_full/objects/920dff401746d8b55234ac4e35c70ecf61e2a338066abcd1367935e164580a49.xml :: /article[1]/body[1]/sec[2]/sec[6]/p[4]",
+    "verbatim_anchor": "a cumulative metabolic score of 3-0 correlated with clinical pregnancy rates of 66.67, 27.27, 6.06, and 0%",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/920dff401746d8b55234ac4e35c70ecf61e2a338066abcd1367935e164580a49.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[6]/p[4]"
+    },
+    "aggregation_class": "unresolved_cohort_coverage"
+  },
+  {
+    "pmcid": "PMC13737210",
+    "audit_phase": "round3_supplement_9",
+    "audit_batch": "round3_supplement_9",
+    "record_index": 0,
+    "source_audit_pointer": "audits/PMC13737210.audit.json#/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/0",
+    "adjudicated": false,
+    "eligible_for_error_prevalence": false,
+    "record_unit": "registered_unresolved_case_not_confirmed_error",
+    "discrepancy_type": "internal_reporting",
+    "metric": "post-QC scRNA-seq cell population scope",
+    "unit": "sequenced cell",
+    "text_value": "Results: 6540; 7311; 12,593; 27,324 retained cells by sample",
+    "methods_value": "Methods: 33,162 retained cells",
+    "locations": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml :: /article/body/sec[2]/sec[3]/p ; downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml :: /article/body/sec[5]/sec[8]/p",
+    "status": "unresolved_pending_human_adjudication",
+    "resolution": "Pending human adjudication; neither source value changed.",
+    "note": "Both direct source statements are retained. The Results per-sample values and Methods pooled value may use different filtering or cohort scopes; no side is corrected and no error prevalence is computed. Supplementary Table2 p.9 graphically repeats the per-sample list but is not used as a literal replay input.",
+    "cohort_denominator_equivalence_confirmed": false,
+    "source_location": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml :: /article/body/sec[2]/sec[3]/p",
+    "verbatim_anchor": "After rigorous filtering, 6540, 7311, 12,593, and 27,324 cells were retained for downstream analysis",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[3]/p"
+    },
+    "comparison_evidence": {
+      "source_location": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml :: /article/body/sec[5]/sec[8]/p",
+      "verbatim_anchor": "After quality control, 33,162 cells and 33,408 genes were retained for further analysis.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[5]/sec[8]/p"
+      }
+    },
+    "aggregation_class": "unresolved_cohort_coverage"
+  },
+  {
+    "pmcid": "PMC12828018",
+    "audit_phase": "round3_supplement_9",
+    "audit_batch": "round3_supplement_9",
+    "record_index": 0,
+    "source_audit_pointer": "audits/PMC12828018.audit.json#/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/0",
+    "adjudicated": false,
+    "eligible_for_error_prevalence": false,
+    "record_unit": "registered_unresolved_case_not_confirmed_error",
+    "discrepancy_type": "internal_reporting",
+    "metric": "Mouse IVF transferred-embryo denominator versus printed live-birth count/rate",
+    "value_a": {
+      "number_embryos_transferred": 198
+    },
+    "value_b": {
+      "live_birth_count": 63,
+      "printed_live_birth_rate": "35.00%"
+    },
+    "locations": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]/td[2] | downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]/td[6]",
+    "status": "unresolved_pending_human_adjudication",
+    "note": "The footnote defines live births divided by total transferred embryos. Literal 63/198 does not reproduce the displayed35.00%; no alternative denominator is inferred from this percentage. Possible cohort/denominator scope requires author clarification. Birth65(36.11%) and stillbirth2(1.11%) are retained in the same row; this is one unresolved row-level record, not three adjudicated errors. Additional verification clue: Table 1 footnote e reports p=0.0014 for CPI live births (55/108 versus IVF 63/198), and footnote c reports p=0.0040 for NMN births (46/90 versus IVF 65/198). Two-sided Fisher recalculation gives 0.0013599243528248557 and 0.003999843238836956, respectively, matching the printed four-decimal values with the directly printed IVF denominator n0=198. These are distinct endpoints, live birth and birth. The printed IVF birth/live-birth/stillbirth percentages match the forward ratios 65/180, 63/180 and 2/180. The supplied 180=10*(198/11)=10*18 interpretation is conditional on equal transfer allocation per recipient; no direct statement of equal allocation was located in the reviewed materials, so 180 is not adopted as an observed alternative risk set and was not obtained by percentage inversion. Evidence: the same Table 1 row and /article/body/sec[2]/sec[5]/p[8]/table-wrap/table-wrap-foot/p; reproducible verification: reports/merge_source_claim_verification.json. D1 quality hold remains in force until signed human adjudication.",
+    "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]/td[2]",
+    "verbatim_anchor": "198",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]/td[2]"
+    },
+    "comparison_evidence": {
+      "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]/td[6]",
+      "verbatim_anchor": "63 (35.00%)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]/td[6]"
+      }
+    },
+    "evidence_sides": [
+      {
+        "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]",
+        "verbatim_anchor": "IVF1981110 (90.90%)65 (36.11%)63 (35.00%)2 (1.11%)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+          "format": "jats_xml",
+          "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]"
+        }
+      },
+      {
+        "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/body/sec[2]/sec[5]/p[8]/table-wrap/table-wrap-foot/p",
+        "verbatim_anchor": "The live birth rate is calculated as the number of live births divided by the total number of embryos transferred.",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+          "format": "jats_xml",
+          "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table-wrap-foot/p"
+        }
+      }
+    ],
+    "aggregation_class": "unresolved_internal_reporting"
+  },
+  {
+    "pmcid": "PMC11906357",
+    "audit_phase": "round3_supplement_9",
+    "audit_batch": "round3_supplement_9",
+    "record_index": 0,
+    "source_audit_pointer": "audits/PMC11906357.audit.json#/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/0",
+    "adjudicated": false,
+    "eligible_for_error_prevalence": false,
+    "record_unit": "registered_unresolved_case_not_confirmed_error",
+    "discrepancy_type": "internal_reporting",
+    "metric": "Fig4H source row45: ectopic PrE versus total PrE count",
+    "unit": "cell_per_embryo",
+    "value_a": 5,
+    "value_b": 7,
+    "locations": "downloads_full/objects/e74b72ec3e100a593c46a11045a6cbe654ee93b173a11700d93eb08f4fa5dedf.xlsx :: Figure4H!C45; downloads_full/objects/e74b72ec3e100a593c46a11045a6cbe654ee93b173a11700d93eb08f4fa5dedf.xlsx :: Figure4H!E45",
+    "status": "unresolved_pending_adjudication",
+    "note": "Under same-row alignment, the ectopic-PrE subset exceeds the stated total PrE count. The source does not expose an independent embryo-ID crosswalk; confirm row alignment/column scope with the author before assigning a final error category. Values are preserved and not used to derive embryo failure rates.",
+    "comparison_evidence": {
+      "source_location": "downloads_full/objects/e74b72ec3e100a593c46a11045a6cbe654ee93b173a11700d93eb08f4fa5dedf.xlsx :: Figure4H!E45",
+      "verbatim_anchor": "7",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e74b72ec3e100a593c46a11045a6cbe654ee93b173a11700d93eb08f4fa5dedf.xlsx",
+        "format": "xlsx",
+        "sheet": "Figure4H",
+        "cell_range": "E45"
+      }
+    },
+    "evidence_sides": [
+      {
+        "source_location": "downloads_full/objects/e74b72ec3e100a593c46a11045a6cbe654ee93b173a11700d93eb08f4fa5dedf.xlsx :: Figure4H!C45",
+        "verbatim_anchor": "5",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/e74b72ec3e100a593c46a11045a6cbe654ee93b173a11700d93eb08f4fa5dedf.xlsx",
+          "format": "xlsx",
+          "sheet": "Figure4H",
+          "cell_range": "C45"
+        }
+      },
+      {
+        "source_location": "downloads_full/objects/e74b72ec3e100a593c46a11045a6cbe654ee93b173a11700d93eb08f4fa5dedf.xlsx :: Figure4H!E45",
+        "verbatim_anchor": "7",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/e74b72ec3e100a593c46a11045a6cbe654ee93b173a11700d93eb08f4fa5dedf.xlsx",
+          "format": "xlsx",
+          "sheet": "Figure4H",
+          "cell_range": "E45"
+        }
+      },
+      {
+        "source_location": "downloads_full/objects/f9d70d7d47a2f57509f329cfe1ebd5e47816d4f08ed52142253c31af69fa83e4.xml :: /article/body/sec[4]/sec[28]/p",
+        "verbatim_anchor": "Ectopic PrE cells in E4.5 blastocysts or ICMs were defined as SOX2−:GATA4+ cells entirely lacking a contact-free surface.",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/f9d70d7d47a2f57509f329cfe1ebd5e47816d4f08ed52142253c31af69fa83e4.xml",
+          "format": "jats_xml",
+          "xpath": "/article/body/sec[4]/sec[28]/p"
+        }
+      }
+    ],
+    "source_location": "downloads_full/objects/e74b72ec3e100a593c46a11045a6cbe654ee93b173a11700d93eb08f4fa5dedf.xlsx :: Figure4H!C45",
+    "verbatim_anchor": "5",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/e74b72ec3e100a593c46a11045a6cbe654ee93b173a11700d93eb08f4fa5dedf.xlsx",
+      "format": "xlsx",
+      "sheet": "Figure4H",
+      "cell_range": "C45"
+    },
+    "aggregation_class": "unresolved_internal_reporting"
+  },
+  {
+    "pmcid": "PMC11906357",
+    "audit_phase": "round3_supplement_9",
+    "audit_batch": "round3_supplement_9",
+    "record_index": 1,
+    "source_audit_pointer": "audits/PMC11906357.audit.json#/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/1",
+    "adjudicated": false,
+    "eligible_for_error_prevalence": false,
+    "record_unit": "registered_unresolved_case_not_confirmed_error",
+    "discrepancy_type": "internal_reporting",
+    "metric": "Fig4H source row52: ectopic PrE versus total PrE count",
+    "unit": "cell_per_embryo",
+    "value_a": 4,
+    "value_b": 5,
+    "locations": "downloads_full/objects/e74b72ec3e100a593c46a11045a6cbe654ee93b173a11700d93eb08f4fa5dedf.xlsx :: Figure4H!C52; downloads_full/objects/e74b72ec3e100a593c46a11045a6cbe654ee93b173a11700d93eb08f4fa5dedf.xlsx :: Figure4H!E52",
+    "status": "unresolved_pending_adjudication",
+    "note": "Under same-row alignment, the ectopic-PrE subset exceeds the stated total PrE count. The source does not expose an independent embryo-ID crosswalk; confirm row alignment/column scope with the author before assigning a final error category. Values are preserved and not used to derive embryo failure rates.",
+    "comparison_evidence": {
+      "source_location": "downloads_full/objects/e74b72ec3e100a593c46a11045a6cbe654ee93b173a11700d93eb08f4fa5dedf.xlsx :: Figure4H!E52",
+      "verbatim_anchor": "5",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e74b72ec3e100a593c46a11045a6cbe654ee93b173a11700d93eb08f4fa5dedf.xlsx",
+        "format": "xlsx",
+        "sheet": "Figure4H",
+        "cell_range": "E52"
+      }
+    },
+    "evidence_sides": [
+      {
+        "source_location": "downloads_full/objects/e74b72ec3e100a593c46a11045a6cbe654ee93b173a11700d93eb08f4fa5dedf.xlsx :: Figure4H!C52",
+        "verbatim_anchor": "4",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/e74b72ec3e100a593c46a11045a6cbe654ee93b173a11700d93eb08f4fa5dedf.xlsx",
+          "format": "xlsx",
+          "sheet": "Figure4H",
+          "cell_range": "C52"
+        }
+      },
+      {
+        "source_location": "downloads_full/objects/e74b72ec3e100a593c46a11045a6cbe654ee93b173a11700d93eb08f4fa5dedf.xlsx :: Figure4H!E52",
+        "verbatim_anchor": "5",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/e74b72ec3e100a593c46a11045a6cbe654ee93b173a11700d93eb08f4fa5dedf.xlsx",
+          "format": "xlsx",
+          "sheet": "Figure4H",
+          "cell_range": "E52"
+        }
+      },
+      {
+        "source_location": "downloads_full/objects/f9d70d7d47a2f57509f329cfe1ebd5e47816d4f08ed52142253c31af69fa83e4.xml :: /article/body/sec[4]/sec[28]/p",
+        "verbatim_anchor": "Ectopic PrE cells in E4.5 blastocysts or ICMs were defined as SOX2−:GATA4+ cells entirely lacking a contact-free surface.",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/f9d70d7d47a2f57509f329cfe1ebd5e47816d4f08ed52142253c31af69fa83e4.xml",
+          "format": "jats_xml",
+          "xpath": "/article/body/sec[4]/sec[28]/p"
+        }
+      }
+    ],
+    "source_location": "downloads_full/objects/e74b72ec3e100a593c46a11045a6cbe654ee93b173a11700d93eb08f4fa5dedf.xlsx :: Figure4H!C52",
+    "verbatim_anchor": "4",
+    "source_evidence": {
+      "source_path": "downloads_full/objects/e74b72ec3e100a593c46a11045a6cbe654ee93b173a11700d93eb08f4fa5dedf.xlsx",
+      "format": "xlsx",
+      "sheet": "Figure4H",
+      "cell_range": "C52"
+    },
+    "aggregation_class": "unresolved_internal_reporting"
+  }
+]

@@ -1,0 +1,614 @@
+{
+  "paper_id": "10.1016/j.rbmo.2023.01.002",
+  "metadata": {
+    "title": "Does mRNA COVID-19 vaccination in oocyte donors impact ovarian stimulation parameters or IVF outcomes for recipients?",
+    "journal": "Reproductive Biomedicine Online",
+    "year": 2023,
+    "species": "human",
+    "primary_claim_direction": "null",
+    "primary_claim_verbatim": "This study shows no adverse influence of mRNA SARS-CoV-2 vaccination on ovarian response in a young population.",
+    "claim_direction_note": "The primary ovarian-response claim and reported secondary pregnancy comparisons are non-detriment/null claims. Longer stimulation and other secondary changes do not make the pregnancy endpoint a positive-benefit claim.",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/front[1]/article-meta[1]/abstract[1]/sec[4]/p[1]",
+      "verbatim_anchor": "This study shows no adverse influence of mRNA SARS-CoV-2 vaccination on ovarian response in a young population.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/front[1]/article-meta[1]/abstract[1]/sec[4]/p[1]"
+      }
+    },
+    "source_files": [
+      {
+        "path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+        "role": "full_text_jats_xml",
+        "sha256": "e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af"
+      }
+    ],
+    "in_original_methodology_paper": false,
+    "evidence_channel": "body_jats_table_wrap",
+    "doi": "10.1016/j.rbmo.2023.01.002",
+    "pmcid": "PMC9831660",
+    "journal_tier": "Tier 2",
+    "frozen_sampling_species": "human",
+    "frozen_failure_category": "no_verified_numeric_supplement",
+    "frozen_failure_detail": "no_discoverable_numeric_attachment",
+    "recovery_origin": "attachment_gate",
+    "species_verification": {
+      "status": "verified_target_species",
+      "verified_species": "human",
+      "reviewed_cohort": "Fresh single-blastocyst-transfer recipients using pre-vaccination donor oocytes; recipients are different across donor-vaccination groups",
+      "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "a different group of women representing the 68 recipients",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]"
+      }
+    },
+    "body_table_admission": {
+      "endpoint": "clinical_pregnancy_as_reported",
+      "unit": "recipient",
+      "cohort": "Fresh single-blastocyst-transfer recipients using pre-vaccination donor oocytes; recipients are different across donor-vaccination groups",
+      "n_total": 55,
+      "y_success": 31,
+      "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: Table 5, Clinical pregnancy rate, pre-vaccination column :: /article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/caption[1]/p[1]",
+      "verbatim_anchor": "Clinical outcomes in recipients undergoing a fresh single-embryo transfer",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/caption[1]/p[1]"
+      },
+      "four_conditions": {
+        "target_endpoint": true,
+        "analysis_unit": true,
+        "same_cohort_integer_numerator": true,
+        "direct_integer_denominator": true
+      },
+      "numerator_evidence": {
+        "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]",
+        "verbatim_anchor": "31/55 (56%)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]"
+        }
+      },
+      "denominator_evidence": {
+        "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]",
+        "verbatim_anchor": "31/55 (56%)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]"
+        }
+      },
+      "cohort_alignment_note": "The n/N values are printed in a single outcome cell and concern different recipients, not repeated donor observations. The paper labels the outcome with heartbeat but defines clinical pregnancy using visualization of a gestational sac; that wording is retained as a limitation.",
+      "derived_from_pct": false
+    },
+    "audit_scope": {
+      "reviewed_files": [
+        "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml"
+      ],
+      "reviewed_material": "Full cached JATS article, including body tables, text captions, methods, results and data-availability statements.",
+      "not_reviewed": "Linked supplementary attachments and image pixels not embedded as text in this JATS file; no new downloads, relabelling or probes.",
+      "admission_scope": "A directly printed compatible endpoint pair proves body-channel availability; it does not establish completeness of every operator input.",
+      "coding_process": "Single AI-assisted extraction with deterministic source replay; external human adjudication remains pending."
+    }
+  },
+  "checklist_audit": [
+    {
+      "item_id": 1,
+      "item_name": "source_and_version",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/back[1]/sec[2]/p[1]",
+      "verbatim_anchor": "Data will be made available on request.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/back[1]/sec[2]/p[1]"
+      },
+      "deficiency_note": "文章及DOI可定位；原始数据按请求提供，正文无源表版本哈希与逐计数映射。此处仅核验缓存JATS，不声称已获全部补充数据。"
+    },
+    {
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "each recipient contributed one cycle to the study.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]"
+      },
+      "deficiency_note": "供卵者前后是同一批女性，受者前后是不同女性且每人一次周期；公开正文缺供者-卵子-胚胎-受体的完整链接键。"
+    },
+    {
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]",
+      "verbatim_anchor": "Table 5 shows the clinical outcomes in a total of 110 recipients",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]"
+      },
+      "deficiency_note": "供卵刺激、受者实验室周期和鲜单胚移植子集有分母；未在正文完整列出未进入各子集的原因与逐记录流转，不能以差额补零。"
+    },
+    {
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule",
+      "status": "reported",
+      "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "the same oocyte donors",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]"
+      },
+      "deficiency_note": "供卵者按接种前后划分并限制间隔、方案；受者本人的疫苗和感染资料另有缺失，不能把供者分组当受者已知接种状态。"
+    },
+    {
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]",
+      "verbatim_anchor": "clinical pregnancy with heartbeat (diagnosed by ultrasonographic visualization of a gestational sac)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]"
+      },
+      "deficiency_note": "生化妊娠观察日及临床妊娠名称有说明，但with heartbeat的标签与gestational sac的定义文字不完全同义，需核对原定义；不提升成孕周固定的胎心终点。"
+    },
+    {
+      "item_id": 6,
+      "item_name": "two_stage_margins",
+      "status": "not_applicable",
+      "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[3]/sec[2]/sec[1]/p[1]/table-wrap[1]/table-wrap-foot[2]",
+      "verbatim_anchor": "Data are means.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[2]/sec[1]/p[1]/table-wrap[1]/table-wrap-foot[2]"
+      },
+      "deficiency_note": "发育指标为每周期均值，不是A的同一胚胎起始队列未配对整数阶段边缘；临床妊娠与生化妊娠不替代胚胎阶段。"
+    },
+    {
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "a different group of women representing the 68 recipients",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]"
+      },
+      "deficiency_note": "终点按受者组报告；未单列失联失败、未知临床结局、未移植和未达阶段，不能把不同分析子集分母差额认作失败。"
+    },
+    {
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]",
+      "verbatim_anchor": "31/55 (56%)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]"
+      },
+      "deficiency_note": "鲜单胚移植的受体n/N直接给出；上游候选胚胎按组容量和移植失败身份失联容量未报告。"
+    },
+    {
+      "item_id": 9,
+      "item_name": "batch_and_clustering",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "Accuna Medical Center and the Instituto Bernabeu Medical Center",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+      },
+      "deficiency_note": "两个中心及供者重复刺激设计明确；没有中心×暴露×结局整数矩阵。受者两组为不同女性，不能当作同一受者配对。"
+    },
+    {
+      "item_id": 10,
+      "item_name": "source_reconciliation",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table-wrap-foot[2]",
+      "verbatim_anchor": "Data are n/N (%)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table-wrap-foot[2]"
+      },
+      "deficiency_note": "正文表格式和人数可核查，但无完整原始数据核对日志；Results将接种后临床组写作oocytes而表为recipients的单位措辞差异原样记录。"
+    },
+    {
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[4]/p[1]",
+      "verbatim_anchor": "inconsistent and heterogeneous information was recorded about the vaccination status in the recipients and male partners",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[4]/p[1]"
+      },
+      "deficiency_note": "作者明确受者和男性伴侣接种资料不一致；未按临床结局交叉列出这些协变量缺失，不把不可用资料等同从未测量。"
+    },
+    {
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[2]/sec[4]/p[1]",
+      "verbatim_anchor": "R Statistical Software, version 4.1.2",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[4]/p[1]"
+      },
+      "deficiency_note": "软件版本和统计检验明确；原始数据需请求，无公开可重放全链条。独立受者比较使用的配对检验需作者解释，不能由审计替换。"
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": false,
+      "execution_status": "not_applicable",
+      "reason": "Selected clinical outcomes refer to recipient cycles. Embryological laboratory outcomes are cycle means and known sequential stages, not an unknown overlap of two embryo-stage margins within the same enrolled cohort.",
+      "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[3]/sec[2]/sec[1]/p[1]/table-wrap[1]/table-wrap-foot[2]",
+      "verbatim_anchor": "Data are means.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[2]/sec[1]/p[1]/table-wrap[1]/table-wrap-foot[2]"
+      },
+      "unit": "recipient",
+      "strata": []
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "execution_status": "not_applicable",
+      "reason": "No known-failure pool with missing donor-vaccination group identity is described. Excluded recipient cycles and incomplete recipient covariates are distinct missingness states.",
+      "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "The oocyte donor cycles without recipients in both stimulations, pre- and post-vaccination, were excluded from the IVF laboratory analysis.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]"
+      },
+      "endpoint": "clinical_pregnancy_as_reported",
+      "unit": "recipient",
+      "H_unlinked_known_failures": null,
+      "groups": []
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "execution_status": "ready",
+      "reason": "The direct recipient n/N cells and recipient-group definitions allow internal checking. No raw spreadsheet or center-specific outcome table is part of this channel.",
+      "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table-wrap-foot[1]",
+      "verbatim_anchor": "The women included in the pre- and post- vaccination groups were different.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table-wrap-foot[1]"
+      },
+      "batch_variable": "clinical_center_not_cross_tabulated",
+      "batches_and_strata": [],
+      "source_discrepancies": [
+        {
+          "discrepancy_type": "internal_reporting",
+          "metric": "Post-vaccination clinical outcome denominator unit label",
+          "value_a": "Results: 55 oocytes from the post-vaccination group",
+          "value_b": "Table 5: Clinical outcomes in recipients",
+          "status": "unresolved",
+          "resolution": "No value changed. The source statements are retained verbatim for author adjudication.",
+          "locations": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2] ; downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/caption[1]/p[1]",
+          "note": "The paragraph first names recipients and cycles, then uses oocytes for the post-vaccination group; the table and Methods identify recipient outcomes. This is an unresolved internal unit wording inconsistency, not a count correction.",
+          "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]",
+          "verbatim_anchor": "55 oocytes from the post-vaccination group",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]"
+          },
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/caption[1]/p[1]",
+            "verbatim_anchor": "Clinical outcomes in recipients undergoing a fresh single-embryo transfer",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/caption[1]/p[1]"
+            }
+          }
+        }
+      ],
+      "submode_status": {
+        "source_reconciliation": "ready_internal_text_table_only",
+        "batch_decomposition": "applicable_missing_inputs",
+        "leave_one_batch_out": "applicable_missing_inputs"
+      },
+      "reconciliation_records": [
+        {
+          "metric": "Recipient identity across exposure groups",
+          "result": "matched_explicit_design_statement",
+          "comparison": "The laboratory methods and Table 5 footnote both state that recipients differ across the pre/post donor-vaccination groups.",
+          "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]",
+          "verbatim_anchor": "a different group of women representing the 68 recipients",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]"
+          },
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table-wrap-foot[1]",
+            "verbatim_anchor": "The women included in the pre- and post- vaccination groups were different.",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table-wrap-foot[1]"
+            }
+          }
+        }
+      ],
+      "source_reconciliation_status": "internal_reporting_checked_raw_supplement_not_verified",
+      "reconciliation_scope": {
+        "evidence_channel": "body_jats_table_wrap",
+        "scope": "Body table versus matching article text or explicit table header/footnote; no claim of verification against an unreviewed raw spreadsheet.",
+        "limitations": "Body-only review. Independent recipient groups are preserved; paired statistical test labels are not rewritten."
+      }
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "execution_status": "ready",
+      "reason": "Table 5 reports direct n/N clinical-pregnancy counts for two separate recipient groups. Synthetic D1 masking can use that reported outcome cohort; it does not assert vaccine benefit or identify unmeasured recipient vaccination status.",
+      "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table-wrap-foot[1]",
+      "verbatim_anchor": "The women included in the pre- and post- vaccination groups were different.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table-wrap-foot[1]"
+      },
+      "submode": "D1_masking",
+      "D1_arms": [
+        {
+          "group_id": "1",
+          "group_label": "Recipients of pre-vaccination donor oocytes",
+          "group_role": "control",
+          "group_role_note": "Formal focal/reference role required by the v2 interface for an observational comparison; it is not a randomized treatment assignment or a causal effect.",
+          "n_total": 55,
+          "y_success": 31,
+          "unit": "recipient",
+          "endpoint": "clinical_pregnancy_as_reported",
+          "cohort": "Fresh single-blastocyst transfer, pre-vaccination donor-oocyte group",
+          "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]",
+          "verbatim_anchor": "31/55 (56%)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]"
+          },
+          "derived_from_pct": false,
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]",
+              "verbatim_anchor": "31/55 (56%)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table-wrap-foot[1]",
+              "verbatim_anchor": "The women included in the pre- and post- vaccination groups were different.",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table-wrap-foot[1]"
+              }
+            }
+          ]
+        },
+        {
+          "group_id": "0",
+          "group_label": "Recipients of post-vaccination donor oocytes",
+          "group_role": "intervention",
+          "group_role_note": "Formal focal/reference role required by the v2 interface for an observational comparison; it is not a randomized treatment assignment or a causal effect.",
+          "n_total": 55,
+          "y_success": 25,
+          "unit": "recipient",
+          "endpoint": "clinical_pregnancy_as_reported",
+          "cohort": "Fresh single-blastocyst transfer, post-vaccination donor-oocyte group",
+          "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[4]",
+          "verbatim_anchor": "25/55 (45%)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[4]"
+          },
+          "derived_from_pct": false,
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[4]",
+              "verbatim_anchor": "25/55 (45%)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[4]"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table-wrap-foot[1]",
+              "verbatim_anchor": "The women included in the pre- and post- vaccination groups were different.",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table-wrap-foot[1]"
+              }
+            }
+          ]
+        }
+      ],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "null",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "Primary direction is null/non-detriment; the favorable pre-minus-post raw difference is not a positive vaccine-benefit claim."
+      },
+      "benchmark_selection": "The published Table 5 order is retained, pre then post, for its named clinical pregnancy endpoint. The ovarian-response primary endpoint cannot be substituted for this selected secondary benchmark.",
+      "submode_status": {
+        "D1_masking": "ready_reported_recipient_cohort",
+        "D2_missing_phenotype": "not_applicable_to_known_donor_exposure_contrast"
+      }
+    }
+  },
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "not_reported_as_known_failure_pool",
+      "note": "供卵者分组与受者临床组已汇总，但无已知失败身份失联池；不能据此假设H为0。",
+      "unit": "recipient",
+      "endpoint": "clinical_pregnancy_as_reported",
+      "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "each recipient contributed one cycle to the study.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[2]/p[1]"
+      }
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "not_separately_tabulated",
+      "note": "Table5给出两组临床妊娠n/N，但未独立报告该终点失访数量；不从二元表表面守恒推定零失访。",
+      "unit": "recipient",
+      "endpoint": "clinical_pregnancy_as_reported",
+      "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]",
+      "verbatim_anchor": "31/55 (56%)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]"
+      }
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "not_resolved_from_selected_subsets",
+      "note": "实验室受者周期与鲜单胚移植子集不同，不能用两分母之差归类未移植，也不能把供卵者周期当受体数。",
+      "unit": "recipient",
+      "endpoint": "fresh_single_embryo_transfer",
+      "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]",
+      "verbatim_anchor": "110 recipients who underwent a fresh single blastocyst-stage embryo transfer",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]"
+      }
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "not_reported_as_direct_embryo_total",
+      "note": "受精和囊胚发育以周期均值报告，不能将均值乘周期数或由百分比逆推未达阶段整数。",
+      "unit": "embryo",
+      "endpoint": "blastocyst_development",
+      "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[3]/sec[2]/sec[1]/p[1]/table-wrap[1]/table-wrap-foot[2]",
+      "verbatim_anchor": "Data are means.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[2]/sec[1]/p[1]/table-wrap[1]/table-wrap-foot[2]"
+      }
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "availability_not_measurement_status",
+      "note": "受者及伴侣疫苗状态资料不一致并不证明从未测量；BMI缺失同样不是疫苗表型未测。按结局缺失表缺乏，count保留null。",
+      "unit": "recipient",
+      "endpoint": "recipient_vaccination_status",
+      "source_location": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml :: /article[1]/body[1]/sec[2]/sec[2]/sec[4]/p[1]",
+      "verbatim_anchor": "inconsistent and heterogeneous information was recorded about the vaccination status in the recipients and male partners",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/sec[4]/p[1]"
+      }
+    }
+  },
+  "human_verification_flags": [
+    "复核Table5受者n/N与Methods“不同女性”口径；供卵者前后配对不代表受者配对，McNemar/paired检验标签不可据此默认合适。",
+    "保留临床妊娠with heartbeat标签与仅述gestational sac定义的差别；不能补充未报告的孕周或胎心确认。",
+    "Results的55 oocytes与Table5 recipients单位措辞并存；原分子分母不更改，交作者判定。"
+  ],
+  "count_evidence": [
+    {
+      "field": "/metadata/body_table_admission/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]",
+      "pattern": "^(\\d+)/(\\d+)",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/metadata/body_table_admission/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]",
+      "pattern": "^(\\d+)/(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]",
+      "pattern": "^(\\d+)/(\\d+)",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]",
+      "pattern": "^(\\d+)/(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[4]",
+      "pattern": "^(\\d+)/(\\d+)",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e19427667370d238a9d0e6ff3d2521ec214f905945541ccb85ce9606a848e1af.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[4]",
+      "pattern": "^(\\d+)/(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    }
+  ]
+}

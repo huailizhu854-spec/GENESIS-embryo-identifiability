@@ -1,0 +1,562 @@
+[
+  {
+    "pmcid": "PMC9636173",
+    "mapping_index": 30,
+    "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/n_total",
+    "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+    "sheet": "Fig. 2d,f,g",
+    "cell": "C33",
+    "formula": "=SUM(C28:C32)",
+    "source_published_cached_value": 184,
+    "source_value_kind": "published_formula_aggregate",
+    "percentage_inversion": false,
+    "formula_verified_as_sum_of_constants": true,
+    "raw_terms": [
+      {
+        "cell": "C28",
+        "raw_value": 15,
+        "cell_type": "n"
+      },
+      {
+        "cell": "C29",
+        "raw_value": 41,
+        "cell_type": "n"
+      },
+      {
+        "cell": "C30",
+        "raw_value": 48,
+        "cell_type": "n"
+      },
+      {
+        "cell": "C31",
+        "raw_value": 32,
+        "cell_type": "n"
+      },
+      {
+        "cell": "C32",
+        "raw_value": 48,
+        "cell_type": "n"
+      }
+    ],
+    "exact_constant_sum": 184
+  },
+  {
+    "pmcid": "PMC9636173",
+    "mapping_index": 31,
+    "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/y_success",
+    "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+    "sheet": "Fig. 2d,f,g",
+    "cell": "G33",
+    "formula": "=SUM(G28:G32)",
+    "source_published_cached_value": 42,
+    "source_value_kind": "published_formula_aggregate",
+    "percentage_inversion": false,
+    "formula_verified_as_sum_of_constants": true,
+    "raw_terms": [
+      {
+        "cell": "G28",
+        "raw_value": 4,
+        "cell_type": "n"
+      },
+      {
+        "cell": "G29",
+        "raw_value": 3,
+        "cell_type": "n"
+      },
+      {
+        "cell": "G30",
+        "raw_value": 16,
+        "cell_type": "n"
+      },
+      {
+        "cell": "G31",
+        "raw_value": 6,
+        "cell_type": "n"
+      },
+      {
+        "cell": "G32",
+        "raw_value": 13,
+        "cell_type": "n"
+      }
+    ],
+    "exact_constant_sum": 42
+  },
+  {
+    "pmcid": "PMC9636173",
+    "mapping_index": 32,
+    "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/n_total",
+    "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+    "sheet": "Fig. 2d,f,g",
+    "cell": "C24",
+    "formula": "=SUM(C19:C23)",
+    "source_published_cached_value": 250,
+    "source_value_kind": "published_formula_aggregate",
+    "percentage_inversion": false,
+    "formula_verified_as_sum_of_constants": true,
+    "raw_terms": [
+      {
+        "cell": "C19",
+        "raw_value": 17,
+        "cell_type": "n"
+      },
+      {
+        "cell": "C20",
+        "raw_value": 83,
+        "cell_type": "n"
+      },
+      {
+        "cell": "C21",
+        "raw_value": 63,
+        "cell_type": "n"
+      },
+      {
+        "cell": "C22",
+        "raw_value": 24,
+        "cell_type": "n"
+      },
+      {
+        "cell": "C23",
+        "raw_value": 63,
+        "cell_type": "n"
+      }
+    ],
+    "exact_constant_sum": 250
+  },
+  {
+    "pmcid": "PMC9636173",
+    "mapping_index": 33,
+    "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/y_success",
+    "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+    "sheet": "Fig. 2d,f,g",
+    "cell": "G24",
+    "formula": "=SUM(G19:G23)",
+    "source_published_cached_value": 168,
+    "source_value_kind": "published_formula_aggregate",
+    "percentage_inversion": false,
+    "formula_verified_as_sum_of_constants": true,
+    "raw_terms": [
+      {
+        "cell": "G19",
+        "raw_value": 13,
+        "cell_type": "n"
+      },
+      {
+        "cell": "G20",
+        "raw_value": 48,
+        "cell_type": "n"
+      },
+      {
+        "cell": "G21",
+        "raw_value": 46,
+        "cell_type": "n"
+      },
+      {
+        "cell": "G22",
+        "raw_value": 15,
+        "cell_type": "n"
+      },
+      {
+        "cell": "G23",
+        "raw_value": 46,
+        "cell_type": "n"
+      }
+    ],
+    "exact_constant_sum": 168
+  },
+  {
+    "pmcid": "PMC12913626",
+    "mapping_index": 17,
+    "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/17/table_value",
+    "source_path": "downloads_full/objects/d0ecdada0e4c02291abca6db9304e96d4ff35dbd6328483b7f4971a388ea3d46.xlsx",
+    "sheet": "FIGURE 4",
+    "cell": "C24",
+    "formula": "=SUM(C6:C22)",
+    "source_published_cached_value": 127,
+    "source_value_kind": "published_formula_aggregate",
+    "percentage_inversion": false,
+    "formula_verified_as_sum_of_constants": true,
+    "raw_terms": [
+      {
+        "cell": "C6",
+        "raw_value": 10,
+        "cell_type": "n"
+      },
+      {
+        "cell": "C7",
+        "raw_value": 8,
+        "cell_type": "n"
+      },
+      {
+        "cell": "C8",
+        "raw_value": 8,
+        "cell_type": "n"
+      },
+      {
+        "cell": "C9",
+        "raw_value": 8,
+        "cell_type": "n"
+      },
+      {
+        "cell": "C10",
+        "raw_value": 9,
+        "cell_type": "n"
+      },
+      {
+        "cell": "C11",
+        "raw_value": 3,
+        "cell_type": "n"
+      },
+      {
+        "cell": "C12",
+        "raw_value": 9,
+        "cell_type": "n"
+      },
+      {
+        "cell": "C13",
+        "raw_value": 8,
+        "cell_type": "n"
+      },
+      {
+        "cell": "C14",
+        "raw_value": 8,
+        "cell_type": "n"
+      },
+      {
+        "cell": "C15",
+        "raw_value": 6,
+        "cell_type": "n"
+      },
+      {
+        "cell": "C16",
+        "raw_value": 8,
+        "cell_type": "n"
+      },
+      {
+        "cell": "C17",
+        "raw_value": 9,
+        "cell_type": "n"
+      },
+      {
+        "cell": "C18",
+        "raw_value": 3,
+        "cell_type": "n"
+      },
+      {
+        "cell": "C19",
+        "raw_value": 8,
+        "cell_type": "n"
+      },
+      {
+        "cell": "C20",
+        "raw_value": 10,
+        "cell_type": "n"
+      },
+      {
+        "cell": "C21",
+        "raw_value": 6,
+        "cell_type": "n"
+      },
+      {
+        "cell": "C22",
+        "raw_value": 6,
+        "cell_type": "n"
+      }
+    ],
+    "exact_constant_sum": 127
+  },
+  {
+    "pmcid": "PMC12913626",
+    "mapping_index": 25,
+    "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/25/table_value",
+    "source_path": "downloads_full/objects/d0ecdada0e4c02291abca6db9304e96d4ff35dbd6328483b7f4971a388ea3d46.xlsx",
+    "sheet": "FIGURE 4",
+    "cell": "D24",
+    "formula": "=SUM(D6:D22)",
+    "source_published_cached_value": 54,
+    "source_value_kind": "published_formula_aggregate",
+    "percentage_inversion": false,
+    "formula_verified_as_sum_of_constants": true,
+    "raw_terms": [
+      {
+        "cell": "D6",
+        "raw_value": 7,
+        "cell_type": "n"
+      },
+      {
+        "cell": "D7",
+        "raw_value": 8,
+        "cell_type": "n"
+      },
+      {
+        "cell": "D8",
+        "raw_value": 9,
+        "cell_type": "n"
+      },
+      {
+        "cell": "D9",
+        "raw_value": 8,
+        "cell_type": "n"
+      },
+      {
+        "cell": "D10",
+        "raw_value": 8,
+        "cell_type": "n"
+      },
+      {
+        "cell": "D11",
+        "raw_value": 7,
+        "cell_type": "n"
+      },
+      {
+        "cell": "D12",
+        "raw_value": 7,
+        "cell_type": "n"
+      }
+    ],
+    "exact_constant_sum": 54
+  },
+  {
+    "pmcid": "PMC12913626",
+    "mapping_index": 32,
+    "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/32/table_value",
+    "source_path": "downloads_full/objects/d0ecdada0e4c02291abca6db9304e96d4ff35dbd6328483b7f4971a388ea3d46.xlsx",
+    "sheet": "FIGURE 4",
+    "cell": "E24",
+    "formula": "=SUM(E6:E22)",
+    "source_published_cached_value": 40,
+    "source_value_kind": "published_formula_aggregate",
+    "percentage_inversion": false,
+    "formula_verified_as_sum_of_constants": true,
+    "raw_terms": [
+      {
+        "cell": "E6",
+        "raw_value": 6,
+        "cell_type": "n"
+      },
+      {
+        "cell": "E7",
+        "raw_value": 7,
+        "cell_type": "n"
+      },
+      {
+        "cell": "E8",
+        "raw_value": 4,
+        "cell_type": "n"
+      },
+      {
+        "cell": "E9",
+        "raw_value": 7,
+        "cell_type": "n"
+      },
+      {
+        "cell": "E10",
+        "raw_value": 7,
+        "cell_type": "n"
+      },
+      {
+        "cell": "E11",
+        "raw_value": 9,
+        "cell_type": "n"
+      }
+    ],
+    "exact_constant_sum": 40
+  },
+  {
+    "pmcid": "PMC12913626",
+    "mapping_index": 47,
+    "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/47/table_value",
+    "source_path": "downloads_full/objects/d0ecdada0e4c02291abca6db9304e96d4ff35dbd6328483b7f4971a388ea3d46.xlsx",
+    "sheet": "FIGURE 4",
+    "cell": "F24",
+    "formula": "=SUM(F6:F22)",
+    "source_published_cached_value": 115,
+    "source_value_kind": "published_formula_aggregate",
+    "percentage_inversion": false,
+    "formula_verified_as_sum_of_constants": true,
+    "raw_terms": [
+      {
+        "cell": "F6",
+        "raw_value": 9,
+        "cell_type": "n"
+      },
+      {
+        "cell": "F7",
+        "raw_value": 7,
+        "cell_type": "n"
+      },
+      {
+        "cell": "F8",
+        "raw_value": 9,
+        "cell_type": "n"
+      },
+      {
+        "cell": "F9",
+        "raw_value": 9,
+        "cell_type": "n"
+      },
+      {
+        "cell": "F10",
+        "raw_value": 6,
+        "cell_type": "n"
+      },
+      {
+        "cell": "F11",
+        "raw_value": 8,
+        "cell_type": "n"
+      },
+      {
+        "cell": "F12",
+        "raw_value": 8,
+        "cell_type": "n"
+      },
+      {
+        "cell": "F13",
+        "raw_value": 9,
+        "cell_type": "n"
+      },
+      {
+        "cell": "F14",
+        "raw_value": 10,
+        "cell_type": "n"
+      },
+      {
+        "cell": "F15",
+        "raw_value": 8,
+        "cell_type": "n"
+      },
+      {
+        "cell": "F16",
+        "raw_value": 7,
+        "cell_type": "n"
+      },
+      {
+        "cell": "F17",
+        "raw_value": 8,
+        "cell_type": "n"
+      },
+      {
+        "cell": "F18",
+        "raw_value": 8,
+        "cell_type": "n"
+      },
+      {
+        "cell": "F19",
+        "raw_value": 9,
+        "cell_type": "n"
+      }
+    ],
+    "exact_constant_sum": 115
+  },
+  {
+    "pmcid": "PMC12913626",
+    "mapping_index": 54,
+    "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/54/table_value",
+    "source_path": "downloads_full/objects/d0ecdada0e4c02291abca6db9304e96d4ff35dbd6328483b7f4971a388ea3d46.xlsx",
+    "sheet": "FIGURE 4",
+    "cell": "G24",
+    "formula": "=SUM(G6:G22)",
+    "source_published_cached_value": 33,
+    "source_value_kind": "published_formula_aggregate",
+    "percentage_inversion": false,
+    "formula_verified_as_sum_of_constants": true,
+    "raw_terms": [
+      {
+        "cell": "G6",
+        "raw_value": 6,
+        "cell_type": "n"
+      },
+      {
+        "cell": "G7",
+        "raw_value": 7,
+        "cell_type": "n"
+      },
+      {
+        "cell": "G8",
+        "raw_value": 8,
+        "cell_type": "n"
+      },
+      {
+        "cell": "G9",
+        "raw_value": 8,
+        "cell_type": "n"
+      },
+      {
+        "cell": "G10",
+        "raw_value": 4,
+        "cell_type": "n"
+      },
+      {
+        "cell": "G11",
+        "raw_value": 0,
+        "cell_type": "n"
+      }
+    ],
+    "exact_constant_sum": 33
+  },
+  {
+    "pmcid": "PMC12913626",
+    "mapping_index": 65,
+    "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/65/table_value",
+    "source_path": "downloads_full/objects/d0ecdada0e4c02291abca6db9304e96d4ff35dbd6328483b7f4971a388ea3d46.xlsx",
+    "sheet": "FIGURE 4",
+    "cell": "H24",
+    "formula": "=SUM(H6:H22)",
+    "source_published_cached_value": 43,
+    "source_value_kind": "published_formula_aggregate",
+    "percentage_inversion": false,
+    "formula_verified_as_sum_of_constants": true,
+    "raw_terms": [
+      {
+        "cell": "H6",
+        "raw_value": 2,
+        "cell_type": "n"
+      },
+      {
+        "cell": "H7",
+        "raw_value": 5,
+        "cell_type": "n"
+      },
+      {
+        "cell": "H8",
+        "raw_value": 3,
+        "cell_type": "n"
+      },
+      {
+        "cell": "H9",
+        "raw_value": 2,
+        "cell_type": "n"
+      },
+      {
+        "cell": "H10",
+        "raw_value": 4,
+        "cell_type": "n"
+      },
+      {
+        "cell": "H11",
+        "raw_value": 6,
+        "cell_type": "n"
+      },
+      {
+        "cell": "H12",
+        "raw_value": 7,
+        "cell_type": "n"
+      },
+      {
+        "cell": "H13",
+        "raw_value": 4,
+        "cell_type": "n"
+      },
+      {
+        "cell": "H14",
+        "raw_value": 6,
+        "cell_type": "n"
+      },
+      {
+        "cell": "H15",
+        "raw_value": 4,
+        "cell_type": "n"
+      }
+    ],
+    "exact_constant_sum": 43
+  }
+]

@@ -1,0 +1,612 @@
+{
+  "paper_id": "10.1093/humrep/dead212",
+  "metadata": {
+    "primary_claim_direction": "mixed",
+    "primary_claim_verbatim": "The transfer of single low-grade blastocysts resulted in a reduced live birth rate of around 30% (14% for very low-grade blastocysts) compared to 44% for single good-grade blastocysts, but does not lead to more adverse perinatal outcomes.",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/front[1]/article-meta[1]/abstract[1]",
+      "verbatim_anchor": "The transfer of single low-grade blastocysts resulted in a reduced live birth rate of around 30% (14% for very low-grade blastocysts) compared to 44% for",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/front[1]/article-meta[1]/abstract[1]"
+      }
+    },
+    "species_verification": {
+      "status": "confirmed_target_species",
+      "verified_species": "human",
+      "scope": "Cohort used in the selected body-table integer endpoint witness",
+      "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "This study was a multi-centre, multi-national retrospective cohort study. The ethics approval was obtained from Monash University Human Research Ethics Committee (2022-35404-80920). We included women",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]"
+      }
+    },
+    "selected_endpoint_claim_direction": "negative",
+    "body_table_admission": {
+      "endpoint": "Live birth after single blastocyst transfer",
+      "unit": "embryo_transfer_cycle",
+      "cohort": "Good overall blastocyst grade; all included fresh/frozen single-blastocyst transfers in that category",
+      "n_total": 4386,
+      "y_success": 1946,
+      "derived_from_pct": false,
+      "four_conditions": {
+        "target_endpoint": true,
+        "analysis_unit": true,
+        "same_cohort_integer_numerator": true,
+        "direct_integer_denominator": true
+      },
+      "numerator_evidence": {
+        "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+        "verbatim_anchor": "1946 (44.4%)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]"
+        }
+      },
+      "denominator_evidence": {
+        "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[1]",
+        "verbatim_anchor": "Good (N = 4386)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[1]"
+        }
+      },
+      "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]",
+      "verbatim_anchor": "Table 2.Association between blastocyst grading and reproductive outcomes.OutcomesOverall blastocyst gradingICM gradingTE gradingGood (N = 4386)Moderate (N = 3735)Low (N = 2843)A (N = 3719)B (N",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]"
+      }
+    },
+    "title": "Blastocyst quality and reproductive and perinatal outcomes: a multinational multicentre observational study",
+    "journal": "Human Reproduction (Oxford, England)",
+    "year": 2023,
+    "pmcid": "PMC10694400",
+    "doi": "10.1093/humrep/dead212",
+    "species": "human",
+    "frozen_sampling_species": "human",
+    "evidence_channel": "body_jats_table_wrap",
+    "in_original_methodology_paper": false,
+    "frozen_failure_category": "no_verified_numeric_supplement",
+    "frozen_failure_detail": "no_discoverable_numeric_attachment",
+    "admission_recovery_type": "attachment_gate_recovery",
+    "recovery_origin": "attachment_gate",
+    "source_files": [
+      {
+        "path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+        "role": "full_text_jats_xml",
+        "sha256": "74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc"
+      }
+    ],
+    "audit_scope": "Cached full JATS article, including text, tables and captions. External supplementary files and original images were not reannotated or re-audited in this evidence channel.",
+    "reporting_status_scope": "Checklist codes assess what is reported in the cached full JATS article; this audit does not attribute its own new crosswalks or source hashes to the original authors.",
+    "audit_schema_version": "2.0.0"
+  },
+  "checklist_audit": [
+    {
+      "status": "partly_reported",
+      "deficiency_note": "数据可合理申请，未公开固定版本逐周期记录及哈希；论文和表格位置可确认。",
+      "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/back[1]/sec[1]",
+      "verbatim_anchor": "Data availabilityThe data underlying this article will be shared upon reasonable request to the corresponding author.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/back[1]/sec[1]"
+      },
+      "item_id": 1,
+      "item_name": "source_and_version"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "粗计数按转移周期，GEE聚类按女性；公开正文未给女性—周期—胚胎交叉标识。",
+      "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[1]",
+      "verbatim_anchor": "Continuous variables were presented as means with SDs and categorical variables were presented as numbers with percentages. All women undergoing single blastocyst transfers were included",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[1]"
+      },
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "纳排清楚且提供已纳入女性/周期数；未全量报告所有候选胚胎、未移植及每项排除整数。",
+      "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "This study was a multi-centre, multi-national retrospective cohort study. The ethics approval was obtained from Monash University Human Research Ethics Committee (2022-35404-80920). We included women",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]"
+      },
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow"
+    },
+    {
+      "status": "reported",
+      "deficiency_note": "按ICM、TE及总体等级分别规定分组；CC低等级子集不能与整个低等级组当独立组。",
+      "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]",
+      "verbatim_anchor": "The Gardner blastocysts grading system was used to assess degree of blastocoel expanding and ICM/TE morphology (Gardner and Schoolcraft, 1999). We used A, B, or",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]"
+      },
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "区分活产、临床妊娠、流产与出生结局；正文没有给出所有中心统一的活产随访截止与未完成观察计数。",
+      "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/body[1]/sec[2]/sec[4]/p[1]",
+      "verbatim_anchor": "The reproductive outcomes of interest included live birth, clinical pregnancy, pregnancy loss, and multiple birth. The perinatal outcomes included gestational age and birth weight. Gestational",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[4]/p[1]"
+      },
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window"
+    },
+    {
+      "status": "not_applicable",
+      "deficiency_note": "选入的是单囊胚移植周期；临床妊娠与活产为随访链，不作为A的无约束发育阶段边缘。",
+      "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "This study was a multi-centre, multi-national retrospective cohort study. The ethics approval was obtained from Monash University Human Research Ethics Committee (2022-35404-80920). We included women",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]"
+      },
+      "item_id": 6,
+      "item_name": "two_stage_margins"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "各互斥总体等级有直接组总数、活产及妊娠事件；没有组身份失联的已知失败池。",
+      "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]",
+      "verbatim_anchor": "Table 2.Association between blastocyst grading and reproductive outcomes.OutcomesOverall blastocyst gradingICM gradingTE gradingGood (N = 4386)Moderate (N = 3735)Low (N = 2843)A (N = 3719)B (N",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]"
+      },
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes"
+    },
+    {
+      "status": "not_applicable",
+      "deficiency_note": "未报告待分配的失联失败H；各质量组总数不是未链接候选容量。",
+      "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]",
+      "verbatim_anchor": "Table 2.Association between blastocyst grading and reproductive outcomes.OutcomesOverall blastocyst gradingICM gradingTE gradingGood (N = 4386)Moderate (N = 3735)Low (N = 2843)A (N = 3719)B (N",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]"
+      },
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "明确用GEE处理同女性重复转移及调整机构；没有机构/日期×质量×结局的直接整数输入。",
+      "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[1]",
+      "verbatim_anchor": "Continuous variables were presented as means with SDs and categorical variables were presented as numbers with percentages. All women undergoing single blastocyst transfers were included",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[1]"
+      },
+      "item_id": 9,
+      "item_name": "batch_and_clustering"
+    },
+    {
+      "status": "unreported",
+      "deficiency_note": "未提供源图表计数交叉表及裁定日志；现有正文对照只证明有限的表内/文本口径一致。",
+      "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/back[1]/sec[1]",
+      "verbatim_anchor": "Data availabilityThe data underlying this article will be shared upon reasonable request to the corresponding author.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/back[1]/sec[1]"
+      },
+      "item_id": 10,
+      "item_name": "source_reconciliation"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "等级覆盖已纳入周期，但没报告按每种生殖结局区分的未知评级或未测表型人数。",
+      "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]",
+      "verbatim_anchor": "The Gardner blastocysts grading system was used to assess degree of blastocoel expanding and ICM/TE morphology (Gardner and Schoolcraft, 1999). We used A, B, or",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]"
+      },
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness"
+    },
+    {
+      "status": "unreported",
+      "deficiency_note": "给出统计软件与回归方案；没有四算子约束、配置标识、端点见证或公开执行入口。",
+      "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[3]",
+      "verbatim_anchor": "In the analysis of the association between blastocyst quality and perinatal outcomes, only women with singleton births were included, whilst women with multiple births were",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[3]"
+      },
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification"
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": false,
+      "reason": "本研究从单囊胚转移进入观察；妊娠—活产链不能被当作没有嵌套信息的两阶段发育边缘。",
+      "execution_status": "not_applicable",
+      "unit": "embryo_transfer_cycle",
+      "strata": [],
+      "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "This study was a multi-centre, multi-national retrospective cohort study. The ethics approval was obtained from Monash University Human Research Ethics Committee (2022-35404-80920). We included women",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]"
+      }
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "reason": "没有结局已知失败而质量组身份失联的事件集合；未公开患者键并不满足B的H定义。",
+      "execution_status": "not_applicable",
+      "unit": "embryo_transfer_cycle",
+      "endpoint": "Live birth",
+      "H_unlinked_known_failures": null,
+      "groups": [],
+      "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]",
+      "verbatim_anchor": "Table 2.Association between blastocyst grading and reproductive outcomes.OutcomesOverall blastocyst gradingICM gradingTE gradingGood (N = 4386)Moderate (N = 3735)Low (N = 2843)A (N = 3719)B (N",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]"
+      }
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "reason": "可核对总体质量组标题与相同分组的基线表，不把ICM和TE的重叠分组当额外独立队列；机构细分不公开，无法批次分解。",
+      "execution_status": "ready",
+      "batch_variable": "clinic / calendar period (stratified endpoint integers unavailable)",
+      "batches_and_strata": [],
+      "source_discrepancies": [],
+      "submode_status": {
+        "source_reconciliation": "performed_within_cached_jats",
+        "batch_decomposition": "applicable_missing_inputs",
+        "leave_one_batch": "applicable_missing_inputs"
+      },
+      "source_reconciliation_status": "Internal published-table/text comparison only; original participant-level files not inspected.",
+      "reconciliation_records": [
+        {
+          "metric": "Overall blastocyst grade denominator labels",
+          "result": "classification_scope_matched",
+          "comparison": "Overall, ICM and TE are different classifications of the included transfer cycles. The selected comparison uses only the mutually exclusive overall-quality categories.",
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]",
+            "verbatim_anchor": "The Gardner blastocysts grading system was used to assess degree of blastocoel expanding and ICM/TE morphology (Gardner and Schoolcraft, 1999). We used A, B, or",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]"
+            }
+          },
+          "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/thead[1]/tr[2]",
+          "verbatim_anchor": "Good (N = 4386)Moderate (N = 3735)Low (N = 2843)A (N = 3719)B (N = 6401)C (N = 844)A (N = 3007)B (N = 5841)C",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/thead[1]/tr[2]"
+          }
+        },
+        {
+          "metric": "Good-grade transfer-cycle denominator in Tables 1 and 2",
+          "result": "matched",
+          "comparison": "The same good overall blastocyst category uses the directly printed cycle denominator in both baseline and outcome tables.",
+          "n_total": 4386,
+          "comparison_count": {
+            "n_total": 4386,
+            "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/body[1]/sec[3]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[1]",
+            "verbatim_anchor": "(4386 cycles)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[1]"
+            }
+          },
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/body[1]/sec[3]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[1]",
+            "verbatim_anchor": "(4386 cycles)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[1]"
+            }
+          },
+          "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[1]",
+          "verbatim_anchor": "Good (N = 4386)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[1]"
+          }
+        }
+      ],
+      "reconciliation_scope": {
+        "evidence_channel": "body_jats_table_wrap",
+        "scope_note": "No raw workbook agreement is asserted. Batch/period inputs are not replaced by treatment-arm or age-group labels."
+      },
+      "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]",
+      "verbatim_anchor": "Table 2.Association between blastocyst grading and reproductive outcomes.OutcomesOverall blastocyst gradingICM gradingTE gradingGood (N = 4386)Moderate (N = 3735)Low (N = 2843)A (N = 3719)B (N",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]"
+      }
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "reason": "原表给出所选互斥比较组的直接结局分子及分母，可作为固定队列的合成失败标签掩蔽基准；这不估计研究中的实际失联频率。",
+      "execution_status": "ready",
+      "unit": "embryo_transfer_cycle",
+      "submode": "D1_masking",
+      "D1_arms": [
+        {
+          "group_id": "1",
+          "group_label": "Low overall blastocyst grade",
+          "group_role": "intervention",
+          "n_total": 2843,
+          "y_success": 858,
+          "unit": "embryo_transfer_cycle",
+          "endpoint": "Live birth",
+          "cohort": "Overall blastocyst grade, fresh and frozen single-blastocyst transfer cycles",
+          "derived_from_pct": false,
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[3]",
+              "verbatim_anchor": "Low (N = 2843)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[3]"
+              }
+            }
+          ],
+          "group_role_note": "Formal focal phenotype label only; this observational quality category is not an assigned intervention.",
+          "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[4]",
+          "verbatim_anchor": "858 (30.2%)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[4]"
+          }
+        },
+        {
+          "group_id": "0",
+          "group_label": "Good overall blastocyst grade",
+          "group_role": "control",
+          "n_total": 4386,
+          "y_success": 1946,
+          "unit": "embryo_transfer_cycle",
+          "endpoint": "Live birth",
+          "cohort": "Overall blastocyst grade, fresh and frozen single-blastocyst transfer cycles",
+          "derived_from_pct": false,
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[1]",
+              "verbatim_anchor": "Good (N = 4386)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[1]"
+              }
+            }
+          ],
+          "group_role_note": "Formal reference label as defined by the authors; this is not a randomized control arm.",
+          "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+          "verbatim_anchor": "1946 (44.4%)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]"
+          }
+        }
+      ],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "negative",
+      "benchmark_selection_reason": "Use the study-question low-versus-good overall-quality comparison for live birth. Do not search the very-low, ICM or TE subgroups for a larger difference.",
+      "benchmark_scope": "Selected comparison only; other contrasts were not exhaustively audited.",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "本次仅记录基准；所选终点并非已核验的正向作者主张，不能纳入正向主张坍塌比例。"
+      },
+      "D2_applicability_note": "未得到结局分层的未测表型人数；不把未公开个体表与实际未测表型混同。",
+      "masking_threshold_recheck": {
+        "kappa_id": null,
+        "value_kind": "audit_computation",
+        "reason": "The focal low-grade minus reference good-grade contrast is nonpositive; a positive-direction threshold is inapplicable in this orientation."
+      },
+      "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]",
+      "verbatim_anchor": "Table 2.Association between blastocyst grading and reproductive outcomes.OutcomesOverall blastocyst gradingICM gradingTE gradingGood (N = 4386)Moderate (N = 3735)Low (N = 2843)A (N = 3719)B (N",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]"
+      }
+    }
+  },
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "crosswalk_not_public_not_known_failure_H",
+      "note": "同女性多周期聚类在分析中承认；未公开键不表示质量组标签已丢失。",
+      "unit": "patient_cycle_linkage",
+      "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[1]",
+      "verbatim_anchor": "Continuous variables were presented as means with SDs and categorical variables were presented as numbers with percentages. All women undergoing single blastocyst transfers were included",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[1]"
+      }
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "not_reported_as_count",
+      "note": "公开正文未直接量化生殖终点失访；不能因未报告而填零。",
+      "unit": "embryo_transfer_cycle",
+      "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/body[1]/sec[2]/sec[4]/p[1]",
+      "verbatim_anchor": "The reproductive outcomes of interest included live birth, clinical pregnancy, pregnancy loss, and multiple birth. The perinatal outcomes included gestational age and birth weight. Gestational",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[4]/p[1]"
+      }
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "outside_selected_transfer_frame",
+      "note": "研究从已实施单囊胚移植周期选入，未移植候选胚胎不在该分母。",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "This study was a multi-centre, multi-national retrospective cohort study. The ethics approval was obtained from Monash University Human Research Ethics Committee (2022-35404-80920). We included women",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]"
+      }
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "outside_selected_blastocyst_transfer_frame",
+      "note": "未达囊胚或未被转移者是不同流程状态，不能重分类为本队列植入失败。",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "This study was a multi-centre, multi-national retrospective cohort study. The ethics approval was obtained from Monash University Human Research Ethics Committee (2022-35404-80920). We included women",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]"
+      }
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "outcome_specific_unknown_grade_count_unreported",
+      "note": "按等级分析所纳入周期，但未直接报告结局分层的未知等级人数；保持null。",
+      "unit": "embryo_transfer_cycle",
+      "source_location": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]",
+      "verbatim_anchor": "The Gardner blastocysts grading system was used to assess degree of blastocoel expanding and ICM/TE morphology (Gardner and Schoolcraft, 1999). We used A, B, or",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]"
+      }
+    }
+  },
+  "human_verification_flags": [
+    "原始率按转移周期，GEE按女性聚类；不将两者的样本量互换。",
+    "总体质量、ICM和TE分类覆盖同一周期集合，不可累加成独立样本。",
+    "所选低对高质量活产主张为负向关联，不可纳入正向主张坍塌，亦不作质量因果效应。"
+  ],
+  "count_evidence": [
+    {
+      "field": "/metadata/body_table_admission/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/metadata/body_table_admission/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[1]",
+      "pattern": "N = (\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[4]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[3]",
+      "pattern": "N = (\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[1]",
+      "pattern": "N = (\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/1/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[1]",
+      "pattern": "N = (\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/1/comparison_count/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/74e4da8d8716c6676de0e204210ed073798b1670af3b0d2f960e73e7a737eedc.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[1]",
+      "pattern": "\\((\\d+) cycles\\)",
+      "group": 1,
+      "derived_from_pct": false
+    }
+  ]
+}

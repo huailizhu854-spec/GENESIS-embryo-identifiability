@@ -1,0 +1,441 @@
+{
+  "paper_id": "10.1038/s42003-025-08044-5",
+  "metadata": {
+    "pmcid": "PMC12000469",
+    "doi": "10.1038/s42003-025-08044-5",
+    "title": "Label-free evaluation of mouse embryo quality using time-lapse bright field and optical coherence microscopy",
+    "journal": "Communications Biology",
+    "year": 2025,
+    "species": "mouse",
+    "frozen_sampling_species": "mouse",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "primary_claim_direction": "positive",
+    "primary_claim_verbatim": "The second and third embryonic cell cycles are indicated to be associated with blastocyst formation and the hatching capability.",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/3eb9bc087c634e3573c0a76e7638780b260f5b9b25e84d7268ff0ed561264013.xml :: /article[1]/front[1]/article-meta[1]/abstract[1]/p[1]",
+      "verbatim_anchor": "The second and third embryonic cell cycles are indicated to be associated with blastocyst formation and the hatching capability.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/3eb9bc087c634e3573c0a76e7638780b260f5b9b25e84d7268ff0ed561264013.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/front[1]/article-meta[1]/abstract[1]/p[1]"
+      }
+    },
+    "claim_direction_note": "Continuous morphokinetic timings (ECC2, cc2a, ECC3) and 3D OCM microstructures are positively associated with mouse blastocyst formation and hatching.",
+    "species_verification": {
+      "status": "target_species_confirmed",
+      "actual_species": "mouse",
+      "cohort_scope": "Commercially sourced mouse preimplantation embryos (n = 51 listed in Methods/Sheet1; 50 with measurements) imaged longitudinally in vitro from 1-cell to hatching.",
+      "source_location": "downloads_full/objects/3eb9bc087c634e3573c0a76e7638780b260f5b9b25e84d7268ff0ed561264013.xml :: /article[1]/body[1]/sec[4]/sec[1]/p[1]",
+      "verbatim_anchor": "no live mice were involved in this study, and development was terminated immediately post-hatching.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/3eb9bc087c634e3573c0a76e7638780b260f5b9b25e84d7268ff0ed561264013.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[1]/p[1]"
+      }
+    },
+    "source_files": [
+      {
+        "path": "downloads_full/objects/3eb9bc087c634e3573c0a76e7638780b260f5b9b25e84d7268ff0ed561264013.xml",
+        "role": "frozen_article_fulltext_jats",
+        "sha256": "3eb9bc087c634e3573c0a76e7638780b260f5b9b25e84d7268ff0ed561264013",
+        "original_filename": "PMC12000469.1.xml",
+        "pmc_version": 1
+      },
+      {
+        "path": "downloads_full/objects/6f7ecffaecc1d3eee1840dafc26d446a6c59d37171f39d0dab0d5bc88127a8aa.xlsx",
+        "role": "source_data_workbook_xlsx",
+        "sha256": "6f7ecffaecc1d3eee1840dafc26d446a6c59d37171f39d0dab0d5bc88127a8aa",
+        "original_filename": "42003_2025_8044_MOESM12_ESM.xlsx",
+        "pmc_version": 1
+      }
+    ],
+    "coding_provenance": {
+      "method": "AI-assisted full-text and workbook coding followed by deterministic offline source replay",
+      "independent_human_review_completed": false,
+      "frozen_rules_changed": false
+    },
+    "audit_scope_note": "The registered workbook has one worksheet, Sheet1!A1:W58, inspected in full. Rows 3-53 contain sample identifiers, event times/durations (B:Q), Gardner expansion/ICM/TE grades (R:T), and nuclear volumes/symmetry (U:W); rows 56-58 define the units, terminology, and NA. Sheet1!A58 states 'NA stands for not applicable.' Therefore NA is not automatically coded as a failed endpoint or a missing phenotype. The directly printed Methods cohort denominator is retained in count_evidence. The workbook and JATS figure captions do not print integer blastocyst/non-blastocyst or hatched/unhatched group totals; individual grades and sample IDs are not substituted for such totals. The source retains longitudinal embryo linkage and continuous predictors without a prespecified binary phenotype threshold, so no new A, B or D execution is claimed."
+  },
+  "checklist_audit": [
+    {
+      "item_id": 1,
+      "item_name": "source_and_version",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/6f7ecffaecc1d3eee1840dafc26d446a6c59d37171f39d0dab0d5bc88127a8aa.xlsx :: Sheet1!A1:P4",
+      "verbatim_anchor": "Duration between the events and the first image recording (unit: minutes) Duration representing each cellular event (unit: minutes)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/6f7ecffaecc1d3eee1840dafc26d446a6c59d37171f39d0dab0d5bc88127a8aa.xlsx",
+        "format": "xlsx",
+        "sheet": "Sheet1",
+        "cell_range": "A1:P4"
+      },
+      "deficiency_note": "DOI/PMCID and embryo-level workbook MOESM12_ESM.xlsx ('Sheet1', rows for Sample IDs 1..51) are provided, without file hashes or extraction rules."
+    },
+    {
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage",
+      "status": "reported",
+      "source_location": "downloads_full/objects/6f7ecffaecc1d3eee1840dafc26d446a6c59d37171f39d0dab0d5bc88127a8aa.xlsx :: Sheet1!A1:P4",
+      "verbatim_anchor": "Duration between the events and the first image recording (unit: minutes) Duration representing each cellular event (unit: minutes)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/6f7ecffaecc1d3eee1840dafc26d446a6c59d37171f39d0dab0d5bc88127a8aa.xlsx",
+        "format": "xlsx",
+        "sheet": "Sheet1",
+        "cell_range": "A1:P4"
+      },
+      "deficiency_note": "Individual embryos (Sample ID 1..51) link continuous cleavage timings, 2-cell nuclear volumes, and terminal Gardner blastocyst scores in Sheet1."
+    },
+    {
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/3eb9bc087c634e3573c0a76e7638780b260f5b9b25e84d7268ff0ed561264013.xml :: /article[1]/body[1]/sec[4]/sec[5]/p[1]",
+      "verbatim_anchor": "This study included 51 embryos with a mix of normal and abnormal behaviors.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/3eb9bc087c634e3573c0a76e7638780b260f5b9b25e84d7268ff0ed561264013.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[5]/p[1]"
+      },
+      "deficiency_note": "Methods state 51 embryos and Sheet1 lists Sample IDs 1..51 (with Sample ID 13 all 'NA'), whereas Discussion refers in prose to 'fifty embryos'."
+    },
+    {
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/3eb9bc087c634e3573c0a76e7638780b260f5b9b25e84d7268ff0ed561264013.xml :: /article[1]/front[1]/article-meta[1]/abstract[1]/p[1]",
+      "verbatim_anchor": "The second and third embryonic cell cycles are indicated to be associated with blastocyst formation and the hatching capability.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/3eb9bc087c634e3573c0a76e7638780b260f5b9b25e84d7268ff0ed561264013.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/front[1]/article-meta[1]/abstract[1]/p[1]"
+      },
+      "deficiency_note": "Outcome groups (blastocyst vs arrested; hatched vs unhatched; Gardner Good vs Poor) are defined, whereas morphokinetic predictors (ECC2, cc2a, ECC3) are continuous durations without a binary cutoff."
+    },
+    {
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window",
+      "status": "reported",
+      "source_location": "downloads_full/objects/3eb9bc087c634e3573c0a76e7638780b260f5b9b25e84d7268ff0ed561264013.xml :: /article[1]/body[1]/sec[4]/sec[1]/p[1]",
+      "verbatim_anchor": "no live mice were involved in this study, and development was terminated immediately post-hatching.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/3eb9bc087c634e3573c0a76e7638780b260f5b9b25e84d7268ff0ed561264013.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[1]/p[1]"
+      },
+      "deficiency_note": "Continuous longitudinal OCM and bright-field imaging from 1-cell to post-hatching termination is explicitly defined, with no animal transfer."
+    },
+    {
+      "item_id": 6,
+      "item_name": "two_stage_margins",
+      "status": "not_applicable",
+      "source_location": "downloads_full/objects/6f7ecffaecc1d3eee1840dafc26d446a6c59d37171f39d0dab0d5bc88127a8aa.xlsx :: Sheet1!A1:P4",
+      "verbatim_anchor": "Duration between the events and the first image recording (unit: minutes) Duration representing each cellular event (unit: minutes)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/6f7ecffaecc1d3eee1840dafc26d446a6c59d37171f39d0dab0d5bc88127a8aa.xlsx",
+        "format": "xlsx",
+        "sheet": "Sheet1",
+        "cell_range": "A1:P4"
+      },
+      "deficiency_note": "All 51 embryos are individually tracked across cleavage and blastocyst stages in Sheet1 rather than reported as unpaired stage margins."
+    },
+    {
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes",
+      "status": "not_applicable",
+      "source_location": "downloads_full/objects/3eb9bc087c634e3573c0a76e7638780b260f5b9b25e84d7268ff0ed561264013.xml :: /article[1]/body[1]/sec[4]/sec[1]/p[1]",
+      "verbatim_anchor": "no live mice were involved in this study, and development was terminated immediately post-hatching.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/3eb9bc087c634e3573c0a76e7638780b260f5b9b25e84d7268ff0ed561264013.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[1]/p[1]"
+      },
+      "deficiency_note": "Commercially sourced mouse embryos terminated immediately post-hatching with no live-mouse transfer."
+    },
+    {
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/6f7ecffaecc1d3eee1840dafc26d446a6c59d37171f39d0dab0d5bc88127a8aa.xlsx :: Sheet1!A52:N53",
+      "verbatim_anchor": "50 320 1461 1471 2046 2136 2336 2929 3346 4928 1141 665 10 90 51 520 1655 1665",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/6f7ecffaecc1d3eee1840dafc26d446a6c59d37171f39d0dab0d5bc88127a8aa.xlsx",
+        "format": "xlsx",
+        "sheet": "Sheet1",
+        "cell_range": "A52:N53"
+      },
+      "deficiency_note": "Total sample size 51 is printed in Methods, while subgroup counts (42 graded blastocysts vs 9 'NA' rows) require row tallying of Sheet1 rather than direct summary cells."
+    },
+    {
+      "item_id": 9,
+      "item_name": "batch_and_clustering",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/3eb9bc087c634e3573c0a76e7638780b260f5b9b25e84d7268ff0ed561264013.xml :: /article[1]/body[1]/sec[3]/p[1]",
+      "verbatim_anchor": "simultaneously capture OCM and BF images for ten embryos at ten-minute intervals.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/3eb9bc087c634e3573c0a76e7638780b260f5b9b25e84d7268ff0ed561264013.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/p[1]"
+      },
+      "deficiency_note": "Methods state 8-12 embryos were imaged per experiment; Sheet1 does not provide run/batch identifiers. No minimum number of runs is derived from a nominal ten-embryo throughput."
+    },
+    {
+      "item_id": 10,
+      "item_name": "source_reconciliation",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/6f7ecffaecc1d3eee1840dafc26d446a6c59d37171f39d0dab0d5bc88127a8aa.xlsx :: Sheet1!A15:P15",
+      "verbatim_anchor": "13 NA NA NA NA NA NA NA NA NA NA NA NA NA NA NA",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/6f7ecffaecc1d3eee1840dafc26d446a6c59d37171f39d0dab0d5bc88127a8aa.xlsx",
+        "format": "xlsx",
+        "sheet": "Sheet1",
+        "cell_range": "A15:P15"
+      },
+      "deficiency_note": "Methods state 51 embryos matching Sample IDs 1..51 in Sheet1, where Sample ID 13 is 'NA' across all 15 columns, reconciling the Discussion's prose phrase 'fifty embryos'."
+    },
+    {
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/6f7ecffaecc1d3eee1840dafc26d446a6c59d37171f39d0dab0d5bc88127a8aa.xlsx :: Sheet1!A15:P15",
+      "verbatim_anchor": "13 NA NA NA NA NA NA NA NA NA NA NA NA NA NA NA",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/6f7ecffaecc1d3eee1840dafc26d446a6c59d37171f39d0dab0d5bc88127a8aa.xlsx",
+        "format": "xlsx",
+        "sheet": "Sheet1",
+        "cell_range": "A15:P15"
+      },
+      "deficiency_note": "Sheet1 records embryo-level 'NA' entries for continuous morphokinetic parameters and 2-cell nuclear volume without summary missingness tables."
+    },
+    {
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification",
+      "status": "unreported",
+      "source_location": "downloads_full/objects/6f7ecffaecc1d3eee1840dafc26d446a6c59d37171f39d0dab0d5bc88127a8aa.xlsx :: Sheet1!A1:P4",
+      "verbatim_anchor": "Duration between the events and the first image recording (unit: minutes) Duration representing each cellular event (unit: minutes)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/6f7ecffaecc1d3eee1840dafc26d446a6c59d37171f39d0dab0d5bc88127a8aa.xlsx",
+        "format": "xlsx",
+        "sheet": "Sheet1",
+        "cell_range": "A1:P4"
+      },
+      "deficiency_note": "Embryo-level measurements are shared, without binary cutoffs, imaging-run keys, or partial-identification audit code."
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": false,
+      "reason": "Individual embryo trajectories (Sample ID 1..51) are longitudinally linked across cleavage, compaction, and blastocyst grading in MOESM12_ESM.xlsx Sheet1.",
+      "execution_status": "not_applicable",
+      "unit": "embryo",
+      "strata": [],
+      "source_location": "downloads_full/objects/6f7ecffaecc1d3eee1840dafc26d446a6c59d37171f39d0dab0d5bc88127a8aa.xlsx :: Sheet1!A1:P4",
+      "verbatim_anchor": "Duration between the events and the first image recording (unit: minutes) Duration representing each cellular event (unit: minutes)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/6f7ecffaecc1d3eee1840dafc26d446a6c59d37171f39d0dab0d5bc88127a8aa.xlsx",
+        "format": "xlsx",
+        "sheet": "Sheet1",
+        "cell_range": "A1:P4"
+      }
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "reason": "In vitro imaging study on commercially sourced mouse embryos terminated immediately post-hatching with no live-mouse transfer.",
+      "execution_status": "not_applicable",
+      "unit": "embryo",
+      "endpoint": "blastocyst formation and hatching",
+      "H_unlinked_known_failures": null,
+      "groups": [],
+      "source_location": "downloads_full/objects/3eb9bc087c634e3573c0a76e7638780b260f5b9b25e84d7268ff0ed561264013.xml :: /article[1]/body[1]/sec[4]/sec[1]/p[1]",
+      "verbatim_anchor": "no live mice were involved in this study, and development was terminated immediately post-hatching.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/3eb9bc087c634e3573c0a76e7638780b260f5b9b25e84d7268ff0ed561264013.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[1]/p[1]"
+      }
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "reason": "Registered Sheet1 omits imaging-run/batch identifiers. Source reconciliation retains the Methods cohort denominator, the sample13 all-NA row, and the Discussion wording 'fifty embryos'; run counts are not inferred from nominal imaging throughput.",
+      "execution_status": "applicable_missing_inputs",
+      "unit": "embryo",
+      "batch_variable": "10_embryo_simultaneous_imaging_run (unlabeled in Sheet1)",
+      "batches_and_strata": [],
+      "source_discrepancies": [],
+      "submode_status": {
+        "source_reconciliation": "ready",
+        "batch_decomposition": "applicable_missing_inputs"
+      },
+      "reconciliation_records": [
+        {
+          "metric": "Imaged embryo cohort size across Methods (51), Sheet1 Sample IDs (1..51 with Sample ID 13 all 'NA'), and Discussion ('fifty embryos')",
+          "result": "reconciled_with_all_NA_row_note",
+          "comparison": "Methods report 51 embryos and Sheet1 lists Sample IDs 1..51, with Sample ID 13 containing 'NA' across all 15 variables, leaving 50 embryos with recorded measurements as referenced qualitatively in Discussion.",
+          "source_location": "downloads_full/objects/3eb9bc087c634e3573c0a76e7638780b260f5b9b25e84d7268ff0ed561264013.xml :: /article[1]/body[1]/sec[4]/sec[5]/p[1]",
+          "verbatim_anchor": "This study included 51 embryos with a mix of normal and abnormal behaviors.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/3eb9bc087c634e3573c0a76e7638780b260f5b9b25e84d7268ff0ed561264013.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[4]/sec[5]/p[1]"
+          },
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/3eb9bc087c634e3573c0a76e7638780b260f5b9b25e84d7268ff0ed561264013.xml :: /article[1]/body[1]/sec[3]/p[4]",
+            "verbatim_anchor": "The current experiments employed a smaller scale of fifty embryos in contrast to time-lapse imaging studies",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/3eb9bc087c634e3573c0a76e7638780b260f5b9b25e84d7268ff0ed561264013.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/p[4]"
+            }
+          }
+        },
+        {
+          "metric": "Total embryos included in the longitudinal imaging study",
+          "unit": "embryo",
+          "table_value": 51,
+          "result": "direct_source_count_extracted",
+          "note": "Direct Methods denominator. It is not inferred from sample identifiers or derived by counting workbook rows.",
+          "source_location": "downloads_full/objects/3eb9bc087c634e3573c0a76e7638780b260f5b9b25e84d7268ff0ed561264013.xml :: /article[1]/body[1]/sec[4]/sec[5]/p[1]",
+          "verbatim_anchor": "This study included 51 embryos with a mix of normal and abnormal behaviors.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/3eb9bc087c634e3573c0a76e7638780b260f5b9b25e84d7268ff0ed561264013.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[4]/sec[5]/p[1]"
+          }
+        }
+      ],
+      "missing_inputs": [
+        "Imaging-run / commercial-lot batch identifiers per embryo in MOESM12_ESM.xlsx Sheet1",
+        "Binary exposure/group classification for discrete Kitagawa decomposition"
+      ],
+      "source_location": "downloads_full/objects/3eb9bc087c634e3573c0a76e7638780b260f5b9b25e84d7268ff0ed561264013.xml :: /article[1]/body[1]/sec[3]/p[1]",
+      "verbatim_anchor": "simultaneously capture OCM and BF images for ten embryos at ten-minute intervals.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/3eb9bc087c634e3573c0a76e7638780b260f5b9b25e84d7268ff0ed561264013.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/p[1]"
+      }
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "reason": "Embryos are grouped by developmental outcome (blastocyst vs arrested; hatched vs unhatched) to compare continuous cell-cycle durations (ECC2, cc2a, ECC3) that have row-level 'NA' missingness in Sheet1, but no binary phenotype threshold or direct summary count cells are defined. The worksheet defines NA as not applicable; its biological meaning is not inferred from the string alone.",
+      "execution_status": "applicable_missing_inputs",
+      "unit": "embryo",
+      "submode": "D2_missing_phenotype",
+      "D1_arms": [],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "positive",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "Predictors (ECC2, cc2a, ECC3, nuclear volume symmetry) are continuous measurements without a prespecified binary exposure cutoff or direct integer summary table."
+      },
+      "missing_inputs": [
+        "Prespecified binary phenotype cutoff on continuous morphokinetic timings (ECC2 / cc2a / ECC3)",
+        "Direct single-cell integer counts of outcome-positive and outcome-negative embryos in JATS or Sheet1"
+      ],
+      "source_location": "downloads_full/objects/6f7ecffaecc1d3eee1840dafc26d446a6c59d37171f39d0dab0d5bc88127a8aa.xlsx :: Sheet1!A15:P15",
+      "verbatim_anchor": "13 NA NA NA NA NA NA NA NA NA NA NA NA NA NA NA",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/6f7ecffaecc1d3eee1840dafc26d446a6c59d37171f39d0dab0d5bc88127a8aa.xlsx",
+        "format": "xlsx",
+        "sheet": "Sheet1",
+        "cell_range": "A15:P15"
+      }
+    }
+  },
+  "human_verification_flags": [
+    "Sample ID 13 in MOESM12_ESM.xlsx ('Sheet1'!A15:P15) has 'NA' in every measurement and grading column, reconciling 51 embryos in Methods vs 'fifty embryos' in Discussion.",
+    "Platform captures 10 embryos simultaneously per run, but imaging-run batch membership is omitted from MOESM12_ESM.xlsx Sheet1."
+  ],
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "none_individual_time_lapse_ids",
+      "note": "Each embryo is assigned a unique Sample ID (1..51) across all time-lapse columns in MOESM12_ESM.xlsx Sheet1.",
+      "source_location": "downloads_full/objects/6f7ecffaecc1d3eee1840dafc26d446a6c59d37171f39d0dab0d5bc88127a8aa.xlsx :: Sheet1!A1:P4",
+      "verbatim_anchor": "Duration between the events and the first image recording (unit: minutes) Duration representing each cellular event (unit: minutes)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/6f7ecffaecc1d3eee1840dafc26d446a6c59d37171f39d0dab0d5bc88127a8aa.xlsx",
+        "format": "xlsx",
+        "sheet": "Sheet1",
+        "cell_range": "A1:P4"
+      },
+      "unit": "embryo"
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "ambiguous_NA_for_sample_13",
+      "note": "Sample ID 13 has 'NA' across all cleavage and blastocyst columns in Sheet1 without explanation whether tracking failed or development arrested at 1-cell.",
+      "source_location": "downloads_full/objects/6f7ecffaecc1d3eee1840dafc26d446a6c59d37171f39d0dab0d5bc88127a8aa.xlsx :: Sheet1!A15:P15",
+      "verbatim_anchor": "13 NA NA NA NA NA NA NA NA NA NA NA NA NA NA NA",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/6f7ecffaecc1d3eee1840dafc26d446a6c59d37171f39d0dab0d5bc88127a8aa.xlsx",
+        "format": "xlsx",
+        "sheet": "Sheet1",
+        "cell_range": "A15:P15"
+      },
+      "unit": "embryo",
+      "endpoint": "blastocyst formation and grading"
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "not_applicable_no_transfer_performed",
+      "note": "Methods state no live mice were involved and development was terminated immediately post-hatching.",
+      "source_location": "downloads_full/objects/3eb9bc087c634e3573c0a76e7638780b260f5b9b25e84d7268ff0ed561264013.xml :: /article[1]/body[1]/sec[4]/sec[1]/p[1]",
+      "verbatim_anchor": "no live mice were involved in this study, and development was terminated immediately post-hatching.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/3eb9bc087c634e3573c0a76e7638780b260f5b9b25e84d7268ff0ed561264013.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[1]/p[1]"
+      },
+      "unit": "embryo"
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "coded_as_NA_in_gardner_grade_column",
+      "note": "Embryos arresting prior to blastocyst grading receive 'NA' in Sheet1 without a printed integer subtotal cell.",
+      "source_location": "downloads_full/objects/6f7ecffaecc1d3eee1840dafc26d446a6c59d37171f39d0dab0d5bc88127a8aa.xlsx :: Sheet1!A15:P15",
+      "verbatim_anchor": "13 NA NA NA NA NA NA NA NA NA NA NA NA NA NA NA",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/6f7ecffaecc1d3eee1840dafc26d446a6c59d37171f39d0dab0d5bc88127a8aa.xlsx",
+        "format": "xlsx",
+        "sheet": "Sheet1",
+        "cell_range": "A15:P15"
+      },
+      "unit": "embryo"
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "row_level_NA_in_continuous_timings",
+      "note": "Multiple embryos in Sheet1 have 'NA' for specific continuous timings or 2-cell nuclear volumes without printed summary missingness counts.",
+      "source_location": "downloads_full/objects/6f7ecffaecc1d3eee1840dafc26d446a6c59d37171f39d0dab0d5bc88127a8aa.xlsx :: Sheet1!A15:P15",
+      "verbatim_anchor": "13 NA NA NA NA NA NA NA NA NA NA NA NA NA NA NA",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/6f7ecffaecc1d3eee1840dafc26d446a6c59d37171f39d0dab0d5bc88127a8aa.xlsx",
+        "format": "xlsx",
+        "sheet": "Sheet1",
+        "cell_range": "A15:P15"
+      },
+      "unit": "embryo"
+    }
+  },
+  "count_evidence": [
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/1/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/3eb9bc087c634e3573c0a76e7638780b260f5b9b25e84d7268ff0ed561264013.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[4]/sec[5]/p[1]",
+      "group": 1,
+      "derived_from_pct": false,
+      "pattern": "This study included (51) embryos"
+    }
+  ]
+}

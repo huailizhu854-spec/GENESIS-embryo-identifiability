@@ -1,0 +1,612 @@
+{
+  "paper_id": "10.1038/s41591-024-03166-5",
+  "metadata": {
+    "title": "Deep learning versus manual morphology-based embryo selection in IVF: a randomized, double-blind noninferiority trial",
+    "journal": "Nature Medicine",
+    "year": 2024,
+    "species": "human",
+    "primary_claim_direction": "null",
+    "primary_claim_verbatim": "This study was not able to demonstrate noninferiority of deep learning for clinical pregnancy rate when compared to standard morphology and a predefined prioritization scheme.",
+    "claim_direction_note": "Null here codes failure to demonstrate the prespecified noninferiority claim, not proof of equality and not evidence that the treatment is inferior. The primary raw difference is negative.",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/front[1]/article-meta[1]/abstract[1]/p[1]",
+      "verbatim_anchor": "This study was not able to demonstrate noninferiority of deep learning for clinical pregnancy rate",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/front[1]/article-meta[1]/abstract[1]/p[1]"
+      }
+    },
+    "source_files": [
+      {
+        "path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+        "role": "full_text_jats_xml",
+        "sha256": "4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735"
+      }
+    ],
+    "in_original_methodology_paper": false,
+    "evidence_channel": "body_jats_table_wrap",
+    "doi": "10.1038/s41591-024-03166-5",
+    "pmcid": "PMC11564097",
+    "journal_tier": "Tier 1",
+    "frozen_sampling_species": "human",
+    "frozen_failure_category": "no_verified_numeric_supplement",
+    "frozen_failure_detail": "no_discoverable_numeric_attachment",
+    "recovery_origin": "attachment_gate",
+    "species_verification": {
+      "status": "verified_target_species",
+      "verified_species": "human",
+      "reviewed_cohort": "Table 2 intention-to-treat row, first fresh or thawed embryo transfer, iDAScore arm",
+      "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[4]/sec[2]/p[1]",
+      "verbatim_anchor": "We included women undergoing IVF or ICSI after ovarian stimulation",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[2]/p[1]"
+      }
+    },
+    "body_table_admission": {
+      "endpoint": "clinical_pregnancy_with_fetal_heartbeat_week_7_9",
+      "unit": "randomized_participant",
+      "cohort": "Table 2 intention-to-treat row, first fresh or thawed embryo transfer, iDAScore arm",
+      "n_total": 533,
+      "y_success": 248,
+      "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: Table 2, ITT row, iDAScore group :: /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/caption[1]/p[1]",
+      "verbatim_anchor": "Primary and adjusted efficacy analysis on clinical pregnancy with fetal heartbeat after the first embryo transfer",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/caption[1]/p[1]"
+      },
+      "four_conditions": {
+        "target_endpoint": true,
+        "analysis_unit": true,
+        "same_cohort_integer_numerator": true,
+        "direct_integer_denominator": true
+      },
+      "numerator_evidence": {
+        "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+        "verbatim_anchor": "248 of 533 (46.5%) (42.2%–50.9%)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]"
+        }
+      },
+      "denominator_evidence": {
+        "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+        "verbatim_anchor": "248 of 533 (46.5%) (42.2%–50.9%)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]"
+        }
+      },
+      "cohort_alignment_note": "The same cell prints 248 of 533. This establishes direct integer availability, not that every non-success is an observed failure; ITT/FAS handling remains an operator-readiness limitation.",
+      "derived_from_pct": false
+    },
+    "audit_scope": {
+      "reviewed_files": [
+        "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml"
+      ],
+      "reviewed_material": "Full cached JATS article, including body tables, text captions, methods, results and data-availability statements.",
+      "not_reviewed": "Linked supplementary attachments and image pixels not embedded as text in this JATS file; no new downloads, relabelling or probes.",
+      "admission_scope": "A directly printed compatible endpoint pair proves body-channel availability; it does not establish completeness of every operator input.",
+      "coding_process": "Single AI-assisted extraction with deterministic source replay; external human adjudication remains pending."
+    }
+  },
+  "checklist_audit": [
+    {
+      "item_id": 1,
+      "item_name": "source_and_version",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[4]/sec[1]/p[1]",
+      "verbatim_anchor": "The statistical analysis plan and detailed protocol are available in the Supplementary Information.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[1]/p[1]"
+      },
+      "deficiency_note": "注册、方案与SAP位置明确；个体数据须申请，本文缓存未包含可验证的原始数据版本或完整脚本执行记录。"
+    },
+    {
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[4]/sec[4]/p[1]",
+      "verbatim_anchor": "clinical pregnancy after the first embryo transfer, whether fresh or frozen–thawed in freeze-all cycles.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[4]/p[1]"
+      },
+      "deficiency_note": "主要单位为随机参加者首次移植结局；不按全部培养胚胎计。ITT/FAS/PP口径不同，公开文本不能恢复稳定患者-胚胎链接与每个缺失状态。"
+    },
+    {
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[2]/p[1]",
+      "verbatim_anchor": "a total of 1,751 participants were eligible, with 1,066 patients included in the trial",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/p[1]"
+      },
+      "deficiency_note": "随机与PP流有总数和违规排除，图示流程存在；纯正文表通道尚不能确定每组未移植/未知终点及其ITT处理，故不称全部候选链闭合。"
+    },
+    {
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule",
+      "status": "reported",
+      "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[4]/sec[2]/p[4]",
+      "verbatim_anchor": "If the patient was randomized into the control arm, the blastocyst selected on morphological grounds was transferred",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[2]/p[4]"
+      },
+      "deficiency_note": "对照形态学与iDAScore分配、版本及优先选择顺序有报告；没有对原始影像重标注。"
+    },
+    {
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window",
+      "status": "reported",
+      "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[4]/sec[4]/p[1]",
+      "verbatim_anchor": "We defined clinical pregnancy as an intrauterine gestation with a fetal heartbeat observed after 7–9 weeks gestation.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[4]/p[1]"
+      },
+      "deficiency_note": "主要终点为孕7–9周宫内胎心，不是任何阳性hCG，也不是活产；首次移植和fresh/frozen路径定义明确。"
+    },
+    {
+      "item_id": 6,
+      "item_name": "two_stage_margins",
+      "status": "not_applicable",
+      "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[4]/sec[4]/p[1]",
+      "verbatim_anchor": "Secondary outcomes included positive hCG rate, nonviable intrauterine pregnancies, ongoing pregnancy rate (at 12 weeks gestation) and live birth rate.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[4]/p[1]"
+      },
+      "deficiency_note": "这些是参加者临床结局，不是A的未知胚胎阶段重叠。发育候选胚胎数量均值不能转写为同队列N/M/B。"
+    },
+    {
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[4]/sec[5]/p[3]",
+      "verbatim_anchor": "All randomized subjects with measurement of the primary efficacy value were included in the FAS.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[5]/p[3]"
+      },
+      "deficiency_note": "FAS明确以测得终点为条件；ITT正文另称已随机且已移植。未在可读正文确认全部ITT非成功均为已知失败，因此D1不宣布ready、B不填H。"
+    },
+    {
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+      "verbatim_anchor": "248 of 533 (46.5%)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]"
+      },
+      "deficiency_note": "ITT的参加者总数和成功整数直接报告；不等于同样数量的全部候选胚胎，也不足以给出未知结局或失联候选容量。"
+    },
+    {
+      "item_id": 9,
+      "item_name": "batch_and_clustering",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[4]/sec[1]/p[1]",
+      "verbatim_anchor": "14 IVF clinics in Australia and Europe",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[1]/p[1]"
+      },
+      "deficiency_note": "中心和中心调整分析明确；正文中心图只有风险比，未提供全部中心×臂的直接整数，不能反推分解或留一中心输入。"
+    },
+    {
+      "item_id": 10,
+      "item_name": "source_reconciliation",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "clinical pregnancy, occurred in 248 of 533 patients",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]"
+      },
+      "deficiency_note": "Table2与主要结果的直接n/N一致；ITT、FAS、PP总量不同是不同分析集，不自行列作源计数冲突，未核查原始数据表。"
+    },
+    {
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[4]/sec[2]/p[6]",
+      "verbatim_anchor": "Any remaining embryos were cryopreserved if they met the normal freezing criteria for the laboratory",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[2]/p[6]"
+      },
+      "deficiency_note": "选择与冷冻规则有描述；未把未知终点、未转移胚胎、形态未测/不可用按结局独立交叉列数。"
+    },
+    {
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[4]/sec[5]/p[4]",
+      "verbatim_anchor": "All the statistical analyses were executed using SAS v.9.4",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[5]/p[4]"
+      },
+      "deficiency_note": "分析软件、预设模型和SAP有报告；个体数据需申请且算法为专有实现，无法用缓存正文完全复演分层分析。"
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": false,
+      "execution_status": "not_applicable",
+      "reason": "The primary endpoint is clinical pregnancy per randomized participant. Later pregnancy milestones and group-level embryo means do not define an unpaired embryo-stage intersection.",
+      "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[4]/sec[4]/p[1]",
+      "verbatim_anchor": "We defined clinical pregnancy as an intrauterine gestation with a fetal heartbeat observed after 7–9 weeks gestation.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[4]/p[1]"
+      },
+      "unit": "randomized_participant",
+      "strata": []
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "execution_status": "not_applicable",
+      "reason": "Possible absence of a measured outcome is not a known failure with missing treatment identity. The article does not define the latter allocation pool, so H remains null.",
+      "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[4]/sec[5]/p[3]",
+      "verbatim_anchor": "All randomized subjects with measurement of the primary efficacy value were included in the FAS.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[5]/p[3]"
+      },
+      "endpoint": "clinical_pregnancy_with_fetal_heartbeat_week_7_9",
+      "unit": "randomized_participant",
+      "H_unlinked_known_failures": null,
+      "groups": []
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "execution_status": "ready",
+      "reason": "The direct Table 2 ITT pair matches the primary Results paragraph. FAS and PP have distinct eligibility definitions; center-specific integer decomposition inputs are not present in the reviewed body tables.",
+      "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "clinical pregnancy, occurred in 248 of 533 patients",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]"
+      },
+      "batch_variable": "clinical_center_not_cross_tabulated",
+      "batches_and_strata": [],
+      "source_discrepancies": [],
+      "submode_status": {
+        "source_reconciliation": "ready_internal_text_table_only",
+        "batch_decomposition": "applicable_missing_inputs",
+        "leave_one_batch_out": "applicable_missing_inputs"
+      },
+      "reconciliation_records": [
+        {
+          "metric": "Study-arm ITT clinical-pregnancy count and denominator",
+          "result": "matched_direct_n_over_N",
+          "comparison": "The same 248 of 533 appears in Table 2 and the primary Results text.",
+          "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+          "verbatim_anchor": "248 of 533 (46.5%)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]"
+          },
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]",
+            "verbatim_anchor": "clinical pregnancy, occurred in 248 of 533 patients",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]"
+            }
+          }
+        },
+        {
+          "metric": "ITT versus FAS analysis sets",
+          "result": "not_a_count_discrepancy_distinct_analysis_sets",
+          "comparison": "FAS requires measurement of the primary endpoint; the PP table is a different analysis set. Denominators are not silently substituted.",
+          "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[4]/sec[5]/p[3]",
+          "verbatim_anchor": "All randomized subjects with measurement of the primary efficacy value were included in the FAS.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[4]/sec[5]/p[3]"
+          },
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[1]",
+            "verbatim_anchor": "Per protocol",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[1]"
+            }
+          }
+        }
+      ],
+      "source_reconciliation_status": "internal_reporting_checked_raw_supplement_not_verified",
+      "reconciliation_scope": {
+        "evidence_channel": "body_jats_table_wrap",
+        "scope": "Body table versus matching article text or explicit table header/footnote; no claim of verification against an unreviewed raw spreadsheet.",
+        "limitations": "Table 2 and prose only. No image-derived center count, no Supplementary Table integer extrapolation and no adjudication of original ITT missing-outcome treatment."
+      }
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "execution_status": "applicable_missing_inputs",
+      "reason": "D1 is conceptually relevant and the reported ITT n/y pairs are transcribed. However, the reviewed text does not establish whether all ITT non-successes are observed failures or include unmeasured/imputed outcomes. A complete known-outcome benchmark is not asserted.",
+      "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[4]/sec[5]/p[3]",
+      "verbatim_anchor": "All randomized subjects with measurement of the primary efficacy value were included in the FAS.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[5]/p[3]"
+      },
+      "submode": "D1_masking",
+      "D1_arms": [
+        {
+          "group_id": "1",
+          "group_label": "iDAScore",
+          "group_role": "intervention",
+          "group_role_note": "Treatment role is taken from the randomized allocation described in the article.",
+          "n_total": 533,
+          "y_success": 248,
+          "unit": "randomized_participant",
+          "endpoint": "clinical_pregnancy_with_fetal_heartbeat_week_7_9",
+          "cohort": "Published Table 2 ITT arm; completeness unresolved",
+          "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+          "verbatim_anchor": "248 of 533 (46.5%) (42.2%–50.9%)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]"
+          },
+          "derived_from_pct": false,
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+              "verbatim_anchor": "248 of 533 (46.5%) (42.2%–50.9%)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[4]/sec[2]/p[4]",
+              "verbatim_anchor": "If the patient was randomized into the study arm",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[4]/sec[2]/p[4]"
+              }
+            }
+          ]
+        },
+        {
+          "group_id": "0",
+          "group_label": "Standard morphology",
+          "group_role": "control",
+          "group_role_note": "Treatment role is taken from the randomized allocation described in the article.",
+          "n_total": 533,
+          "y_success": 257,
+          "unit": "randomized_participant",
+          "endpoint": "clinical_pregnancy_with_fetal_heartbeat_week_7_9",
+          "cohort": "Published Table 2 ITT control arm; completeness unresolved",
+          "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[3]",
+          "verbatim_anchor": "257 of 533 (48.2%) (43.9%–52.6%)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[3]"
+          },
+          "derived_from_pct": false,
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[3]",
+              "verbatim_anchor": "257 of 533 (48.2%) (43.9%–52.6%)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[3]"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[4]/sec[2]/p[4]",
+              "verbatim_anchor": "If the patient was randomized into the control arm",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[4]/sec[2]/p[4]"
+              }
+            }
+          ]
+        }
+      ],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "null",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "Primary claim is noninferiority not demonstrated (null coding), and D1 completeness is unresolved; excluded from positive-claim-collapse summaries."
+      },
+      "benchmark_selection": "Declared primary endpoint and primary Table 2 ITT contrast. PP is not substituted to evade missingness uncertainty or to choose a favorable sign.",
+      "submode_status": {
+        "D1_masking": "applicable_missing_complete_benchmark_status",
+        "D2_missing_phenotype": "not_applicable_to_treatment_allocation"
+      },
+      "missing_inputs": [
+        "Arm-specific measured versus unmeasured primary outcomes in the selected ITT population.",
+        "Explicit treatment of missing/untransferred cases establishing that every n-y benchmark record is a known failure; no subtraction is transcribed as a source count."
+      ]
+    }
+  },
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "not_reported_as_known_failure_pool",
+      "note": "没有建立已知失败但治疗组丢失身份的集合；不能以ITT/FAS人数不同推成H。",
+      "unit": "randomized_participant",
+      "endpoint": "clinical_pregnancy_with_fetal_heartbeat_week_7_9",
+      "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[4]/sec[5]/p[3]",
+      "verbatim_anchor": "All randomized subjects with measurement of the primary efficacy value were included in the FAS.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[5]/p[3]"
+      }
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "unresolved_ITT_measurement_and_imputation_status",
+      "note": "FAS限定测得主要终点；公开正文未明确逐臂ITT缺失结局数及其处理。保留null，不把全部未成功解释为已观察失败。",
+      "unit": "randomized_participant",
+      "endpoint": "clinical_pregnancy_with_fetal_heartbeat_week_7_9",
+      "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[4]/sec[5]/p[3]",
+      "verbatim_anchor": "All randomized subjects with measurement of the primary efficacy value were included in the FAS.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[5]/p[3]"
+      }
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "not_separately_resolved_from_readable_body",
+      "note": "ITT文字与FAS说明不足以将全部随机患者的未移植状态分账；不通过分析集分母差额猜测。",
+      "unit": "randomized_participant",
+      "endpoint": "first_embryo_transfer",
+      "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[4]/sec[5]/p[3]",
+      "verbatim_anchor": "including all patients who underwent randomization and had an embryo transfer.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[5]/p[3]"
+      }
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "outside_randomised_stage_selected_cohort",
+      "note": "随机化要求已达到规定囊胚阶段；未进入随机化的更早胚胎失败不可从入组患者数推算。",
+      "unit": "embryo",
+      "endpoint": "pre_randomisation_blastocyst_stage",
+      "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[4]/sec[2]/p[3]",
+      "verbatim_anchor": "Provided at least two embryos reached the early blastocyst stage",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[2]/p[3]"
+      }
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "not_separately_tabulated",
+      "note": "对照按形态选胚且不运行iDAScore，是设计上的评分不适用；不能把算法分数不公开或未运行与未知临床结局混合。",
+      "unit": "embryo",
+      "endpoint": "iDAScore_in_control_arm",
+      "source_location": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml :: /article[1]/body[1]/sec[4]/sec[2]/p[4]",
+      "verbatim_anchor": "iDAScore was not performed.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[2]/p[4]"
+      }
+    }
+  },
+  "human_verification_flags": [
+    "必须打开原SAP/补充流程材料确认ITT中未移植及未知结局处理；现阶段仅保留直接n/y，不将D1标为可执行。",
+    "未证明非劣效不等于证明劣效或等效；原主张null编码须保留语义说明，且不能换组方向制造正向κ。",
+    "正文表整数只来自Table2同一ITT行；FAS fresh/frozen分层、PP与活产次终点不可替换其分母。"
+  ],
+  "count_evidence": [
+    {
+      "field": "/metadata/body_table_admission/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+      "pattern": "^(\\d+) of (\\d+)",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/metadata/body_table_admission/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+      "pattern": "^(\\d+) of (\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+      "pattern": "^(\\d+) of (\\d+)",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+      "pattern": "^(\\d+) of (\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[3]",
+      "pattern": "^(\\d+) of (\\d+)",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4890a82e4bf6da6645b7327cc6ded68cefa6a9e1ee173c8657c08c2127e41735.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[3]",
+      "pattern": "^(\\d+) of (\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    }
+  ]
+}

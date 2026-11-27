@@ -1,0 +1,11 @@
+figure,panel,series,source_path,json_pointer,count,unit,evidence_channel
+1,a,candidate_n,reports/corpus_summary_round3.json,/corpus/candidate_n,53,unique_paper,
+1,a,formal_completed_n,reports/corpus_summary_round3.json,/corpus/formal_completed_n,53,unique_paper,
+1,a,pending_n,reports/corpus_summary_round3.json,/corpus/pending_n,0,unique_paper,
+1,a,external_completed_n,reports/corpus_summary_round3.json,/corpus/external_completed_n,51,unique_paper,
+1,a,original_methodology_overlap_n,reports/corpus_summary_round3.json,/corpus/original_methodology_overlap_n,2,unique_paper,
+1,a,candidate_channels body_jats_table_wrap,reports/corpus_summary_round3.json,/corpus/candidate_channels/body_jats_table_wrap,23,unique_paper,body_jats_table_wrap
+1,a,candidate_channels supplement_xlsx_csv,reports/corpus_summary_round3.json,/corpus/candidate_channels/supplement_xlsx_csv,30,unique_paper,supplement_xlsx_csv
+1,a,completed_channels body_jats_table_wrap,reports/corpus_summary_round3.json,/corpus/completed_channels/body_jats_table_wrap,23,unique_paper,body_jats_table_wrap
+1,a,completed_channels supplement_xlsx_csv,reports/corpus_summary_round3.json,/corpus/completed_channels/supplement_xlsx_csv,30,unique_paper,supplement_xlsx_csv
+1,b,Minimum Auditable Reporting Checklist,reports/corpus_summary_round3.json,/checklist/items_per_audit,12,checklist_item,

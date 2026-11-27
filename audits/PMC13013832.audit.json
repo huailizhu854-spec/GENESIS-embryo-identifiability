@@ -1,0 +1,622 @@
+{
+  "paper_id": "10.1038/s41467-026-69557-z",
+  "metadata": {
+    "primary_claim_direction": "null",
+    "primary_claim_verbatim": "In this study, transdermal testosterone did not improve clinical pregnancy rates compared with placebo in patients with infertility and DOR.",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/front[1]/article-meta[1]/abstract[1]",
+      "verbatim_anchor": "In this study, transdermal testosterone did not improve clinical pregnancy rates compared with placebo in patients with infertility and DOR.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/front[1]/article-meta[1]/abstract[1]"
+      }
+    },
+    "species_verification": {
+      "status": "confirmed_target_species",
+      "verified_species": "human",
+      "scope": "Cohort used in the selected body-table integer endpoint witness",
+      "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[4]/sec[2]/p[1]",
+      "verbatim_anchor": "Eligible participants were females with infertility and DOR aged 18–43 years old and planning ovarian stimulation for IVF. DOR was defined by the Bologna criteria35.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[2]/p[1]"
+      }
+    },
+    "body_table_admission": {
+      "endpoint": "Live birth in the efficacy analysis cohort",
+      "unit": "participant",
+      "cohort": "Testosterone arm in Table 2; participants rather than births or transferred embryos",
+      "n_total": 134,
+      "y_success": 14,
+      "derived_from_pct": false,
+      "four_conditions": {
+        "target_endpoint": true,
+        "analysis_unit": true,
+        "same_cohort_integer_numerator": true,
+        "direct_integer_denominator": true
+      },
+      "numerator_evidence": {
+        "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[2]/p[3]/table-wrap[1]/table[1]/tbody[1]/tr[23]/td[2]",
+        "verbatim_anchor": "14 (10.4)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/p[3]/table-wrap[1]/table[1]/tbody[1]/tr[23]/td[2]"
+        }
+      },
+      "denominator_evidence": {
+        "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[2]/p[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]",
+        "verbatim_anchor": "Testosterone (N = 134)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/p[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]"
+        }
+      },
+      "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[2]/p[3]/table-wrap[1]",
+      "verbatim_anchor": "Table 2Clinical outcomesOutcomeTestosterone (N = 134)Placebo (N = 154)Relative risk (95% CI)P ValuePrimary outcomeClinical pregnancy rate, No. (%)21 (15.7)23 (14.9)1.05 (0.61 to 1.81)0.86 IVF pregnancy20",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/p[3]/table-wrap[1]"
+      }
+    },
+    "selected_endpoint_claim_direction": "null",
+    "title": "Transdermal testosterone gel vs placebo in women with diminished ovarian reserve prior to in vitro fertilization: a randomized, clinical trial",
+    "journal": "Nature Communications",
+    "year": 2026,
+    "pmcid": "PMC13013832",
+    "doi": "10.1038/s41467-026-69557-z",
+    "species": "human",
+    "frozen_sampling_species": "human",
+    "evidence_channel": "body_jats_table_wrap",
+    "in_original_methodology_paper": false,
+    "frozen_failure_category": "no_verified_numeric_supplement",
+    "frozen_failure_detail": "no_discoverable_numeric_attachment",
+    "admission_recovery_type": "attachment_gate_recovery",
+    "recovery_origin": "attachment_gate",
+    "source_files": [
+      {
+        "path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+        "role": "full_text_jats_xml",
+        "sha256": "ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3"
+      }
+    ],
+    "audit_scope": "Cached full JATS article, including text, tables and captions. External supplementary files and original images were not reannotated or re-audited in this evidence channel.",
+    "reporting_status_scope": "Checklist codes assess what is reported in the cached full JATS article; this audit does not attribute its own new crosswalks or source hashes to the original authors.",
+    "audit_schema_version": "2.0.0"
+  },
+  "checklist_audit": [
+    {
+      "status": "partly_reported",
+      "deficiency_note": "数据因参与者同意和法律伦理限制不公开；论文身份与注册号可查，但无可下载版本化个体计数与哈希。",
+      "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/back[1]/notes[3]/p[1]",
+      "verbatim_anchor": "The data generated and analyzed during this study are not publicly available due to ethical and legal restrictions associated with participant consent and data protection",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/back[1]/notes[3]/p[1]"
+      },
+      "item_id": 1,
+      "item_name": "source_and_version"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "参与者妊娠终点与胎心/新生儿单位可区分；未公开患者、移植与胚胎的跨表标识。",
+      "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[4]/sec[5]/p[1]",
+      "verbatim_anchor": "The primary outcome was clinical pregnancy rate, defined as the presence of an intrauterine gestational sac with an embryonic pole demonstrating cardiac activity at 7",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[5]/p[1]"
+      },
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "给出随机、排除、再入组与效能/安全分析集人数；正文CONSORT图的完整节点及未到达各阶段细分不能从本表补全。",
+      "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[2]/p[1]",
+      "verbatim_anchor": "There were 290 eligible participants individually randomized between 24 April 2015 and 12 August 2022, 136 to testosterone and 154 to placebo (Figs. 1 and",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/p[1]"
+      },
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow"
+    },
+    {
+      "status": "reported",
+      "deficiency_note": "给出睾酮、安慰剂、剂量、按年龄/中心分层随机及盲法；按原始角色编码。",
+      "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[4]/sec[3]/p[1]",
+      "verbatim_anchor": "Potential participants were screened for eligibility, and consent was obtained at the pre-treatment visit. Randomization was performed on day 1 of the subsequent menstrual cycle.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[3]/p[1]"
+      },
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule"
+    },
+    {
+      "status": "reported",
+      "deficiency_note": "主结局定义为妊娠7周胎心；活产作为另一个终点。妊娠不能等同于移植后胚胎成功率。",
+      "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[4]/sec[5]/p[1]",
+      "verbatim_anchor": "The primary outcome was clinical pregnancy rate, defined as the presence of an intrauterine gestational sac with an embryonic pole demonstrating cardiac activity at 7",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[5]/p[1]"
+      },
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "胚胎和卵母细胞阶段记录为均值与SD；不可从均值反推出同队列整数N/M/B。",
+      "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[2]/p[3]/table-wrap[2]",
+      "verbatim_anchor": "Table 3Outcomes of ovarian stimulationOutcomeTestosterone(N = 134)Placebo(N = 154)Mean difference (95% CI)P valueDuration of stimulation — d11.5 ± 2.811.7 ± 2.2−0.18 (−0.88 to 0.52)0.61Total gonadotropin",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/p[3]/table-wrap[2]"
+      },
+      "item_id": 6,
+      "item_name": "two_stage_margins"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "明确未到达阶段者妊娠结局赋阴性、其他缺失不插补；未报告组归属失联的已知失败H。",
+      "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[4]/sec[7]/p[4]",
+      "verbatim_anchor": "Secondary outcomes were analyzed with the chi-square or Fisher exact tests if categorical (cycle cancellation due to poor ovarian response, cycles with embryo transfer, number",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[7]/p[4]"
+      },
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes"
+    },
+    {
+      "status": "not_applicable",
+      "deficiency_note": "效能分析组总数直接报告；没有需要分配的组归属失联失败集合，故不构造候选容量。",
+      "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[2]/p[3]/table-wrap[1]",
+      "verbatim_anchor": "Table 2Clinical outcomesOutcomeTestosterone (N = 134)Placebo (N = 154)Relative risk (95% CI)P ValuePrimary outcomeClinical pregnancy rate, No. (%)21 (15.7)23 (14.9)1.05 (0.61 to 1.81)0.86 IVF pregnancy20",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/p[3]/table-wrap[1]"
+      },
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "随机化按中心及年龄分层，但无中心×组别×结局整数表，不把年龄组或随机组冒充实验批次。",
+      "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[4]/sec[3]/p[1]",
+      "verbatim_anchor": "Potential participants were screened for eligibility, and consent was obtained at the pre-treatment visit. Randomization was performed on day 1 of the subsequent menstrual cycle.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[3]/p[1]"
+      },
+      "item_id": 9,
+      "item_name": "batch_and_clustering"
+    },
+    {
+      "status": "unreported",
+      "deficiency_note": "没有公开逐计数核对日志；本次新增Table 1/2年龄层分母差异记录，保留双边而不改源数。",
+      "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/back[1]/notes[3]/p[1]",
+      "verbatim_anchor": "The data generated and analyzed during this study are not publicly available due to ethical and legal restrictions associated with participant consent and data protection",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/back[1]/notes[3]/p[1]"
+      },
+      "item_id": 10,
+      "item_name": "source_reconciliation"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "对不同结局采用不同缺失处理，但未按成功/失败列未知基线或胚胎表型人数。",
+      "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[4]/sec[7]/p[4]",
+      "verbatim_anchor": "Secondary outcomes were analyzed with the chi-square or Fisher exact tests if categorical (cycle cancellation due to poor ovarian response, cycles with embryo transfer, number",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[7]/p[4]"
+      },
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness"
+    },
+    {
+      "status": "unreported",
+      "deficiency_note": "软件版本与传统分析已报告；无有限识别可行域、失败标签掩蔽输入或源计数回放入口。",
+      "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[4]/sec[7]/p[5]",
+      "verbatim_anchor": "Prespecified subgroup analyses were performed by age groups (<36, 36–39 and ≥40 years old). Analyses were performed with SPSS (Version 29.0.0.0, IBM Corporation) or R",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[7]/p[5]"
+      },
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification"
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": false,
+      "reason": "妊娠到活产是已定义的随访链，胚胎阶段表为均值；不把不同分析单位或已知嵌套结局作为无约束的非配对发育边缘。",
+      "execution_status": "not_applicable",
+      "unit": "embryo",
+      "strata": [],
+      "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[2]/p[3]/table-wrap[2]",
+      "verbatim_anchor": "Table 3Outcomes of ovarian stimulationOutcomeTestosterone(N = 134)Placebo(N = 154)Mean difference (95% CI)P valueDuration of stimulation — d11.5 ± 2.811.7 ± 2.2−0.18 (−0.88 to 0.52)0.61Total gonadotropin",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/p[3]/table-wrap[2]"
+      }
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "reason": "作者的结局赋值与失访/未达阶段处理不构成已知失败但组别失联的H；禁止将未移植或未知结局自动纳入B。",
+      "execution_status": "not_applicable",
+      "unit": "participant",
+      "endpoint": "Clinical pregnancy at 7 weeks",
+      "H_unlinked_known_failures": null,
+      "groups": [],
+      "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[4]/sec[7]/p[4]",
+      "verbatim_anchor": "Secondary outcomes were analyzed with the chi-square or Fisher exact tests if categorical (cycle cancellation due to poor ovarian response, cycles with embryo transfer, number",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[7]/p[4]"
+      }
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "reason": "公开正文允许同一年龄层标签下的两表核对；仅标记未解释的内部报告分母不一致，中心/期间分解缺输入。",
+      "execution_status": "ready",
+      "batch_variable": "trial site (site-specific endpoint integers unavailable)",
+      "batches_and_strata": [],
+      "source_discrepancies": [
+        {
+          "discrepancy_type": "internal_reporting",
+          "metric": "Testosterone arm age >=40 subgroup denominator",
+          "locations": "Table 1: >=40 age row; Table 2: >=40 clinical-pregnancy row",
+          "status": "unresolved",
+          "note": "两表组表头均为同一效能分析集。已核Methods年龄分层定义及两表脚注，未找到解释该年龄层分母变化的说明；无法判定原因或哪边应更正。未使用百分比推回人数。",
+          "value_a": {
+            "value": 58,
+            "label": "Table 1 baseline age >=40 count",
+            "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]",
+            "verbatim_anchor": "58 (43.3)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]"
+            }
+          },
+          "value_b": {
+            "value": 52,
+            "label": "Table 2 clinical-pregnancy age >=40 denominator",
+            "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[2]/p[3]/table-wrap[1]/table[1]/tbody[1]/tr[8]/td[2]",
+            "verbatim_anchor": "6/52 (10.3)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/p[3]/table-wrap[1]/table[1]/tbody[1]/tr[8]/td[2]"
+            }
+          },
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]",
+            "verbatim_anchor": "58 (43.3)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]"
+            }
+          },
+          "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[2]/p[3]/table-wrap[1]/table[1]/tbody[1]/tr[8]/td[2]",
+          "verbatim_anchor": "6/52 (10.3)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/p[3]/table-wrap[1]/table[1]/tbody[1]/tr[8]/td[2]"
+          }
+        }
+      ],
+      "submode_status": {
+        "source_reconciliation": "performed_within_cached_jats",
+        "batch_decomposition": "applicable_missing_inputs",
+        "leave_one_batch": "applicable_missing_inputs"
+      },
+      "source_reconciliation_status": "Internal published-table/text comparison only; original participant-level files not inspected.",
+      "reconciliation_records": [
+        {
+          "metric": "Clinical-outcome cohort and reported analysis unit",
+          "result": "cohort_headers_reviewed",
+          "comparison": "Efficacy and safety cohorts are distinct and not merged; the age-subgroup difference is kept separately below.",
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[2]/p[1]",
+            "verbatim_anchor": "There were 290 eligible participants individually randomized between 24 April 2015 and 12 August 2022, 136 to testosterone and 154 to placebo (Figs. 1 and",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/p[1]"
+            }
+          },
+          "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[2]/p[3]/table-wrap[1]",
+          "verbatim_anchor": "Table 2Clinical outcomesOutcomeTestosterone (N = 134)Placebo (N = 154)Relative risk (95% CI)P ValuePrimary outcomeClinical pregnancy rate, No. (%)21 (15.7)23 (14.9)1.05 (0.61 to 1.81)0.86 IVF pregnancy20",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/p[3]/table-wrap[1]"
+          }
+        }
+      ],
+      "reconciliation_scope": {
+        "evidence_channel": "body_jats_table_wrap",
+        "scope_note": "No raw workbook agreement is asserted. Batch/period inputs are not replaced by treatment-arm or age-group labels."
+      },
+      "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[2]/p[3]/table-wrap[1]",
+      "verbatim_anchor": "Table 2Clinical outcomesOutcomeTestosterone (N = 134)Placebo (N = 154)Relative risk (95% CI)P ValuePrimary outcomeClinical pregnancy rate, No. (%)21 (15.7)23 (14.9)1.05 (0.61 to 1.81)0.86 IVF pregnancy20",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/p[3]/table-wrap[1]"
+      }
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "reason": "原表主结局n/y可作为报告值转录，但正文对未达阶段赋阴性且有退出者；缺少逐组区分结构性无事件与实际未观测结局的充分记录，尚不认证为全部已知失败的D1完整基准。",
+      "execution_status": "applicable_missing_inputs",
+      "unit": "participant",
+      "submode": "D1_masking",
+      "D1_arms": [
+        {
+          "group_id": "1",
+          "group_label": "Testosterone",
+          "group_role": "intervention",
+          "n_total": 134,
+          "y_success": 21,
+          "unit": "participant",
+          "endpoint": "Clinical pregnancy at 7 weeks",
+          "cohort": "Published efficacy analysis, including spontaneous conceptions and predefined no-stage pregnancy coding",
+          "derived_from_pct": false,
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[2]/p[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]",
+              "verbatim_anchor": "Testosterone (N = 134)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[2]/p[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]"
+              }
+            }
+          ],
+          "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[2]/p[3]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]",
+          "verbatim_anchor": "21 (15.7)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/p[3]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]"
+          }
+        },
+        {
+          "group_id": "0",
+          "group_label": "Placebo",
+          "group_role": "control",
+          "n_total": 154,
+          "y_success": 23,
+          "unit": "participant",
+          "endpoint": "Clinical pregnancy at 7 weeks",
+          "cohort": "Published efficacy analysis, including spontaneous conceptions and predefined no-stage pregnancy coding",
+          "derived_from_pct": false,
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[2]/p[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[3]",
+              "verbatim_anchor": "Placebo (N = 154)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[2]/p[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[3]"
+              }
+            }
+          ],
+          "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[2]/p[3]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[3]",
+          "verbatim_anchor": "23 (14.9)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/p[3]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[3]"
+          }
+        }
+      ],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "null",
+      "benchmark_selection_reason": "Use the prespecified primary clinical-pregnancy endpoint, not the live-birth admission witness or a favorable subgroup.",
+      "benchmark_scope": "Selected comparison only; other contrasts were not exhaustively audited.",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "本次仅记录基准；所选终点并非已核验的正向作者主张，不能纳入正向主张坍塌比例。"
+      },
+      "D2_applicability_note": "未得到结局分层的未测表型人数；不把未公开个体表与实际未测表型混同。",
+      "missing_inputs": [
+        "Reconcile outcome ascertainment of withdrawn participants separately from structural no-event coding for participants who did not reach IVF stages; the public aggregate does not identify these categories per arm."
+      ],
+      "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[2]/p[3]/table-wrap[1]",
+      "verbatim_anchor": "Table 2Clinical outcomesOutcomeTestosterone (N = 134)Placebo (N = 154)Relative risk (95% CI)P ValuePrimary outcomeClinical pregnancy rate, No. (%)21 (15.7)23 (14.9)1.05 (0.61 to 1.81)0.86 IVF pregnancy20",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/p[3]/table-wrap[1]"
+      }
+    }
+  },
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "not_reported",
+      "note": "未报告结局已知但组身份遗失；不能因无公开个体ID推定H。",
+      "unit": "participant",
+      "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[2]/p[1]",
+      "verbatim_anchor": "There were 290 eligible participants individually randomized between 24 April 2015 and 12 August 2022, 136 to testosterone and 154 to placebo (Figs. 1 and",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/p[1]"
+      }
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "not_quantified_for_selected_endpoint",
+      "note": "区分未达阶段的结构性无事件与真正未观测随访；正文没有所选主结局的逐组未知结局直接人数。",
+      "unit": "participant",
+      "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[4]/sec[7]/p[4]",
+      "verbatim_anchor": "Secondary outcomes were analyzed with the chi-square or Fisher exact tests if categorical (cycle cancellation due to poor ovarian response, cycles with embryo transfer, number",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[7]/p[4]"
+      }
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "not_reported_as_complement",
+      "note": "移植到达人数已报告，未移植人数不以组总数减法填入本字段。",
+      "unit": "participant",
+      "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[2]/p[3]/table-wrap[1]/table[1]/tbody[1]/tr[11]",
+      "verbatim_anchor": "Reached embryo transfer, No. (%)67 (50.0)83 (53.2)0.94 (0.75 to 1.18)0.58",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/p[3]/table-wrap[1]/table[1]/tbody[1]/tr[11]"
+      }
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "handling_rule_reported_count_unreported",
+      "note": "未达IVF阶段按预设规则处理，但分阶段人数未直接以本表给出。",
+      "unit": "participant",
+      "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[4]/sec[7]/p[4]",
+      "verbatim_anchor": "Secondary outcomes were analyzed with the chi-square or Fisher exact tests if categorical (cycle cancellation due to poor ovarian response, cycles with embryo transfer, number",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[7]/p[4]"
+      }
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "some_assessments_missing_not_outcome_cross_tabulated",
+      "note": "部分多毛评分未完成与妊娠终点不同，不能移植为所选终点的未知表型人数。",
+      "unit": "participant",
+      "source_location": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml :: /article[1]/body[1]/sec[2]/p[5]/table-wrap[1]/table-wrap-foot[1]",
+      "verbatim_anchor": "Categorical outcomes compared using two-sided chi-square or Fisher exact test. Continuous outcomes compared using two-sided Student’s t test of Mann Whitney test. A two-sided P",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/p[5]/table-wrap[1]/table-wrap-foot[1]"
+      }
+    }
+  },
+  "human_verification_flags": [
+    "Table 1年龄≥40睾酮人数与Table 2同层分母不同；本审计不改为任意一边，需作者查源个体记录。",
+    "效能与安全分析集不同；所选临床妊娠包含自然妊娠，不能除以胚胎移植人数。",
+    "原文主结论为null；D1即使将来可执行也不可算作正向主张坍塌。"
+  ],
+  "count_evidence": [
+    {
+      "field": "/metadata/body_table_admission/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/p[3]/table-wrap[1]/table[1]/tbody[1]/tr[23]/td[2]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/metadata/body_table_admission/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/p[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]",
+      "pattern": "N = (\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/0/value_a/value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/0/value_b/value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/p[3]/table-wrap[1]/table[1]/tbody[1]/tr[8]/td[2]",
+      "pattern": "^\\d+/(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/p[3]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/p[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]",
+      "pattern": "N = (\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/p[3]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[3]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/ba3394b9535e6fca5e6143fe51071780921c2aff6206492194ab0ad3d3312ec3.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/p[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[3]",
+      "pattern": "N = (\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    }
+  ]
+}

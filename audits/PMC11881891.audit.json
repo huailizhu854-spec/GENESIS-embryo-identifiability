@@ -1,0 +1,579 @@
+{
+  "paper_id": "10.1126/sciadv.adt1763",
+  "metadata": {
+    "title": "Oxytocin induces embryonic diapause",
+    "journal": "Science Advances",
+    "year": 2025,
+    "species": "mouse",
+    "primary_claim_direction": "positive",
+    "primary_claim_verbatim": "Here, we show that oxytocin induces embryonic diapause in mice.",
+    "claim_direction_note": "positive表示作者支持催产素诱导胚胎滞育的主张；不表示所有结局率上升。D1另行明示PBS减OT的到时点体外扩展率方向。",
+    "source_location": "PMC11881891.1.xml; Abstract, first abstract; /article[1]/front[1]/article-meta[1]/abstract[1]",
+    "verbatim_anchor": "Here, we show that oxytocin induces embryonic diapause in mice.",
+    "source_evidence": {
+      "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/front[1]/article-meta[1]/abstract[1]"
+    },
+    "pmcid": "PMC11881891",
+    "audit_scope": "核查全文与Data S1全部工作表；四算子输入聚焦可直接读出整数的CD-1体外36小时终点，并保留其他实验的来源冲突和缺失分母。未重标注影像。",
+    "source_files": [
+      {
+        "role": "article_fulltext",
+        "sha256": "28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a",
+        "pmc_version": 1,
+        "path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml"
+      },
+      {
+        "role": "numeric_source_data",
+        "sha256": "0764b0284ecedd106b3ec6ec63928b04ad8b12f7220efedfe26030dc74b9c121",
+        "original_filename": "adt1763_data_s1.xlsx",
+        "path": "downloads_run/objects/0764b0284ecedd106b3ec6ec63928b04ad8b12f7220efedfe26030dc74b9c121.xlsx"
+      }
+    ],
+    "audit_mapping_version": "1.0.1",
+    "unit_separation": "Fig.4为培养胚胎；Fig.2及Fig.5E为母鼠；Fig.5K为每受体的胚胎恢复百分比。三者不合并分母。",
+    "in_original_methodology_paper": false,
+    "attachment_delivery_v2": {
+      "inventory": "additional_attachments/attachments_inventory.json",
+      "coverage_report": "additional_attachments/ATTACHMENT_COVERAGE_v2.md",
+      "audit_scope_recorded_in_v1": true,
+      "note": "audit_scope及既有reconciliation_scope描述保留v1实际审计覆盖。v2补充PDF交付及目录定位见附件库存；本次未以新附件重做清单编码、计数提取或分歧裁决。source_files仍列原计数审计使用的XML/XLSX。"
+    },
+    "evidence_channel": "supplement_xlsx_csv",
+    "evidence_channel_scope": "Admission route of the original pilot. Per-field source_evidence continues to distinguish JATS text, XLSX cells and other source formats; this annotation does not reclassify source counts."
+  },
+  "checklist_audit": [
+    {
+      "item_id": 1,
+      "item_name": "source_and_version",
+      "status": "partly_reported",
+      "source_location": "PMC11881891.1.xml; Data and materials availability; /article[1]/back[1]/ack[1]/sec[4]/p[1]",
+      "verbatim_anchor": "All data needed to evaluate the conclusions in the paper are present in the paper and/or the Supplementary Materials.",
+      "source_evidence": {
+        "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/back[1]/ack[1]/sec[4]/p[1]"
+      },
+      "deficiency_note": "DOI、原始Data S1及其对应图号可定位；论文未给出工作簿哈希、分析代码版本或完整提取清单。本审计另存下载哈希，不将其算作原文报告。"
+    },
+    {
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage",
+      "status": "partly_reported",
+      "source_location": "PMC11881891.1.xml; Methods, Embryo transfer; /article[1]/body[1]/sec[4]/sec[16]/p[1]",
+      "verbatim_anchor": "Embryos of only one genotype were transferred into a single surrogate female.",
+      "source_evidence": {
+        "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[16]/p[1]"
+      },
+      "deficiency_note": "胚胎与受体明确区分，体外实验分母为胚胎；Fig.5K只公开每受体百分比，没有胚胎-移植-受体键及原始分子分母。"
+    },
+    {
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow",
+      "status": "partly_reported",
+      "source_location": "PMC11881891.1.xml; Methods, Blastocyst drug treatments in vitro, final sentence; /article[1]/body[1]/sec[4]/sec[13]/p[1]",
+      "verbatim_anchor": "and that had poor viability (never implanted and appeared necrotic) were excluded.",
+      "source_evidence": {
+        "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[13]/p[1]"
+      },
+      "deficiency_note": "明确排除了未孵出或低活力胚胎，但未按组列出排除数量、培养起始总数和候选流转。因此已纳入胚胎终点不能外推到最初全部培养胚胎。"
+    },
+    {
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule",
+      "status": "reported",
+      "source_location": "PMC11881891.1.xml; Methods, Blastocyst drug treatments in vitro; /article[1]/body[1]/sec[4]/sec[13]/p[1]",
+      "verbatim_anchor": "Blastocysts were treated with 1 or 10 μM oxytocin (Tocris) or PBS (vehicle);",
+      "source_evidence": {
+        "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[13]/p[1]"
+      },
+      "deficiency_note": "药物、剂量、载体、基因型和体外扩展判据有定义；保留原文将两剂量合并的规则，不与受体基因型比较合并。"
+    },
+    {
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window",
+      "status": "reported",
+      "source_location": "PMC11881891.1.xml; Fig.4 caption, panels C-F; /article[1]/body[1]/sec[2]/sec[3]/sec[2]/fig[1]/caption[1]/p[1]",
+      "verbatim_anchor": "E3.5 blastocysts were imaged every 12 hours for 4 to 5 days",
+      "source_evidence": {
+        "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/sec[2]/fig[1]/caption[1]/p[1]"
+      },
+      "deficiency_note": "体外终点为滋养外胚层扩展，不是体内着床或活产；胚胎移植另以E7.5恢复为终点。"
+    },
+    {
+      "item_id": 6,
+      "item_name": "two_stage_margins",
+      "status": "not_applicable",
+      "source_location": "PMC11881891.1.xml; Fig.4 caption, panels C-F; /article[1]/body[1]/sec[2]/sec[3]/sec[2]/fig[1]/caption[1]/p[1]",
+      "verbatim_anchor": "All embryos scored here implanted by 5 days.",
+      "source_evidence": {
+        "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/sec[2]/fig[1]/caption[1]/p[1]"
+      },
+      "deficiency_note": "Fig.4是同一纳入队列单一扩展事件的累计时间序列。早时点计数嵌套于晚时点计数，不是母版A所针对的未知两阶段重叠；未构造虚假的未配对阶段输入。"
+    },
+    {
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes",
+      "status": "partly_reported",
+      "source_location": "PMC11881891.1.xml; Methods, Embryo transfer; /article[1]/body[1]/sec[4]/sec[16]/p[1]",
+      "verbatim_anchor": "The number of embryos transferred was noted.",
+      "source_evidence": {
+        "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[16]/p[1]"
+      },
+      "deficiency_note": "文中称记录了移植胚胎数，但公开Fig.5K工作表只含百分比；未报告已知失败且组别身份失联的事件集合。不将未恢复、未移植或未达培养时点当作该类事件。"
+    },
+    {
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals",
+      "status": "partly_reported",
+      "source_location": "PMC11881891.1.xml; Fig.4C caption, 36-hour endpoint; /article[1]/body[1]/sec[2]/sec[3]/sec[2]/fig[1]/caption[1]/p[1]",
+      "verbatim_anchor": "16 of 33 OT-treated versus 26 of 31 PBS-treated CD-1 blastocysts implanted",
+      "source_evidence": {
+        "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/sec[2]/fig[1]/caption[1]/p[1]"
+      },
+      "deficiency_note": "所示体外两组纳入总数和成功数有直接整数；被排除候选的组别容量及Fig.5每受体移植分母未提供。"
+    },
+    {
+      "item_id": 9,
+      "item_name": "batch_and_clustering",
+      "status": "partly_reported",
+      "source_location": "PMC11881891.1.xml; Methods, Animal husbandry, second paragraph; /article[1]/body[1]/sec[4]/sec[1]/p[2]",
+      "verbatim_anchor": "we pooled data from C57BL/6 (Charles River), C57BL/6 Albino, and C57BL/6J (Jackson) strains",
+      "source_evidence": {
+        "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[1]/p[2]"
+      },
+      "deficiency_note": "报告品系汇总及受体层级；Data S1中Js/Jy标签未建立日期、母鼠、窝或操作者键的明确对应，且对照不具有所有列标签的共同支持。不能自行把这些列定义为可互换批次。"
+    },
+    {
+      "item_id": 10,
+      "item_name": "source_reconciliation",
+      "status": "partly_reported",
+      "source_location": "PMC11881891.1.xml; Results, Patterned oxytocin stimulation can induce diapause, Fig.2J discussion; /article[1]/body[1]/sec[2]/sec[2]/p[5]",
+      "verbatim_anchor": "N = 4/6 saline-injected dams with normal pregnancy progression",
+      "source_evidence": {
+        "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[5]"
+      },
+      "deficiency_note": "正文和Fig.2J记载对照4/6，Data S1相应B4=6、E4=N=6，但A1表头写% of dams，不能直接确认该单元格是计数。另有Fig.1E首次窝数的正文/图注不一致。保留双方原值及表头歧义，未选择一方修正。"
+    },
+    {
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness",
+      "status": "partly_reported",
+      "source_location": "PMC11881891.1.xml; Methods, Blastocyst drug treatments in vitro; /article[1]/body[1]/sec[4]/sec[13]/p[1]",
+      "verbatim_anchor": "and that had poor viability (never implanted and appeared necrotic) were excluded.",
+      "source_evidence": {
+        "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[13]/p[1]"
+      },
+      "deficiency_note": "已纳入胚胎有处理组与到时点结局汇总；未按结局交叉报告未评分表型和被排除胚胎的表型/组别。因此不构造Currie式D2计数。"
+    },
+    {
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification",
+      "status": "partly_reported",
+      "source_location": "PMC11881891.1.xml; Methods, Statistics and data visualization; /article[1]/body[1]/sec[4]/sec[17]/p[1]",
+      "verbatim_anchor": "All statistics and graphs were generated with GraphPad Prism.",
+      "source_evidence": {
+        "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[17]/p[1]"
+      },
+      "deficiency_note": "公开工作簿有部分计算公式且统计方法可查；缺少软件版本、完整可执行分析入口及排除记录。不能把本次新增审计代码视为原研究已报告。"
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": false,
+      "unit": "embryo",
+      "strata": [],
+      "execution_status": "not_applicable",
+      "reason": "本例报告的是同一扩展事件在连续时点的累计发生数，已知时间嵌套；未报告需要Fréchet重叠补全的两类未配对发育阶段边缘。",
+      "source_location": "PMC11881891.1.xml; Fig.4 caption, panels C-F; /article[1]/body[1]/sec[2]/sec[3]/sec[2]/fig[1]/caption[1]/p[1]",
+      "verbatim_anchor": "All embryos scored here implanted by 5 days.",
+      "source_evidence": {
+        "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/sec[2]/fig[1]/caption[1]/p[1]"
+      }
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "unit": null,
+      "endpoint": "未定义已知失败但组别失联的移植队列",
+      "H_unlinked_known_failures": null,
+      "groups": [],
+      "execution_status": "not_applicable",
+      "reason": "没有报告母版B所需的已知失败且身份失联集合。Fig.5的百分比缺少原始移植分母，不能将该缺口改写为H，也不能填H=0。",
+      "source_location": "PMC11881891.1.xml; Methods, Embryo transfer; /article[1]/body[1]/sec[4]/sec[16]/p[1]",
+      "verbatim_anchor": "The number of embryos transferred was noted.",
+      "source_evidence": {
+        "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[16]/p[1]"
+      }
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "unit": "dam for Fig.2J; litter for Fig.1E",
+      "batch_variable": null,
+      "batches_and_strata": [],
+      "execution_status": "applicable_missing_inputs",
+      "reason": "来源核对可执行且已发现冲突；母版C的两时期×分层联合计数与批次定义没有建立，故不能执行完整Kitagawa/留批次分析。",
+      "missing_inputs": [
+        "明确定义的比较时期和批次变量",
+        "共同分层的结局分子与分母",
+        "相应候选容量和如适用的已知失联失败总数"
+      ],
+      "source_reconciliation_status": "performed_with_unresolved_discrepancies",
+      "source_location": "PMC11881891.1.xml; Results, Fig.2J discussion; /article[1]/body[1]/sec[2]/sec[2]/p[5]",
+      "verbatim_anchor": "N = 4/6 saline-injected dams with normal pregnancy progression",
+      "source_evidence": {
+        "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[5]"
+      },
+      "source_discrepancies": [
+        {
+          "metric": "Fig.2J saline-control dams with normal pregnancy",
+          "unit": "dam in text/caption; table cell unit unresolved",
+          "figure_value": "4/6",
+          "table_value": "B4=6; E4=N=6; A1=% of dams; B2=Implanted",
+          "locations": "JATS Fig.2 caption panel J and Results versus Data S1 'Fig 2 OT or DREADDs' B4 and E4",
+          "status": "unresolved_no_silent_correction",
+          "header_ambiguity_note": "若B4解释为计数则对应6/6，但A1原样写% of dams。这里只记录直接单元格值与标注的N，不确认计数读法，也不将其输入结局率算子。",
+          "source_location": "PMC11881891.1.xml; Fig.2 caption, panel J; /article[1]/body[1]/sec[2]/sec[2]/fig[1]/caption[1]/p[1]",
+          "verbatim_anchor": "four of six wild-types with normal pregnancies receiving saline injections i.p.",
+          "source_evidence": {
+            "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/fig[1]/caption[1]/p[1]"
+          },
+          "evidence_sides": [
+            {
+              "source_location": "PMC11881891.1.xml; Results, Fig.2J discussion; /article[1]/body[1]/sec[2]/sec[2]/p[5]",
+              "verbatim_anchor": "N = 4/6 saline-injected dams with normal pregnancy progression",
+              "source_evidence": {
+                "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[5]"
+              }
+            },
+            {
+              "source_location": "adt1763_data_s1.xlsx; worksheet 'Fig 2 OT or DREADDs'; A4:E4",
+              "verbatim_anchor": "Control | 6 | 0 | 0 | N=6",
+              "source_evidence": {
+                "source_path": "downloads_run/objects/0764b0284ecedd106b3ec6ec63928b04ad8b12f7220efedfe26030dc74b9c121.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig 2 OT or DREADDs",
+                "cell_range": "A4:E4"
+              }
+            },
+            {
+              "source_location": "adt1763_data_s1.xlsx; worksheet 'Fig 2 OT or DREADDs'; A1:E2",
+              "verbatim_anchor": "% of dams",
+              "source_evidence": {
+                "source_path": "downloads_run/objects/0764b0284ecedd106b3ec6ec63928b04ad8b12f7220efedfe26030dc74b9c121.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig 2 OT or DREADDs",
+                "cell_range": "A1:E2"
+              }
+            }
+          ],
+          "figure_success_count": 4,
+          "figure_denominator": 6,
+          "table_cell_value": 6,
+          "table_denominator": 6,
+          "discrepancy_type": "source_vs_text"
+        },
+        {
+          "metric": "First-litter count for genotype comparison in Fig.1E",
+          "unit": "litter",
+          "figure_value": "Fig.1E caption N=10",
+          "text_value": "Results text N=7",
+          "locations": "JATS Fig.1E caption versus first Results subsection; related observations in Data S1 'Fig 1 OXTR Het Geno' A3:E12",
+          "status": "unresolved_text_figure_disagreement",
+          "figure_litter_count": 10,
+          "text_litter_count": 7,
+          "source_location": "PMC11881891.1.xml; Fig.1 caption, panel E, first litter; /article[1]/body[1]/sec[2]/sec[1]/fig[1]/caption[1]/p[1]",
+          "verbatim_anchor": "N = 10 litters, 67 pups",
+          "source_evidence": {
+            "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[1]/fig[1]/caption[1]/p[1]"
+          },
+          "evidence_sides": [
+            {
+              "source_location": "PMC11881891.1.xml; Results, Fewer OXTR KO pups are born in litters that experienced diapause; /article[1]/body[1]/sec[2]/sec[1]/sec[1]/p[1]",
+              "verbatim_anchor": "N = 7 litters, 67 pups",
+              "source_evidence": {
+                "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[2]/sec[1]/sec[1]/p[1]"
+              }
+            },
+            {
+              "source_location": "adt1763_data_s1.xlsx; worksheet 'Fig 1 OXTR Het Geno'; A2:E3",
+              "verbatim_anchor": "1st Litter | WT | HET | KO | Total",
+              "source_evidence": {
+                "source_path": "downloads_run/objects/0764b0284ecedd106b3ec6ec63928b04ad8b12f7220efedfe26030dc74b9c121.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig 1 OXTR Het Geno",
+                "cell_range": "A2:E3"
+              }
+            }
+          ],
+          "table_row_range": "A3:E12",
+          "note": "本记录比较正文与图注直接报告的整数。工作表A3:E12仅为相关逐窝记录定位；没有将行数计数冒充原文报告的分母，也未据此改写正文。",
+          "discrepancy_type": "internal_reporting"
+        }
+      ]
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "execution_status": "ready",
+      "unit": "embryo",
+      "submode": "D1_masking",
+      "D1_arms": [
+        {
+          "group_id": "1",
+          "unit": "embryo",
+          "n_total": 31,
+          "y_success": 26,
+          "derived_from_pct": false,
+          "source_location": "PMC11881891.1.xml; Fig.4C caption, 36-hour endpoint; /article[1]/body[1]/sec[2]/sec[3]/sec[2]/fig[1]/caption[1]/p[1]",
+          "verbatim_anchor": "16 of 33 OT-treated versus 26 of 31 PBS-treated CD-1 blastocysts implanted",
+          "source_evidence": {
+            "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[3]/sec[2]/fig[1]/caption[1]/p[1]"
+          },
+          "group_label": "PBS vehicle",
+          "group_role": "control"
+        },
+        {
+          "group_id": "0",
+          "unit": "embryo",
+          "n_total": 33,
+          "y_success": 16,
+          "derived_from_pct": false,
+          "source_location": "PMC11881891.1.xml; Fig.4C caption, 36-hour endpoint; /article[1]/body[1]/sec[2]/sec[3]/sec[2]/fig[1]/caption[1]/p[1]",
+          "verbatim_anchor": "16 of 33 OT-treated versus 26 of 31 PBS-treated CD-1 blastocysts implanted",
+          "source_evidence": {
+            "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[3]/sec[2]/fig[1]/caption[1]/p[1]"
+          },
+          "group_label": "Oxytocin 1 or 10 micromolar, pooled as reported",
+          "group_role": "intervention"
+        }
+      ],
+      "reason": "Fig.4C直接给出同一CD-1培养比较的完整已纳入两臂整数，可在固定36小时二元终点上执行母版D1的合成标签掩蔽。D2的结局分层未知表型计数没有报告。",
+      "endpoint": "体外培养开始后36小时发生滋养外胚层扩展；非体内着床、非活产",
+      "contrast": "PBS minus oxytocin in the proportion with expansion by 36 hours",
+      "selection_scope": "仅限作者已纳入分析的培养胚胎；已排除的未孵出/低活力胚胎不在这两组分母中。",
+      "masking_interpretation": "标签掩蔽是审计者的合成压力测试。到36小时未扩展是该时点的已知阴性/stage_not_reached，不等于胚胎死亡或移植失败。",
+      "original_group_totals_visible_only_to_generator": true,
+      "source_location": "PMC11881891.1.xml; Fig.4C caption, 36-hour endpoint; /article[1]/body[1]/sec[2]/sec[3]/sec[2]/fig[1]/caption[1]/p[1]",
+      "verbatim_anchor": "16 of 33 OT-treated versus 26 of 31 PBS-treated CD-1 blastocysts implanted",
+      "source_evidence": {
+        "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/sec[2]/fig[1]/caption[1]/p[1]"
+      },
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "D2_reason": "没有按结局分层的已知/未知胚胎表型计数；药物组别不冒充Currie式不完全测量的表型。",
+      "primary_claim_direction": "positive",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": true,
+        "reason": "汇总正向主张丧失方向识别的比例时，必须先按原文primary_claim_direction过滤；D1基准率差为正不能替代该过滤。是否与作者主张使用同一结局和方向仍须独立判断。"
+      }
+    }
+  },
+  "missingness_states": {
+    "unknown_linkage": {
+      "source_location": "PMC11881891.1.xml; Methods, Embryo transfer; /article[1]/body[1]/sec[4]/sec[16]/p[1]",
+      "verbatim_anchor": "Embryos of only one genotype were transferred into a single surrogate female.",
+      "source_evidence": {
+        "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[16]/p[1]"
+      },
+      "count": null,
+      "note": "未报告组别身份失联的已知失败集合；Fig.5个体移植键未公开，不据此推定H或H=0。\n\n已提供全文XML、其表格和图注以及Data S1全部工作表；未取得的其他附件不在否定性结论覆盖范围内。摘录是相关语境定位，不能单凭该句证明某类记录真实不存在。",
+      "status": "not_reported_in_checked_scope"
+    },
+    "unknown_outcome": {
+      "source_location": "PMC11881891.1.xml; Methods, Blastocyst drug treatments in vitro; /article[1]/body[1]/sec[4]/sec[13]/p[1]",
+      "verbatim_anchor": "and that had poor viability (never implanted and appeared necrotic) were excluded.",
+      "source_evidence": {
+        "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[13]/p[1]"
+      },
+      "count": null,
+      "note": "核查范围内未报告未知结局数量；不将到36小时未扩展或排除的低活力胚胎混同为结局未知。\n\n已提供全文XML、其表格和图注以及Data S1全部工作表；未取得的其他附件不在否定性结论覆盖范围内。摘录是相关语境定位，不能单凭该句证明某类记录真实不存在。",
+      "status": "not_reported_in_checked_scope"
+    },
+    "not_transferred": {
+      "source_location": "PMC11881891.1.xml; Methods, Embryo transfer; /article[1]/body[1]/sec[4]/sec[16]/p[1]",
+      "verbatim_anchor": "The number of embryos transferred was noted.",
+      "source_evidence": {
+        "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[16]/p[1]"
+      },
+      "count": null,
+      "note": "Fig.4是独立体外培养实验，不是Fig.5移植失败；核查范围内未给出Fig.5候选未移植数。\n\n已提供全文XML、其表格和图注以及Data S1全部工作表；未取得的其他附件不在否定性结论覆盖范围内。摘录是相关语境定位，不能单凭该句证明某类记录真实不存在。",
+      "status": "not_reported_in_checked_scope"
+    },
+    "stage_not_reached": {
+      "source_location": "PMC11881891.1.xml; Fig.4 caption, panels C-F; /article[1]/body[1]/sec[2]/sec[3]/sec[2]/fig[1]/caption[1]/p[1]",
+      "verbatim_anchor": "All embryos scored here implanted by 5 days.",
+      "source_evidence": {
+        "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/sec[2]/fig[1]/caption[1]/p[1]"
+      },
+      "count": null,
+      "note": "36小时未扩展属于该时点未达阶段；原文称已计分胚胎最终均扩展，不能称死亡。\n\n已提供全文XML、其表格和图注以及Data S1全部工作表；未取得的其他附件不在否定性结论覆盖范围内。摘录是相关语境定位，不能单凭该句证明某类记录真实不存在。",
+      "status": "distinct_fixed_time_endpoint_negative"
+    },
+    "phenotype_unmeasured": {
+      "source_location": "PMC11881891.1.xml; Methods, Blastocyst drug treatments in vitro; /article[1]/body[1]/sec[4]/sec[13]/p[1]",
+      "verbatim_anchor": "Images were analyzed with ImageJ and time to implantation from treatment onset was recorded.",
+      "source_evidence": {
+        "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[13]/p[1]"
+      },
+      "count": null,
+      "note": "核查范围内未提供按结局分层的未测表型计数；不能填零或将其等同结局未知。\n\n已提供全文XML、其表格和图注以及Data S1全部工作表；未取得的其他附件不在否定性结论覆盖范围内。摘录是相关语境定位，不能单凭该句证明某类记录真实不存在。",
+      "status": "not_reported_in_checked_scope"
+    }
+  },
+  "human_verification_flags": [
+    "请核对Data S1 'Fig 2 OT or DREADDs' A1=% of dams、B4=6、E4=N=6与正文及Fig.2J的4/6：先确认单元格单位，再确认计数；本审计保留原值及歧义，不据此合并或纠正。",
+    "请索取'Fig 5 KO ET'每受体实际移植数、恢复数与受体键。现有百分比及其均值不足以恢复精确胚胎分母，不能反推取整。",
+    "请补充体外培养按组的初始胚胎数、排除数及排除原因；当前D1仅对已纳入胚胎的36小时终点做合成标签掩蔽，不代表实际存在失联失败。"
+  ],
+  "count_evidence": [
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/0/figure_success_count",
+      "mode": "literal_regex",
+      "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[5]",
+      "pattern": "N = (\\d+)/(\\d+) saline-injected dams",
+      "group": 1
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/0/figure_denominator",
+      "mode": "literal_regex",
+      "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[5]",
+      "pattern": "N = (\\d+)/(\\d+) saline-injected dams",
+      "group": 2
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/0/table_cell_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_run/objects/0764b0284ecedd106b3ec6ec63928b04ad8b12f7220efedfe26030dc74b9c121.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig 2 OT or DREADDs",
+      "cell": "B4",
+      "group": null
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/0/table_denominator",
+      "mode": "literal_regex",
+      "source_path": "downloads_run/objects/0764b0284ecedd106b3ec6ec63928b04ad8b12f7220efedfe26030dc74b9c121.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig 2 OT or DREADDs",
+      "cell_range": "E4",
+      "pattern": "N=(\\d+)",
+      "group": 1
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/1/figure_litter_count",
+      "mode": "literal_regex",
+      "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[1]/fig[1]/caption[1]/p[1]",
+      "pattern": "N = (\\d+) litters, 67 pups",
+      "group": 1
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/1/text_litter_count",
+      "mode": "literal_regex",
+      "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[1]/sec[1]/p[1]",
+      "pattern": "N = (\\d+) litters, 67 pups",
+      "group": 1
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[3]/sec[2]/fig[1]/caption[1]/p[1]",
+      "pattern": "By 36 hours, (\\d+) of (\\d+) OT-treated versus (\\d+) of (\\d+) PBS-treated",
+      "group": 4
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[3]/sec[2]/fig[1]/caption[1]/p[1]",
+      "pattern": "By 36 hours, (\\d+) of (\\d+) OT-treated versus (\\d+) of (\\d+) PBS-treated",
+      "group": 3
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[3]/sec[2]/fig[1]/caption[1]/p[1]",
+      "pattern": "By 36 hours, (\\d+) of (\\d+) OT-treated versus (\\d+) of (\\d+) PBS-treated",
+      "group": 2
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_run/objects/28836021c4d42027fefddd0fc5447fb9aa8bb497cfd97cb5865c9a5b156ccd5a.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[3]/sec[2]/fig[1]/caption[1]/p[1]",
+      "pattern": "By 36 hours, (\\d+) of (\\d+) OT-treated versus (\\d+) of (\\d+) PBS-treated",
+      "group": 1
+    }
+  ]
+}

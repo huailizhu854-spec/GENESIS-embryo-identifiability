@@ -1,0 +1,73 @@
+{
+  "Fig1": {
+    "caption_text": "**Figure 1 | Evidence channels, audit denominator and operator scope.** The assigned evidence-availability registry contains 53 distinct candidates: 30 from numerical XLSX/CSV attachments and 23 from qualified JATS body tables. All 53 formal audits are complete (51 external papers and 2 papers also used in the original methodology); pending audits=0. The screening account in Methods gives the disposition of papers outside the candidate registry. The channels retain separate evidence provenance. The conceptual operator panel follows a 12-item reporting assessment and does not imply that every audited paper supports every operator. Unknown biological counts are not replaced by zero. Counts and source JSON pointers are in Fig1_values.csv; source identity and scope are in Fig1_contract.json.",
+    "contract_json": "Figures/Fig1_contract.json",
+    "sources": [
+      {
+        "path": "reports/corpus_summary_round3.json",
+        "sha256": "a0aa5db0b5c40541f7a73e3ff849355406059c70f512415ed895db7c0b799fce"
+      }
+    ],
+    "values_csv": "Figures/Fig1_values.csv"
+  },
+  "Fig2": {
+    "caption_text": "**Figure 2 | Executable inputs and reporting coverage in 53 completed audits.** (a) Numerical execution counts are A=3, B=0, C batch decomposition=2, D1=27 and D2=0. Numerical C comprises 1 confirmed complete-table calculation (PMC13168238) and 1 conditional descriptive decomposition (PMC13065755), whose training split is unresolved. Source comparison is available or performed in a scope-qualified 48 audits; that count is not added to the numerical C count. D1 has 31 pairs of integer arm totals, but 4 incomplete benchmark cases are withheld. The original positive-primary-claim rule is met by 3 benchmarks: 2 are included and 1 is conditionally calculated but held out by a transparent post hoc source-quality rule because its denominator is unresolved. (b) The 12 reporting items are displayed by their recorded coding status. Each row has denominator 53; status counts are descriptive audit tallies, not estimates of the prevalence of scientific error or bias. The non-probability evidence-availability corpus and pending independent human double coding limit generalization. Exact status counts, source pointers and normalization scope are exported in Fig2_values.csv and Fig2_contract.json.",
+    "contract_json": "Figures/Fig2_contract.json",
+    "sources": [
+      {
+        "path": "reports/corpus_summary_round3.json",
+        "sha256": "a0aa5db0b5c40541f7a73e3ff849355406059c70f512415ed895db7c0b799fce"
+      }
+    ],
+    "values_csv": "Figures/Fig2_values.csv"
+  },
+  "Fig3": {
+    "caption_text": "**Figure 3 | Identification and reporting information in separate reconstructed cohorts.** Historical worked-example reconstructions are reported separately from the formal-audit execution inventory in Figure 2; their outputs are not added to that inventory. (a) Exact marginal bounds from the Shibasaki case, the BZW1 study (PMC9636173), and the BAP1 study (PMC13153255); omission envelopes are shown only where separately computed. The BAP1 contrast is mzKO minus CTR and joins 72-h morula-status and 96-h blastocyst-status snapshots of the same cohort without individual pairing. These are snapshot margins, not cumulative attainment counts or a new developmental-mechanism claim. In PMC13153255, Fig. 4r reports each genotype (CTR N=26, mzKO N=39) as a single pooled IVF time-course without separate replicate-experiment rows; a leave-one-experiment-out envelope is therefore undefined and only the exact pooled bound is plotted. All bounds are conditional on the supplied margins. (b) Mashiko has 65 feasible allocations of 10 known failures; gray shows the unrestricted hull [−13.33, 43.33] pp and vertical orange segments show the conditional hull after revealing the group-1 subtotal. The guaranteed minimum width reduction is 40.00 pp. (c) Within-stratum, composition and total rate components from the Mashiko scenario union are separate from one confirmed external complete-table calculation (PMC13168238) and one conditional descriptive calculation (PMC13065755). Mashiko uses focal-transfer attempts and focal-pup recovery at E18.5; PMC13168238 uses fresh-transfer PPS participants and live birth. PMC13065755 compares clinical pregnancy at 30 days after single-embryo transfer as prospective validation minus outcome-balanced retrospective training, across metabolic-score strata. Open squares denote a conditional decomposition because the training split is unresolved. The decomposition is descriptive, conditional on the printed Source Data, and cannot be interpreted as a causal or biological batch effect; Methods reports 34/27 training outcomes whereas Source Data reports 33/28, and that discrepancy remains unresolved. Components share a joint allocation and their separate extrema must not be added. (d) Currie selected-human-transfer heartbeat outcomes at seven weeks are evaluated under three explicitly different phenotype rules. Each interval is an identification bound, without a sampling confidence level. Sources and exact rational endpoints are recorded in Fig3_values.csv and Fig3_contract.json. Historical XLSX sources were parsed directly; Mashiko also retains source-annotated text/figure inputs described in the provenance record. No PDF-transcription-only D1 case is plotted here.",
+    "contract_json": "Figures/Fig3_contract.json",
+    "sources": [
+      {
+        "path": "reports/all_audits_solver_results.json",
+        "sha256": "f56230934d11ffa1969a934accada0539a92b607c0b191a05d7dbce1f43f71c0"
+      },
+      {
+        "path": "audits/PMC13153255.audit.json",
+        "sha256": "9e54272f5a0e466215ef22636339a4fafdd189bfae31e66f68528187471a6d5d"
+      },
+      {
+        "path": "reports/historical_5_cases_recalculation.json",
+        "sha256": "d0abc92dfe9069e4a477e2e7880980f47c8e750691c4c8a8793c8b028d67cb6c"
+      },
+      {
+        "path": "audits/PMC13065755.audit.json",
+        "sha256": "9b7cddfbd0f1873d7a7fb262563be49164b9b9107ce0bf4e6dbb81a85948db9a"
+      }
+    ],
+    "values_csv": "Figures/Fig3_values.csv"
+  },
+  "Fig4": {
+    "caption_text": "**Figure 4 | Positive-claim masking thresholds and selection sensitivity.** Panels (a,b) distinguish the first loss of direction identification ($\\kappa_{\\mathrm{id}}$) from strict reversal in the linked-only comparison ($\\kappa_{\\mathrm{link}}$). PMC9527461: $\\kappa_{\\mathrm{id}}$=43, $\\kappa_{\\mathrm{link}}$=73, 30,107 generator patterns; minimum feasible $\\Gamma$=3289/3200; unrestricted lower endpoint=-2700/14443 pp; PMC12769442: $\\kappa_{\\mathrm{id}}$=816, $\\kappa_{\\mathrm{link}}$=1,164, 34,435,968 generator patterns; minimum feasible $\\Gamma$=224405/224083; unrestricted lower endpoint=-31550/33647213 pp. Panels (c,d) show exact lower and upper bounds only at the evaluated $\\Gamma$ values, anchored to linked failures $\\ell_g - y_g$. The gray $\\Gamma=1$ column has no feasible integer allocation and is not a zero effect. The unrestricted endpoint $\\Gamma=\\infty$ is an explicit release of the finite-ratio restriction, not a finite parameter value. Rate units are per participant for PMC9527461 and per fresh IVF/ICSI cycle for PMC12769442; they are not pooled. PMC12828018 also meets the original positive-claim rule: its literal 55/108 versus 63/198 counts give conditional $\\kappa_{\\mathrm{id}}$=35 and $\\kappa_{\\mathrm{link}}$=75. It is held out of the confirmed summary by a post hoc source-quality rule because the printed denominator/rate definition remains unresolved; the calculation does not resolve that discrepancy. The masks are synthetic and neither observed missingness nor an empirical collapse prevalence is estimated. Exact counts, rational bounds, scope and source pointers accompany this figure in its numerical table and contract.",
+    "contract_json": "Figures/Fig4_contract.json",
+    "sources": [
+      {
+        "path": "reports/d1_benchmarks_exact_results.json",
+        "sha256": "86b9a0304dd69ce61e4c53dedcb09879f8e1dcbcebc9108dd01056402673e5fc"
+      },
+      {
+        "path": "Data/M6_D1_benchmarks_all.json",
+        "sha256": "e791d5b6a20384be6e8f055562be28a6579c4b1ba8b8a3de91b6c11516365729"
+      }
+    ],
+    "values_csv": "Figures/Fig4_values.csv"
+  },
+  "Fig5": {
+    "caption_text": "**Figure 5 | Measured computational cost with a clearly bounded optimization scope.** The archived benchmark measurements were retained without rerunning timings during manuscript assembly. The synthetic fixture has $N=10,000$ completed units and $K=10$ strata. (a) Full allocation-union computation at $H=20$: exact dynamic programming median 333.684 ms; numerical MILP median 197.265 ms. The six exact objective extrema agree on this fixture. (b) At H=500, only the fixed U1=U0=250 slice was timed: dense and sparse two-solve medians are 8299.633 and 8062.466 ms. (c) Dense and sparse matrix storage is 2,496,960 and 1,028,164 bytes; this is not process peak RSS. (d) Median matrix assembly times are 8.354 and 32.739 ms. All individual runs are shown. The shared exact-coefficient/program construction (124.804 ms) is excluded from assembly panels. These machine-specific measurements show reduced matrix storage, not a general speed or global exactness guarantee. The $H=500$ full union was not run. Source environment, solver statuses and exact witness checks remain in reports/operator_c_benchmark.json; panel data and source hashes are in Fig5_values.csv and Fig5_contract.json.",
+    "contract_json": "Figures/Fig5_contract.json",
+    "sources": [
+      {
+        "path": "reports/operator_c_benchmark.json",
+        "sha256": "b4a345ae0ad4f08fd4a3afded3822b753d0b6f47ec5c177248fe9371162823b4"
+      }
+    ],
+    "values_csv": "Figures/Fig5_values.csv"
+  }
+}

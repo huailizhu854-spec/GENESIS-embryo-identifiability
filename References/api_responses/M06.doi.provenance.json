@@ -1,0 +1,8 @@
+{
+  "source_response_path": "References/api_responses/M06.doi.json",
+  "source_sha256": "524566cd878540fb37b50d511ac48fa6e331197093ade10a99362bbeaf83044a",
+  "source_url": "https://api.crossref.org/works/10.1146%2Fannurev.economics.050708.143401",
+  "http_status": 200,
+  "retrieved_at_utc": "2026-11-26T03:15:49.005097+00:00",
+  "retrieval_mode": "live_official_api"
+}

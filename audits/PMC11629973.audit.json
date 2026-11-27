@@ -1,0 +1,534 @@
+{
+  "paper_id": "10.1093/humrep/deae237",
+  "metadata": {
+    "primary_claim_direction": "positive",
+    "primary_claim_verbatim": "This retrospective analysis showed that based on differentially expressed genes (DEGs) between euploid blastocysts which resulted and did not result in a clinical pregnancy, machine learning models could help improve implantation rates by blastocyst optimization.",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml :: /article[1]/front[1]/article-meta[1]/abstract[1]",
+      "verbatim_anchor": "This retrospective analysis showed that based on differentially expressed genes (DEGs) between euploid blastocysts which resulted and did not result in a clinical pregnancy, machine",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/front[1]/article-meta[1]/abstract[1]"
+      }
+    },
+    "species_verification": {
+      "status": "confirmed_target_species",
+      "verified_species": "human",
+      "scope": "Cohort used in the selected body-table integer endpoint witness",
+      "source_location": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "The study recruited a total of 102 couples with more than one usable blastocyst during PGT-A treatment between March 2022 and July 2023 at the",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+      }
+    },
+    "body_table_admission": {
+      "endpoint": "High-quality Day 5 blastocyst",
+      "unit": "blastocyst",
+      "cohort": "Day 5 morphology-assessed blastocysts in Table 1; not the full biopsied or retained transferred cohort",
+      "n_total": 253,
+      "y_success": 146,
+      "derived_from_pct": false,
+      "four_conditions": {
+        "target_endpoint": true,
+        "analysis_unit": true,
+        "same_cohort_integer_numerator": true,
+        "direct_integer_denominator": true
+      },
+      "numerator_evidence": {
+        "source_location": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/tbody[1]/tr[13]/td[2]",
+        "verbatim_anchor": "57.7% (146/253)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/tbody[1]/tr[13]/td[2]"
+        }
+      },
+      "denominator_evidence": {
+        "source_location": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/tbody[1]/tr[13]/td[2]",
+        "verbatim_anchor": "57.7% (146/253)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/tbody[1]/tr[13]/td[2]"
+        }
+      },
+      "source_location": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]",
+      "verbatim_anchor": "Table 1.Clinical characteristics of the PGT patients.Characteristic P-valueNo. of patients102Oocyte retrieval cycles111Maternal age (years)33 (30, 36)Maternal BMI (kg/m2)20.90 (19.30, 23.10)Basal FSH (mIU/ml)7.10 (5.90, 8.35)Basal LH",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]"
+      }
+    },
+    "cohort_scope_note": "Do not equate the morphology-assessed denominator with the biopsy cohort or the retained transferred cohort. Median oocyte/2PN counts are not cohort integer totals.",
+    "title": "Multi-omics PGT: re-evaluation of euploid blastocysts for implantation potential based on RNA sequencing",
+    "journal": "Human Reproduction (Oxford, England)",
+    "year": 2024,
+    "pmcid": "PMC11629973",
+    "doi": "10.1093/humrep/deae237",
+    "species": "human",
+    "frozen_sampling_species": "human",
+    "evidence_channel": "body_jats_table_wrap",
+    "in_original_methodology_paper": false,
+    "frozen_failure_category": "no_verified_numeric_supplement",
+    "frozen_failure_detail": "no_discoverable_numeric_attachment",
+    "admission_recovery_type": "attachment_gate_recovery",
+    "recovery_origin": "attachment_gate",
+    "source_files": [
+      {
+        "path": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml",
+        "role": "full_text_jats_xml",
+        "sha256": "af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4"
+      }
+    ],
+    "audit_scope": "Cached full JATS article, including text, tables and captions. External supplementary files and original images were not reannotated or re-audited in this evidence channel.",
+    "reporting_status_scope": "Checklist codes assess what is reported in the cached full JATS article; this audit does not attribute its own new crosswalks or source hashes to the original authors.",
+    "audit_schema_version": "2.0.0"
+  },
+  "checklist_audit": [
+    {
+      "status": "partly_reported",
+      "deficiency_note": "数据位于文章和补充材料；公开正文未给版本化逐胚胎计数文件哈希及完整提取入口。",
+      "source_location": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml :: /article[1]/back[1]/sec[1]",
+      "verbatim_anchor": "Data availabilityThe data underlying this article are available in the article and in its online supplementary material.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/back[1]/sec[1]"
+      },
+      "item_id": 1,
+      "item_name": "source_and_version"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "区分患者、取卵周期、转移周期与胚胎；双胚单孕囊被排除说明个体结局链接限制，但没有公开全链路映射。",
+      "source_location": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml :: /article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]/table-wrap-foot[1]",
+      "verbatim_anchor": "E2, estradiol; AMH, anti-Mullerian hormone; No., number; MII, metaphase II; 2PN, 2 pronuclei.*Statistics were based on the transfer cycles.High-quality blastocysts refer to Day 5 embryos",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]/table-wrap-foot[1]"
+      },
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "明确取消、失访、双胚单孕囊及RNA失败的排除类型；正文段落未直接列各排除类别的人/胚胎整数，保留集不能代表全流程。",
+      "source_location": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml :: /article[1]/body[1]/sec[3]/sec[6]/p[1]",
+      "verbatim_anchor": "Data from the patients who achieved the clinical pregnancy outcomes were collected, after excluding the canceled cycles, cases lost to follow-up, double embryo transfers that",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[6]/p[1]"
+      },
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow"
+    },
+    {
+      "status": "reported",
+      "deficiency_note": "分别定义Day5与Day6高质量阈值；不可合并不同日龄分母或把未测RNA当低质量。",
+      "source_location": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table-wrap-foot[1]",
+      "verbatim_anchor": "PGT, preimplantation genetic testing; E2, estradiol; AMH, anti-Mullerian hormone; No., number; MII, metaphase II; 2PN, 2 pronuclei; [M (P25, P75)], the median and interquartile range",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table-wrap-foot[1]"
+      },
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule"
+    },
+    {
+      "status": "reported",
+      "deficiency_note": "定义生化妊娠与五周后孕囊临床妊娠；表型高质量见证与临床终点分开标注。",
+      "source_location": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml :: /article[1]/body[1]/sec[2]/sec[6]/p[1]",
+      "verbatim_anchor": "Serum human chorionic gonadotropin β-subunit levels (β-hCG) were evaluated 10 days after blastocyst transfer. A positive β-hCG level (≥25 IU/l) was defined as a biochemical",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[6]/p[1]"
+      },
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "卵母细胞与2PN为中位数，Day5/Day6质量分母与PGT总数不同；不能拼接同一N/M/B。",
+      "source_location": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]",
+      "verbatim_anchor": "Table 1.Clinical characteristics of the PGT patients.Characteristic P-valueNo. of patients102Oocyte retrieval cycles111Maternal age (years)33 (30, 36)Maternal BMI (kg/m2)20.90 (19.30, 23.10)Basal FSH (mIU/ml)7.10 (5.90, 8.35)Basal LH",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]"
+      },
+      "item_id": 6,
+      "item_name": "two_stage_margins"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "明确双胚移植只有一个孕囊时个体归属不明；未报告此类候选组别、容量及事件总数。",
+      "source_location": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml :: /article[1]/body[1]/sec[3]/sec[6]/p[1]",
+      "verbatim_anchor": "Data from the patients who achieved the clinical pregnancy outcomes were collected, after excluding the canceled cycles, cases lost to follow-up, double embryo transfers that",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[6]/p[1]"
+      },
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "保留建模胚胎总数明确，但被排除歧义移植的分组容量及已知失败总数未提供。",
+      "source_location": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml :: /article[1]/body[1]/sec[3]/sec[6]/p[1]",
+      "verbatim_anchor": "Data from the patients who achieved the clinical pregnancy outcomes were collected, after excluding the canceled cycles, cases lost to follow-up, double embryo transfers that",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[6]/p[1]"
+      },
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "招募按患者与周期，多胚胎可共享患者；正文无逐患者/实验批次×表型×结局整数矩阵。",
+      "source_location": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "The study recruited a total of 102 couples with more than one usable blastocyst during PGT-A treatment between March 2022 and July 2023 at the",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+      },
+      "item_id": 9,
+      "item_name": "batch_and_clustering"
+    },
+    {
+      "status": "unreported",
+      "deficiency_note": "未公开逐表/图与原始胚胎记录核对日志；本通道仅核对文字与表格保留集口径。",
+      "source_location": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml :: /article[1]/back[1]/sec[1]",
+      "verbatim_anchor": "Data availabilityThe data underlying this article are available in the article and in its online supplementary material.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/back[1]/sec[1]"
+      },
+      "item_id": 10,
+      "item_name": "source_reconciliation"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "RNA测序失败与结局失访被分开排除，但未按临床成功/失败报告失败测量的表型人数。",
+      "source_location": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml :: /article[1]/body[1]/sec[3]/sec[6]/p[1]",
+      "verbatim_anchor": "Data from the patients who achieved the clinical pregnancy outcomes were collected, after excluding the canceled cycles, cases lost to follow-up, double embryo transfers that",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[6]/p[1]"
+      },
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness"
+    },
+    {
+      "status": "unreported",
+      "deficiency_note": "提供建模训练/测试流程与软件包版本；未给部分识别可行域、掩蔽端点见证及原计数审计代码入口。",
+      "source_location": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml :: /article[1]/body[1]/sec[2]/sec[10]/p[1]",
+      "verbatim_anchor": "To construct the model, we collected 83 transferred embryos with known clinical pregnancy outcomes. Of these, 59 transferred embryos were randomly selected as the training",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[10]/p[1]"
+      },
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification"
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": true,
+      "reason": "阶段相关数据含中位数及不同选入子集，缺少共同入组胚胎及每实验两阶段整数边缘；不将Day5/Day6不同组强配对。",
+      "execution_status": "applicable_missing_inputs",
+      "unit": "embryo",
+      "strata": [],
+      "missing_inputs": [
+        "Same enrolled embryos with exact stage-specific N/M/B by experiment and group",
+        "Linkage of morphology denominators, biopsied cohort and transferred cohort"
+      ],
+      "source_location": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]",
+      "verbatim_anchor": "Table 1.Clinical characteristics of the PGT patients.Characteristic P-valueNo. of patients102Oocyte retrieval cycles111Maternal age (years)33 (30, 36)Maternal BMI (kg/m2)20.90 (19.30, 23.10)Basal FSH (mIU/ml)7.10 (5.90, 8.35)Basal LH",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]"
+      }
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": true,
+      "reason": "单孕囊结局的胚胎归属不明；是否存在符合B的已知失败且组身份失联事件池，需原始胚胎—移植—结局链接记录确认。公开正文没有直接报告该类已知失败总数、候选容量及分组，当前仅标记潜在适用性待核。",
+      "execution_status": "applicable_missing_inputs",
+      "unit": "embryo_in_double_transfer",
+      "endpoint": "Clinical gestational sac after 5 weeks",
+      "H_unlinked_known_failures": null,
+      "groups": [],
+      "missing_inputs": [
+        "Original embryo-outcome linkage records establishing whether any events are confirmed failures with missing group identities; their directly reported total if established",
+        "Candidate phenotype groups and capacities for any confirmed unlinked known-failure pool",
+        "Confirmation that the relevant outcomes are observed, distinct from lost-to-follow-up or ambiguous outcome attribution"
+      ],
+      "source_location": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml :: /article[1]/body[1]/sec[3]/sec[6]/p[1]",
+      "verbatim_anchor": "Data from the patients who achieved the clinical pregnancy outcomes were collected, after excluding the canceled cycles, cases lost to follow-up, double embryo transfers that",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[6]/p[1]"
+      }
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "reason": "全文说明保留的有已知妊娠结局转移胚胎用于建模；与表中临床结局组口径相符，但不把形态、PGT和移植不同分母误记为源差异。",
+      "execution_status": "ready",
+      "batch_variable": "patient / retrieval cycle (cross-classified counts unavailable)",
+      "batches_and_strata": [],
+      "source_discrepancies": [],
+      "submode_status": {
+        "source_reconciliation": "performed_within_cached_jats",
+        "batch_decomposition": "applicable_missing_inputs",
+        "leave_one_batch": "applicable_missing_inputs"
+      },
+      "source_reconciliation_status": "Internal published-table/text comparison only; original participant-level files not inspected.",
+      "reconciliation_records": [
+        {
+          "metric": "Retained modelling embryo total versus outcome-category counts",
+          "result": "matched_by_additive_count_check",
+          "comparison": "The directly printed retained total equals the sum of the two directly printed mutually exclusive clinical-pregnancy outcome categories. This is an arithmetic check, not a percentage-derived count or an inferred missing category.",
+          "n_total": 83,
+          "category_counts": [
+            {
+              "label": "No clinical pregnancy",
+              "n_total": 35,
+              "source_location": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml :: /article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[14]/td[2]",
+              "verbatim_anchor": "35",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[14]/td[2]"
+              }
+            },
+            {
+              "label": "Clinical pregnancy",
+              "n_total": 48,
+              "source_location": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml :: /article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[14]/td[3]",
+              "verbatim_anchor": "48",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[14]/td[3]"
+              }
+            }
+          ],
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml :: /article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[14]",
+            "verbatim_anchor": "Blastocysts transferred3548",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[14]"
+            }
+          },
+          "source_location": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml :: /article[1]/body[1]/sec[3]/sec[6]/p[1]",
+          "verbatim_anchor": "Data from the patients who achieved the clinical pregnancy outcomes were collected, after excluding the canceled cycles, cases lost to follow-up, double embryo transfers that",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[6]/p[1]"
+          }
+        }
+      ],
+      "reconciliation_scope": {
+        "evidence_channel": "body_jats_table_wrap",
+        "scope_note": "No raw workbook agreement is asserted. Batch/period inputs are not replaced by treatment-arm or age-group labels."
+      },
+      "source_location": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml :: /article[1]/body[1]/sec[3]/sec[6]/p[1]",
+      "verbatim_anchor": "Data from the patients who achieved the clinical pregnancy outcomes were collected, after excluding the canceled cycles, cases lost to follow-up, double embryo transfers that",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[6]/p[1]"
+      }
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "reason": "作者正向模型分组结论仅在正文给百分比，缺少可直接读取的两组整数分子分母；不得反推。RNA失败与失访排除还限制完整队列解释。",
+      "execution_status": "applicable_missing_inputs",
+      "unit": "embryo",
+      "submode": "both",
+      "D1_arms": [],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "positive",
+      "benchmark_selection_reason": "The intended D1 target is the author-defined good versus moderate prediction groups, first listed contrast; do not replace it by Day5/Day6 morphology yield merely because those integers are available.",
+      "benchmark_scope": "Selected comparison only; other contrasts were not exhaustively audited.",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "正文缺少作者模型分组的直接整数基准，当前不具备可执行D1正向主张坍塌审计。"
+      },
+      "D2_applicability_note": "失败RNA和结果选择使D2缺失表型审计具有结构意义，但原全转移队列按结局的S/F及表型已知/未知交叉数未给；不得将保留集S/F当成全队列。",
+      "missing_inputs": [
+        "Direct clinical-pregnancy successes and totals by predicted good/moderate group",
+        "Outcome-specific phenotype missingness for excluded failed-RNA and ambiguous-transfer records",
+        "Full eligible transferred-cohort outcome totals, including exclusions",
+        "Phenotype-positive and phenotype-unknown counts within each outcome group before selection"
+      ],
+      "source_location": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml :: /article[1]/body[1]/sec[3]/sec[6]/p[2]",
+      "verbatim_anchor": "There were 280 DEGs identified between the successful clinical pregnancy group and failed clinical pregnancy groups (Fig. 5A), which are involved in PI3K-AKt and Rap1",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[6]/p[2]"
+      }
+    }
+  },
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "documented_unquantified",
+      "note": "双胚移植一个孕囊时，成功/失败归属于哪枚胚胎不确定；与失访和RNA失败分别编码。",
+      "unit": "embryo_in_double_transfer",
+      "source_location": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml :: /article[1]/body[1]/sec[3]/sec[6]/p[1]",
+      "verbatim_anchor": "Data from the patients who achieved the clinical pregnancy outcomes were collected, after excluding the canceled cycles, cases lost to follow-up, double embryo transfers that",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[6]/p[1]"
+      }
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "documented_unquantified",
+      "note": "原文明示失访被排除，但未提供该类别直接人数。",
+      "unit": "embryo_transfer",
+      "source_location": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml :: /article[1]/body[1]/sec[3]/sec[6]/p[1]",
+      "verbatim_anchor": "Data from the patients who achieved the clinical pregnancy outcomes were collected, after excluding the canceled cycles, cases lost to follow-up, double embryo transfers that",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[6]/p[1]"
+      }
+    },
+    "not_transferred": {
+      "count": 48,
+      "status": "reported_subset",
+      "note": "此数仅为原文明确因染色体异常所在不可移植周期的胚胎子集，非所有未移植胚胎总数。",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml :: /article[1]/body[1]/sec[3]/sec[1]/p[1]",
+      "verbatim_anchor": "for 48 embryos in 25 cycles, no embryos could be transferred",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[1]/p[1]"
+      }
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "not_quantified",
+      "note": "不能把每周期卵母细胞/2PN中位数与囊胚总数相减估算未达阶段数。",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]",
+      "verbatim_anchor": "Table 1.Clinical characteristics of the PGT patients.Characteristic P-valueNo. of patients102Oocyte retrieval cycles111Maternal age (years)33 (30, 36)Maternal BMI (kg/m2)20.90 (19.30, 23.10)Basal FSH (mIU/ml)7.10 (5.90, 8.35)Basal LH",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]"
+      }
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "failed_measurement_excluded_unquantified",
+      "note": "RNA-seq失败导致表型测量不可用并被排除；结局分层的未知表型人数未直接报告。",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml :: /article[1]/body[1]/sec[3]/sec[6]/p[1]",
+      "verbatim_anchor": "Data from the patients who achieved the clinical pregnancy outcomes were collected, after excluding the canceled cycles, cases lost to follow-up, double embryo transfers that",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[6]/p[1]"
+      }
+    }
+  },
+  "human_verification_flags": [
+    "Day5高质量表的分母与PGT、保留转移队列不同；不据不同分母虚构分歧或拼A边缘。",
+    "失访、双胚单孕囊归属不明、RNA失败是三个不同缺失机制；不能一律填失败。",
+    "作者模型分组只见百分比；不得反推整数，需原始组别计数后执行D1/D2。"
+  ],
+  "count_evidence": [
+    {
+      "field": "/metadata/body_table_admission/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/tbody[1]/tr[13]/td[2]",
+      "pattern": "\\((\\d+)/(\\d+)\\)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/metadata/body_table_admission/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/tbody[1]/tr[13]/td[2]",
+      "pattern": "\\((\\d+)/(\\d+)\\)",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/missingness_states/not_transferred/count",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[1]/p[1]",
+      "pattern": "for (\\d+) embryos in 25 cycles",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/0/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[6]/p[1]",
+      "pattern": "Finally, (\\d+) transferred embryos",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/0/category_counts/0/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[14]/td[2]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/0/category_counts/1/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/af32ddde2a25251aa1917c7bc60610b9fecfda8a281efdab8bd7e0874f7d67d4.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[14]/td[3]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    }
+  ]
+}

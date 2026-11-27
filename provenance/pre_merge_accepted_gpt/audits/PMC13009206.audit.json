@@ -1,0 +1,1183 @@
+{
+  "paper_id": "10.1038/s42003-026-09771-z",
+  "metadata": {
+    "pmcid": "PMC13009206",
+    "doi": "10.1038/s42003-026-09771-z",
+    "title": "Optimizing CRISPR precision in mouse embryos via microhomology-mediated end joining-dominant targeting",
+    "journal": "Communications Biology",
+    "year": 2026,
+    "species": "mouse",
+    "frozen_sampling_species": "mouse",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "primary_claim_direction": "positive",
+    "primary_claim_verbatim": "Applied to the Tyr and Fgf10 genes, this approach enabled efficient generation of F0 mice with highly uniform genotypes.",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/front/article-meta/abstract[1]/p",
+      "verbatim_anchor": "Applied to the Tyr and Fgf10 genes, this approach enabled efficient generation of F0 mice with highly uniform genotypes.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+        "format": "jats_xml",
+        "xpath": "/article/front/article-meta/abstract[1]/p"
+      }
+    },
+    "claim_direction_note": "The paper claims improved genotype predictability. The extracted D1 endpoint is loss of pigmentation among recovered E11.5 Tyr embryos, a descriptive null contrast between two active gRNAs, not the primary precision claim and not implantation or live birth.",
+    "species_verification": {
+      "status": "target_species_confirmed",
+      "actual_species": "mouse",
+      "cohort_scope": "Tyr E11.5 recovered embryos are the only D1 binary benchmark (gRNA1 versus gRNA9; author-defined complete loss of pigmentation). They are distinct from E4.5 pooled blastocyst sequencing and Fgf10 E15.5 embryos. All 11 Supplementary Data worksheets were inspected: Fig.1f/1g/1h/1i/1k,2a,b,S2 and Fig.2f/2i report variant frequencies, editing summaries or in-vitro measures; 3f,d,6b,c,d-gRNA1/-gRNA2/-gRNA9 and 4 report sequencing reads and frequencies in recovered embryos. Sequencing read counts are not embryo counts. Supplementary Information physical pages 1-16 (Figures S1-S12 and Tables S1-S2) and the supplementary-file description were inspected. Table S1 page15 gives electroporated and blastocyst counts, but no early phenotype margin and no transferred-embryo/recipient failure ledger. Some continued-row count columns concatenate in the frozen PDF text reader; only complete integer tokens are mapped below. The entire printed table was reviewed without percentage inversion. Peer-review and reporting-summary PDFs are inventoried but are not quantitative assay evidence. Full per-file/sheet coverage is retained in reports/round3_b_findings.json.",
+      "source_location": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/body/sec[4]/sec[4]/p[1]",
+      "verbatim_anchor": "C57BL/6JJmsSlc and Slc:ICR mice were purchased from Japan SLC (Shizuoka, Japan).",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[4]/p[1]"
+      }
+    },
+    "source_files": [
+      {
+        "path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+        "role": "full_text_jats",
+        "sha256": "38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464",
+        "original_filename": "PMC13009206.1.xml"
+      },
+      {
+        "path": "downloads_full/objects/1dee32aa2c4145454b1b73fb4dc10bc46abf83ba4e4a3be068ddc4403a2c8156.xlsx",
+        "role": "numeric_supplement",
+        "sha256": "1dee32aa2c4145454b1b73fb4dc10bc46abf83ba4e4a3be068ddc4403a2c8156",
+        "original_filename": "42003_2026_9771_MOESM4_ESM.xlsx"
+      },
+      {
+        "path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+        "role": "supplemental_retrieved_source",
+        "sha256": "5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38",
+        "original_filename": "42003_2026_9771_MOESM2_ESM.pdf"
+      },
+      {
+        "path": "supplemental_fetched_objects/4f6801395911da8d8942d64d2ac84d446cf7495d6f8b3bad58d5eeacd088fc26.pdf",
+        "role": "supplemental_retrieved_source",
+        "sha256": "4f6801395911da8d8942d64d2ac84d446cf7495d6f8b3bad58d5eeacd088fc26",
+        "original_filename": "42003_2026_9771_MOESM3_ESM.pdf"
+      }
+    ],
+    "coding_provenance": {
+      "method": "AI-assisted full-text and complete relevant supplementary-table inspection with deterministic source replay",
+      "independent_human_review_completed": false,
+      "frozen_rules_changed": false
+    },
+    "audit_scope_note": "Tyr E11.5 recovered embryos are the only D1 binary benchmark (gRNA1 versus gRNA9; author-defined complete loss of pigmentation). They are distinct from E4.5 pooled blastocyst sequencing and Fgf10 E15.5 embryos. All 11 Supplementary Data worksheets were inspected: Fig.1f/1g/1h/1i/1k,2a,b,S2 and Fig.2f/2i report variant frequencies, editing summaries or in-vitro measures; 3f,d,6b,c,d-gRNA1/-gRNA2/-gRNA9 and 4 report sequencing reads and frequencies in recovered embryos. Sequencing read counts are not embryo counts. Supplementary Information physical pages 1-16 (Figures S1-S12 and Tables S1-S2) and the supplementary-file description were inspected. Table S1 page15 gives electroporated and blastocyst counts, but no early phenotype margin and no transferred-embryo/recipient failure ledger. Some continued-row count columns concatenate in the frozen PDF text reader; only complete integer tokens are mapped below. The entire printed table was reviewed without percentage inversion. Peer-review and reporting-summary PDFs are inventoried but are not quantitative assay evidence. Full per-file/sheet coverage is retained in reports/round3_b_findings.json."
+  },
+  "checklist_audit": [
+    {
+      "item_id": 1,
+      "item_name": "source_and_version",
+      "status": "partly_reported",
+      "source_location": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf :: physical PDF page 15 :: Supplementary Table 1",
+      "verbatim_anchor": "Electroporated embryo (n) Blastocyst (n)",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+        "format": "pdf",
+        "page": 15
+      },
+      "deficiency_note": "Article identity, supplementary-file names and numerical tables are available; hashes and a source-to-count contract are audit additions."
+    },
+    {
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/body/sec[2]/sec[3]/p[2]",
+      "verbatim_anchor": "For gRNA1, five of eight embryos exhibited no pigmentation, one showed partial pigmentation, and two displayed full pigmentation.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+      },
+      "deficiency_note": "Recovered Tyr embryos have individual identifiers and group labels; pooled blastocyst sequencing reads are a different unit, and transferred embryos are not linked to recipients and failures."
+    },
+    {
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/body/sec[2]/sec[1]/p[2]",
+      "verbatim_anchor": "The blastocyst development rate was approximately 40% (530 out of 1364) in CRISPR-edited mouse embryos (Supplementary Table 1).",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[1]/p[2]"
+      },
+      "deficiency_note": "Direct electroporated/blastocyst counts and recovered-embryo counts are printed, but the transfer-to-recovery flow and discarded embryos are not fully enumerated."
+    },
+    {
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule",
+      "status": "reported",
+      "source_location": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/body/sec[2]/sec[3]/p[2]",
+      "verbatim_anchor": "For gRNA1, five of eight embryos exhibited no pigmentation, one showed partial pigmentation, and two displayed full pigmentation.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+      },
+      "deficiency_note": "Guide RNA and the three author-defined pigmentation categories are explicit. This audit uses the published category counts and performs no image classification."
+    },
+    {
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window",
+      "status": "reported",
+      "source_location": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/body/sec[2]/sec[3]/p[2]",
+      "verbatim_anchor": "we next analyzed embryos recovered at E11.5.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+      },
+      "deficiency_note": "Tyr retinal phenotype is assessed in recovered E11.5 embryos; blastocyst E4.5 and Fgf10 E15.5 endpoints remain separate."
+    },
+    {
+      "item_id": 6,
+      "item_name": "two_stage_margins",
+      "status": "partly_reported",
+      "source_location": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf :: physical PDF page 15 :: Supplementary Table 1",
+      "verbatim_anchor": "Electroporated embryo (n) Blastocyst (n)",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+        "format": "pdf",
+        "page": 15
+      },
+      "deficiency_note": "Electroporated-to-blastocyst pairs are printed. No second unpaired embryo-level phenotype margin exists on the same initial cohort; pooled sequence frequencies cannot supply it."
+    },
+    {
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/body/sec[4]/sec[4]/p[2]",
+      "verbatim_anchor": "transferred to pseudopregnant ICR females or cultured to the blastocyst stage (E4.5).",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[4]/p[2]"
+      },
+      "deficiency_note": "Embryo transfer and recovered groups are described. No count of known failed embryos with lost gRNA linkage is supplied."
+    },
+    {
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals",
+      "status": "partly_reported",
+      "source_location": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf :: physical PDF page 15 :: Supplementary Table 1",
+      "verbatim_anchor": "Electroporated embryo (n) Blastocyst (n)",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+        "format": "pdf",
+        "page": 15
+      },
+      "deficiency_note": "Developmental and recovered-phenotype group totals exist, but group capacities for unlinked transfer failures do not."
+    },
+    {
+      "item_id": 9,
+      "item_name": "batch_and_clustering",
+      "status": "partly_reported",
+      "source_location": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf :: physical PDF page 15 :: Supplementary Table 1",
+      "verbatim_anchor": "Electroporated embryo (n) Blastocyst (n)",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+        "format": "pdf",
+        "page": 15
+      },
+      "deficiency_note": "Table S1 includes repeated rows for several guides, but rows lack shared experiment/recipient IDs connecting both comparison groups; aligned batch-rate decomposition is unavailable."
+    },
+    {
+      "item_id": 10,
+      "item_name": "source_reconciliation",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/body/sec[2]/sec[3]/p[2]",
+      "verbatim_anchor": "The three embryos with partial pigmentation showed comparatively lower editing efficiencies (61.6%, 79.8%, and 50.5%)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+      },
+      "deficiency_note": "A partial-pigmentation sentence is ambiguous relative to the immediately preceding gRNA1 category counts. Both statements are retained pending adjudication; no value is corrected."
+    },
+    {
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/body/sec[2]/sec[1]/p[2]",
+      "verbatim_anchor": "We excluded the wild-type sequences from the NGS results",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[1]/p[2]"
+      },
+      "deficiency_note": "Genotyping is conducted on developed/recovered embryos; failed-embryo phenotype totals and a prespecified binary genotype table by outcome are not given."
+    },
+    {
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification",
+      "status": "unreported",
+      "source_location": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/body/sec[4]/sec[4]/p[3]",
+      "verbatim_anchor": "No a priori power calculation was performed;",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[4]/p[3]"
+      },
+      "deficiency_note": "The paper supplies assays and analysis procedures, but no source-linked integer-completion audit contract or masking sensitivity specification."
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": false,
+      "reason": "Table S1 has a nested initial-electroporation/blastocyst transition, not two unpaired same-cohort margins. Pooled mutation-read frequencies are not an embryo-level M margin.",
+      "execution_status": "not_applicable",
+      "unit": "embryo",
+      "source_location": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf :: physical PDF page 15 :: Supplementary Table 1",
+      "verbatim_anchor": "Electroporated embryo (n) Blastocyst (n)",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+        "format": "pdf",
+        "page": 15
+      },
+      "strata": []
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "reason": "Transfers are performed but no known-unlinked-failure pool H, recipient/guide-linked totals or group capacities are reported. Failure cannot be inferred from absent recovered embryos.",
+      "execution_status": "not_applicable",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/body/sec[4]/sec[4]/p[2]",
+      "verbatim_anchor": "transferred to pseudopregnant ICR females or cultured to the blastocyst stage (E4.5).",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[4]/p[2]"
+      },
+      "endpoint": null,
+      "H_unlinked_known_failures": null,
+      "groups": []
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "reason": "Source reconciliation is executable; no shared batch labels align binary outcomes between gRNA comparison arms for Kitagawa decomposition.",
+      "execution_status": "applicable_missing_inputs",
+      "unit": "embryo",
+      "source_location": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf :: physical PDF page 15 :: Supplementary Table 1",
+      "verbatim_anchor": "Electroporated embryo (n) Blastocyst (n)",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+        "format": "pdf",
+        "page": 15
+      },
+      "batch_variable": null,
+      "batches_and_strata": [],
+      "source_discrepancies": [
+        {
+          "discrepancy_type": "internal_reporting",
+          "metric": "Scope of partial-pigmentation count following the gRNA1 category sentence",
+          "unit": "recovered_E11.5_embryo",
+          "value_a": "one gRNA1 embryo with partial pigmentation",
+          "value_b": "the following sentence refers to three embryos with partial pigmentation",
+          "locations": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/body/sec[2]/sec[3]/p[2]; downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/body/sec[2]/sec[3]/p[2]",
+          "status": "unresolved_pending_adjudication",
+          "note": "The three may refer to a wider or different scope, or the sentence may include fully pigmented embryos. Neither hypothesis is adopted; gRNA1 no-pigmentation numerator and total remain direct 5/8.",
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/body/sec[2]/sec[3]/p[2]",
+            "verbatim_anchor": "The three embryos with partial pigmentation showed comparatively lower editing efficiencies (61.6%, 79.8%, and 50.5%)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+              "format": "jats_xml",
+              "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+            }
+          },
+          "evidence_sides": [
+            {
+              "source_location": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/body/sec[2]/sec[3]/p[2]",
+              "verbatim_anchor": "For gRNA1, five of eight embryos exhibited no pigmentation, one showed partial pigmentation, and two displayed full pigmentation.",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+                "format": "jats_xml",
+                "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/body/sec[2]/sec[3]/p[2]",
+              "verbatim_anchor": "The three embryos with partial pigmentation showed comparatively lower editing efficiencies (61.6%, 79.8%, and 50.5%)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+                "format": "jats_xml",
+                "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+              }
+            }
+          ],
+          "source_location": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/body/sec[2]/sec[3]/p[2]",
+          "verbatim_anchor": "For gRNA1, five of eight embryos exhibited no pigmentation, one showed partial pigmentation, and two displayed full pigmentation.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+          }
+        }
+      ],
+      "submode_status": {
+        "source_reconciliation": "performed_with_discrepancies",
+        "batch_decomposition": "applicable_missing_inputs"
+      },
+      "reconciliation_records": [
+        {
+          "metric": "All CRISPR-edited embryos electroporated for blastocyst collection",
+          "unit": "embryo",
+          "table_value": 1364,
+          "result": "direct_source_count_extracted",
+          "note": "Source total printed directly; no rate reversal.",
+          "source_location": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/body/sec[2]/sec[1]/p[2]",
+          "verbatim_anchor": "The blastocyst development rate was approximately 40% (530 out of 1364) in CRISPR-edited mouse embryos (Supplementary Table 1).",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[1]/p[2]"
+          }
+        },
+        {
+          "metric": "Blastocysts obtained in development summary",
+          "unit": "embryo",
+          "table_value": 530,
+          "result": "direct_source_count_extracted",
+          "note": "Source numerator printed directly; no rate reversal.",
+          "source_location": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/body/sec[2]/sec[1]/p[2]",
+          "verbatim_anchor": "The blastocyst development rate was approximately 40% (530 out of 1364) in CRISPR-edited mouse embryos (Supplementary Table 1).",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[1]/p[2]"
+          }
+        },
+        {
+          "metric": "gRNA1 first listed experiment blastocysts",
+          "unit": "embryo",
+          "table_value": 20,
+          "result": "direct_source_count_extracted",
+          "note": "Only directly printed integer; later rows are not silently omitted from the inspection scope.",
+          "source_location": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf :: physical PDF page 15 :: Supplementary Table 1 :: gRNA1 first listed experiment",
+          "verbatim_anchor": "gRNA1 63 20",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+            "format": "pdf",
+            "page": 15
+          }
+        },
+        {
+          "metric": "gRNA2 first listed experiment blastocysts",
+          "unit": "embryo",
+          "table_value": 23,
+          "result": "direct_source_count_extracted",
+          "note": "Only directly printed integer; later rows are not silently omitted from the inspection scope.",
+          "source_location": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf :: physical PDF page 15 :: Supplementary Table 1 :: gRNA2 first listed experiment",
+          "verbatim_anchor": "gRNA2 69 23",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+            "format": "pdf",
+            "page": 15
+          }
+        },
+        {
+          "metric": "gRNA3 first listed experiment electroporated",
+          "unit": "embryo",
+          "table_value": 60,
+          "result": "direct_source_count_extracted",
+          "note": "Only directly printed integer; experiment order is not a shared batch ID.",
+          "source_location": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf :: physical PDF page 15 :: Supplementary Table 1 :: gRNA3 first listed experiment",
+          "verbatim_anchor": "gRNA3 60 32",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+            "format": "pdf",
+            "page": 15
+          }
+        },
+        {
+          "metric": "gRNA3 first listed experiment blastocysts",
+          "unit": "embryo",
+          "table_value": 32,
+          "result": "direct_source_count_extracted",
+          "note": "Only directly printed integer; later rows are not silently omitted from the inspection scope.",
+          "source_location": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf :: physical PDF page 15 :: Supplementary Table 1 :: gRNA3 first listed experiment",
+          "verbatim_anchor": "gRNA3 60 32",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+            "format": "pdf",
+            "page": 15
+          }
+        },
+        {
+          "metric": "gRNA4 first listed experiment electroporated",
+          "unit": "embryo",
+          "table_value": 54,
+          "result": "direct_source_count_extracted",
+          "note": "Only directly printed integer; experiment order is not a shared batch ID.",
+          "source_location": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf :: physical PDF page 15 :: Supplementary Table 1 :: gRNA4 first listed experiment",
+          "verbatim_anchor": "gRNA4 54 35",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+            "format": "pdf",
+            "page": 15
+          }
+        },
+        {
+          "metric": "gRNA4 first listed experiment blastocysts",
+          "unit": "embryo",
+          "table_value": 35,
+          "result": "direct_source_count_extracted",
+          "note": "Only directly printed integer; later rows are not silently omitted from the inspection scope.",
+          "source_location": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf :: physical PDF page 15 :: Supplementary Table 1 :: gRNA4 first listed experiment",
+          "verbatim_anchor": "gRNA4 54 35",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+            "format": "pdf",
+            "page": 15
+          }
+        },
+        {
+          "metric": "gRNA5 first listed experiment blastocysts",
+          "unit": "embryo",
+          "table_value": 21,
+          "result": "direct_source_count_extracted",
+          "note": "Only directly printed integer; later rows are not silently omitted from the inspection scope.",
+          "source_location": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf :: physical PDF page 15 :: Supplementary Table 1 :: gRNA5 first listed experiment",
+          "verbatim_anchor": "gRNA5 54 21",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+            "format": "pdf",
+            "page": 15
+          }
+        },
+        {
+          "metric": "gRNA6 first listed experiment electroporated",
+          "unit": "embryo",
+          "table_value": 57,
+          "result": "direct_source_count_extracted",
+          "note": "Only directly printed integer; experiment order is not a shared batch ID.",
+          "source_location": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf :: physical PDF page 15 :: Supplementary Table 1 :: gRNA6 first listed experiment",
+          "verbatim_anchor": "gRNA6 57 38",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+            "format": "pdf",
+            "page": 15
+          }
+        },
+        {
+          "metric": "gRNA6 first listed experiment blastocysts",
+          "unit": "embryo",
+          "table_value": 38,
+          "result": "direct_source_count_extracted",
+          "note": "Only directly printed integer; later rows are not silently omitted from the inspection scope.",
+          "source_location": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf :: physical PDF page 15 :: Supplementary Table 1 :: gRNA6 first listed experiment",
+          "verbatim_anchor": "gRNA6 57 38",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+            "format": "pdf",
+            "page": 15
+          }
+        },
+        {
+          "metric": "gRNA7 first listed experiment blastocysts",
+          "unit": "embryo",
+          "table_value": 12,
+          "result": "direct_source_count_extracted",
+          "note": "Only directly printed integer; later rows are not silently omitted from the inspection scope.",
+          "source_location": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf :: physical PDF page 15 :: Supplementary Table 1 :: gRNA7 first listed experiment",
+          "verbatim_anchor": "gRNA7 57 12",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+            "format": "pdf",
+            "page": 15
+          }
+        },
+        {
+          "metric": "gRNA8 first listed experiment blastocysts",
+          "unit": "embryo",
+          "table_value": 14,
+          "result": "direct_source_count_extracted",
+          "note": "Only directly printed integer; later rows are not silently omitted from the inspection scope.",
+          "source_location": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf :: physical PDF page 15 :: Supplementary Table 1 :: gRNA8 first listed experiment",
+          "verbatim_anchor": "gRNA8 49 14",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+            "format": "pdf",
+            "page": 15
+          }
+        },
+        {
+          "metric": "gRNA9 first listed experiment blastocysts",
+          "unit": "embryo",
+          "table_value": 21,
+          "result": "direct_source_count_extracted",
+          "note": "Only directly printed integer; later rows are not silently omitted from the inspection scope.",
+          "source_location": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf :: physical PDF page 15 :: Supplementary Table 1 :: gRNA9 first listed experiment",
+          "verbatim_anchor": "gRNA9 58 21",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+            "format": "pdf",
+            "page": 15
+          }
+        },
+        {
+          "metric": "gRNA10 first listed experiment blastocysts",
+          "unit": "embryo",
+          "table_value": 16,
+          "result": "direct_source_count_extracted",
+          "note": "Only directly printed integer; later rows are not silently omitted from the inspection scope.",
+          "source_location": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf :: physical PDF page 15 :: Supplementary Table 1 :: gRNA10 first listed experiment",
+          "verbatim_anchor": "gRNA10 50 16",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+            "format": "pdf",
+            "page": 15
+          }
+        },
+        {
+          "metric": "gRNA11 first listed experiment electroporated",
+          "unit": "embryo",
+          "table_value": 50,
+          "result": "direct_source_count_extracted",
+          "note": "Only directly printed integer; experiment order is not a shared batch ID.",
+          "source_location": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf :: physical PDF page 15 :: Supplementary Table 1 :: gRNA11 first listed experiment",
+          "verbatim_anchor": "gRNA11 50 32",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+            "format": "pdf",
+            "page": 15
+          }
+        },
+        {
+          "metric": "gRNA11 first listed experiment blastocysts",
+          "unit": "embryo",
+          "table_value": 32,
+          "result": "direct_source_count_extracted",
+          "note": "Only directly printed integer; later rows are not silently omitted from the inspection scope.",
+          "source_location": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf :: physical PDF page 15 :: Supplementary Table 1 :: gRNA11 first listed experiment",
+          "verbatim_anchor": "gRNA11 50 32",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+            "format": "pdf",
+            "page": 15
+          }
+        },
+        {
+          "metric": "gRNA12 first listed experiment electroporated",
+          "unit": "embryo",
+          "table_value": 54,
+          "result": "direct_source_count_extracted",
+          "note": "Only directly printed integer; experiment order is not a shared batch ID.",
+          "source_location": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf :: physical PDF page 15 :: Supplementary Table 1 :: gRNA12 first listed experiment",
+          "verbatim_anchor": "gRNA12 54 31",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+            "format": "pdf",
+            "page": 15
+          }
+        },
+        {
+          "metric": "gRNA12 first listed experiment blastocysts",
+          "unit": "embryo",
+          "table_value": 31,
+          "result": "direct_source_count_extracted",
+          "note": "Only directly printed integer; later rows are not silently omitted from the inspection scope.",
+          "source_location": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf :: physical PDF page 15 :: Supplementary Table 1 :: gRNA12 first listed experiment",
+          "verbatim_anchor": "gRNA12 54 31",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+            "format": "pdf",
+            "page": 15
+          }
+        },
+        {
+          "metric": "gRNA13 first listed experiment blastocysts",
+          "unit": "embryo",
+          "table_value": 19,
+          "result": "direct_source_count_extracted",
+          "note": "Only directly printed integer; later rows are not silently omitted from the inspection scope.",
+          "source_location": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf :: physical PDF page 15 :: Supplementary Table 1 :: gRNA13 first listed experiment",
+          "verbatim_anchor": "gRNA13 55 19",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+            "format": "pdf",
+            "page": 15
+          }
+        },
+        {
+          "metric": "gRNA14 first listed experiment electroporated",
+          "unit": "embryo",
+          "table_value": 50,
+          "result": "direct_source_count_extracted",
+          "note": "Only directly printed integer; experiment order is not a shared batch ID.",
+          "source_location": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf :: physical PDF page 15 :: Supplementary Table 1 :: gRNA14 first listed experiment",
+          "verbatim_anchor": "gRNA14 50 30",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+            "format": "pdf",
+            "page": 15
+          }
+        },
+        {
+          "metric": "gRNA14 first listed experiment blastocysts",
+          "unit": "embryo",
+          "table_value": 30,
+          "result": "direct_source_count_extracted",
+          "note": "Only directly printed integer; later rows are not silently omitted from the inspection scope.",
+          "source_location": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf :: physical PDF page 15 :: Supplementary Table 1 :: gRNA14 first listed experiment",
+          "verbatim_anchor": "gRNA14 50 30",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+            "format": "pdf",
+            "page": 15
+          }
+        },
+        {
+          "metric": "Exon3 first listed experiment blastocysts",
+          "unit": "embryo",
+          "table_value": 16,
+          "result": "direct_source_count_extracted",
+          "note": "Only directly printed integer; later rows are not silently omitted from the inspection scope.",
+          "source_location": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf :: physical PDF page 15 :: Supplementary Table 1 :: Exon3 first listed experiment",
+          "verbatim_anchor": "Exon3 35 16",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+            "format": "pdf",
+            "page": 15
+          }
+        },
+        {
+          "metric": "gRNA1 partial pigmentation category",
+          "unit": "recovered_E11.5_embryo",
+          "table_value": 1,
+          "result": "direct_source_count_extracted",
+          "note": "Preserved alongside the following three-embryo wording ambiguity.",
+          "source_location": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/body/sec[2]/sec[3]/p[2]",
+          "verbatim_anchor": "For gRNA1, five of eight embryos exhibited no pigmentation, one showed partial pigmentation, and two displayed full pigmentation.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+          }
+        },
+        {
+          "metric": "gRNA1 full pigmentation category",
+          "unit": "recovered_E11.5_embryo",
+          "table_value": 2,
+          "result": "direct_source_count_extracted",
+          "note": "Direct category count; fully pigmented embryos are not developmental failures.",
+          "source_location": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/body/sec[2]/sec[3]/p[2]",
+          "verbatim_anchor": "For gRNA1, five of eight embryos exhibited no pigmentation, one showed partial pigmentation, and two displayed full pigmentation.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+          }
+        },
+        {
+          "metric": "Subsequent partial-pigmentation sentence",
+          "unit": "recovered_E11.5_embryo",
+          "table_value": 3,
+          "result": "direct_source_count_extracted",
+          "note": "Unresolved sentence scope, not a corrected group allocation.",
+          "source_location": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/body/sec[2]/sec[3]/p[2]",
+          "verbatim_anchor": "The three embryos with partial pigmentation showed comparatively lower editing efficiencies (61.6%, 79.8%, and 50.5%)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+          }
+        },
+        {
+          "metric": "gRNA9 partial pigmentation category",
+          "unit": "recovered_E11.5_embryo",
+          "table_value": 3,
+          "result": "direct_source_count_extracted",
+          "note": "Direct author category count.",
+          "source_location": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/body/sec[2]/sec[3]/p[2]",
+          "verbatim_anchor": "For gRNA9, all eight embryos exhibited high editing efficiencies approaching 100%, among which five showed no pigmentation and three showed partial pigmentation.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+          }
+        },
+        {
+          "metric": "Fgf10 recovered embryos displaying stated phenotype",
+          "unit": "recovered_E15.5_embryo",
+          "table_value": 6,
+          "result": "direct_source_count_extracted",
+          "note": "Separate Fgf10 cohort; not an E11.5 Tyr denominator.",
+          "source_location": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/body/sec[2]/sec[4]/p[1]",
+          "verbatim_anchor": "All six embryos edited with this gRNA exhibited the expected limbless and reduced-body-size phenotypes",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[4]/p[1]"
+          }
+        }
+      ]
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "reason": "D1 is an explicitly scoped descriptive pigmentation benchmark among recovered E11.5 embryos. D2 lacks a directly enumerated failed-outcome cohort and its phenotype ascertainment. Positive precision-claim collapse is ineligible.",
+      "execution_status": "ready",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/body/sec[2]/sec[3]/p[2]",
+      "verbatim_anchor": "For gRNA1, five of eight embryos exhibited no pigmentation, one showed partial pigmentation, and two displayed full pigmentation.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+      },
+      "submode": "D1_masking",
+      "D1_arms": [
+        {
+          "group_id": "1",
+          "group_label": "Tyr gRNA1 (higher predicted precision)",
+          "group_role": "intervention",
+          "group_role_note": "Operational comparison roles between two active CRISPR guides; gRNA9 is not untreated or randomized control.",
+          "unit": "recovered_E11.5_embryo",
+          "endpoint": "Author-reported no retinal pigmentation",
+          "cohort": "Tyr-edited E11.5 embryos recovered after transfer; distinct from Fgf10 and pooled blastocyst cohorts",
+          "n_total": 8,
+          "y_success": 5,
+          "derived_from_pct": false,
+          "source_location": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/body/sec[2]/sec[3]/p[2]",
+          "verbatim_anchor": "For gRNA1, five of eight embryos exhibited no pigmentation, one showed partial pigmentation, and two displayed full pigmentation.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+          }
+        },
+        {
+          "group_id": "0",
+          "group_label": "Tyr gRNA9 (comparison guide)",
+          "group_role": "control",
+          "group_role_note": "Operational comparison roles between two active CRISPR guides; gRNA9 is not untreated or randomized control.",
+          "unit": "recovered_E11.5_embryo",
+          "endpoint": "Author-reported no retinal pigmentation",
+          "cohort": "Tyr-edited E11.5 embryos recovered after transfer; distinct from Fgf10 and pooled blastocyst cohorts",
+          "n_total": 8,
+          "y_success": 5,
+          "derived_from_pct": false,
+          "source_location": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/body/sec[2]/sec[3]/p[2]",
+          "verbatim_anchor": "For gRNA9, all eight embryos exhibited high editing efficiencies approaching 100%, among which five showed no pigmentation and three showed partial pigmentation.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+          }
+        }
+      ],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "null",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "The 5/8 versus 5/8 retinal phenotype contrast is null and conditional on recovered E11.5 embryos. The paper-level positive genotype-predictability claim is a different endpoint."
+      }
+    }
+  },
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "not_quantified",
+      "note": "No count of lost embryo-to-guide or recipient linkage is supplied.",
+      "unit": "transferred_embryo",
+      "source_location": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/body/sec[4]/sec[4]/p[2]",
+      "verbatim_anchor": "transferred to pseudopregnant ICR females or cultured to the blastocyst stage (E4.5).",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[4]/p[2]"
+      }
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "not_quantified",
+      "note": "The number transferred and follow-up flow are not enumerated; recovered phenotype counts cannot determine unknown outcomes.",
+      "unit": "transferred_embryo",
+      "source_location": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/body/sec[2]/sec[3]/p[2]",
+      "verbatim_anchor": "we next analyzed embryos recovered at E11.5.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+      }
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "not_quantified",
+      "note": "Culture-to-blastocyst and transfer pathways are distinct; culture embryos are not treated as failed transfers.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/body/sec[4]/sec[4]/p[2]",
+      "verbatim_anchor": "transferred to pseudopregnant ICR females or cultured to the blastocyst stage (E4.5).",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[4]/p[2]"
+      }
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "not_quantified_as_direct_failure_total",
+      "note": "Initial and attained blastocyst counts are direct, but their subtraction is not stored as a source-reported failure count.",
+      "unit": "embryo",
+      "source_location": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf :: physical PDF page 15 :: Supplementary Table 1",
+      "verbatim_anchor": "Electroporated embryo (n) Blastocyst (n)",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+        "format": "pdf",
+        "page": 15
+      }
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "not_quantified",
+      "note": "Sequencing and pigmentation describe developed/recovered embryos; no failed-embryo binary phenotype table is given.",
+      "unit": "failed_embryo",
+      "source_location": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/body/sec[2]/sec[1]/p[2]",
+      "verbatim_anchor": "We excluded the wild-type sequences from the NGS results",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[1]/p[2]"
+      }
+    }
+  },
+  "count_evidence": [
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[3]/p[2]",
+      "group": 1,
+      "pattern": "five of (eight) embryos exhibited no pigmentation",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[3]/p[2]",
+      "group": 1,
+      "pattern": "For gRNA1, (five) of eight embryos exhibited no pigmentation",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[3]/p[2]",
+      "group": 1,
+      "pattern": "For gRNA9, all (eight) embryos",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[3]/p[2]",
+      "group": 1,
+      "pattern": "among which (five) showed no pigmentation",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/0/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[1]/p[2]",
+      "group": 1,
+      "pattern": "530 out of (1364)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/1/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[1]/p[2]",
+      "group": 1,
+      "pattern": "\\((530) out of 1364\\)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/2/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "format": "pdf",
+      "page": 15,
+      "group": 1,
+      "pattern": "\\bgRNA1\\s+63\\s+(20)\\s",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/3/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "format": "pdf",
+      "page": 15,
+      "group": 1,
+      "pattern": "\\bgRNA2\\s+69\\s+(23)\\s",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/4/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "format": "pdf",
+      "page": 15,
+      "group": 1,
+      "pattern": "\\bgRNA3\\s+(60)\\s+32\\s",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/5/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "format": "pdf",
+      "page": 15,
+      "group": 1,
+      "pattern": "\\bgRNA3\\s+60\\s+(32)\\s",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/6/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "format": "pdf",
+      "page": 15,
+      "group": 1,
+      "pattern": "\\bgRNA4\\s+(54)\\s+35\\s",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/7/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "format": "pdf",
+      "page": 15,
+      "group": 1,
+      "pattern": "\\bgRNA4\\s+54\\s+(35)\\s",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/8/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "format": "pdf",
+      "page": 15,
+      "group": 1,
+      "pattern": "\\bgRNA5\\s+54\\s+(21)\\s",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/9/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "format": "pdf",
+      "page": 15,
+      "group": 1,
+      "pattern": "\\bgRNA6\\s+(57)\\s+38\\s",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/10/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "format": "pdf",
+      "page": 15,
+      "group": 1,
+      "pattern": "\\bgRNA6\\s+57\\s+(38)\\s",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/11/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "format": "pdf",
+      "page": 15,
+      "group": 1,
+      "pattern": "\\bgRNA7\\s+57\\s+(12)\\s",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/12/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "format": "pdf",
+      "page": 15,
+      "group": 1,
+      "pattern": "\\bgRNA8\\s+49\\s+(14)\\s",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/13/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "format": "pdf",
+      "page": 15,
+      "group": 1,
+      "pattern": "\\bgRNA9\\s+58\\s+(21)\\s",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/14/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "format": "pdf",
+      "page": 15,
+      "group": 1,
+      "pattern": "\\bgRNA10\\s+50\\s+(16)\\s",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/15/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "format": "pdf",
+      "page": 15,
+      "group": 1,
+      "pattern": "\\bgRNA11\\s+(50)\\s+32\\s",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/16/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "format": "pdf",
+      "page": 15,
+      "group": 1,
+      "pattern": "\\bgRNA11\\s+50\\s+(32)\\s",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/17/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "format": "pdf",
+      "page": 15,
+      "group": 1,
+      "pattern": "\\bgRNA12\\s+(54)\\s+31\\s",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/18/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "format": "pdf",
+      "page": 15,
+      "group": 1,
+      "pattern": "\\bgRNA12\\s+54\\s+(31)\\s",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/19/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "format": "pdf",
+      "page": 15,
+      "group": 1,
+      "pattern": "\\bgRNA13\\s+55\\s+(19)\\s",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/20/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "format": "pdf",
+      "page": 15,
+      "group": 1,
+      "pattern": "\\bgRNA14\\s+(50)\\s+30\\s",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/21/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "format": "pdf",
+      "page": 15,
+      "group": 1,
+      "pattern": "\\bgRNA14\\s+50\\s+(30)\\s",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/22/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "format": "pdf",
+      "page": 15,
+      "group": 1,
+      "pattern": "\\bExon3\\s+35\\s+(16)\\s",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/23/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[3]/p[2]",
+      "group": 1,
+      "pattern": "no pigmentation, (one) showed partial pigmentation",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/24/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[3]/p[2]",
+      "group": 1,
+      "pattern": "and (two) displayed full pigmentation",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/25/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[3]/p[2]",
+      "group": 1,
+      "pattern": "The (three) embryos with partial pigmentation",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/26/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[3]/p[2]",
+      "group": 1,
+      "pattern": "and (three) showed partial pigmentation",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/27/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[4]/p[1]",
+      "group": 1,
+      "pattern": "All (six) embryos edited",
+      "derived_from_pct": false
+    }
+  ],
+  "human_verification_flags": [
+    "Resolve the one-versus-three partial-pigmentation sentence scope without changing either source statement; the D1 no-pigmentation numerator and denominator are unambiguous.",
+    "Keep the D1 endpoint at E11.5 and conditional on recovery. The equal phenotype contrast is ineligible for positive genotype-precision claim collapse; Fgf10 E15.5 is separate.",
+    "Supplementary Table1 continued-row PDF columns can fuse in text extraction. All rows were visually inspected, but the frozen replay maps only complete integer tokens; no shared batch ID or embryo-level failed-phenotype table is invented."
+  ]
+}

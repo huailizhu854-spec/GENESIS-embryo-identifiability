@@ -1,0 +1,1051 @@
+{
+  "paper_id": "10.1038/s41556-023-01325-3",
+  "metadata": {
+    "pmcid": "PMC10866708",
+    "doi": "10.1038/s41556-023-01325-3",
+    "title": "FOXO1-mediated lipid metabolism maintains mammalian embryos in dormancy",
+    "journal": "Nature Cell Biology",
+    "year": 2024,
+    "species": "mouse",
+    "frozen_sampling_species": "mouse",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "primary_claim_direction": "positive",
+    "primary_claim_verbatim": "FOXO1-mediated fatty acid oxidation maintains mouse embryos in diapause.",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/db80658861d3fa60e525a28e3c7c18f04535cb8b3d1ade968ab187b831f61bc9.xml :: /article[1]/front[1]/article-meta[1]/abstract[2]/p[1]",
+      "verbatim_anchor": "FOXO1-mediated fatty acid oxidation maintains mouse embryos in diapause.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/db80658861d3fa60e525a28e3c7c18f04535cb8b3d1ade968ab187b831f61bc9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/front[1]/article-meta[1]/abstract[2]/p[1]"
+      }
+    },
+    "claim_direction_note": "FOXO1-mediated fatty acid oxidation and L-carnitine supplementation extend in vitro mouse blastocyst dormancy up to 34 days and improve epiblast/Oct4 reactivation.",
+    "species_verification": {
+      "status": "target_species_confirmed",
+      "actual_species": "mouse",
+      "cohort_scope": "Mouse blastocysts and ESC/TSC derivatives paused in vitro with mTOR inhibitor INK-128 +/- L-carnitine.",
+      "source_location": "downloads_full/objects/db80658861d3fa60e525a28e3c7c18f04535cb8b3d1ade968ab187b831f61bc9.xml :: /article[1]/front[1]/article-meta[1]/abstract[1]/p[1]",
+      "verbatim_anchor": "Inhibition of the growth regulator mTOR (mTORi) pauses mouse development in vitro",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/db80658861d3fa60e525a28e3c7c18f04535cb8b3d1ade968ab187b831f61bc9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/front[1]/article-meta[1]/abstract[1]/p[1]"
+      }
+    },
+    "source_files": [
+      {
+        "path": "downloads_full/objects/db80658861d3fa60e525a28e3c7c18f04535cb8b3d1ade968ab187b831f61bc9.xml",
+        "role": "frozen_article_fulltext_jats",
+        "sha256": "db80658861d3fa60e525a28e3c7c18f04535cb8b3d1ade968ab187b831f61bc9",
+        "original_filename": "PMC10866708.1.xml",
+        "pmc_version": 1
+      },
+      {
+        "path": "supplemental_fetched_objects/cc1be2d4f6198ca1b33e0871fa8f05e32e4ef362c92445ed2263ba5fe213da70.xlsx",
+        "role": "source_data_fig6_xlsx",
+        "sha256": "cc1be2d4f6198ca1b33e0871fa8f05e32e4ef362c92445ed2263ba5fe213da70",
+        "original_filename": "41556_2023_1325_MOESM20_ESM.xlsx",
+        "pmc_version": 1
+      },
+      {
+        "path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+        "role": "source_data_edf6_xlsx",
+        "sha256": "f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16",
+        "original_filename": "41556_2023_1325_MOESM27_ESM.xlsx",
+        "pmc_version": 1
+      }
+    ],
+    "coding_provenance": {
+      "method": "AI-assisted full-text and workbook coding followed by deterministic offline source replay",
+      "independent_human_review_completed": false,
+      "frozen_rules_changed": false
+    },
+    "audit_scope_note": "Checked original full-text XML plus MOESM20 sheets Fig.6A (individual time/status/condition survival records), Fig. 6C (protein expression), Fig. 6D (GSEA), Fig. 6E (per-embryo lysosome measurements); MOESM27 sheets EDF6B (cell-level intensity), EDF6C (measurement records), EDF6D and EDF6E (per-embryo Oct4-positive/negative cell counts). These workbooks are physically supplied as separately fetched objects. Other MOESM4–MOESM28 files were not re-audited in this repair. Fig.6e directly reports 5 embryos per condition, retained separately from Fig.6a. No binary cutoff or summary integer denominator is invented for the time-to-collapse curve. All newly recorded integers preserve their embryo-versus-cell unit; none is a percentage-derived count."
+  },
+  "checklist_audit": [
+    {
+      "item_id": 1,
+      "item_name": "source_and_version",
+      "status": "partly_reported",
+      "source_location": "supplemental_fetched_objects/cc1be2d4f6198ca1b33e0871fa8f05e32e4ef362c92445ed2263ba5fe213da70.xlsx :: Fig.6A!A1:C6",
+      "verbatim_anchor": "day status condition 2 1 mTORi 3 1 mTORi 4 1 mTORi 5 1 mTORi",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/cc1be2d4f6198ca1b33e0871fa8f05e32e4ef362c92445ed2263ba5fe213da70.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig.6A",
+        "cell_range": "A1:C6"
+      },
+      "deficiency_note": "DOI/PMCID and per-figure Source Data workbooks (MOESM4–MOESM28) are provided, without file hashes; MOESM21 and MOESM28 are byte-identical files."
+    },
+    {
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage",
+      "status": "partly_reported",
+      "source_location": "supplemental_fetched_objects/cc1be2d4f6198ca1b33e0871fa8f05e32e4ef362c92445ed2263ba5fe213da70.xlsx :: Fig.6A!A1:C6",
+      "verbatim_anchor": "day status condition 2 1 mTORi 3 1 mTORi 4 1 mTORi 5 1 mTORi",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/cc1be2d4f6198ca1b33e0871fa8f05e32e4ef362c92445ed2263ba5fe213da70.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig.6A",
+        "cell_range": "A1:C6"
+      },
+      "deficiency_note": "MOESM20 'Fig.6A' lists individual blastocyst collapse day rows, and MOESM27 labels stained embryos (embryo1..embryo9), without cross-experiment embryo IDs."
+    },
+    {
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow",
+      "status": "partly_reported",
+      "source_location": "supplemental_fetched_objects/cc1be2d4f6198ca1b33e0871fa8f05e32e4ef362c92445ed2263ba5fe213da70.xlsx :: Fig.6A!A1:C6",
+      "verbatim_anchor": "day status condition 2 1 mTORi 3 1 mTORi 4 1 mTORi 5 1 mTORi",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/cc1be2d4f6198ca1b33e0871fa8f05e32e4ef362c92445ed2263ba5fe213da70.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig.6A",
+        "cell_range": "A1:C6"
+      },
+      "deficiency_note": "Survival curves in 'Fig.6A' list all cultured blastocysts entering mTORi vs mTORi+carnitine longevity assays, without pre-culture flushing/selection flow counts."
+    },
+    {
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule",
+      "status": "reported",
+      "source_location": "downloads_full/objects/db80658861d3fa60e525a28e3c7c18f04535cb8b3d1ade968ab187b831f61bc9.xml :: /article[1]/front[1]/article-meta[1]/abstract[1]/p[1]",
+      "verbatim_anchor": "supplementation of embryos with the metabolite l-carnitine balances lipid consumption, puts the embryos in deeper dormancy and boosts embryo longevity.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/db80658861d3fa60e525a28e3c7c18f04535cb8b3d1ade968ab187b831f61bc9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/front[1]/article-meta[1]/abstract[1]/p[1]"
+      },
+      "deficiency_note": "INK-128 mTOR inhibition (200 nM) with or without L-carnitine supplementation and Oct4/EdU reactivation staining rules are defined."
+    },
+    {
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window",
+      "status": "reported",
+      "source_location": "supplemental_fetched_objects/cc1be2d4f6198ca1b33e0871fa8f05e32e4ef362c92445ed2263ba5fe213da70.xlsx :: Fig.6A!A1:C6",
+      "verbatim_anchor": "day status condition 2 1 mTORi 3 1 mTORi 4 1 mTORi 5 1 mTORi",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/cc1be2d4f6198ca1b33e0871fa8f05e32e4ef362c92445ed2263ba5fe213da70.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig.6A",
+        "cell_range": "A1:C6"
+      },
+      "deficiency_note": "Daily in vitro blastocyst morphological survival until collapse (up to day 34 in mTORi+carnitine vs day 15 in mTORi) is explicitly defined."
+    },
+    {
+      "item_id": 6,
+      "item_name": "two_stage_margins",
+      "status": "not_applicable",
+      "source_location": "supplemental_fetched_objects/cc1be2d4f6198ca1b33e0871fa8f05e32e4ef362c92445ed2263ba5fe213da70.xlsx :: Fig.6A!A1:C6",
+      "verbatim_anchor": "day status condition 2 1 mTORi 3 1 mTORi 4 1 mTORi 5 1 mTORi",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/cc1be2d4f6198ca1b33e0871fa8f05e32e4ef362c92445ed2263ba5fe213da70.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig.6A",
+        "cell_range": "A1:C6"
+      },
+      "deficiency_note": "Embryos enter pause at the blastocyst stage and are followed longitudinally until in vitro collapse rather than scored across unpaired cleavage/blastocyst margins."
+    },
+    {
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes",
+      "status": "not_applicable",
+      "source_location": "downloads_full/objects/db80658861d3fa60e525a28e3c7c18f04535cb8b3d1ade968ab187b831f61bc9.xml :: /article[1]/body[1]/sec[3]/p[1]",
+      "verbatim_anchor": "Re-transfer of these embryos into surrogate females",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/db80658861d3fa60e525a28e3c7c18f04535cb8b3d1ade968ab187b831f61bc9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/p[1]"
+      },
+      "deficiency_note": "In vitro diapause longevity and reactivation study; Discussion explicitly notes surrogate re-transfer remains for future studies."
+    },
+    {
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals",
+      "status": "partly_reported",
+      "source_location": "supplemental_fetched_objects/cc1be2d4f6198ca1b33e0871fa8f05e32e4ef362c92445ed2263ba5fe213da70.xlsx :: Fig.6A!A1:C6",
+      "verbatim_anchor": "day status condition 2 1 mTORi 3 1 mTORi 4 1 mTORi 5 1 mTORi",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/cc1be2d4f6198ca1b33e0871fa8f05e32e4ef362c92445ed2263ba5fe213da70.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig.6A",
+        "cell_range": "A1:C6"
+      },
+      "deficiency_note": "Individual time-to-event rows in 'Fig.6A' encode cohort sizes implicitly without printed summary denominator/numerator cells."
+    },
+    {
+      "item_id": 9,
+      "item_name": "batch_and_clustering",
+      "status": "partly_reported",
+      "source_location": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx :: EDF6D!A40:D49",
+      "verbatim_anchor": "D8 mTORi reactivated embryo1 Oct4_positive 2 D8 mTORi reactivated embryo3 Oct4_positive 3",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+        "format": "xlsx",
+        "sheet": "EDF6D",
+        "cell_range": "A40:D49"
+      },
+      "deficiency_note": "Figure legends note biological replicates/experiments, but 'Fig.6A' and 'EDF6D'/'EDF6E' omit batch/flush identifiers (and repeat condition blocks without batch labels)."
+    },
+    {
+      "item_id": 10,
+      "item_name": "source_reconciliation",
+      "status": "partly_reported",
+      "source_location": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx :: EDF6D!A40:D49",
+      "verbatim_anchor": "D8 mTORi reactivated embryo1 Oct4_positive 2 D8 mTORi reactivated embryo3 Oct4_positive 3",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+        "format": "xlsx",
+        "sheet": "EDF6D",
+        "cell_range": "A40:D49"
+      },
+      "deficiency_note": "In MOESM27_ESM.xlsx, 'D8 mTORi reactivated' and 'D8 mTORi + carnitine reactivated' contain 100% identical cell counts across all embryos in both EDF6D (2,3,6,15,11) and EDF6E (146,191,98,108,116,73)."
+    },
+    {
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness",
+      "status": "not_applicable",
+      "source_location": "downloads_full/objects/db80658861d3fa60e525a28e3c7c18f04535cb8b3d1ade968ab187b831f61bc9.xml :: /article[1]/front[1]/article-meta[1]/abstract[1]/p[1]",
+      "verbatim_anchor": "supplementation of embryos with the metabolite l-carnitine balances lipid consumption, puts the embryos in deeper dormancy and boosts embryo longevity.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/db80658861d3fa60e525a28e3c7c18f04535cb8b3d1ade968ab187b831f61bc9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/front[1]/article-meta[1]/abstract[1]/p[1]"
+      },
+      "deficiency_note": "Experimental treatment conditions (mTORi vs mTORi + L-carnitine) define the comparison arms rather than an endogenous missing phenotype."
+    },
+    {
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification",
+      "status": "unreported",
+      "source_location": "supplemental_fetched_objects/cc1be2d4f6198ca1b33e0871fa8f05e32e4ef362c92445ed2263ba5fe213da70.xlsx :: Fig.6A!A1:C6",
+      "verbatim_anchor": "day status condition 2 1 mTORi 3 1 mTORi 4 1 mTORi 5 1 mTORi",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/cc1be2d4f6198ca1b33e0871fa8f05e32e4ef362c92445ed2263ba5fe213da70.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig.6A",
+        "cell_range": "A1:C6"
+      },
+      "deficiency_note": "Kaplan-Meier event tables and omics source sheets are provided without partial-identification specifications or binary threshold summaries."
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": false,
+      "reason": "Study initiates pausing at the blastocyst stage and tracks longitudinal survival duration to collapse rather than unpaired two-stage developmental margins.",
+      "execution_status": "not_applicable",
+      "unit": "blastocyst",
+      "strata": [],
+      "source_location": "supplemental_fetched_objects/cc1be2d4f6198ca1b33e0871fa8f05e32e4ef362c92445ed2263ba5fe213da70.xlsx :: Fig.6A!A1:C6",
+      "verbatim_anchor": "day status condition 2 1 mTORi 3 1 mTORi 4 1 mTORi 5 1 mTORi",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/cc1be2d4f6198ca1b33e0871fa8f05e32e4ef362c92445ed2263ba5fe213da70.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig.6A",
+        "cell_range": "A1:C6"
+      }
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "reason": "No embryo transfer into surrogate recipients was performed (explicitly noted as future work in Discussion).",
+      "execution_status": "not_applicable",
+      "unit": "blastocyst",
+      "endpoint": "in vitro survival duration in mTORi diapause",
+      "H_unlinked_known_failures": null,
+      "groups": [],
+      "source_location": "downloads_full/objects/db80658861d3fa60e525a28e3c7c18f04535cb8b3d1ade968ab187b831f61bc9.xml :: /article[1]/body[1]/sec[3]/p[1]",
+      "verbatim_anchor": "Re-transfer of these embryos into surrogate females",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/db80658861d3fa60e525a28e3c7c18f04535cb8b3d1ade968ab187b831f61bc9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/p[1]"
+      }
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "reason": "Reconciliation of the archived full-text XML and the independently fetched MOESM20 and MOESM27 workbooks retains equal per-embryo cell-count sequences in two labelled conditions as an unresolved internal-reporting observation. It does not establish an error or its cause. Required batch-stratified binary outcomes are unavailable.",
+      "execution_status": "applicable_missing_inputs",
+      "unit": "blastocyst",
+      "batch_variable": "experimental_flush_replicate (unlabeled in survival and cell-count sheets)",
+      "batches_and_strata": [],
+      "source_discrepancies": [
+        {
+          "discrepancy_type": "internal_reporting",
+          "metric": "Exact duplication of per-embryo Oct4+ and Oct4- cell counts between 'D8 mTORi reactivated' and 'D8 mTORi + carnitine reactivated' in EDF6D and EDF6E",
+          "unit": "blastocyst",
+          "value_a": "D8 mTORi reactivated: EDF6D Oct4+ = [2, 3, 6, 15, 11]; EDF6E Oct4- = [146, 191, 98, 108, 116, 73]",
+          "value_b": "D8 mTORi + carnitine reactivated: EDF6D Oct4+ = [2, 3, 6, 15, 11]; EDF6E Oct4- = [146, 191, 98, 108, 116, 73]",
+          "locations": "MOESM27_ESM.xlsx :: 'EDF6D'!A40:D49 and 'EDF6E'!A48:D59",
+          "status": "unresolved_pending_adjudication",
+          "note": "All 5 embryo counts in EDF6D (rows 40–44 vs 45–49) and all 6 embryo counts in EDF6E (rows 48–53 vs 54–59) are 100% identical between the carnitine-free and carnitine-supplemented D8 reactivated groups.",
+          "comparison_evidence": {
+            "source_location": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx :: EDF6E!A48:D59",
+            "verbatim_anchor": "D8 mTORi reactivated embryo1 Oct4_negative 146 D8 mTORi reactivated embryo2 Oct4_negative 191",
+            "source_evidence": {
+              "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+              "format": "xlsx",
+              "sheet": "EDF6E",
+              "cell_range": "A48:D59"
+            }
+          },
+          "evidence_sides": [
+            {
+              "source_location": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx :: EDF6D!A40:D49",
+              "verbatim_anchor": "D8 mTORi reactivated embryo1 Oct4_positive 2 D8 mTORi reactivated embryo3 Oct4_positive 3",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+                "format": "xlsx",
+                "sheet": "EDF6D",
+                "cell_range": "A40:D49"
+              }
+            },
+            {
+              "source_location": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx :: EDF6E!A48:D59",
+              "verbatim_anchor": "D8 mTORi reactivated embryo1 Oct4_negative 146 D8 mTORi reactivated embryo2 Oct4_negative 191",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+                "format": "xlsx",
+                "sheet": "EDF6E",
+                "cell_range": "A48:D59"
+              }
+            }
+          ],
+          "source_location": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx :: EDF6D!A40:D49",
+          "verbatim_anchor": "D8 mTORi reactivated embryo1 Oct4_positive 2 D8 mTORi reactivated embryo3 Oct4_positive 3",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+            "format": "xlsx",
+            "sheet": "EDF6D",
+            "cell_range": "A40:D49"
+          }
+        }
+      ],
+      "submode_status": {
+        "source_reconciliation": "performed_with_discrepancies",
+        "batch_decomposition": "applicable_missing_inputs"
+      },
+      "missing_inputs": [
+        "Batch/replicate identifiers and binary survival/transfer endpoint counts stratified by batch."
+      ],
+      "source_location": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx :: EDF6D!A40:D49",
+      "verbatim_anchor": "D8 mTORi reactivated embryo1 Oct4_positive 2 D8 mTORi reactivated embryo3 Oct4_positive 3",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+        "format": "xlsx",
+        "sheet": "EDF6D",
+        "cell_range": "A40:D49"
+      },
+      "reconciliation_records": [
+        {
+          "metric": "Reported embryo sample per condition in Fig.6e immunofluorescence experiment",
+          "unit": "embryo",
+          "figure_value": 5,
+          "table_value": null,
+          "status": "source_count_recorded; separate from the Fig.6a time-to-collapse cohort",
+          "note": "Direct caption sample size; no whole-study total or binary survival endpoint is inferred.",
+          "source_location": "downloads_full/objects/db80658861d3fa60e525a28e3c7c18f04535cb8b3d1ade968ab187b831f61bc9.xml :: /article[1]/body[1]/sec[2]/sec[7]/p[1]/fig[1]/caption[1]",
+          "verbatim_anchor": "Embryos (n = 5 per condition)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/db80658861d3fa60e525a28e3c7c18f04535cb8b3d1ade968ab187b831f61bc9.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[7]/p[1]/fig[1]/caption[1]"
+          }
+        },
+        {
+          "metric": "EDF6D: D8 mTORi reactivated / embryo1 / Oct4_positive",
+          "unit": "cell count within one embryo",
+          "table_value": 2,
+          "figure_value": null,
+          "status": "direct_source_count_retained; unresolved paired-condition record",
+          "note": "This is a per-embryo cell count, not an embryo denominator or a transfer success.",
+          "source_location": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx :: EDF6D!A40:D40",
+          "verbatim_anchor": "D8 mTORi reactivated embryo1 Oct4_positive 2",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+            "format": "xlsx",
+            "sheet": "EDF6D",
+            "cell_range": "A40:D40"
+          }
+        },
+        {
+          "metric": "EDF6D: D8 mTORi reactivated / embryo3 / Oct4_positive",
+          "unit": "cell count within one embryo",
+          "table_value": 3,
+          "figure_value": null,
+          "status": "direct_source_count_retained; unresolved paired-condition record",
+          "note": "This is a per-embryo cell count, not an embryo denominator or a transfer success.",
+          "source_location": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx :: EDF6D!A41:D41",
+          "verbatim_anchor": "D8 mTORi reactivated embryo3 Oct4_positive 3",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+            "format": "xlsx",
+            "sheet": "EDF6D",
+            "cell_range": "A41:D41"
+          }
+        },
+        {
+          "metric": "EDF6D: D8 mTORi reactivated / embryo4 / Oct4_positive",
+          "unit": "cell count within one embryo",
+          "table_value": 6,
+          "figure_value": null,
+          "status": "direct_source_count_retained; unresolved paired-condition record",
+          "note": "This is a per-embryo cell count, not an embryo denominator or a transfer success.",
+          "source_location": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx :: EDF6D!A42:D42",
+          "verbatim_anchor": "D8 mTORi reactivated embryo4 Oct4_positive 6",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+            "format": "xlsx",
+            "sheet": "EDF6D",
+            "cell_range": "A42:D42"
+          }
+        },
+        {
+          "metric": "EDF6D: D8 mTORi reactivated / embryo5 / Oct4_positive",
+          "unit": "cell count within one embryo",
+          "table_value": 15,
+          "figure_value": null,
+          "status": "direct_source_count_retained; unresolved paired-condition record",
+          "note": "This is a per-embryo cell count, not an embryo denominator or a transfer success.",
+          "source_location": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx :: EDF6D!A43:D43",
+          "verbatim_anchor": "D8 mTORi reactivated embryo5 Oct4_positive 15",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+            "format": "xlsx",
+            "sheet": "EDF6D",
+            "cell_range": "A43:D43"
+          }
+        },
+        {
+          "metric": "EDF6D: D8 mTORi reactivated / embryo8 / Oct4_positive",
+          "unit": "cell count within one embryo",
+          "table_value": 11,
+          "figure_value": null,
+          "status": "direct_source_count_retained; unresolved paired-condition record",
+          "note": "This is a per-embryo cell count, not an embryo denominator or a transfer success.",
+          "source_location": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx :: EDF6D!A44:D44",
+          "verbatim_anchor": "D8 mTORi reactivated embryo8 Oct4_positive 11",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+            "format": "xlsx",
+            "sheet": "EDF6D",
+            "cell_range": "A44:D44"
+          }
+        },
+        {
+          "metric": "EDF6D: D8 mTORi + carnitine reactivated / embryo1 / Oct4_positive",
+          "unit": "cell count within one embryo",
+          "table_value": 2,
+          "figure_value": null,
+          "status": "direct_source_count_retained; unresolved paired-condition record",
+          "note": "This is a per-embryo cell count, not an embryo denominator or a transfer success.",
+          "source_location": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx :: EDF6D!A45:D45",
+          "verbatim_anchor": "D8 mTORi + carnitine reactivated embryo1 Oct4_positive 2",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+            "format": "xlsx",
+            "sheet": "EDF6D",
+            "cell_range": "A45:D45"
+          }
+        },
+        {
+          "metric": "EDF6D: D8 mTORi + carnitine reactivated / embryo3 / Oct4_positive",
+          "unit": "cell count within one embryo",
+          "table_value": 3,
+          "figure_value": null,
+          "status": "direct_source_count_retained; unresolved paired-condition record",
+          "note": "This is a per-embryo cell count, not an embryo denominator or a transfer success.",
+          "source_location": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx :: EDF6D!A46:D46",
+          "verbatim_anchor": "D8 mTORi + carnitine reactivated embryo3 Oct4_positive 3",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+            "format": "xlsx",
+            "sheet": "EDF6D",
+            "cell_range": "A46:D46"
+          }
+        },
+        {
+          "metric": "EDF6D: D8 mTORi + carnitine reactivated / embryo4 / Oct4_positive",
+          "unit": "cell count within one embryo",
+          "table_value": 6,
+          "figure_value": null,
+          "status": "direct_source_count_retained; unresolved paired-condition record",
+          "note": "This is a per-embryo cell count, not an embryo denominator or a transfer success.",
+          "source_location": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx :: EDF6D!A47:D47",
+          "verbatim_anchor": "D8 mTORi + carnitine reactivated embryo4 Oct4_positive 6",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+            "format": "xlsx",
+            "sheet": "EDF6D",
+            "cell_range": "A47:D47"
+          }
+        },
+        {
+          "metric": "EDF6D: D8 mTORi + carnitine reactivated / embryo5 / Oct4_positive",
+          "unit": "cell count within one embryo",
+          "table_value": 15,
+          "figure_value": null,
+          "status": "direct_source_count_retained; unresolved paired-condition record",
+          "note": "This is a per-embryo cell count, not an embryo denominator or a transfer success.",
+          "source_location": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx :: EDF6D!A48:D48",
+          "verbatim_anchor": "D8 mTORi + carnitine reactivated embryo5 Oct4_positive 15",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+            "format": "xlsx",
+            "sheet": "EDF6D",
+            "cell_range": "A48:D48"
+          }
+        },
+        {
+          "metric": "EDF6D: D8 mTORi + carnitine reactivated / embryo8 / Oct4_positive",
+          "unit": "cell count within one embryo",
+          "table_value": 11,
+          "figure_value": null,
+          "status": "direct_source_count_retained; unresolved paired-condition record",
+          "note": "This is a per-embryo cell count, not an embryo denominator or a transfer success.",
+          "source_location": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx :: EDF6D!A49:D49",
+          "verbatim_anchor": "D8 mTORi + carnitine reactivated embryo8 Oct4_positive 11",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+            "format": "xlsx",
+            "sheet": "EDF6D",
+            "cell_range": "A49:D49"
+          }
+        },
+        {
+          "metric": "EDF6E: D8 mTORi reactivated / embryo1 / Oct4_negative",
+          "unit": "cell count within one embryo",
+          "table_value": 146,
+          "figure_value": null,
+          "status": "direct_source_count_retained; unresolved paired-condition record",
+          "note": "This is a per-embryo cell count, not an embryo denominator or a transfer success.",
+          "source_location": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx :: EDF6E!A48:D48",
+          "verbatim_anchor": "D8 mTORi reactivated embryo1 Oct4_negative 146",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+            "format": "xlsx",
+            "sheet": "EDF6E",
+            "cell_range": "A48:D48"
+          }
+        },
+        {
+          "metric": "EDF6E: D8 mTORi reactivated / embryo2 / Oct4_negative",
+          "unit": "cell count within one embryo",
+          "table_value": 191,
+          "figure_value": null,
+          "status": "direct_source_count_retained; unresolved paired-condition record",
+          "note": "This is a per-embryo cell count, not an embryo denominator or a transfer success.",
+          "source_location": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx :: EDF6E!A49:D49",
+          "verbatim_anchor": "D8 mTORi reactivated embryo2 Oct4_negative 191",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+            "format": "xlsx",
+            "sheet": "EDF6E",
+            "cell_range": "A49:D49"
+          }
+        },
+        {
+          "metric": "EDF6E: D8 mTORi reactivated / embryo3 / Oct4_negative",
+          "unit": "cell count within one embryo",
+          "table_value": 98,
+          "figure_value": null,
+          "status": "direct_source_count_retained; unresolved paired-condition record",
+          "note": "This is a per-embryo cell count, not an embryo denominator or a transfer success.",
+          "source_location": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx :: EDF6E!A50:D50",
+          "verbatim_anchor": "D8 mTORi reactivated embryo3 Oct4_negative 98",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+            "format": "xlsx",
+            "sheet": "EDF6E",
+            "cell_range": "A50:D50"
+          }
+        },
+        {
+          "metric": "EDF6E: D8 mTORi reactivated / embryo4 / Oct4_negative",
+          "unit": "cell count within one embryo",
+          "table_value": 108,
+          "figure_value": null,
+          "status": "direct_source_count_retained; unresolved paired-condition record",
+          "note": "This is a per-embryo cell count, not an embryo denominator or a transfer success.",
+          "source_location": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx :: EDF6E!A51:D51",
+          "verbatim_anchor": "D8 mTORi reactivated embryo4 Oct4_negative 108",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+            "format": "xlsx",
+            "sheet": "EDF6E",
+            "cell_range": "A51:D51"
+          }
+        },
+        {
+          "metric": "EDF6E: D8 mTORi reactivated / embryo5 / Oct4_negative",
+          "unit": "cell count within one embryo",
+          "table_value": 116,
+          "figure_value": null,
+          "status": "direct_source_count_retained; unresolved paired-condition record",
+          "note": "This is a per-embryo cell count, not an embryo denominator or a transfer success.",
+          "source_location": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx :: EDF6E!A52:D52",
+          "verbatim_anchor": "D8 mTORi reactivated embryo5 Oct4_negative 116",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+            "format": "xlsx",
+            "sheet": "EDF6E",
+            "cell_range": "A52:D52"
+          }
+        },
+        {
+          "metric": "EDF6E: D8 mTORi reactivated / embryo8 / Oct4_negative",
+          "unit": "cell count within one embryo",
+          "table_value": 73,
+          "figure_value": null,
+          "status": "direct_source_count_retained; unresolved paired-condition record",
+          "note": "This is a per-embryo cell count, not an embryo denominator or a transfer success.",
+          "source_location": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx :: EDF6E!A53:D53",
+          "verbatim_anchor": "D8 mTORi reactivated embryo8 Oct4_negative 73",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+            "format": "xlsx",
+            "sheet": "EDF6E",
+            "cell_range": "A53:D53"
+          }
+        },
+        {
+          "metric": "EDF6E: D8 mTORi + carnitine reactivated / embryo1 / Oct4_negative",
+          "unit": "cell count within one embryo",
+          "table_value": 146,
+          "figure_value": null,
+          "status": "direct_source_count_retained; unresolved paired-condition record",
+          "note": "This is a per-embryo cell count, not an embryo denominator or a transfer success.",
+          "source_location": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx :: EDF6E!A54:D54",
+          "verbatim_anchor": "D8 mTORi + carnitine reactivated embryo1 Oct4_negative 146",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+            "format": "xlsx",
+            "sheet": "EDF6E",
+            "cell_range": "A54:D54"
+          }
+        },
+        {
+          "metric": "EDF6E: D8 mTORi + carnitine reactivated / embryo2 / Oct4_negative",
+          "unit": "cell count within one embryo",
+          "table_value": 191,
+          "figure_value": null,
+          "status": "direct_source_count_retained; unresolved paired-condition record",
+          "note": "This is a per-embryo cell count, not an embryo denominator or a transfer success.",
+          "source_location": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx :: EDF6E!A55:D55",
+          "verbatim_anchor": "D8 mTORi + carnitine reactivated embryo2 Oct4_negative 191",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+            "format": "xlsx",
+            "sheet": "EDF6E",
+            "cell_range": "A55:D55"
+          }
+        },
+        {
+          "metric": "EDF6E: D8 mTORi + carnitine reactivated / embryo3 / Oct4_negative",
+          "unit": "cell count within one embryo",
+          "table_value": 98,
+          "figure_value": null,
+          "status": "direct_source_count_retained; unresolved paired-condition record",
+          "note": "This is a per-embryo cell count, not an embryo denominator or a transfer success.",
+          "source_location": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx :: EDF6E!A56:D56",
+          "verbatim_anchor": "D8 mTORi + carnitine reactivated embryo3 Oct4_negative 98",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+            "format": "xlsx",
+            "sheet": "EDF6E",
+            "cell_range": "A56:D56"
+          }
+        },
+        {
+          "metric": "EDF6E: D8 mTORi + carnitine reactivated / embryo4 / Oct4_negative",
+          "unit": "cell count within one embryo",
+          "table_value": 108,
+          "figure_value": null,
+          "status": "direct_source_count_retained; unresolved paired-condition record",
+          "note": "This is a per-embryo cell count, not an embryo denominator or a transfer success.",
+          "source_location": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx :: EDF6E!A57:D57",
+          "verbatim_anchor": "D8 mTORi + carnitine reactivated embryo4 Oct4_negative 108",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+            "format": "xlsx",
+            "sheet": "EDF6E",
+            "cell_range": "A57:D57"
+          }
+        },
+        {
+          "metric": "EDF6E: D8 mTORi + carnitine reactivated / embryo5 / Oct4_negative",
+          "unit": "cell count within one embryo",
+          "table_value": 116,
+          "figure_value": null,
+          "status": "direct_source_count_retained; unresolved paired-condition record",
+          "note": "This is a per-embryo cell count, not an embryo denominator or a transfer success.",
+          "source_location": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx :: EDF6E!A58:D58",
+          "verbatim_anchor": "D8 mTORi + carnitine reactivated embryo5 Oct4_negative 116",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+            "format": "xlsx",
+            "sheet": "EDF6E",
+            "cell_range": "A58:D58"
+          }
+        },
+        {
+          "metric": "EDF6E: D8 mTORi + carnitine reactivated / embryo8 / Oct4_negative",
+          "unit": "cell count within one embryo",
+          "table_value": 73,
+          "figure_value": null,
+          "status": "direct_source_count_retained; unresolved paired-condition record",
+          "note": "This is a per-embryo cell count, not an embryo denominator or a transfer success.",
+          "source_location": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx :: EDF6E!A59:D59",
+          "verbatim_anchor": "D8 mTORi + carnitine reactivated embryo8 Oct4_negative 73",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+            "format": "xlsx",
+            "sheet": "EDF6E",
+            "cell_range": "A59:D59"
+          }
+        }
+      ]
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "reason": "Primary embryo survival in MOESM20 ('Fig.6A') is a censoring-free time-to-collapse curve (all embryos eventually reach status=1 in vitro by day 15 vs day 34) without a prespecified binary endpoint summary cell or post-transfer live-birth contrast.",
+      "execution_status": "applicable_missing_inputs",
+      "unit": "blastocyst",
+      "submode": "D1_masking",
+      "D1_arms": [],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "positive",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "Embryo longevity is reported as continuous days-until-collapse (all status=1) without a binary viable-transfer or fixed-day integer numerator/denominator summary cell."
+      },
+      "missing_inputs": [
+        "Prespecified binary survival/transfer endpoint with direct single-cell integer n_total and y_success per arm."
+      ],
+      "source_location": "supplemental_fetched_objects/cc1be2d4f6198ca1b33e0871fa8f05e32e4ef362c92445ed2263ba5fe213da70.xlsx :: Fig.6A!A1:C6",
+      "verbatim_anchor": "day status condition 2 1 mTORi 3 1 mTORi 4 1 mTORi 5 1 mTORi",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/cc1be2d4f6198ca1b33e0871fa8f05e32e4ef362c92445ed2263ba5fe213da70.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig.6A",
+        "cell_range": "A1:C6"
+      }
+    }
+  },
+  "human_verification_flags": [
+    "Verify MOESM27_ESM.xlsx 'EDF6D'!A40:D49 and 'EDF6E'!A48:D59 against Extended Data Fig. 6d–e plots: 'D8 mTORi reactivated' and 'D8 mTORi + carnitine reactivated' have identical cell counts across every embryo.",
+    "Note that MOESM21_ESM.xlsx and MOESM28_ESM.xlsx in the PMC archive have identical SHA-256 hashes (942c6056...); only referenced workbooks MOESM20 and MOESM27 are declared in source_files."
+  ],
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "unlinked_across_separate_assays",
+      "note": "Survival cohorts ('Fig.6A') and fixed immunostaining subsets ('EDF6D'/'EDF6E') are destructive/separate assays without shared embryo IDs.",
+      "source_location": "supplemental_fetched_objects/cc1be2d4f6198ca1b33e0871fa8f05e32e4ef362c92445ed2263ba5fe213da70.xlsx :: Fig.6A!A1:C6",
+      "verbatim_anchor": "day status condition 2 1 mTORi 3 1 mTORi 4 1 mTORi 5 1 mTORi",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/cc1be2d4f6198ca1b33e0871fa8f05e32e4ef362c92445ed2263ba5fe213da70.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig.6A",
+        "cell_range": "A1:C6"
+      },
+      "unit": "blastocyst"
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "no_right_censoring_in_fig6a",
+      "note": "All rows in MOESM20 'Fig.6A' have status=1 (observed morphological collapse in vitro).",
+      "source_location": "supplemental_fetched_objects/cc1be2d4f6198ca1b33e0871fa8f05e32e4ef362c92445ed2263ba5fe213da70.xlsx :: Fig.6A!A1:C6",
+      "verbatim_anchor": "day status condition 2 1 mTORi 3 1 mTORi 4 1 mTORi 5 1 mTORi",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/cc1be2d4f6198ca1b33e0871fa8f05e32e4ef362c92445ed2263ba5fe213da70.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig.6A",
+        "cell_range": "A1:C6"
+      },
+      "unit": "blastocyst",
+      "endpoint": "in vitro blastocyst survival duration"
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "not_transferred_by_study_design",
+      "note": "Discussion notes surrogate re-transfer of L-carnitine-paused mouse blastocysts was not performed in this study.",
+      "source_location": "downloads_full/objects/db80658861d3fa60e525a28e3c7c18f04535cb8b3d1ade968ab187b831f61bc9.xml :: /article[1]/body[1]/sec[3]/p[1]",
+      "verbatim_anchor": "Re-transfer of these embryos into surrogate females",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/db80658861d3fa60e525a28e3c7c18f04535cb8b3d1ade968ab187b831f61bc9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/p[1]"
+      },
+      "unit": "blastocyst"
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "not_applicable_paused_at_blastocyst",
+      "note": "Embryos enter pause after blastocyst collection rather than progressing across pre-blastocyst stages.",
+      "source_location": "downloads_full/objects/db80658861d3fa60e525a28e3c7c18f04535cb8b3d1ade968ab187b831f61bc9.xml :: /article[1]/front[1]/article-meta[1]/abstract[1]/p[1]",
+      "verbatim_anchor": "Inhibition of the growth regulator mTOR (mTORi) pauses mouse development in vitro",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/db80658861d3fa60e525a28e3c7c18f04535cb8b3d1ade968ab187b831f61bc9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/front[1]/article-meta[1]/abstract[1]/p[1]"
+      },
+      "unit": "blastocyst"
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "separate_destructive_staining_subsets",
+      "note": "Oct4/EdU counts in MOESM27 are measured on fixed subsets at specified pause/reactivation timepoints.",
+      "source_location": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx :: EDF6D!A40:D49",
+      "verbatim_anchor": "D8 mTORi reactivated embryo1 Oct4_positive 2 D8 mTORi reactivated embryo3 Oct4_positive 3",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+        "format": "xlsx",
+        "sheet": "EDF6D",
+        "cell_range": "A40:D49"
+      },
+      "unit": "blastocyst"
+    }
+  },
+  "count_evidence": [
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/0/figure_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/db80658861d3fa60e525a28e3c7c18f04535cb8b3d1ade968ab187b831f61bc9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[7]/p[1]/fig[1]/caption[1]",
+      "group": 1,
+      "pattern": "Embryos\\s*\\(n\\s*=\\s*(\\d+)\\s+per condition\\)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/1/table_value",
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+      "format": "xlsx",
+      "sheet": "EDF6D",
+      "cell": "D40",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/2/table_value",
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+      "format": "xlsx",
+      "sheet": "EDF6D",
+      "cell": "D41",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/3/table_value",
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+      "format": "xlsx",
+      "sheet": "EDF6D",
+      "cell": "D42",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/4/table_value",
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+      "format": "xlsx",
+      "sheet": "EDF6D",
+      "cell": "D43",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/5/table_value",
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+      "format": "xlsx",
+      "sheet": "EDF6D",
+      "cell": "D44",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/6/table_value",
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+      "format": "xlsx",
+      "sheet": "EDF6D",
+      "cell": "D45",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/7/table_value",
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+      "format": "xlsx",
+      "sheet": "EDF6D",
+      "cell": "D46",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/8/table_value",
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+      "format": "xlsx",
+      "sheet": "EDF6D",
+      "cell": "D47",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/9/table_value",
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+      "format": "xlsx",
+      "sheet": "EDF6D",
+      "cell": "D48",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/10/table_value",
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+      "format": "xlsx",
+      "sheet": "EDF6D",
+      "cell": "D49",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/11/table_value",
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+      "format": "xlsx",
+      "sheet": "EDF6E",
+      "cell": "D48",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/12/table_value",
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+      "format": "xlsx",
+      "sheet": "EDF6E",
+      "cell": "D49",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/13/table_value",
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+      "format": "xlsx",
+      "sheet": "EDF6E",
+      "cell": "D50",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/14/table_value",
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+      "format": "xlsx",
+      "sheet": "EDF6E",
+      "cell": "D51",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/15/table_value",
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+      "format": "xlsx",
+      "sheet": "EDF6E",
+      "cell": "D52",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/16/table_value",
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+      "format": "xlsx",
+      "sheet": "EDF6E",
+      "cell": "D53",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/17/table_value",
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+      "format": "xlsx",
+      "sheet": "EDF6E",
+      "cell": "D54",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/18/table_value",
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+      "format": "xlsx",
+      "sheet": "EDF6E",
+      "cell": "D55",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/19/table_value",
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+      "format": "xlsx",
+      "sheet": "EDF6E",
+      "cell": "D56",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/20/table_value",
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+      "format": "xlsx",
+      "sheet": "EDF6E",
+      "cell": "D57",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/21/table_value",
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+      "format": "xlsx",
+      "sheet": "EDF6E",
+      "cell": "D58",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/22/table_value",
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+      "format": "xlsx",
+      "sheet": "EDF6E",
+      "cell": "D59",
+      "group": null,
+      "derived_from_pct": false
+    }
+  ]
+}

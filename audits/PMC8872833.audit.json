@@ -1,0 +1,618 @@
+{
+  "paper_id": "10.1016/j.fertnstert.2022.02.025",
+  "metadata": {
+    "title": "Coronavirus disease 2019 vaccination and infertility treatment outcomes",
+    "journal": "Fertility and Sterility",
+    "year": 2022,
+    "species": "human",
+    "primary_claim_direction": "null",
+    "primary_claim_verbatim": "The COVID-19 messenger ribonucleic acid vaccine did not affect the ovarian response or pregnancy rates in IVF treatment.",
+    "claim_direction_note": "The clinical-pregnancy comparison is a null/non-detriment claim. Recommendations about vaccination do not convert the analyzed IVF success rate into a positive treatment-benefit claim.",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/front[1]/article-meta[1]/abstract[1]/sec[8]/p[1]",
+      "verbatim_anchor": "The COVID-19 messenger ribonucleic acid vaccine did not affect the ovarian response or pregnancy rates in IVF treatment.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/front[1]/article-meta[1]/abstract[1]/sec[8]/p[1]"
+      }
+    },
+    "source_files": [
+      {
+        "path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+        "role": "full_text_jats_xml",
+        "sha256": "be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691"
+      }
+    ],
+    "in_original_methodology_paper": false,
+    "evidence_channel": "body_jats_table_wrap",
+    "doi": "10.1016/j.fertnstert.2022.02.025",
+    "pmcid": "PMC8872833",
+    "journal_tier": "Tier 2",
+    "frozen_sampling_species": "human",
+    "frozen_failure_category": "no_verified_numeric_supplement",
+    "frozen_failure_detail": "no_discoverable_numeric_attachment",
+    "recovery_origin": "attachment_gate",
+    "species_verification": {
+      "status": "verified_target_species",
+      "verified_species": "human",
+      "reviewed_cohort": "Table 3 fresh-transfer subgroup, unvaccinated column",
+      "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/body[1]/sec[1]/sec[2]/p[1]",
+      "verbatim_anchor": "All vaccinated women aged 20–42 years who underwent IVF treatment cycles",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[1]/sec[2]/p[1]"
+      }
+    },
+    "body_table_admission": {
+      "endpoint": "clinical_pregnancy_intrauterine_gestational_sac",
+      "unit": "embryo_transfer_cycle",
+      "cohort": "Table 3 fresh-transfer subgroup, unvaccinated column",
+      "n_total": 133,
+      "y_success": 44,
+      "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: Table 3, Clinical pregnancy rate, unvaccinated group :: /article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/caption[1]/p[1]",
+      "verbatim_anchor": "Clinical outcomes of vaccinated vs. unvaccinated patients in embryo transfer cycles.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/caption[1]/p[1]"
+      },
+      "four_conditions": {
+        "target_endpoint": true,
+        "analysis_unit": true,
+        "same_cohort_integer_numerator": true,
+        "direct_integer_denominator": true
+      },
+      "numerator_evidence": {
+        "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/tbody[1]/tr[41]/td[2]",
+        "verbatim_anchor": "44.0 (33.1)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/tbody[1]/tr[41]/td[2]"
+        }
+      },
+      "denominator_evidence": {
+        "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]",
+        "verbatim_anchor": "Unvaccinated (N=133)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]"
+        }
+      },
+      "cohort_alignment_note": "The table footnote defines categorical cells as counts (percentage). The directly printed count 44.0 is an integer-valued display, captured as 44 without rounding; the header prints N=133, and the abstract independently states 44 pregnancies among 133 unvaccinated fresh-transfer patients.",
+      "derived_from_pct": false
+    },
+    "audit_scope": {
+      "reviewed_files": [
+        "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml"
+      ],
+      "reviewed_material": "Full cached JATS article, including body tables, text captions, methods, results and data-availability statements.",
+      "not_reviewed": "Linked supplementary attachments and image pixels not embedded as text in this JATS file; no new downloads, relabelling or probes.",
+      "admission_scope": "A directly printed compatible endpoint pair proves body-channel availability; it does not establish completeness of every operator input.",
+      "coding_process": "Single AI-assisted extraction with deterministic source replay; external human adjudication remains pending."
+    }
+  },
+  "checklist_audit": [
+    {
+      "item_id": 1,
+      "item_name": "source_and_version",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/body[1]/sec[1]/sec[5]/p[6]",
+      "verbatim_anchor": "R package version 3.6.3",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[1]/sec[5]/p[6]"
+      },
+      "deficiency_note": "论文及分析软件可定位；正文无数据集版本、哈希或逐单元格提取清单。当前SHA-256为审计新增，不能算原作者已报告。"
+    },
+    {
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "A total of 261 transfer cycles were analyzed",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+      },
+      "deficiency_note": "鲜胚移植周期与完整刺激患者队列、freeze-all子集分开；公开正文无稳定患者-周期-胚胎键，不能把周期结果换算为独立胚胎结果。"
+    },
+    {
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "A total of 113 patients (66 in the study group and 47 in the control group) underwent freeze-all cycles",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]"
+      },
+      "deficiency_note": "完整患者组、鲜移植和freeze-all子集有报告，但正文未穷尽所有流转排除；不以分母差额补出未解释人数。"
+    },
+    {
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule",
+      "status": "reported",
+      "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/body[1]/sec[1]/sec[2]/p[1]",
+      "verbatim_anchor": "The study group was matched by age to unvaccinated patients",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[1]/sec[2]/p[1]"
+      },
+      "deficiency_note": "接种暴露、时间、年龄匹配及既往感染排除明确；这是观察性比较，不是疫苗随机干预。"
+    },
+    {
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window",
+      "status": "reported",
+      "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/body[1]/sec[1]/sec[4]/p[2]",
+      "verbatim_anchor": "clinical pregnancy (≥1 intrauterine gestational sacs detected on ultrasound) rates.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[1]/sec[4]/p[2]"
+      },
+      "deficiency_note": "临床终点为超声宫内孕囊，不被升级为胎心或活产；更长期妊娠结局不在该报告范围。"
+    },
+    {
+      "item_id": 6,
+      "item_name": "two_stage_margins",
+      "status": "not_applicable",
+      "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/body[1]/sec[1]/sec[4]/p[2]",
+      "verbatim_anchor": "mean number of retrieved oocytes per cycle",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[1]/sec[4]/p[2]"
+      },
+      "deficiency_note": "胚胎实验室结果主要是周期均值和成熟/受精百分比，不构成同起始胚胎队列未知两阶段交集。参加者临床结局不替代胚胎阶段。"
+    },
+    {
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/body[1]/sec[1]/sec[5]/p[5]",
+      "verbatim_anchor": "No imputations for missing data were applied",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[1]/sec[5]/p[5]"
+      },
+      "deficiency_note": "明确未对缺失数据插补，并给出回归完整案例分母；这不构成已知失败但接种组身份失联的事件集合。"
+    },
+    {
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]",
+      "verbatim_anchor": "Unvaccinated (N=133)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]"
+      },
+      "deficiency_note": "鲜移植组总量和妊娠整数直接可读；上游候选胚胎容量、已知失败身份失联容量未提供。"
+    },
+    {
+      "item_id": 9,
+      "item_name": "batch_and_clustering",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/body[1]/sec[1]/sec[2]/p[1]",
+      "verbatim_anchor": "Shamir Medical Center and Herzliya Medical Center",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[1]/sec[2]/p[1]"
+      },
+      "deficiency_note": "两个中心与匹配设计有说明，但正文缺中心×接种组×结局整数矩阵，不能执行留一中心或Kitagawa分解。"
+    },
+    {
+      "item_id": 10,
+      "item_name": "source_reconciliation",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table-wrap-foot[1]",
+      "verbatim_anchor": "counts (percentage)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table-wrap-foot[1]"
+      },
+      "deficiency_note": "Table3将分类单元格定义为counts(percentage)，尾随.0的整数与摘要核对；这里只是正文内部核对，未访问补充原始数据。"
+    },
+    {
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/body[1]/sec[1]/sec[5]/p[5]",
+      "verbatim_anchor": "each measure was reported based on the existing valid data.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[1]/sec[5]/p[5]"
+      },
+      "deficiency_note": "可用案例处理与回归分母明确；按妊娠结局的缺失协变量、男性伴侣疫苗状态未单独交叉列数，不把资料不可用当从未测量。"
+    },
+    {
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/body[1]/sec[1]/sec[5]/p[6]",
+      "verbatim_anchor": "Multivariate analyses were conducted using SPSS-27 software",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[1]/sec[5]/p[6]"
+      },
+      "deficiency_note": "软件和模型规格可查；未提供完整可运行的数据到表格流程或不可变源版本，本正文通道不能复演全部分析。"
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": false,
+      "execution_status": "not_applicable",
+      "reason": "The audited endpoint is clinical pregnancy per fresh-transfer cycle; cycle means and percentages of embryological stages do not establish an unknown paired-stage overlap in a common enrolled embryo cohort.",
+      "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/body[1]/sec[1]/sec[4]/p[2]",
+      "verbatim_anchor": "mean number of retrieved oocytes per cycle",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[1]/sec[4]/p[2]"
+      },
+      "unit": "embryo_transfer_cycle",
+      "strata": []
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "execution_status": "not_applicable",
+      "reason": "Available-case analyses and missing baseline covariates do not establish known failed transfers whose vaccination-group identity is lost. No H or group capacities can be transcribed for B.",
+      "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/body[1]/sec[1]/sec[5]/p[5]",
+      "verbatim_anchor": "No imputations for missing data were applied",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[1]/sec[5]/p[5]"
+      },
+      "endpoint": "clinical_pregnancy_intrauterine_gestational_sac",
+      "unit": "embryo_transfer_cycle",
+      "H_unlinked_known_failures": null,
+      "groups": []
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "execution_status": "ready",
+      "reason": "The body table categorical-count convention and abstract clinical-pregnancy counts provide an internal reconciliation. The .0 display is not an estimated count and no source discrepancy is silently repaired.",
+      "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table-wrap-foot[1]",
+      "verbatim_anchor": "counts (percentage)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table-wrap-foot[1]"
+      },
+      "batch_variable": "clinical_center_not_cross_tabulated",
+      "batches_and_strata": [],
+      "source_discrepancies": [],
+      "submode_status": {
+        "source_reconciliation": "ready_internal_text_table_only",
+        "batch_decomposition": "applicable_missing_inputs",
+        "leave_one_batch_out": "applicable_missing_inputs"
+      },
+      "reconciliation_records": [
+        {
+          "metric": "Unvaccinated clinical-pregnancy count",
+          "result": "matched_integer_display",
+          "comparison": "The Table 3 value 44.0 is an integer count under its footnote; the abstract prints 44 clinical pregnancies in the corresponding unvaccinated group.",
+          "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/tbody[1]/tr[41]/td[2]",
+          "verbatim_anchor": "44.0 (33.1)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/tbody[1]/tr[41]/td[2]"
+          },
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/front[1]/article-meta[1]/abstract[1]/sec[7]/p[1]",
+            "verbatim_anchor": "with 42 and 44 clinical pregnancies, respectively.",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/front[1]/article-meta[1]/abstract[1]/sec[7]/p[1]"
+            }
+          }
+        },
+        {
+          "metric": "Fresh-transfer subgroup denominators",
+          "result": "matched_direct_group_totals",
+          "comparison": "The published headers and Results specify unvaccinated fresh-transfer cycles separately from the full patient cohort.",
+          "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]",
+          "verbatim_anchor": "Unvaccinated (N=133)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]"
+          },
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+            "verbatim_anchor": "128 from vaccinated women and 133 from unvaccinated women.",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+            }
+          }
+        }
+      ],
+      "source_reconciliation_status": "internal_reporting_checked_raw_supplement_not_verified",
+      "reconciliation_scope": {
+        "evidence_channel": "body_jats_table_wrap",
+        "scope": "Body table versus matching article text or explicit table header/footnote; no claim of verification against an unreviewed raw spreadsheet.",
+        "limitations": "The independent check is abstract versus body table, not a comparison against an independently obtained spreadsheet."
+      }
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "execution_status": "ready",
+      "reason": "The reported fresh-transfer clinical-pregnancy counts and valid-data denominators provide a D1 synthetic benchmark; no-imputation handling is explicit. Missing baseline covariates in regression are not failed clinical outcomes.",
+      "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/body[1]/sec[1]/sec[5]/p[5]",
+      "verbatim_anchor": "No imputations for missing data were applied",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[1]/sec[5]/p[5]"
+      },
+      "submode": "D1_masking",
+      "D1_arms": [
+        {
+          "group_id": "1",
+          "group_label": "Unvaccinated",
+          "group_role": "control",
+          "group_role_note": "Formal focal/reference role required by the v2 interface for an observational comparison; it is not a randomized treatment assignment or a causal effect.",
+          "n_total": 133,
+          "y_success": 44,
+          "unit": "embryo_transfer_cycle",
+          "endpoint": "clinical_pregnancy_intrauterine_gestational_sac",
+          "cohort": "Fresh-transfer subgroup; unvaccinated",
+          "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/tbody[1]/tr[41]/td[2]",
+          "verbatim_anchor": "44.0 (33.1)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/tbody[1]/tr[41]/td[2]"
+          },
+          "derived_from_pct": false,
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]",
+              "verbatim_anchor": "Unvaccinated (N=133)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]",
+              "verbatim_anchor": "Unvaccinated (N=133)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]"
+              }
+            }
+          ]
+        },
+        {
+          "group_id": "0",
+          "group_label": "Vaccinated",
+          "group_role": "intervention",
+          "group_role_note": "Formal focal/reference role required by the v2 interface for an observational comparison; it is not a randomized treatment assignment or a causal effect.",
+          "n_total": 128,
+          "y_success": 42,
+          "unit": "embryo_transfer_cycle",
+          "endpoint": "clinical_pregnancy_intrauterine_gestational_sac",
+          "cohort": "Fresh-transfer subgroup; vaccinated",
+          "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/tbody[1]/tr[41]/td[3]",
+          "verbatim_anchor": "42.0 (32.8)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/tbody[1]/tr[41]/td[3]"
+          },
+          "derived_from_pct": false,
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[3]",
+              "verbatim_anchor": "Vaccinated (N=128)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[3]"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[3]",
+              "verbatim_anchor": "Vaccinated (N=128)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[3]"
+              }
+            }
+          ]
+        }
+      ],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "null",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "The clinical claim is null/non-detriment, so it is not included in positive-claim-collapse summaries even if the table-order contrast is positive."
+      },
+      "benchmark_selection": "First and second Table 3 columns are retained in published order for the stated pregnancy endpoint, not reordered to support a vaccine-benefit claim.",
+      "submode_status": {
+        "D1_masking": "ready_reported_valid_data_clinical_cohort",
+        "D2_missing_phenotype": "not_applicable_to_recorded_vaccination_group"
+      }
+    }
+  },
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "not_reported_as_known_failure_pool",
+      "note": "公开结局比较有分组标签，但未报告失败且组身份失联集合；不能因此假定H=0。",
+      "unit": "embryo_transfer_cycle",
+      "endpoint": "clinical_pregnancy_intrauterine_gestational_sac",
+      "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "128 from vaccinated women and 133 from unvaccinated women.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+      }
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "available_case_handling_only",
+      "note": "未插补处理明确，但未单列未知临床妊娠结局数量。回归协变量完整案例损失不能归类为结局失败。",
+      "unit": "embryo_transfer_cycle",
+      "endpoint": "clinical_pregnancy_intrauterine_gestational_sac",
+      "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/body[1]/sec[1]/sec[5]/p[5]",
+      "verbatim_anchor": "each measure was reported based on the existing valid data.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[1]/sec[5]/p[5]"
+      }
+    },
+    "not_transferred": {
+      "count": 113,
+      "status": "reported_freeze_all_subset_only",
+      "note": "这里只计直接报告的freeze-all患者子集，在该取卵周期不做鲜胚移植；不是所有未移植胚胎或全部排除患者的总量。",
+      "unit": "patient_cycle",
+      "endpoint": "fresh_transfer_in_freeze_all_subgroup",
+      "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "A total of 113 patients",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]"
+      }
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "not_reported_as_integer_embryo_margin",
+      "note": "阶段结果主要用均值或比率报告，不通过乘样本量或百分比逆推胚胎失败整数。",
+      "unit": "embryo",
+      "endpoint": "preimplantation_development",
+      "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/body[1]/sec[1]/sec[4]/p[2]",
+      "verbatim_anchor": "fertilization rate (2 pronuclei/oocytes retrieved)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[1]/sec[4]/p[2]"
+      }
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "partner_covariate_unavailable_measurement_unknown",
+      "note": "作者承认缺男性伴侣接种/感染信息；这不等于按妊娠结局已知的从未测量表型计数。",
+      "unit": "male_partner",
+      "endpoint": "vaccination_or_infection_status",
+      "source_location": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml :: /article[1]/body[1]/sec[3]/p[3]",
+      "verbatim_anchor": "lack of information about vaccination or past-infection status of the male partners.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/p[3]"
+      }
+    }
+  },
+  "human_verification_flags": [
+    "Table3的44.0/42.0按counts(percentage)脚注和摘要44/42核对；只移除明确的.0显示，不四舍五入任何均值或百分比。",
+    "严格保持fresh-transfer的133/128周期分母，与完整患者组和freeze-all子集分账；缺失回归协变量不能算未知临床结局。",
+    "观察性疫苗安全/null结论不得改写为干预有效；未访问补充表或患者数据，中心分层分解暂不可运行。"
+  ],
+  "count_evidence": [
+    {
+      "field": "/metadata/body_table_admission/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]",
+      "pattern": "N=(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/metadata/body_table_admission/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/tbody[1]/tr[41]/td[2]",
+      "pattern": "^(\\d+)\\.0 \\(",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]",
+      "pattern": "N=(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/tbody[1]/tr[41]/td[2]",
+      "pattern": "^(\\d+)\\.0 \\(",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[3]",
+      "pattern": "N=(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[3]/table-wrap[1]/table[1]/tbody[1]/tr[41]/td[3]",
+      "pattern": "^(\\d+)\\.0 \\(",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/missingness_states/not_transferred/count",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/be20339a86d1a73ad1cc50a1f42c7d9682e3ae7b375a5bed1317853934dbb691.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]",
+      "pattern": "A total of (113) patients",
+      "group": 1,
+      "derived_from_pct": false
+    }
+  ]
+}

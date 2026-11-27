@@ -1,0 +1,561 @@
+{
+  "paper_id": "10.1093/humrep/deac153",
+  "metadata": {
+    "primary_claim_direction": "negative",
+    "primary_claim_verbatim": "Preimplantation βOHB exposure at serum KD levels (2 mM) reduced post-transfer viability.",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml :: /article[1]/front[1]/article-meta[1]/abstract[1]",
+      "verbatim_anchor": "Preimplantation βOHB exposure at serum KD levels (2 mM) reduced post-transfer viability.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/front[1]/article-meta[1]/abstract[1]"
+      }
+    },
+    "species_verification": {
+      "status": "confirmed_target_species",
+      "verified_species": "mouse",
+      "scope": "Cohort used in the selected body-table integer endpoint witness",
+      "source_location": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "Mice were housed under a 12 h light, 12 h dark photoperiod, with standard mouse chow (Barastoc GR2 Rat & Mouse Maintenance Cube, 13.5 MJ/kg",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]"
+      }
+    },
+    "body_table_admission": {
+      "endpoint": "Implantation site after transfer, assessed at E14.5",
+      "unit": "embryo",
+      "cohort": "Day 4 control blastocysts transferred contralaterally with treated blastocysts; counts refer to embryos, not recipients",
+      "n_total": 46,
+      "y_success": 27,
+      "derived_from_pct": false,
+      "four_conditions": {
+        "target_endpoint": true,
+        "analysis_unit": true,
+        "same_cohort_integer_numerator": true,
+        "direct_integer_denominator": true
+      },
+      "numerator_evidence": {
+        "source_location": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml :: /article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[3]",
+        "verbatim_anchor": "(27/46)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[3]"
+        }
+      },
+      "denominator_evidence": {
+        "source_location": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml :: /article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[3]",
+        "verbatim_anchor": "(27/46)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[3]"
+        }
+      },
+      "source_location": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml :: /article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]",
+      "verbatim_anchor": "Table IIFetal and placental development following Day 4 synchronous mouse blastocyst transfer after in vitro culture from 2 pronucleate oocyte stage with 2 mM β-hydroxybutyrate",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]"
+      }
+    },
+    "title": "β-hydroxybutyrate reduces blastocyst viability via trophectoderm-mediated metabolic aberrations in mice",
+    "journal": "Human Reproduction (Oxford, England)",
+    "year": 2022,
+    "pmcid": "PMC9433850",
+    "doi": "10.1093/humrep/deac153",
+    "species": "mouse",
+    "frozen_sampling_species": "mouse",
+    "evidence_channel": "body_jats_table_wrap",
+    "in_original_methodology_paper": false,
+    "frozen_failure_category": "no_verified_numeric_supplement",
+    "frozen_failure_detail": "no_discoverable_numeric_attachment",
+    "admission_recovery_type": "attachment_gate_recovery",
+    "recovery_origin": "attachment_gate",
+    "source_files": [
+      {
+        "path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+        "role": "full_text_jats_xml",
+        "sha256": "fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef"
+      }
+    ],
+    "audit_scope": "Cached full JATS article, including text, tables and captions. External supplementary files and original images were not reannotated or re-audited in this evidence channel.",
+    "reporting_status_scope": "Checklist codes assess what is reported in the cached full JATS article; this audit does not attribute its own new crosswalks or source hashes to the original authors.",
+    "audit_schema_version": "2.0.0"
+  },
+  "checklist_audit": [
+    {
+      "status": "partly_reported",
+      "deficiency_note": "提供文章与补充材料可得性声明，但未给出版本化计数文件、哈希及逐行提取入口。",
+      "source_location": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml :: /article[1]/back[1]/sec[1]",
+      "verbatim_anchor": "Data AvailabilityThe data underlying this article are available in the article and in the online supplementary material.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/back[1]/sec[1]"
+      },
+      "item_id": 1,
+      "item_name": "source_and_version"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "明确胚胎与受体、左右子宫角配对安排；公开正文无逐胚胎—子宫角—受体标识交叉表。",
+      "source_location": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml :: /article[1]/body[1]/sec[2]/sec[10]/p[1]",
+      "verbatim_anchor": "Control and treatment embryos were transferred contralaterally to avoid preferential implantation bias.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[10]/p[1]"
+      },
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "说明等形态囊胚筛选和随机移植；未直接给出从初始合子到移植及未移植的完整守恒整数流程。",
+      "source_location": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml :: /article[1]/body[1]/sec[2]/sec[10]/p[1]",
+      "verbatim_anchor": "Female F1 mice (8–12 weeks of age) were mated overnight with a vasectomized male to induce pseudopregnancy, which was indicated by the presence of a",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[10]/p[1]"
+      },
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow"
+    },
+    {
+      "status": "reported",
+      "deficiency_note": "明确无βOHB对照与剂量分组，移植比较采用指定剂量；不将生物化学阳性/阴性与缺失状态混同。",
+      "source_location": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]",
+      "verbatim_anchor": "Embryos were cultured in G1 medium containing HSA (5 mg/ml) for 47.5 h, then transferred to G2 medium with HSA (5 mg/ml) for the remainder",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]"
+      },
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule"
+    },
+    {
+      "status": "reported",
+      "deficiency_note": "移植后固定时间处死并记录E14.5胎儿及吸收位点；这里不是出生后活产。",
+      "source_location": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml :: /article[1]/body[1]/sec[2]/sec[10]/p[1]",
+      "verbatim_anchor": "Recipient females were killed via cervical dislocation 10 days after embryo transfer surgery, and E14.5 fetal development and/or resorption sites were recorded.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[10]/p[1]"
+      },
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "Fig.1给出共同2PN基准及胚胎数范围，但正文未直接列每实验×剂量的早期阶段与后期终点整数边缘。",
+      "source_location": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml :: /article[1]/body[1]/sec[3]/sec[1]/fig[1]/caption[1]/p[1]",
+      "verbatim_anchor": "Effect of β-hydroxybutyrate (βOHB) on preimplantation mouse embryo development. (A) Developmental rates of embryos exposed to βOHB in vitro. Data are presented as the proportion",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[1]/fig[1]/caption[1]/p[1]"
+      },
+      "item_id": 6,
+      "item_name": "two_stage_margins"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "Table II列移植、着床、胎儿与吸收分子分母；未报告组身份失联的已知失败集合，不能把未公开个体ID当成已知H。",
+      "source_location": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml :: /article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]",
+      "verbatim_anchor": "Table IIFetal and placental development following Day 4 synchronous mouse blastocyst transfer after in vitro culture from 2 pronucleate oocyte stage with 2 mM β-hydroxybutyrate",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]"
+      },
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes"
+    },
+    {
+      "status": "not_applicable",
+      "deficiency_note": "选定移植分析没有报告需要分配的组身份失联失败集合；每角计划移植数不等于失联候选容量。",
+      "source_location": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml :: /article[1]/body[1]/sec[2]/sec[10]/p[1]",
+      "verbatim_anchor": "Female F1 mice (8–12 weeks of age) were mated overnight with a vasectomized male to induce pseudopregnancy, which was indicated by the presence of a",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[10]/p[1]"
+      },
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "报告受体重复及左右角配对，但没有逐受体或实验日的终点计数，不能执行留一批次或期间分解。",
+      "source_location": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml :: /article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]/table-wrap-foot[1]/fn[1]/p[1]",
+      "verbatim_anchor": "Differences between treatments analysed via unpaired t-test or Mann–Whitney U test depending on normality of distributions, or via 2 × 2 contingency table for proportion",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]/table-wrap-foot[1]/fn[1]/p[1]"
+      },
+      "item_id": 9,
+      "item_name": "batch_and_clustering"
+    },
+    {
+      "status": "unreported",
+      "deficiency_note": "作者未提供图表—原始计数文件核对日志；本审计的正文内核对另记于C，不能反向升级作者报告状态。",
+      "source_location": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml :: /article[1]/back[1]/sec[1]",
+      "verbatim_anchor": "Data AvailabilityThe data underlying this article are available in the article and in the online supplementary material.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/back[1]/sec[1]"
+      },
+      "item_id": 10,
+      "item_name": "source_reconciliation"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "终末胎儿记录性别，但未按全部移植成功/失败列出正、负及未知表型人数；胚胎未成胎不等于表型阴性。",
+      "source_location": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml :: /article[1]/body[1]/sec[2]/sec[10]/p[1]",
+      "verbatim_anchor": "Fetal sex was determined by dissection of gonads.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[10]/p[1]"
+      },
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness"
+    },
+    {
+      "status": "unreported",
+      "deficiency_note": "给出传统统计方法和软件版本，但未报告部分识别可行域、掩蔽规则、端点见证或可复验入口。",
+      "source_location": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml :: /article[1]/body[1]/sec[2]/sec[11]/p[1]",
+      "verbatim_anchor": "All data were tested for normality using the D’Agostino and Pearson omnibus normality test. Proportion data were analysed via a 2 × 5 or 2",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[11]/p[1]"
+      },
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification"
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": true,
+      "reason": "早期固定时点发育边缘适合A的审计问题，但本通道只有组数范围和图示比例，缺少各实验同队列N/M/B直接整数；不使用Table II已知嵌套的着床—成胎链冒充非配对边缘。",
+      "execution_status": "applicable_missing_inputs",
+      "unit": "embryo",
+      "strata": [],
+      "missing_inputs": [
+        "Experiment-by-dose exact enrolled counts and first/second fixed-time developmental margins",
+        "Confirmation of common cohort and individual pairing availability for each reported margin"
+      ],
+      "source_location": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml :: /article[1]/body[1]/sec[3]/sec[1]/fig[1]/caption[1]/p[1]",
+      "verbatim_anchor": "Effect of β-hydroxybutyrate (βOHB) on preimplantation mouse embryo development. (A) Developmental rates of embryos exposed to βOHB in vitro. Data are presented as the proportion",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[1]/fig[1]/caption[1]/p[1]"
+      }
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "reason": "已公开移植结局按组汇总；没有报告已知失败而组身份失联的事件集合。",
+      "execution_status": "not_applicable",
+      "endpoint": "E14.5 implantation/fetal outcome",
+      "unit": "embryo",
+      "H_unlinked_known_failures": null,
+      "groups": [],
+      "source_location": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml :: /article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]",
+      "verbatim_anchor": "Table IIFetal and placental development following Day 4 synchronous mouse blastocyst transfer after in vitro culture from 2 pronucleate oocyte stage with 2 mM β-hydroxybutyrate",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]"
+      }
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "reason": "可核对同一Table II中移植总数与着床分母；受体级与期间级细分缺失，因此C仅执行正文表内部核对。",
+      "execution_status": "ready",
+      "batch_variable": "recipient / experimental run (individual cross-tabulation unavailable)",
+      "batches_and_strata": [],
+      "source_discrepancies": [],
+      "submode_status": {
+        "source_reconciliation": "performed_within_cached_jats",
+        "batch_decomposition": "applicable_missing_inputs",
+        "leave_one_batch": "applicable_missing_inputs"
+      },
+      "source_reconciliation_status": "Internal published-table/text comparison only; original participant-level files not inspected.",
+      "reconciliation_records": [
+        {
+          "metric": "Transferred-embryo denominator versus implantation n/N denominator",
+          "result": "matched",
+          "comparison": "The separately printed transfer totals match the denominators in the implantation row for each treatment arm.",
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml :: /article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]/table[1]/tbody[1]/tr[2]",
+            "verbatim_anchor": "Implantation per transfer 59%(27/46)31%(14/45)*",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]/table[1]/tbody[1]/tr[2]"
+            }
+          },
+          "source_location": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml :: /article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]/table[1]/tbody[1]/tr[1]",
+          "verbatim_anchor": "No. embryos transferred 4645",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]/table[1]/tbody[1]/tr[1]"
+          }
+        }
+      ],
+      "reconciliation_scope": {
+        "evidence_channel": "body_jats_table_wrap",
+        "scope_note": "No raw workbook agreement is asserted. Batch/period inputs are not replaced by treatment-arm or age-group labels."
+      },
+      "source_location": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml :: /article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]",
+      "verbatim_anchor": "Table IIFetal and placental development following Day 4 synchronous mouse blastocyst transfer after in vitro culture from 2 pronucleate oocyte stage with 2 mM β-hydroxybutyrate",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]"
+      }
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "reason": "原表给出所选互斥比较组的直接结局分子及分母，可作为固定队列的合成失败标签掩蔽基准；这不估计研究中的实际失联频率。",
+      "execution_status": "ready",
+      "unit": "embryo",
+      "submode": "D1_masking",
+      "D1_arms": [
+        {
+          "group_id": "1",
+          "group_label": "2 mM βOHB",
+          "group_role": "intervention",
+          "n_total": 45,
+          "y_success": 14,
+          "unit": "embryo",
+          "endpoint": "Implantation at E14.5",
+          "cohort": "Table II post-transfer cohort",
+          "derived_from_pct": false,
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml :: /article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[5]",
+              "verbatim_anchor": "(14/45)*",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[5]"
+              }
+            }
+          ],
+          "source_location": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml :: /article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[5]",
+          "verbatim_anchor": "(14/45)*",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[5]"
+          }
+        },
+        {
+          "group_id": "0",
+          "group_label": "Control (0 mM βOHB)",
+          "group_role": "control",
+          "n_total": 46,
+          "y_success": 27,
+          "unit": "embryo",
+          "endpoint": "Implantation at E14.5",
+          "cohort": "Table II post-transfer cohort",
+          "derived_from_pct": false,
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml :: /article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[3]",
+              "verbatim_anchor": "(27/46)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[3]"
+              }
+            }
+          ],
+          "source_location": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml :: /article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[3]",
+          "verbatim_anchor": "(27/46)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[3]"
+          }
+        }
+      ],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "negative",
+      "benchmark_selection_reason": "Use the first post-transfer proportion endpoint in Table II, implantation per transfer; retain intervention minus control rather than relabeling groups to obtain a positive contrast.",
+      "benchmark_scope": "Selected comparison only; other contrasts were not exhaustively audited.",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "本次仅记录基准；所选终点并非已核验的正向作者主张，不能纳入正向主张坍塌比例。"
+      },
+      "D2_applicability_note": "未得到结局分层的未测表型人数；不把未公开个体表与实际未测表型混同。",
+      "masking_threshold_recheck": {
+        "kappa_id": null,
+        "value_kind": "audit_computation",
+        "reason": "Intervention minus control has a nonpositive complete-benchmark contrast; the maternal-methodology positive-direction threshold is not defined for this orientation."
+      },
+      "source_location": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml :: /article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]",
+      "verbatim_anchor": "Table IIFetal and placental development following Day 4 synchronous mouse blastocyst transfer after in vitro culture from 2 pronucleate oocyte stage with 2 mM β-hydroxybutyrate",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]"
+      }
+    }
+  },
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "not_reported",
+      "note": "未明确报告组身份失联事件人数；配对移植安排不等于公开逐胚胎记录。",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml :: /article[1]/body[1]/sec[2]/sec[10]/p[1]",
+      "verbatim_anchor": "Female F1 mice (8–12 weeks of age) were mated overnight with a vasectomized male to induce pseudopregnancy, which was indicated by the presence of a",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[10]/p[1]"
+      }
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "not_reported_as_count",
+      "note": "固定E14.5观察窗已描述；正文未直接给出未知结局人数，不以零替代。",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml :: /article[1]/body[1]/sec[2]/sec[10]/p[1]",
+      "verbatim_anchor": "Female F1 mice (8–12 weeks of age) were mated overnight with a vasectomized male to induce pseudopregnancy, which was indicated by the presence of a",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[10]/p[1]"
+      }
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "selection_described_count_unreported",
+      "note": "等形态筛选后随机选择移植；全部未移植候选胚胎数未直接报告。",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml :: /article[1]/body[1]/sec[2]/sec[10]/p[1]",
+      "verbatim_anchor": "Female F1 mice (8–12 weeks of age) were mated overnight with a vasectomized male to induce pseudopregnancy, which was indicated by the presence of a",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[10]/p[1]"
+      }
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "proportions_only_not_transcribed",
+      "note": "发育阶段比例与N范围不能反推阶段未达整数。",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml :: /article[1]/body[1]/sec[3]/sec[1]/fig[1]/caption[1]/p[1]",
+      "verbatim_anchor": "Effect of β-hydroxybutyrate (βOHB) on preimplantation mouse embryo development. (A) Developmental rates of embryos exposed to βOHB in vitro. Data are presented as the proportion",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[1]/fig[1]/caption[1]/p[1]"
+      }
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "outcome_specific_missingness_unreported",
+      "note": "仅说明终末胎儿性别鉴定，未按所有成功/失败给出未知性别人数。",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml :: /article[1]/body[1]/sec[2]/sec[10]/p[1]",
+      "verbatim_anchor": "Fetal sex was determined by dissection of gonads.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[10]/p[1]"
+      }
+    }
+  },
+  "human_verification_flags": [
+    "固定终点为E14.5，不应改称出生后活产；受体与转移胚胎分母不同。",
+    "左右子宫角共享受体，现有合成D1只描述有限队列计数，不提供独立抽样或因果推断。",
+    "Fig.1 N范围及比例不得倒推A的精确边缘；需逐实验原计数后才能运行A。"
+  ],
+  "count_evidence": [
+    {
+      "field": "/metadata/body_table_admission/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[3]",
+      "pattern": "\\((\\d+)/(\\d+)\\)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/metadata/body_table_admission/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[3]",
+      "pattern": "\\((\\d+)/(\\d+)\\)",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[5]",
+      "pattern": "\\((\\d+)/(\\d+)\\)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[5]",
+      "pattern": "\\((\\d+)/(\\d+)\\)",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[3]",
+      "pattern": "\\((\\d+)/(\\d+)\\)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/fd229f80937615218ff5fdd14a89d5b2588b6d9e5111199cb02a3499bd1586ef.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[7]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[3]",
+      "pattern": "\\((\\d+)/(\\d+)\\)",
+      "group": 2,
+      "derived_from_pct": false
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "analysis_unit": "Specified separately for each series; never pooled across studies or units.",
+  "assumptions": [
+    "Synthetic computation benchmark, not empirical embryos.",
+    "Original Round 2 timing measurements reused unchanged; no newly claimed run or speed improvement.",
+    "Fixed-subtotal H=500 and full-union H=20 are different optimization problems.",
+    "MILP witnesses are exactly evaluated but global exact optimality is not certified by floating-point solver status.",
+    "Matrix storage excludes process overhead and is not peak RSS.",
+    "Timing is machine-specific and includes all recorded repeats."
+  ],
+  "confidence_level": null,
+  "data_origin": "Verified published aggregate counts and exact audit reconstructions; Fig5 is a separate synthetic computation benchmark.",
+  "figure": "Fig5",
+  "format_scope": {
+    "checked_date": "2026-11-27",
+    "compliance_claim": "No blanket journal-compliance claim. The 180-mm manuscript-layout width and documented type sizes are draft choices; the guide lists 183-mm double-column width and 5–7-pt text for final Nature figures.",
+    "figure_role": "main figure",
+    "guideline_url": "https://research-figure-guide.nature.com/figures/building-and-exporting-figure-panels/",
+    "journal_context": "Nature / Nature Communications manuscript planning",
+    "official_guide_read": true,
+    "official_guide_retrieval": "Official research figure guide retrieved during merged-final figure preparation; editable text, vector export, and maximum-height requirements reviewed.",
+    "submission_stage": "manuscript draft"
+  },
+  "height_mm": 145,
+  "interval_type": "not_a_statistical_interval_figure",
+  "numeric_policy": "Read source JSON; retain exact rational endpoints and signed near-zero labels; no percentage reverse-calculation; no smoothing across uncomputed Gamma values.",
+  "plotted_values": [
+    {
+      "elapsed_ms": 333.68395,
+      "figure": 5,
+      "json_pointer": "/full_union_comparison/runs/0",
+      "panel": "a",
+      "repeat": 1,
+      "scope": "full_union_over_all_feasible_subtotals",
+      "series": "dp",
+      "source_path": "reports/operator_c_benchmark.json",
+      "unit": "milliseconds"
+    },
+    {
+      "elapsed_ms": 212.078788,
+      "figure": 5,
+      "json_pointer": "/full_union_comparison/runs/1",
+      "panel": "a",
+      "repeat": 1,
+      "scope": "full_union_over_all_feasible_subtotals",
+      "series": "milp",
+      "source_path": "reports/operator_c_benchmark.json",
+      "unit": "milliseconds"
+    },
+    {
+      "elapsed_ms": 190.430438,
+      "figure": 5,
+      "json_pointer": "/full_union_comparison/runs/2",
+      "panel": "a",
+      "repeat": 2,
+      "scope": "full_union_over_all_feasible_subtotals",
+      "series": "milp",
+      "source_path": "reports/operator_c_benchmark.json",
+      "unit": "milliseconds"
+    },
+    {
+      "elapsed_ms": 406.696688,
+      "figure": 5,
+      "json_pointer": "/full_union_comparison/runs/3",
+      "panel": "a",
+      "repeat": 2,
+      "scope": "full_union_over_all_feasible_subtotals",
+      "series": "dp",
+      "source_path": "reports/operator_c_benchmark.json",
+      "unit": "milliseconds"
+    },
+    {
+      "elapsed_ms": 321.800148,
+      "figure": 5,
+      "json_pointer": "/full_union_comparison/runs/4",
+      "panel": "a",
+      "repeat": 3,
+      "scope": "full_union_over_all_feasible_subtotals",
+      "series": "dp",
+      "source_path": "reports/operator_c_benchmark.json",
+      "unit": "milliseconds"
+    },
+    {
+      "elapsed_ms": 197.264931,
+      "figure": 5,
+      "json_pointer": "/full_union_comparison/runs/5",
+      "panel": "a",
+      "repeat": 3,
+      "scope": "full_union_over_all_feasible_subtotals",
+      "series": "milp",
+      "source_path": "reports/operator_c_benchmark.json",
+      "unit": "milliseconds"
+    },
+    {
+      "U0": 250,
+      "U1": 250,
+      "elapsed_ms": 8299.632766,
+      "figure": 5,
+      "json_pointer": "/fixed_subtotal_comparison/runs/0",
+      "panel": "b",
+      "repeat": 1,
+      "scope": "fixed_period_subtotals_only",
+      "series": "dense",
+      "source_path": "reports/operator_c_benchmark.json",
+      "unit": "milliseconds"
+    },
+    {
+      "U0": 250,
+      "U1": 250,
+      "elapsed_ms": 8062.466488,
+      "figure": 5,
+      "json_pointer": "/fixed_subtotal_comparison/runs/1",
+      "panel": "b",
+      "repeat": 1,
+      "scope": "fixed_period_subtotals_only",
+      "series": "sparse",
+      "source_path": "reports/operator_c_benchmark.json",
+      "unit": "milliseconds"
+    },
+    {
+      "U0": 250,
+      "U1": 250,
+      "elapsed_ms": 8625.980884,
+      "figure": 5,
+      "json_pointer": "/fixed_subtotal_comparison/runs/2",
+      "panel": "b",
+      "repeat": 2,
+      "scope": "fixed_period_subtotals_only",
+      "series": "sparse",
+      "source_path": "reports/operator_c_benchmark.json",
+      "unit": "milliseconds"
+    },
+    {
+      "U0": 250,
+      "U1": 250,
+      "elapsed_ms": 7875.420822,
+      "figure": 5,
+      "json_pointer": "/fixed_subtotal_comparison/runs/3",
+      "panel": "b",
+      "repeat": 2,
+      "scope": "fixed_period_subtotals_only",
+      "series": "dense",
+      "source_path": "reports/operator_c_benchmark.json",
+      "unit": "milliseconds"
+    },
+    {
+      "U0": 250,
+      "U1": 250,
+      "elapsed_ms": 8498.273405,
+      "figure": 5,
+      "json_pointer": "/fixed_subtotal_comparison/runs/4",
+      "panel": "b",
+      "repeat": 3,
+      "scope": "fixed_period_subtotals_only",
+      "series": "dense",
+      "source_path": "reports/operator_c_benchmark.json",
+      "unit": "milliseconds"
+    },
+    {
+      "U0": 250,
+      "U1": 250,
+      "elapsed_ms": 7697.952767999999,
+      "figure": 5,
+      "json_pointer": "/fixed_subtotal_comparison/runs/5",
+      "panel": "b",
+      "repeat": 3,
+      "scope": "fixed_period_subtotals_only",
+      "series": "sparse",
+      "source_path": "reports/operator_c_benchmark.json",
+      "unit": "milliseconds"
+    },
+    {
+      "bytes": 2496960,
+      "figure": 5,
+      "json_pointer": "/fixed_subtotal_comparison/summary/dense/matrix_storage_bytes",
+      "mebibytes": 2.38128662109375,
+      "panel": "c",
+      "scope": "constraint_matrix_only_not_process_peak_RSS",
+      "series": "dense",
+      "source_path": "reports/operator_c_benchmark.json",
+      "unit": "MiB"
+    },
+    {
+      "bytes": 1028164,
+      "figure": 5,
+      "json_pointer": "/fixed_subtotal_comparison/summary/sparse/matrix_storage_bytes",
+      "mebibytes": 0.9805335998535156,
+      "panel": "c",
+      "scope": "constraint_matrix_only_not_process_peak_RSS",
+      "series": "sparse",
+      "source_path": "reports/operator_c_benchmark.json",
+      "unit": "MiB"
+    },
+    {
+      "elapsed_ms": 11.36351,
+      "figure": 5,
+      "json_pointer": "/fixed_subtotal_comparison/runs/0",
+      "panel": "d",
+      "repeat": 1,
+      "scope": "matrix_assembly_excluding_common_exact_coefficient_build",
+      "series": "dense",
+      "source_path": "reports/operator_c_benchmark.json",
+      "unit": "milliseconds"
+    },
+    {
+      "elapsed_ms": 26.816506,
+      "figure": 5,
+      "json_pointer": "/fixed_subtotal_comparison/runs/1",
+      "panel": "d",
+      "repeat": 1,
+      "scope": "matrix_assembly_excluding_common_exact_coefficient_build",
+      "series": "sparse",
+      "source_path": "reports/operator_c_benchmark.json",
+      "unit": "milliseconds"
+    },
+    {
+      "elapsed_ms": 53.049704,
+      "figure": 5,
+      "json_pointer": "/fixed_subtotal_comparison/runs/2",
+      "panel": "d",
+      "repeat": 2,
+      "scope": "matrix_assembly_excluding_common_exact_coefficient_build",
+      "series": "sparse",
+      "source_path": "reports/operator_c_benchmark.json",
+      "unit": "milliseconds"
+    },
+    {
+      "elapsed_ms": 6.987122,
+      "figure": 5,
+      "json_pointer": "/fixed_subtotal_comparison/runs/3",
+      "panel": "d",
+      "repeat": 2,
+      "scope": "matrix_assembly_excluding_common_exact_coefficient_build",
+      "series": "dense",
+      "source_path": "reports/operator_c_benchmark.json",
+      "unit": "milliseconds"
+    },
+    {
+      "elapsed_ms": 8.353942,
+      "figure": 5,
+      "json_pointer": "/fixed_subtotal_comparison/runs/4",
+      "panel": "d",
+      "repeat": 3,
+      "scope": "matrix_assembly_excluding_common_exact_coefficient_build",
+      "series": "dense",
+      "source_path": "reports/operator_c_benchmark.json",
+      "unit": "milliseconds"
+    },
+    {
+      "elapsed_ms": 32.738536,
+      "figure": 5,
+      "json_pointer": "/fixed_subtotal_comparison/runs/5",
+      "panel": "d",
+      "repeat": 3,
+      "scope": "matrix_assembly_excluding_common_exact_coefficient_build",
+      "series": "sparse",
+      "source_path": "reports/operator_c_benchmark.json",
+      "unit": "milliseconds"
+    }
+  ],
+  "source_base": "delivery_root",
+  "sources": [
+    {
+      "path": "reports/operator_c_benchmark.json",
+      "sha256": "b4a345ae0ad4f08fd4a3afded3822b753d0b6f47ec5c177248fe9371162823b4"
+    }
+  ],
+  "width_mm": 180
+}

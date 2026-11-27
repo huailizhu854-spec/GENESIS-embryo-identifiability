@@ -1,0 +1,219 @@
+[
+  {
+    "item_id": 1,
+    "item_name": "source_and_version",
+    "status": "partly_reported",
+    "n_audits": 41,
+    "denominator": 53
+  },
+  {
+    "item_id": 1,
+    "item_name": "source_and_version",
+    "status": "reported",
+    "n_audits": 12,
+    "denominator": 53
+  },
+  {
+    "item_id": 2,
+    "item_name": "analysis_unit_and_linkage",
+    "status": "partly_reported",
+    "n_audits": 43,
+    "denominator": 53
+  },
+  {
+    "item_id": 2,
+    "item_name": "analysis_unit_and_linkage",
+    "status": "reported",
+    "n_audits": 10,
+    "denominator": 53
+  },
+  {
+    "item_id": 3,
+    "item_name": "cohort_and_candidate_flow",
+    "status": "partly_reported",
+    "n_audits": 51,
+    "denominator": 53
+  },
+  {
+    "item_id": 3,
+    "item_name": "cohort_and_candidate_flow",
+    "status": "reported",
+    "n_audits": 2,
+    "denominator": 53
+  },
+  {
+    "item_id": 4,
+    "item_name": "group_and_phenotype_rule",
+    "status": "partly_reported",
+    "n_audits": 8,
+    "denominator": 53
+  },
+  {
+    "item_id": 4,
+    "item_name": "group_and_phenotype_rule",
+    "status": "reported",
+    "n_audits": 45,
+    "denominator": 53
+  },
+  {
+    "item_id": 5,
+    "item_name": "endpoint_and_observation_window",
+    "status": "partly_reported",
+    "n_audits": 12,
+    "denominator": 53
+  },
+  {
+    "item_id": 5,
+    "item_name": "endpoint_and_observation_window",
+    "status": "reported",
+    "n_audits": 41,
+    "denominator": 53
+  },
+  {
+    "item_id": 6,
+    "item_name": "two_stage_margins",
+    "status": "not_applicable",
+    "n_audits": 27,
+    "denominator": 53
+  },
+  {
+    "item_id": 6,
+    "item_name": "two_stage_margins",
+    "status": "partly_reported",
+    "n_audits": 22,
+    "denominator": 53
+  },
+  {
+    "item_id": 6,
+    "item_name": "two_stage_margins",
+    "status": "reported",
+    "n_audits": 4,
+    "denominator": 53
+  },
+  {
+    "item_id": 7,
+    "item_name": "linked_and_unlinked_outcomes",
+    "status": "not_applicable",
+    "n_audits": 16,
+    "denominator": 53
+  },
+  {
+    "item_id": 7,
+    "item_name": "linked_and_unlinked_outcomes",
+    "status": "partly_reported",
+    "n_audits": 33,
+    "denominator": 53
+  },
+  {
+    "item_id": 7,
+    "item_name": "linked_and_unlinked_outcomes",
+    "status": "unreported",
+    "n_audits": 4,
+    "denominator": 53
+  },
+  {
+    "item_id": 8,
+    "item_name": "capacities_and_group_totals",
+    "status": "not_applicable",
+    "n_audits": 9,
+    "denominator": 53
+  },
+  {
+    "item_id": 8,
+    "item_name": "capacities_and_group_totals",
+    "status": "partly_reported",
+    "n_audits": 41,
+    "denominator": 53
+  },
+  {
+    "item_id": 8,
+    "item_name": "capacities_and_group_totals",
+    "status": "reported",
+    "n_audits": 3,
+    "denominator": 53
+  },
+  {
+    "item_id": 9,
+    "item_name": "batch_and_clustering",
+    "status": "partly_reported",
+    "n_audits": 51,
+    "denominator": 53
+  },
+  {
+    "item_id": 9,
+    "item_name": "batch_and_clustering",
+    "status": "reported",
+    "n_audits": 2,
+    "denominator": 53
+  },
+  {
+    "item_id": 10,
+    "item_name": "source_reconciliation",
+    "status": "partly_reported",
+    "n_audits": 43,
+    "denominator": 53
+  },
+  {
+    "item_id": 10,
+    "item_name": "source_reconciliation",
+    "status": "reported",
+    "n_audits": 3,
+    "denominator": 53
+  },
+  {
+    "item_id": 10,
+    "item_name": "source_reconciliation",
+    "status": "unreported",
+    "n_audits": 7,
+    "denominator": 53
+  },
+  {
+    "item_id": 11,
+    "item_name": "outcome_by_phenotype_missingness",
+    "status": "not_applicable",
+    "n_audits": 6,
+    "denominator": 53
+  },
+  {
+    "item_id": 11,
+    "item_name": "outcome_by_phenotype_missingness",
+    "status": "partly_reported",
+    "n_audits": 42,
+    "denominator": 53
+  },
+  {
+    "item_id": 11,
+    "item_name": "outcome_by_phenotype_missingness",
+    "status": "reported",
+    "n_audits": 1,
+    "denominator": 53
+  },
+  {
+    "item_id": 11,
+    "item_name": "outcome_by_phenotype_missingness",
+    "status": "unreported",
+    "n_audits": 4,
+    "denominator": 53
+  },
+  {
+    "item_id": 12,
+    "item_name": "reproducible_audit_specification",
+    "status": "partly_reported",
+    "n_audits": 22,
+    "denominator": 53
+  },
+  {
+    "item_id": 12,
+    "item_name": "reproducible_audit_specification",
+    "status": "reported",
+    "n_audits": 1,
+    "denominator": 53
+  },
+  {
+    "item_id": 12,
+    "item_name": "reproducible_audit_specification",
+    "status": "unreported",
+    "n_audits": 30,
+    "denominator": 53
+  }
+]

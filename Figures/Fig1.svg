@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="510.23622pt" height="425.19685pt" viewBox="0 0 510.23622 425.19685" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>GENESIS deterministic figures</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 425.19685 
+L 510.23622 425.19685 
+L 510.23622 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 22.603465 109.292598 
+L 145.978583 109.292598 
+Q 149.77474 109.292598 149.77474 106.129134 
+L 149.77474 58.677165 
+Q 149.77474 55.513701 145.978583 55.513701 
+L 22.603465 55.513701 
+Q 18.807307 55.513701 18.807307 58.677165 
+L 18.807307 106.129134 
+Q 18.807307 109.292598 22.603465 109.292598 
+z
+" clip-path="url(#pb5f759c37b)" style="fill: #f1f7fb; stroke: #0072b2; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 22.603465 184.424882 
+L 145.978583 184.424882 
+Q 149.77474 184.424882 149.77474 181.261417 
+L 149.77474 133.809449 
+Q 149.77474 130.645984 145.978583 130.645984 
+L 22.603465 130.645984 
+Q 18.807307 130.645984 18.807307 133.809449 
+L 18.807307 181.261417 
+Q 18.807307 184.424882 22.603465 184.424882 
+z
+" clip-path="url(#pb5f759c37b)" style="fill: #f0f8f5; stroke: #009e73; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 198.175748 144.881575 
+L 302.570079 144.881575 
+Q 306.366236 144.881575 306.366236 141.71811 
+L 306.366236 86.35748 
+Q 306.366236 83.194016 302.570079 83.194016 
+L 198.175748 83.194016 
+Q 194.379591 83.194016 194.379591 86.35748 
+L 194.379591 141.71811 
+Q 194.379591 144.881575 198.175748 144.881575 
+z
+" clip-path="url(#pb5f759c37b)" style="fill: #ffffff; stroke: #181818; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 359.512441 105.338268 
+L 482.887559 105.338268 
+Q 486.683717 105.338268 486.683717 102.174803 
+L 486.683717 50.768504 
+Q 486.683717 47.605039 482.887559 47.605039 
+L 359.512441 47.605039 
+Q 355.716283 47.605039 355.716283 50.768504 
+L 355.716283 102.174803 
+Q 355.716283 105.338268 359.512441 105.338268 
+z
+" clip-path="url(#pb5f759c37b)" style="fill: #f1f7fb; stroke: #0072b2; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 359.512441 184.424882 
+L 482.887559 184.424882 
+Q 486.683717 184.424882 486.683717 181.261417 
+L 486.683717 133.809449 
+Q 486.683717 130.645984 482.887559 130.645984 
+L 359.512441 130.645984 
+Q 355.716283 130.645984 355.716283 133.809449 
+L 355.716283 181.261417 
+Q 355.716283 184.424882 359.512441 184.424882 
+z
+" clip-path="url(#pb5f759c37b)" style="fill: #f4f4f4; stroke: #777777; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 152.472818 83.374838 
+Q 172.077983 94.266596 190.901278 104.723982 
+" clip-path="url(#pb5f759c37b)" style="fill: none; stroke: #181818; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 188.628469 101.402184 
+L 190.901278 104.723982 
+L 186.880154 104.549151 
+z
+" clip-path="url(#pb5f759c37b)" style="fill: #181818; stroke: #181818; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 152.259075 156.25602 
+Q 172.07712 139.740983 191.208047 123.798544 
+" clip-path="url(#pb5f759c37b)" style="fill: none; stroke: #181818; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 187.290118 124.720409 
+L 191.208047 123.798544 
+L 189.594782 127.486006 
+z
+" clip-path="url(#pb5f759c37b)" style="fill: #181818; stroke: #181818; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 309.102255 101.281314 
+Q 331.041461 90.31171 352.180668 79.742107 
+" clip-path="url(#pb5f759c37b)" style="fill: none; stroke: #181818; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 348.155746 79.742107 
+L 352.180668 79.742107 
+L 349.765715 82.962045 
+z
+" clip-path="url(#pb5f759c37b)" style="fill: #181818; stroke: #181818; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 308.980613 127.011012 
+Q 331.042537 141.718961 352.360252 155.930772 
+" clip-path="url(#pb5f759c37b)" style="fill: none; stroke: #181818; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 350.363331 152.436161 
+L 352.360252 155.930772 
+L 348.366411 155.431542 
+z
+" clip-path="url(#pb5f759c37b)" style="fill: #181818; stroke: #181818; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 21.654425 324.803622 
+L 246.576756 324.803622 
+Q 249.423874 324.803622 249.423874 322.431024 
+L 249.423874 261.534331 
+Q 249.423874 259.161732 246.576756 259.161732 
+L 21.654425 259.161732 
+Q 18.807307 259.161732 18.807307 261.534331 
+L 18.807307 322.431024 
+Q 18.807307 324.803622 21.654425 324.803622 
+z
+" clip-path="url(#pb5f759c37b)" style="fill: #ffffff; stroke: #0072b2; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 263.659465 324.803622 
+L 488.581795 324.803622 
+Q 491.428913 324.803622 491.428913 322.431024 
+L 491.428913 261.534331 
+Q 491.428913 259.161732 488.581795 259.161732 
+L 263.659465 259.161732 
+Q 260.812346 259.161732 260.812346 261.534331 
+L 260.812346 322.431024 
+Q 260.812346 324.803622 263.659465 324.803622 
+z
+" clip-path="url(#pb5f759c37b)" style="fill: #ffffff; stroke: #d55e00; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 21.654425 399.935906 
+L 246.576756 399.935906 
+Q 249.423874 399.935906 249.423874 397.563307 
+L 249.423874 336.666614 
+Q 249.423874 334.294016 246.576756 334.294016 
+L 21.654425 334.294016 
+Q 18.807307 334.294016 18.807307 336.666614 
+L 18.807307 397.563307 
+Q 18.807307 399.935906 21.654425 399.935906 
+z
+" clip-path="url(#pb5f759c37b)" style="fill: #ffffff; stroke: #009e73; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 263.659465 399.935906 
+L 488.581795 399.935906 
+Q 491.428913 399.935906 491.428913 397.563307 
+L 491.428913 336.666614 
+Q 491.428913 334.294016 488.581795 334.294016 
+L 263.659465 334.294016 
+Q 260.812346 334.294016 260.812346 336.666614 
+L 260.812346 397.563307 
+Q 260.812346 399.935906 263.659465 399.935906 
+z
+" clip-path="url(#pb5f759c37b)" style="fill: #ffffff; stroke: #777777; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 22.603465 216.850394 
+L 487.632756 216.850394 
+" clip-path="url(#pb5f759c37b)" style="fill: none; stroke: #aaaaaa; stroke-width: 0.65; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start" x="17.858268" y="27.189774" transform="rotate(-0 17.858268 27.189774)">a</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start" x="36.839055" y="27.189774" transform="rotate(-0 36.839055 27.189774)">Two evidence channels and the current audit denominator</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="84.291024" y="77.492854" transform="rotate(-0 84.291024 77.492854)">30 attachment candidates</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; text-anchor: middle" x="84.291024" y="97.036369" transform="rotate(-0 84.291024 97.036369)">XLSX / CSV numerical source</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="84.291024" y="152.593888" transform="rotate(-0 84.291024 152.593888)">23 body-table candidates</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; text-anchor: middle" x="84.291024" y="172.168652" transform="rotate(-0 84.291024 172.168652)">JATS table-wrap integer source</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'" transform="translate(200.642023 103.603541)">53 evidence-availability</text>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'" transform="translate(227.506335 111.947735)">candidates</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; text-anchor: middle" x="250.372913" y="130.806353" transform="rotate(-0 250.372913 130.806353)">All assigned candidates audited</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="421.2" y="70.968209" transform="rotate(-0 421.2 70.968209)">53 formal audits</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; text-anchor: middle" x="421.2" y="92.172542" transform="rotate(-0 421.2 92.172542)">51 external; 2 historical overlaps</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="421.2" y="152.593888" transform="rotate(-0 421.2 152.593888)">0 pending</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; text-anchor: middle" x="421.2" y="172.168652" transform="rotate(-0 421.2 172.168652)">Assigned registry complete</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: middle" x="255.11811" y="203.010236" transform="rotate(-0 255.11811 203.010236)">Completed channel counts: 30 attachment + 23 body-table audits</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start" x="17.858268" y="234.792136" transform="rotate(-0 17.858268 234.792136)">b</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start" x="36.839055" y="234.792136" transform="rotate(-0 36.839055 234.792136)">Source-linked checklist and operator-specific feasibility</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: middle" x="255.11811" y="250.462205" transform="rotate(-0 255.11811 250.462205)">12 reporting items · analysis units kept separate · missing inputs stay missing</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="33.042898" y="280.230524" transform="rotate(-0 33.042898 280.230524)">A</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start" x="52.498205" y="279.705712" transform="rotate(-0 52.498205 279.705712)">Unpaired stage margins</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 6.9px; font-family: 'DejaVu Sans'" transform="translate(52.498205 298.462996)">N, M, B → feasible overlaps</text>
+    <text style="font-size: 6.9px; font-family: 'DejaVu Sans'" transform="translate(52.498205 307.500217)">and conditional rate bounds</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="275.047937" y="280.230524" transform="rotate(-0 275.047937 280.230524)">B</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start" x="294.503244" y="279.705712" transform="rotate(-0 294.503244 279.705712)">Known failures with lost linkage</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 6.9px; font-family: 'DejaVu Sans'" transform="translate(294.503244 298.462996)">H + group capacities → integer</text>
+    <text style="font-size: 6.9px; font-family: 'DejaVu Sans'" transform="translate(294.503244 307.500217)">allocations and recovery gain</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="33.042898" y="355.362808" transform="rotate(-0 33.042898 355.362808)">C</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start" x="52.498205" y="354.86612" transform="rotate(-0 52.498205 354.86612)">Batches and source reconciliation</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 6.9px; font-family: 'DejaVu Sans'" transform="translate(52.498205 373.595279)">Separate source comparisons from</text>
+    <text style="font-size: 6.9px; font-family: 'DejaVu Sans'" transform="translate(52.498205 382.632501)">within-stratum / composition effects</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="275.047937" y="355.362808" transform="rotate(-0 275.047937 355.362808)">D</text>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start" x="294.503244" y="354.837995" transform="rotate(-0 294.503244 354.837995)">Selection and phenotype missingness</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 6.9px; font-family: 'DejaVu Sans'" transform="translate(294.503244 373.595279)">D1: failure-label masking</text>
+    <text style="font-size: 6.9px; font-family: 'DejaVu Sans'" transform="translate(294.503244 382.632501)">D2: phenotype-completion bounds</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 6.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="255.11811" y="412.589764" transform="rotate(-0 255.11811 412.589764)">Operators run only when their required integer inputs and cohort constraints are supported.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pb5f759c37b">
+   <rect x="17.858268" y="19.133858" width="474.519685" height="395.433071"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,27 @@
+{
+  "unit": "one distinct paper per PMCID",
+  "counts": {
+    "pool": 100,
+    "admitted": 53,
+    "spreadsheet": 30,
+    "initial_not_admitted": 70,
+    "body_screened": 33,
+    "body_yes": 23,
+    "body_no": 7,
+    "body_unresolved": 3,
+    "attachment_recheck": 5,
+    "no_secondary_review": 32,
+    "no_attachment": 18,
+    "unverified_attachment": 3,
+    "no_endpoint_link": 5,
+    "fulltext_scope": 5,
+    "no_version": 1
+  },
+  "scope": "initial_screen_only means no documented M2/M3 secondary review; original screen codes do not adjudicate scientific eligibility.",
+  "source_sha256": {
+    "provenance/selection_history/full_probe_records.csv": "a28a11cc65548d4900cb73747a0a6c6e6c0df81df6758b9c85829a0dc7c31373",
+    "Data/M1_candidate_registry_53.json": "8bcda3d0c402ea5bfddbb8fbe1011dc4bec35b4bf37794110e5d5bd4fa3681bc",
+    "Data/M2_body_table_screening_33.json": "35fec7a24ac17f1d8c4621a772ed261182b24efbc117838a9b7dc44da29694eb",
+    "Data/M3_attachment_review_5.csv": "ad078c2c415ad627936a368c74bb1ee166d5a69c3d2adb7507a710684411ec05"
+  }
+}

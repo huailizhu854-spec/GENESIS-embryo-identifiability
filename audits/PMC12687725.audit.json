@@ -1,0 +1,678 @@
+{
+  "paper_id": "10.1016/j.devcel.2025.08.005",
+  "metadata": {
+    "pmcid": "PMC12687725",
+    "doi": "10.1016/j.devcel.2025.08.005",
+    "title": "Preventing CpG hypermethylation in oocytes safeguards mouse development",
+    "journal": "Developmental Cell",
+    "year": 2025,
+    "species": "mouse",
+    "frozen_sampling_species": "mouse",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "primary_claim_direction": "mixed",
+    "primary_claim_verbatim": "Aberrant maternal DNAme impairs pre-implantation embryonic development, which is suppressed by Dnmt3a deficiency during oogenesis.",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml :: /article/front/article-meta/abstract[1]/p",
+      "verbatim_anchor": "Aberrant maternal DNAme impairs pre-implantation embryonic development, which is suppressed by Dnmt3a deficiency during oogenesis.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+        "format": "jats_xml",
+        "xpath": "/article/front/article-meta/abstract[1]/p"
+      }
+    },
+    "claim_direction_note": "Kdm2a/Kdm2b deficiency impairs development, while Dnmt3a deficiency suppresses some early effects; the paper combines detrimental perturbation and rescue findings. No positive-claim D1 eligibility is inferred from the available pool counts.",
+    "species_verification": {
+      "status": "target_species_confirmed",
+      "actual_species": "mouse",
+      "cohort_scope": "Mouse oocyte/embryo epigenomics and developmental experiments are distinguished from genes, genomic regions, sequencing reads and biological pools. Full JATS including the key-resources table, all seven numeric workbooks (Tables S1-S7), Figures S1-S7 in mmc1.pdf, and the combined article mmc9.pdf were inspected. Table S1 (mmc2) and Table S4 (mmc5) contain expression values, S2 (mmc3) and S5 (mmc6) differential-expression outputs, S3 (mmc4) CpG-island methylation, S6 (mmc7) gene-ontology enrichment, and S7 (mmc8) ontology definitions; all worksheet names and header locations are inventoried in reports/round3_b_findings.json. Their integers are primarily genomic-feature/read counts, not embryo survival denominators. Published Fig6C, mmc9.pdf physical page12/printed3295, does contain directly printed post-implantation counts, visibly checked as a table; those outlined graphical glyphs are absent from both PDF text readers and cannot enter the frozen literal-replay route. This is a parser limitation, not absence of reporting. No OCR or image-labeling pathway is introduced. Main-text embryo and WGBS pool/per-pool integers are extracted below. Pre-implantation stage plots and post-implantation natural-mating cohorts are separate; maternal animals, implantation sites, embryos and pools are never pooled into one unit.",
+      "source_location": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml :: /article/body/sec[8]/sec[3]/sec[1]/p[7]",
+      "verbatim_anchor": "The post-implantation developmental outcome was examined at e9.5.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[8]/sec[3]/sec[1]/p[7]"
+      }
+    },
+    "source_files": [
+      {
+        "path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+        "role": "full_text_jats",
+        "sha256": "aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143",
+        "original_filename": "PMC12687725.1.xml"
+      },
+      {
+        "path": "downloads_full/objects/6078f6a2b2b359dde654d56d65d50d3cae9fedd5185eff811dfd5edfd95224f2.xlsx",
+        "role": "numeric_supplement",
+        "sha256": "6078f6a2b2b359dde654d56d65d50d3cae9fedd5185eff811dfd5edfd95224f2",
+        "original_filename": "mmc2.xlsx"
+      },
+      {
+        "path": "downloads_full/objects/fefdd589cbada6b5a3855878bd0c94f12c2cea8b1ad16382e1cbba6f7fc7fbca.xlsx",
+        "role": "numeric_supplement",
+        "sha256": "fefdd589cbada6b5a3855878bd0c94f12c2cea8b1ad16382e1cbba6f7fc7fbca",
+        "original_filename": "mmc3.xlsx"
+      },
+      {
+        "path": "downloads_full/objects/fed9331a2fbc6e988e42af6bdf7e9601a478d32a5e73123b697b365e36e40624.xlsx",
+        "role": "numeric_supplement",
+        "sha256": "fed9331a2fbc6e988e42af6bdf7e9601a478d32a5e73123b697b365e36e40624",
+        "original_filename": "mmc4.xlsx"
+      },
+      {
+        "path": "downloads_full/objects/87363ce076e6371c38ae93ab73cc4a54d58c0cd13b71a457213e6f31518a0550.xlsx",
+        "role": "numeric_supplement",
+        "sha256": "87363ce076e6371c38ae93ab73cc4a54d58c0cd13b71a457213e6f31518a0550",
+        "original_filename": "mmc5.xlsx"
+      },
+      {
+        "path": "supplemental_fetched_objects/996abb2ffeffaf4338c59af1449310a3dd8a97f1b11bbe0fb47d11e4f2ad4b5e.pdf",
+        "role": "supplemental_retrieved_source",
+        "sha256": "996abb2ffeffaf4338c59af1449310a3dd8a97f1b11bbe0fb47d11e4f2ad4b5e",
+        "original_filename": "mmc1.pdf"
+      },
+      {
+        "path": "supplemental_fetched_objects/4d04122113c9cf7b3c591b6e13a68dadfe7a17ae843800ae318547817a663529.xlsx",
+        "role": "supplemental_retrieved_source",
+        "sha256": "4d04122113c9cf7b3c591b6e13a68dadfe7a17ae843800ae318547817a663529",
+        "original_filename": "mmc6.xlsx"
+      },
+      {
+        "path": "supplemental_fetched_objects/08a7185436a146b29d366f13327f40892230a5081f3c4a1c83f13fee919593ca.xlsx",
+        "role": "supplemental_retrieved_source",
+        "sha256": "08a7185436a146b29d366f13327f40892230a5081f3c4a1c83f13fee919593ca",
+        "original_filename": "mmc7.xlsx"
+      },
+      {
+        "path": "supplemental_fetched_objects/98dc503fd3ca8b141cd580c8ebe8a15ef64f16ba6670e632f9ebe02045bcb35c.xlsx",
+        "role": "supplemental_retrieved_source",
+        "sha256": "98dc503fd3ca8b141cd580c8ebe8a15ef64f16ba6670e632f9ebe02045bcb35c",
+        "original_filename": "mmc8.xlsx"
+      },
+      {
+        "path": "supplemental_fetched_objects/43b3bc32ccf5c295d823b13a0f2b539fdbef69caf32c24ce3b3381836f582d62.pdf",
+        "role": "supplemental_retrieved_source",
+        "sha256": "43b3bc32ccf5c295d823b13a0f2b539fdbef69caf32c24ce3b3381836f582d62",
+        "original_filename": "mmc9.pdf"
+      }
+    ],
+    "coding_provenance": {
+      "method": "AI-assisted full-text and complete relevant supplementary-table inspection with deterministic source replay",
+      "independent_human_review_completed": false,
+      "frozen_rules_changed": false
+    },
+    "audit_scope_note": "Mouse oocyte/embryo epigenomics and developmental experiments are distinguished from genes, genomic regions, sequencing reads and biological pools. Full JATS including the key-resources table, all seven numeric workbooks (Tables S1-S7), Figures S1-S7 in mmc1.pdf, and the combined article mmc9.pdf were inspected. Table S1 (mmc2) and Table S4 (mmc5) contain expression values, S2 (mmc3) and S5 (mmc6) differential-expression outputs, S3 (mmc4) CpG-island methylation, S6 (mmc7) gene-ontology enrichment, and S7 (mmc8) ontology definitions; all worksheet names and header locations are inventoried in reports/round3_b_findings.json. Their integers are primarily genomic-feature/read counts, not embryo survival denominators. Published Fig6C, mmc9.pdf physical page12/printed3295, does contain directly printed post-implantation counts, visibly checked as a table; those outlined graphical glyphs are absent from both PDF text readers and cannot enter the frozen literal-replay route. This is a parser limitation, not absence of reporting. No OCR or image-labeling pathway is introduced. Main-text embryo and WGBS pool/per-pool integers are extracted below. Pre-implantation stage plots and post-implantation natural-mating cohorts are separate; maternal animals, implantation sites, embryos and pools are never pooled into one unit."
+  },
+  "checklist_audit": [
+    {
+      "item_id": 1,
+      "item_name": "source_and_version",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/fed9331a2fbc6e988e42af6bdf7e9601a478d32a5e73123b697b365e36e40624.xlsx :: Legend!A1",
+      "verbatim_anchor": "Table S3: DNA methylation levels at CpG islands",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/fed9331a2fbc6e988e42af6bdf7e9601a478d32a5e73123b697b365e36e40624.xlsx",
+        "format": "xlsx",
+        "sheet": "Legend",
+        "cell_range": "A1"
+      },
+      "deficiency_note": "Article identity, indexed supplementary tables and archival omics accessions are supplied; checksums and deterministic replay locators are added by this audit."
+    },
+    {
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml :: /article/body/sec[8]/sec[3]/sec[6]/p",
+      "verbatim_anchor": "13 pools of 10 FGOs per genotype and 7 pools of 10 control four-cells or 10 pools of 10 maternally mutant four-cells",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[8]/sec[3]/sec[6]/p"
+      },
+      "deficiency_note": "Embryos, oocytes, pooled libraries and genomic features are distinguishable. Molecular pools are not linked to individual subsequent developmental outcomes."
+    },
+    {
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml :: /article/body/sec[2]/sec[10]/p",
+      "verbatim_anchor": "we isolated only 1 Kdm2amatKOKdm2bmatΔCxxC embryo that was growth retarded at day 9.5 of embryonic development (e9.5)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[10]/p"
+      },
+      "deficiency_note": "Developmental cohorts are described and Fig6C prints direct post-implantation counts; no complete individual crosswalk joins natural mating, pre-implantation assays and epigenomic sampling."
+    },
+    {
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule",
+      "status": "reported",
+      "source_location": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml :: /article/front/article-meta/abstract[1]/p",
+      "verbatim_anchor": "Aberrant maternal DNAme impairs pre-implantation embryonic development, which is suppressed by Dnmt3a deficiency during oogenesis.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+        "format": "jats_xml",
+        "xpath": "/article/front/article-meta/abstract[1]/p"
+      },
+      "deficiency_note": "Maternal single/compound/triple genotypes and the Dnmt3a rescue intervention are defined; methylation is measured at genomic regions, not as an outcome-stratified binary embryo phenotype."
+    },
+    {
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window",
+      "status": "reported",
+      "source_location": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml :: /article/body/sec[8]/sec[3]/sec[1]/p[7]",
+      "verbatim_anchor": "The post-implantation developmental outcome was examined at e9.5.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[8]/sec[3]/sec[1]/p[7]"
+      },
+      "deficiency_note": "Post-implantation evaluation is explicitly at e9.5 after natural mating; pre-implantation in-vitro observations and destructive molecular stages are separate endpoints."
+    },
+    {
+      "item_id": 6,
+      "item_name": "two_stage_margins",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml :: /article/body/sec[2]/sec[9]/p/fig/caption/p[4]",
+      "verbatim_anchor": "(C) Table summarizing post-implantation development of embryos with indicated genotypes.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[9]/p/fig/caption/p[4]"
+      },
+      "deficiency_note": "Developmental stages and direct graphical counts exist, but no two freely unpaired same-cohort embryo margins suitable for A are established. Graphical availability is not recoded as unreported."
+    },
+    {
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes",
+      "status": "not_applicable",
+      "source_location": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml :: /article/body/sec[8]/sec[3]/sec[1]/p[7]",
+      "verbatim_anchor": "The post-implantation developmental outcome was examined at e9.5.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[8]/sec[3]/sec[1]/p[7]"
+      },
+      "deficiency_note": "The post-implantation comparison uses natural mating, not mixed-group co-transfer; a known-unlinked-failure allocation problem is not documented."
+    },
+    {
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml :: /article/body/sec[2]/sec[9]/p/fig/caption/p[4]",
+      "verbatim_anchor": "(C) Table summarizing post-implantation development of embryos with indicated genotypes.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[9]/p/fig/caption/p[4]"
+      },
+      "deficiency_note": "Fig6C reports mothers, implantation sites and embryo categories. These direct integers are graphical-only for the frozen readers; they are neither inferred from rates nor treated as absent from the paper."
+    },
+    {
+      "item_id": 9,
+      "item_name": "batch_and_clustering",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml :: /article/body/sec[8]/sec[3]/sec[4]/p",
+      "verbatim_anchor": "4 and 3 biological replicates were prepared for ctrl and Kdm2aKOKdm2bKO, respectively.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[8]/sec[3]/sec[4]/p"
+      },
+      "deficiency_note": "Biological replicates and molecular pool sizes are reported; developmental binary counts are not stratified into paired group-by-litter/batch cells for Kitagawa decomposition."
+    },
+    {
+      "item_id": 10,
+      "item_name": "source_reconciliation",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml :: /article/body/sec[2]/sec[9]/p/fig/caption/p[4]",
+      "verbatim_anchor": "(C) Table summarizing post-implantation development of embryos with indicated genotypes.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[9]/p/fig/caption/p[4]"
+      },
+      "deficiency_note": "All supplemental table scopes were checked. Visual Fig6C and prose agree on the one recovered compound-mutant embryo; graphical cell counts cannot receive native-text source replay."
+    },
+    {
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml :: /article/body/sec[3]/sec/p",
+      "verbatim_anchor": "The applied CUT&RUN and WGBS assays provide population-based epigenomic information of mouse oocytes and early embryos.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[3]/sec/p"
+      },
+      "deficiency_note": "Population epigenomic profiles at selected stages cannot identify a binary phenotype jointly with survival/failure on a common embryo cohort."
+    },
+    {
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification",
+      "status": "unreported",
+      "source_location": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml :: /article/body/sec[4]/sec[3]/p/list/list-item[3]/p",
+      "verbatim_anchor": "This paper does not report original code.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[3]/p/list/list-item[3]/p"
+      },
+      "deficiency_note": "Data accessions and methods are given, but the paper reports no original code or finite-completion sensitivity audit specification."
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": false,
+      "reason": "The displayed developmental stages are nested and epigenomic samples are destructively harvested pools. They do not define same-cohort unpaired N,M,B with free overlap.",
+      "execution_status": "not_applicable",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml :: /article/body/sec[8]/sec[3]/sec[1]/p[6]",
+      "verbatim_anchor": "For collecting samples for smart-seq2 and WBGS, we first removed the zona pellucida",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[8]/sec[3]/sec[1]/p[6]"
+      },
+      "strata": []
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "reason": "The relevant post-implantation experiment is natural mating. No multi-embryo co-transfer linkage-loss pool H and group capacities are reported; implantation sites are not transferred-embryo attempts.",
+      "execution_status": "not_applicable",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml :: /article/body/sec[8]/sec[3]/sec[1]/p[7]",
+      "verbatim_anchor": "The post-implantation developmental outcome was examined at e9.5.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[8]/sec[3]/sec[1]/p[7]"
+      },
+      "endpoint": null,
+      "H_unlinked_known_failures": null,
+      "groups": []
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "reason": "Source scope reconciliation is possible, but no genotype-by-shared-litter/batch binary developmental count table supports Kitagawa decomposition. Fig6C graphical totals alone do not supply such strata.",
+      "execution_status": "applicable_missing_inputs",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml :: /article/body/sec[2]/sec[9]/p/fig/caption/p[4]",
+      "verbatim_anchor": "(C) Table summarizing post-implantation development of embryos with indicated genotypes.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[9]/p/fig/caption/p[4]"
+      },
+      "batch_variable": null,
+      "batches_and_strata": [],
+      "source_discrepancies": [],
+      "submode_status": {
+        "source_reconciliation": "ready",
+        "batch_decomposition": "applicable_missing_inputs"
+      },
+      "reconciliation_records": [
+        {
+          "metric": "Growth-retarded compound maternal-mutant embryo recovered at e9.5",
+          "unit": "embryo",
+          "table_value": 1,
+          "result": "direct_source_count_extracted",
+          "note": "Direct Results integer; no denominator or additional surviving embryos are inferred.",
+          "source_location": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml :: /article/body/sec[2]/sec[10]/p",
+          "verbatim_anchor": "we isolated only 1 Kdm2amatKOKdm2bmatΔCxxC embryo that was growth retarded at day 9.5 of embryonic development (e9.5)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[10]/p"
+          }
+        },
+        {
+          "metric": "WGBS FGO pools per genotype",
+          "unit": "molecular_pool",
+          "table_value": 13,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer with explicit pool or per-pool unit; products are not represented as directly reported embryo totals.",
+          "source_location": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml :: /article/body/sec[8]/sec[3]/sec[6]/p",
+          "verbatim_anchor": "13 pools of 10 FGOs per genotype and 7 pools of 10 control four-cells or 10 pools of 10 maternally mutant four-cells",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[8]/sec[3]/sec[6]/p"
+          }
+        },
+        {
+          "metric": "WGBS FGOs per pool",
+          "unit": "oocyte_per_pool",
+          "table_value": 10,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer with explicit pool or per-pool unit; products are not represented as directly reported embryo totals.",
+          "source_location": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml :: /article/body/sec[8]/sec[3]/sec[6]/p",
+          "verbatim_anchor": "13 pools of 10 FGOs per genotype and 7 pools of 10 control four-cells or 10 pools of 10 maternally mutant four-cells",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[8]/sec[3]/sec[6]/p"
+          }
+        },
+        {
+          "metric": "WGBS control four-cell pools",
+          "unit": "molecular_pool",
+          "table_value": 7,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer with explicit pool or per-pool unit; products are not represented as directly reported embryo totals.",
+          "source_location": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml :: /article/body/sec[8]/sec[3]/sec[6]/p",
+          "verbatim_anchor": "13 pools of 10 FGOs per genotype and 7 pools of 10 control four-cells or 10 pools of 10 maternally mutant four-cells",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[8]/sec[3]/sec[6]/p"
+          }
+        },
+        {
+          "metric": "WGBS control four-cell embryos per pool",
+          "unit": "embryo_per_pool",
+          "table_value": 10,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer with explicit pool or per-pool unit; products are not represented as directly reported embryo totals.",
+          "source_location": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml :: /article/body/sec[8]/sec[3]/sec[6]/p",
+          "verbatim_anchor": "13 pools of 10 FGOs per genotype and 7 pools of 10 control four-cells or 10 pools of 10 maternally mutant four-cells",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[8]/sec[3]/sec[6]/p"
+          }
+        },
+        {
+          "metric": "WGBS maternally mutant four-cell pools",
+          "unit": "molecular_pool",
+          "table_value": 10,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer with explicit pool or per-pool unit; products are not represented as directly reported embryo totals.",
+          "source_location": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml :: /article/body/sec[8]/sec[3]/sec[6]/p",
+          "verbatim_anchor": "13 pools of 10 FGOs per genotype and 7 pools of 10 control four-cells or 10 pools of 10 maternally mutant four-cells",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[8]/sec[3]/sec[6]/p"
+          }
+        },
+        {
+          "metric": "WGBS maternally mutant four-cell embryos per pool",
+          "unit": "embryo_per_pool",
+          "table_value": 10,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer with explicit pool or per-pool unit; products are not represented as directly reported embryo totals.",
+          "source_location": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml :: /article/body/sec[8]/sec[3]/sec[6]/p",
+          "verbatim_anchor": "13 pools of 10 FGOs per genotype and 7 pools of 10 control four-cells or 10 pools of 10 maternally mutant four-cells",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[8]/sec[3]/sec[6]/p"
+          }
+        },
+        {
+          "metric": "Control total-RNA biological replicates",
+          "unit": "molecular_biological_replicate",
+          "table_value": 4,
+          "result": "direct_source_count_extracted",
+          "note": "Separate oocyte total-RNA assay; not embryo survival.",
+          "source_location": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml :: /article/body/sec[8]/sec[3]/sec[4]/p",
+          "verbatim_anchor": "4 and 3 biological replicates were prepared for ctrl and Kdm2aKOKdm2bKO, respectively.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[8]/sec[3]/sec[4]/p"
+          }
+        },
+        {
+          "metric": "Kdm2aKO/Kdm2bKO total-RNA biological replicates",
+          "unit": "molecular_biological_replicate",
+          "table_value": 3,
+          "result": "direct_source_count_extracted",
+          "note": "Separate oocyte total-RNA assay; not embryo survival.",
+          "source_location": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml :: /article/body/sec[8]/sec[3]/sec[4]/p",
+          "verbatim_anchor": "4 and 3 biological replicates were prepared for ctrl and Kdm2aKOKdm2bKO, respectively.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[8]/sec[3]/sec[4]/p"
+          }
+        },
+        {
+          "metric": "FGOs per H3K36me2/H3K36me3 CUT&RUN library",
+          "unit": "oocyte_per_library",
+          "table_value": 200,
+          "result": "direct_source_count_extracted",
+          "note": "An oocyte input size, not an embryo developmental endpoint.",
+          "source_location": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml :: /article/body/sec[8]/sec[3]/sec[5]/p",
+          "verbatim_anchor": "200 FGOs were used for H3K36me2 and H3K36me3 for each Cut and Run library.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[8]/sec[3]/sec[5]/p"
+          }
+        },
+        {
+          "metric": "Fig6C published post-implantation table reader scope",
+          "result": "direct_graphical_integers_present_but_not_literal_reader_replayable",
+          "note": "mmc9.pdf physical page12/printed3295 was visually reviewed. Native pypdf and independent PyMuPDF text do not expose the table glyphs. Main text one compound-mutant embryo agrees with the displayed table; no discrepancy is asserted and no graphic-only count is inserted into count_evidence.",
+          "source_location": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml :: /article/body/sec[2]/sec[9]/p/fig/caption/p[4]",
+          "verbatim_anchor": "(C) Table summarizing post-implantation development of embryos with indicated genotypes.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[9]/p/fig/caption/p[4]"
+          }
+        }
+      ]
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "reason": "Fig6C contains direct graphical developmental integers, but these are not recoverable by either frozen PDF text reader; D1 is not promoted to ready through new OCR. D2 also lacks same-cohort binary embryo phenotype counts in developmental failures; genomic methylation percentages and pooled libraries are not substitutes.",
+      "execution_status": "applicable_missing_inputs",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml :: /article/body/sec[3]/sec/p",
+      "verbatim_anchor": "The applied CUT&RUN and WGBS assays provide population-based epigenomic information of mouse oocytes and early embryos.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[3]/sec/p"
+      },
+      "submode": "both",
+      "D1_arms": [],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "mixed",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "Fig6C contains direct graphical developmental integers, but these are not recoverable by either frozen PDF text reader; D1 is not promoted to ready through new OCR. D2 also lacks same-cohort binary embryo phenotype counts in developmental failures; genomic methylation percentages and pooled libraries are not substitutes."
+      },
+      "missing_inputs": [
+        "D1: literal-reader-replayable paired developmental numerator/denominator inputs for the specified comparison; published Fig6C is graphical-only",
+        "D2: individual binary embryo phenotype, outcome-specific measured/unmeasured totals, and linkage of failed embryos to the molecular assay cohort"
+      ]
+    }
+  },
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "not_quantified",
+      "note": "Molecular profiles are pooled/destructive and cannot be linked to later individual developmental outcomes; no lost-link count is supplied.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml :: /article/body/sec[3]/sec/p",
+      "verbatim_anchor": "The applied CUT&RUN and WGBS assays provide population-based epigenomic information of mouse oocytes and early embryos.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[3]/sec/p"
+      }
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "not_quantified",
+      "note": "Assay and developmental cohorts are not an individually followed single cohort; unknown outcome cannot be inferred from omics sample attrition.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml :: /article/body/sec[8]/sec[3]/sec[1]/p[6]",
+      "verbatim_anchor": "For collecting samples for smart-seq2 and WBGS, we first removed the zona pellucida",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[8]/sec[3]/sec[1]/p[6]"
+      }
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "not_applicable",
+      "note": "The post-implantation endpoint is measured after natural mating, not embryo transfer.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml :: /article/body/sec[8]/sec[3]/sec[1]/p[7]",
+      "verbatim_anchor": "The post-implantation developmental outcome was examined at e9.5.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[8]/sec[3]/sec[1]/p[7]"
+      }
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "reported_graphically_not_replayed",
+      "note": "Fig6C and stage plots report developmental categories; graphical integers are retained as reporting evidence but excluded from literal-reader count inputs.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml :: /article/body/sec[2]/sec[9]/p/fig/caption/p[4]",
+      "verbatim_anchor": "(C) Table summarizing post-implantation development of embryos with indicated genotypes.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[9]/p/fig/caption/p[4]"
+      }
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "not_quantified_for_binary_phenotype",
+      "note": "Outcome-specific binary methylation phenotypes and missingness on a shared embryo cohort are not provided; omics pools do not enumerate such embryos.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml :: /article/body/sec[3]/sec/p",
+      "verbatim_anchor": "The applied CUT&RUN and WGBS assays provide population-based epigenomic information of mouse oocytes and early embryos.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[3]/sec/p"
+      }
+    }
+  },
+  "count_evidence": [
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/0/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[10]/p",
+      "group": 1,
+      "pattern": "we isolated only (1) Kdm2amatKOKdm2bmatΔCxxC embryo",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/1/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[8]/sec[3]/sec[6]/p",
+      "group": 1,
+      "pattern": "collected (13) pools of 10 FGOs",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/2/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[8]/sec[3]/sec[6]/p",
+      "group": 1,
+      "pattern": "13 pools of (10) FGOs",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/3/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[8]/sec[3]/sec[6]/p",
+      "group": 1,
+      "pattern": "and (7) pools of 10 control four-cells",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/4/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[8]/sec[3]/sec[6]/p",
+      "group": 1,
+      "pattern": "7 pools of (10) control four-cells",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/5/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[8]/sec[3]/sec[6]/p",
+      "group": 1,
+      "pattern": "or (10) pools of 10 maternally mutant four-cells",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/6/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[8]/sec[3]/sec[6]/p",
+      "group": 1,
+      "pattern": "10 pools of (10) maternally mutant four-cells",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/7/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[8]/sec[3]/sec[4]/p",
+      "group": 1,
+      "pattern": "(4) and 3 biological replicates",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/8/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[8]/sec[3]/sec[4]/p",
+      "group": 1,
+      "pattern": "4 and (3) biological replicates",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/9/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[8]/sec[3]/sec[5]/p",
+      "group": 1,
+      "pattern": "(200) FGOs were used",
+      "derived_from_pct": false
+    }
+  ],
+  "human_verification_flags": [
+    "Fig6C at combined-PDF physical page12/printed3295 contains real direct integers. Its failure to enter exact D1 is a frozen-reader limitation, not evidence that the authors did not report counts.",
+    "The natural-mating e9.5 cohort, in-vitro development experiments and destructive WGBS/RNA pools have different units and sampling frames; do not infer transfer attempts or combine denominators.",
+    "A human-signed graphical-table transcription would require an explicitly documented future evidence route; this audit performs no OCR, no image reannotation and no percentage reversal."
+  ]
+}

@@ -1,0 +1,1155 @@
+{
+  "paper_id": "10.1038/s42003-022-03694-1",
+  "metadata": {
+    "pmcid": "PMC9388523",
+    "doi": "10.1038/s42003-022-03694-1",
+    "title": "Maternal anxiety affects embryo implantation via impairing adrenergic receptor signaling in decidual cells",
+    "journal": "Communications Biology",
+    "year": 2022,
+    "species": "human",
+    "frozen_sampling_species": "human",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "primary_claim_direction": "mixed",
+    "primary_claim_verbatim": "Altogether, our findings indicate that mental stress during early pregnancy can alter the functional status of endometrial receptivity.",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml :: /article/front/article-meta/abstract[1]",
+      "verbatim_anchor": "Altogether, our findings indicate that mental stress during early pregnancy can alter the functional status of endometrial receptivity.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml",
+        "format": "jats_xml",
+        "xpath": "/article/front/article-meta/abstract[1]"
+      }
+    },
+    "claim_direction_note": "The direction describes the paper-level finding; no positive-claim masking eligibility is inferred from a molecular association or a harmful intervention.",
+    "species_verification": {
+      "status": "target_species_confirmed",
+      "actual_species": "human and mouse; human is the frozen sampling stratum",
+      "cohort_scope": "Human serum-transfer cohort is the primary audit unit; the frozen human sampling label is retained. The paper also includes mouse stress/epinephrine experiments and HESC cultures, recorded separately. All five cached worksheets were reviewed: human (continuous serum hormones), mouse (continuous hormones, mating percentages and implantation-site weights), RT-PCR (relative expression), WB (densitometry), RNA-Seq gene fpkm (gene expression). The retrieved Supplementary Information PDF was reviewed throughout: Tables 1-3 on page 1 include direct human patient/oocyte/embryo integers, Table 4 on page 2 lists primers, later pages present experimental figures and unedited blots. PDF Table 2 integers are extracted literally, never reconstructed from percentages. These are nested stage counts in outcome-selected patient groups; 2PN and high-quality embryo denominators in the RIF group have an unexplained scope change. The mouse mating worksheet has percentages without direct numerator/denominator counts. Transcript counts and mouse replicate Ns are not embryo transfer attempts.",
+      "source_location": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml :: /article/body/sec[4]/sec[1]/p",
+      "verbatim_anchor": "Another 69 serum samples were obtained from patients who underwent embryo transfer",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[1]/p"
+      }
+    },
+    "source_files": [
+      {
+        "path": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml",
+        "role": "article_fulltext",
+        "sha256": "c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67",
+        "original_filename": "PMC9388523.1.xml"
+      },
+      {
+        "path": "downloads_full/objects/4ae8069d4ad99f010767efa688a3b6abf443f7f3857ab2cf385bb7b9c615a309.xlsx",
+        "role": "numeric_supplement",
+        "sha256": "4ae8069d4ad99f010767efa688a3b6abf443f7f3857ab2cf385bb7b9c615a309",
+        "original_filename": "42003_2022_3694_MOESM4_ESM.xlsx"
+      },
+      {
+        "path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+        "role": "supplemental_retrieved_source",
+        "sha256": "c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac",
+        "original_filename": "42003_2022_3694_MOESM2_ESM.pdf"
+      }
+    ],
+    "coding_provenance": {
+      "method": "AI-assisted full-text and source-table coding with deterministic source replay",
+      "independent_human_review_completed": false,
+      "frozen_rules_changed": false
+    },
+    "audit_scope_note": "Human serum-transfer cohort is the primary audit unit; the frozen human sampling label is retained. The paper also includes mouse stress/epinephrine experiments and HESC cultures, recorded separately. All five cached worksheets were reviewed: human (continuous serum hormones), mouse (continuous hormones, mating percentages and implantation-site weights), RT-PCR (relative expression), WB (densitometry), RNA-Seq gene fpkm (gene expression). The retrieved Supplementary Information PDF was reviewed throughout: Tables 1-3 on page 1 include direct human patient/oocyte/embryo integers, Table 4 on page 2 lists primers, later pages present experimental figures and unedited blots. PDF Table 2 integers are extracted literally, never reconstructed from percentages. These are nested stage counts in outcome-selected patient groups; 2PN and high-quality embryo denominators in the RIF group have an unexplained scope change. The mouse mating worksheet has percentages without direct numerator/denominator counts. Transcript counts and mouse replicate Ns are not embryo transfer attempts."
+  },
+  "checklist_audit": [
+    {
+      "item_id": 1,
+      "item_name": "source_and_version",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/4ae8069d4ad99f010767efa688a3b6abf443f7f3857ab2cf385bb7b9c615a309.xlsx :: human!A1:K2",
+      "verbatim_anchor": "NE Epi NE Epi Pregnancy Rif Pregnancy Rif Ctr Infertility Ctr Infertility",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4ae8069d4ad99f010767efa688a3b6abf443f7f3857ab2cf385bb7b9c615a309.xlsx",
+        "format": "xlsx",
+        "sheet": "human",
+        "cell_range": "A1:K2"
+      },
+      "deficiency_note": "Article identity and an explicit supplementary workbook are available; file hashes and extraction rules were added by this audit."
+    },
+    {
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml :: /article/body/sec[4]/sec[1]/p",
+      "verbatim_anchor": "Another 69 serum samples were obtained from patients who underwent embryo transfer",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[1]/p"
+      },
+      "deficiency_note": "Human serum samples are grouped by patient outcome; sample IDs linking serum, transfer attempts and embryo numbers are not provided. Mouse and cell assays remain separate."
+    },
+    {
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow",
+      "status": "partly_reported",
+      "source_location": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf :: page 1",
+      "verbatim_anchor": "Table 1 Basal information for pregnancy group(n=43) and pregnant failure group(n=26)",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+        "format": "pdf",
+        "page": 1
+      },
+      "deficiency_note": "The transfer-associated serum cohort and nested oocyte/embryo counts are reported, but the screened-patient flow and the RIF 2PN/high-quality denominator change are not fully explained."
+    },
+    {
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule",
+      "status": "reported",
+      "source_location": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml :: /article/body/sec[2]/sec[1]/p/fig/caption/p",
+      "verbatim_anchor": "Serum epinephrine and norepinephrine levels in pregnancy patients (n = 43) and RIF patients (n = 26)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[1]/p/fig/caption/p"
+      },
+      "deficiency_note": "Human pregnancy/RIF and infertility/control groups are named; continuous hormone measurements are not converted into a binary phenotype."
+    },
+    {
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml :: /article/body/sec[4]/sec[1]/p",
+      "verbatim_anchor": "Another 69 serum samples were obtained from patients who underwent embryo transfer",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[1]/p"
+      },
+      "deficiency_note": "Serum was collected on embryo-transfer day; pregnancy/RIF group labels are stated, but a common heartbeat or live-birth ascertainment window is not specified."
+    },
+    {
+      "item_id": 6,
+      "item_name": "two_stage_margins",
+      "status": "partly_reported",
+      "source_location": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf :: page 1",
+      "verbatim_anchor": "2PN rate(n) 74.0 %(291/393) 72.3 %(167/231)",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+        "format": "pdf",
+        "page": 1
+      },
+      "deficiency_note": "Nested fertilization and 2PN counts are printed. The RIF high-quality denominator differs from its 2PN count; a shared-baseline pair of unlinked margins with a free overlap is not established."
+    },
+    {
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml :: /article/body/sec[4]/sec[1]/p",
+      "verbatim_anchor": "divided them pregnancy and RIF groups in accordance with the pregnancy outcome.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[1]/p"
+      },
+      "deficiency_note": "Outcome-group membership is available for analyzed serum samples, but no explicitly known failed transfers with lost group linkage are enumerated."
+    },
+    {
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals",
+      "status": "partly_reported",
+      "source_location": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf :: page 1",
+      "verbatim_anchor": "Table 1 Basal information for pregnancy group(n=43) and pregnant failure group(n=26)",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+        "format": "pdf",
+        "page": 1
+      },
+      "deficiency_note": "Patient-group totals and transferred-embryo integers are supplied in Supplementary Table 2; unlinked known-failure capacities are not."
+    },
+    {
+      "item_id": 9,
+      "item_name": "batch_and_clustering",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml :: /article/body/sec[4]/sec[15]/p",
+      "verbatim_anchor": "All values are depicted as the means ± SEM or mean ± SD of at least three independent experiments.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[15]/p"
+      },
+      "deficiency_note": "Replicates are described for experimental measurements; patient-center/batch binary endpoint cross-tables are absent."
+    },
+    {
+      "item_id": 10,
+      "item_name": "source_reconciliation",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml :: /article/body/sec[2]/sec[2]/p",
+      "verbatim_anchor": "seven endometrial samples with RIF and six control samples",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[2]/p"
+      },
+      "deficiency_note": "RNA-seq RIF/control sample counts are reversed between Results and Methods. Both statements and the workbook header are retained; no source is silently corrected."
+    },
+    {
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/4ae8069d4ad99f010767efa688a3b6abf443f7f3857ab2cf385bb7b9c615a309.xlsx :: human!A1:K2",
+      "verbatim_anchor": "NE Epi NE Epi Pregnancy Rif Pregnancy Rif Ctr Infertility Ctr Infertility",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4ae8069d4ad99f010767efa688a3b6abf443f7f3857ab2cf385bb7b9c615a309.xlsx",
+        "format": "xlsx",
+        "sheet": "human",
+        "cell_range": "A1:K2"
+      },
+      "deficiency_note": "Hormones are continuous and displayed by outcome group, but no prespecified binary phenotype threshold or outcome-specific unmeasured-phenotype flow is reported."
+    },
+    {
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification",
+      "status": "unreported",
+      "source_location": "downloads_full/objects/4ae8069d4ad99f010767efa688a3b6abf443f7f3857ab2cf385bb7b9c615a309.xlsx :: human!A1:K2",
+      "verbatim_anchor": "NE Epi NE Epi Pregnancy Rif Pregnancy Rif Ctr Infertility Ctr Infertility",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4ae8069d4ad99f010767efa688a3b6abf443f7f3857ab2cf385bb7b9c615a309.xlsx",
+        "format": "xlsx",
+        "sheet": "human",
+        "cell_range": "A1:K2"
+      },
+      "deficiency_note": "Source measurements are available, but the paper does not specify integer completion sets, partial-identification operators or reproducible source-to-count mappings."
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": false,
+      "reason": "Supplementary Table 2 reports nested fertilization/2PN counts with explicit conditional denominators, not two unpaired marginals with unknown overlap. The RIF high-quality denominator change lacks a cohort crosswalk; it cannot be repaired by a Frechet calculation.",
+      "execution_status": "not_applicable",
+      "unit": "human_serum_sample_associated_with_embryo_transfer",
+      "strata": [],
+      "source_location": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf :: page 1",
+      "verbatim_anchor": "2PN rate(n) 74.0 %(291/393) 72.3 %(167/231)",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+        "format": "pdf",
+        "page": 1
+      }
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "reason": "No enumerated pool of known failed transfers with missing group linkage or group capacities is reported; unknown follow-up must not be reclassified as a known failure.",
+      "execution_status": "not_applicable",
+      "unit": "human_serum_sample_associated_with_embryo_transfer",
+      "endpoint": null,
+      "H_unlinked_known_failures": null,
+      "groups": [],
+      "source_location": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml :: /article/body/sec[4]/sec[1]/p",
+      "verbatim_anchor": "divided them pregnancy and RIF groups in accordance with the pregnancy outcome.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[1]/p"
+      }
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "reason": "Internal Results/Methods RNA-seq count reconciliation is possible. Binary group-by-batch outcome totals for a Kitagawa decomposition are not reported.",
+      "execution_status": "applicable_missing_inputs",
+      "unit": "human_serum_sample_associated_with_embryo_transfer",
+      "batch_variable": null,
+      "batches_and_strata": [],
+      "source_discrepancies": [
+        {
+          "discrepancy_type": "internal_reporting",
+          "metric": "RNA-seq endometrial sample allocation to RIF versus control in Results and Methods",
+          "unit": "human_endometrial_sample",
+          "text_value": "seven RIF and six control samples",
+          "methods_value": "seven non-reproductive-disorder subjects and six repeated-implantation-failure subjects",
+          "locations": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml :: /article/body/sec[2]/sec[2]/p; downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml :: /article/body/sec[4]/sec[2]/p",
+          "status": "unresolved_pending_adjudication",
+          "note": "Supplementary Table 3 on PDF page 1 gives control n=6 and RIF n=7, agreeing with Results; the workbook header has seven Ctr columns and six RIF columns, agreeing with Methods. All sides are preserved without deciding which cohort labels are correct. The cohort is the endometrial RNA-seq subset, not the serum-transfer cohort.",
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml :: /article/body/sec[4]/sec[2]/p",
+            "verbatim_anchor": "seven subjects did not report any reproductive disorders, and the cause of infertility in them was tubal obstruction or male azoospermia",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml",
+              "format": "jats_xml",
+              "xpath": "/article/body/sec[4]/sec[2]/p"
+            }
+          },
+          "evidence_sides": [
+            {
+              "source_location": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml :: /article/body/sec[2]/sec[2]/p",
+              "verbatim_anchor": "seven endometrial samples with RIF and six control samples",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml",
+                "format": "jats_xml",
+                "xpath": "/article/body/sec[2]/sec[2]/p"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml :: /article/body/sec[4]/sec[2]/p",
+              "verbatim_anchor": "seven subjects did not report any reproductive disorders, and the cause of infertility in them was tubal obstruction or male azoospermia",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml",
+                "format": "jats_xml",
+                "xpath": "/article/body/sec[4]/sec[2]/p"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml :: /article/body/sec[4]/sec[2]/p",
+              "verbatim_anchor": "another six subjects reported failure of repeated embryo implantation.",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml",
+                "format": "jats_xml",
+                "xpath": "/article/body/sec[4]/sec[2]/p"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/4ae8069d4ad99f010767efa688a3b6abf443f7f3857ab2cf385bb7b9c615a309.xlsx :: RNA-Seq gene fpkm!C1:O1",
+              "verbatim_anchor": "Ctr Ctr Ctr Ctr Ctr Ctr Ctr RIF RIF RIF RIF RIF RIF",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/4ae8069d4ad99f010767efa688a3b6abf443f7f3857ab2cf385bb7b9c615a309.xlsx",
+                "format": "xlsx",
+                "sheet": "RNA-Seq gene fpkm",
+                "cell_range": "C1:O1"
+              }
+            },
+            {
+              "source_location": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf :: page 1",
+              "verbatim_anchor": "control (n=6) RIF (n=7)",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+                "format": "pdf",
+                "page": 1
+              }
+            }
+          ],
+          "source_location": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml :: /article/body/sec[2]/sec[2]/p",
+          "verbatim_anchor": "seven endometrial samples with RIF and six control samples",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[2]/p"
+          }
+        }
+      ],
+      "submode_status": {
+        "source_reconciliation": "performed_with_discrepancies",
+        "batch_decomposition": "applicable_missing_inputs"
+      },
+      "reconciliation_records": [
+        {
+          "metric": "Serum samples associated with embryo transfer",
+          "unit": "human_serum_sample",
+          "table_value": 69,
+          "result": "direct_source_count_extracted",
+          "note": "Direct printed cohort total, not a sum inferred from rates.",
+          "source_location": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml :: /article/body/sec[4]/sec[1]/p",
+          "verbatim_anchor": "Another 69 serum samples were obtained from patients who underwent embryo transfer",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[4]/sec[1]/p"
+          }
+        },
+        {
+          "metric": "Pregnancy group in embryo-transfer serum cohort",
+          "unit": "human_serum_sample",
+          "table_value": 43,
+          "result": "direct_source_count_extracted",
+          "note": "Outcome-stratified sample group; not a randomized treatment arm or live-birth denominator.",
+          "source_location": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml :: /article/body/sec[2]/sec[1]/p/fig/caption/p",
+          "verbatim_anchor": "Serum epinephrine and norepinephrine levels in pregnancy patients (n = 43) and RIF patients (n = 26)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[1]/p/fig/caption/p"
+          }
+        },
+        {
+          "metric": "RIF group in embryo-transfer serum cohort",
+          "unit": "human_serum_sample",
+          "table_value": 26,
+          "result": "direct_source_count_extracted",
+          "note": "RIF group defined by the study; not an unlinked-failure pool.",
+          "source_location": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml :: /article/body/sec[2]/sec[1]/p/fig/caption/p",
+          "verbatim_anchor": "Serum epinephrine and norepinephrine levels in pregnancy patients (n = 43) and RIF patients (n = 26)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[1]/p/fig/caption/p"
+          }
+        },
+        {
+          "metric": "Control serum assay cohort",
+          "unit": "human_serum_sample",
+          "table_value": 35,
+          "result": "direct_source_count_extracted",
+          "note": "Separate fertility-control comparison; not additive to the transfer outcome groups without the source-described sampling flow.",
+          "source_location": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml :: /article/body/sec[2]/sec[1]/p/fig/caption/p",
+          "verbatim_anchor": "control patients (n = 35) and infertility patients (n = 35)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[1]/p/fig/caption/p"
+          }
+        },
+        {
+          "metric": "Infertility serum assay cohort",
+          "unit": "human_serum_sample",
+          "table_value": 35,
+          "result": "direct_source_count_extracted",
+          "note": "Separate infertility comparison.",
+          "source_location": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml :: /article/body/sec[2]/sec[1]/p/fig/caption/p",
+          "verbatim_anchor": "control patients (n = 35) and infertility patients (n = 35)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[1]/p/fig/caption/p"
+          }
+        },
+        {
+          "metric": "Stress mouse hormone-assay cohort",
+          "unit": "mouse",
+          "table_value": 21,
+          "result": "direct_source_count_extracted",
+          "note": "Mouse hormone-assay denominator only; no pregnancy success count is inferred.",
+          "source_location": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml :: /article/body/sec[2]/sec[7]/p/fig/caption/p",
+          "verbatim_anchor": "Serum epinephrine and norepinephrine levels in stressed mice (n = 21) versus control mice (n = 20)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[7]/p/fig/caption/p"
+          }
+        },
+        {
+          "metric": "Control mouse hormone-assay cohort",
+          "unit": "mouse",
+          "table_value": 20,
+          "result": "direct_source_count_extracted",
+          "note": "Mouse hormone-assay denominator only; kept separate from the human sampling stratum.",
+          "source_location": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml :: /article/body/sec[2]/sec[7]/p/fig/caption/p",
+          "verbatim_anchor": "Serum epinephrine and norepinephrine levels in stressed mice (n = 21) versus control mice (n = 20)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[7]/p/fig/caption/p"
+          }
+        },
+        {
+          "metric": "Pregnancy MII oocytes numerator",
+          "unit": "oocyte",
+          "table_value": 393,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the printed count ratio in Supplementary Table 2; the accompanying percentage is ignored.",
+          "source_location": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf :: page 1 :: Supplementary Table 2 :: Pregnancy MII oocytes",
+          "verbatim_anchor": "(393/454)",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+            "format": "pdf",
+            "page": 1
+          }
+        },
+        {
+          "metric": "Pregnancy MII oocytes denominator",
+          "unit": "oocyte",
+          "table_value": 454,
+          "result": "direct_source_count_extracted",
+          "note": "Direct printed denominator; no reconciliation across potentially different stage subsets is assumed.",
+          "source_location": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf :: page 1 :: Supplementary Table 2 :: Pregnancy MII oocytes",
+          "verbatim_anchor": "(393/454)",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+            "format": "pdf",
+            "page": 1
+          }
+        },
+        {
+          "metric": "RIF MII oocytes numerator",
+          "unit": "oocyte",
+          "table_value": 231,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the printed count ratio in Supplementary Table 2; the accompanying percentage is ignored.",
+          "source_location": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf :: page 1 :: Supplementary Table 2 :: RIF MII oocytes",
+          "verbatim_anchor": "(231/275)",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+            "format": "pdf",
+            "page": 1
+          }
+        },
+        {
+          "metric": "RIF MII oocytes denominator",
+          "unit": "oocyte",
+          "table_value": 275,
+          "result": "direct_source_count_extracted",
+          "note": "Direct printed denominator; no reconciliation across potentially different stage subsets is assumed.",
+          "source_location": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf :: page 1 :: Supplementary Table 2 :: RIF MII oocytes",
+          "verbatim_anchor": "(231/275)",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+            "format": "pdf",
+            "page": 1
+          }
+        },
+        {
+          "metric": "Pregnancy fertilized oocytes numerator",
+          "unit": "oocyte",
+          "table_value": 328,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the printed count ratio in Supplementary Table 2; the accompanying percentage is ignored.",
+          "source_location": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf :: page 1 :: Supplementary Table 2 :: Pregnancy fertilized oocytes",
+          "verbatim_anchor": "(328/393)",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+            "format": "pdf",
+            "page": 1
+          }
+        },
+        {
+          "metric": "Pregnancy fertilized oocytes denominator",
+          "unit": "oocyte",
+          "table_value": 393,
+          "result": "direct_source_count_extracted",
+          "note": "Direct printed denominator; no reconciliation across potentially different stage subsets is assumed.",
+          "source_location": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf :: page 1 :: Supplementary Table 2 :: Pregnancy fertilized oocytes",
+          "verbatim_anchor": "(328/393)",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+            "format": "pdf",
+            "page": 1
+          }
+        },
+        {
+          "metric": "RIF fertilized oocytes numerator",
+          "unit": "oocyte",
+          "table_value": 185,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the printed count ratio in Supplementary Table 2; the accompanying percentage is ignored.",
+          "source_location": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf :: page 1 :: Supplementary Table 2 :: RIF fertilized oocytes",
+          "verbatim_anchor": "(185/231)",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+            "format": "pdf",
+            "page": 1
+          }
+        },
+        {
+          "metric": "RIF fertilized oocytes denominator",
+          "unit": "oocyte",
+          "table_value": 231,
+          "result": "direct_source_count_extracted",
+          "note": "Direct printed denominator; no reconciliation across potentially different stage subsets is assumed.",
+          "source_location": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf :: page 1 :: Supplementary Table 2 :: RIF fertilized oocytes",
+          "verbatim_anchor": "(185/231)",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+            "format": "pdf",
+            "page": 1
+          }
+        },
+        {
+          "metric": "Pregnancy 2PN numerator",
+          "unit": "oocyte",
+          "table_value": 291,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the printed count ratio in Supplementary Table 2; the accompanying percentage is ignored.",
+          "source_location": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf :: page 1 :: Supplementary Table 2 :: Pregnancy 2PN",
+          "verbatim_anchor": "(291/393)",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+            "format": "pdf",
+            "page": 1
+          }
+        },
+        {
+          "metric": "Pregnancy 2PN denominator",
+          "unit": "oocyte",
+          "table_value": 393,
+          "result": "direct_source_count_extracted",
+          "note": "Direct printed denominator; no reconciliation across potentially different stage subsets is assumed.",
+          "source_location": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf :: page 1 :: Supplementary Table 2 :: Pregnancy 2PN",
+          "verbatim_anchor": "(291/393)",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+            "format": "pdf",
+            "page": 1
+          }
+        },
+        {
+          "metric": "RIF 2PN numerator",
+          "unit": "oocyte",
+          "table_value": 167,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the printed count ratio in Supplementary Table 2; the accompanying percentage is ignored.",
+          "source_location": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf :: page 1 :: Supplementary Table 2 :: RIF 2PN",
+          "verbatim_anchor": "(167/231)",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+            "format": "pdf",
+            "page": 1
+          }
+        },
+        {
+          "metric": "RIF 2PN denominator",
+          "unit": "oocyte",
+          "table_value": 231,
+          "result": "direct_source_count_extracted",
+          "note": "Direct printed denominator; no reconciliation across potentially different stage subsets is assumed.",
+          "source_location": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf :: page 1 :: Supplementary Table 2 :: RIF 2PN",
+          "verbatim_anchor": "(167/231)",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+            "format": "pdf",
+            "page": 1
+          }
+        },
+        {
+          "metric": "Pregnancy high-quality embryos numerator",
+          "unit": "embryo",
+          "table_value": 152,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the printed count ratio in Supplementary Table 2; the accompanying percentage is ignored.",
+          "source_location": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf :: page 1 :: Supplementary Table 2 :: Pregnancy high-quality embryos",
+          "verbatim_anchor": "(152/291)",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+            "format": "pdf",
+            "page": 1
+          }
+        },
+        {
+          "metric": "Pregnancy high-quality embryos denominator",
+          "unit": "embryo",
+          "table_value": 291,
+          "result": "direct_source_count_extracted",
+          "note": "Direct printed denominator; no reconciliation across potentially different stage subsets is assumed.",
+          "source_location": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf :: page 1 :: Supplementary Table 2 :: Pregnancy high-quality embryos",
+          "verbatim_anchor": "(152/291)",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+            "format": "pdf",
+            "page": 1
+          }
+        },
+        {
+          "metric": "RIF high-quality embryos numerator",
+          "unit": "embryo",
+          "table_value": 71,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the printed count ratio in Supplementary Table 2; the accompanying percentage is ignored.",
+          "source_location": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf :: page 1 :: Supplementary Table 2 :: RIF high-quality embryos",
+          "verbatim_anchor": "(71/140)",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+            "format": "pdf",
+            "page": 1
+          }
+        },
+        {
+          "metric": "RIF high-quality embryos denominator",
+          "unit": "embryo",
+          "table_value": 140,
+          "result": "direct_source_count_extracted",
+          "note": "Direct printed denominator; no reconciliation across potentially different stage subsets is assumed.",
+          "source_location": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf :: page 1 :: Supplementary Table 2 :: RIF high-quality embryos",
+          "verbatim_anchor": "(71/140)",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+            "format": "pdf",
+            "page": 1
+          }
+        },
+        {
+          "metric": "Pregnancy transferred embryos on D5",
+          "unit": "embryo",
+          "table_value": 52,
+          "result": "direct_source_count_extracted",
+          "note": "Direct embryo-transfer count; the denominator in this row is patients, not embryos.",
+          "source_location": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf :: page 1 :: Supplementary Table 2 :: Embryo transfer number(D5) :: Pregnancy",
+          "verbatim_anchor": "52/43",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+            "format": "pdf",
+            "page": 1
+          }
+        },
+        {
+          "metric": "Pregnancy patient denominator for D5 transfer number",
+          "unit": "patient",
+          "table_value": 43,
+          "result": "direct_source_count_extracted",
+          "note": "Direct patient denominator in the embryos-per-patient quantity; not a live-birth success rate.",
+          "source_location": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf :: page 1 :: Supplementary Table 2 :: Embryo transfer number(D5) :: Pregnancy",
+          "verbatim_anchor": "52/43",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+            "format": "pdf",
+            "page": 1
+          }
+        },
+        {
+          "metric": "RIF transferred embryos on D5",
+          "unit": "embryo",
+          "table_value": 36,
+          "result": "direct_source_count_extracted",
+          "note": "Direct embryo-transfer count; the denominator in this row is patients, not embryos.",
+          "source_location": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf :: page 1 :: Supplementary Table 2 :: Embryo transfer number(D5) :: RIF",
+          "verbatim_anchor": "36/26",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+            "format": "pdf",
+            "page": 1
+          }
+        },
+        {
+          "metric": "RIF patient denominator for D5 transfer number",
+          "unit": "patient",
+          "table_value": 26,
+          "result": "direct_source_count_extracted",
+          "note": "Direct patient denominator in the embryos-per-patient quantity; not a live-birth success rate.",
+          "source_location": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf :: page 1 :: Supplementary Table 2 :: Embryo transfer number(D5) :: RIF",
+          "verbatim_anchor": "36/26",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+            "format": "pdf",
+            "page": 1
+          }
+        },
+        {
+          "metric": "Supplementary Table 3 control biopsy cohort",
+          "unit": "human_endometrial_sample",
+          "table_value": 6,
+          "result": "direct_source_count_extracted",
+          "note": "Unresolved group-allocation comparison; this PDF count is not used to replace the conflicting Methods wording.",
+          "source_location": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf :: page 1",
+          "verbatim_anchor": "control (n=6) RIF (n=7)",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+            "format": "pdf",
+            "page": 1
+          }
+        },
+        {
+          "metric": "Supplementary Table 3 RIF biopsy cohort",
+          "unit": "human_endometrial_sample",
+          "table_value": 7,
+          "result": "direct_source_count_extracted",
+          "note": "Unresolved group-allocation comparison; this PDF count is not used to replace the conflicting Methods wording.",
+          "source_location": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf :: page 1",
+          "verbatim_anchor": "control (n=6) RIF (n=7)",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+            "format": "pdf",
+            "page": 1
+          }
+        }
+      ],
+      "source_location": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml :: /article/body/sec[2]/sec[2]/p",
+      "verbatim_anchor": "seven endometrial samples with RIF and six control samples",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[2]/p"
+      }
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": false,
+      "reason": "Human groups are defined by outcome and measured using continuous hormone levels; a binary phenotype cutoff is absent. Mouse mating-rate percentages lack direct success numerators and denominators. Neither D1 nor D2 is executable from these data.",
+      "execution_status": "not_applicable",
+      "unit": "human_serum_sample_associated_with_embryo_transfer",
+      "submode": null,
+      "D1_arms": [],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "mixed",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "Human groups are defined by outcome and measured using continuous hormone levels; a binary phenotype cutoff is absent. Mouse mating-rate percentages lack direct success numerators and denominators. Neither D1 nor D2 is executable from these data."
+      },
+      "source_location": "downloads_full/objects/4ae8069d4ad99f010767efa688a3b6abf443f7f3857ab2cf385bb7b9c615a309.xlsx :: mouse!A27:L29",
+      "verbatim_anchor": "Mating rate(%) Ctr stress 62.5 40 60 33.3 66.67 48.6 26.9 9.5 11.1 29.4 16.67 33.4",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4ae8069d4ad99f010767efa688a3b6abf443f7f3857ab2cf385bb7b9c615a309.xlsx",
+        "format": "xlsx",
+        "sheet": "mouse",
+        "cell_range": "A27:L29"
+      }
+    }
+  },
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "not_quantified",
+      "note": "Group labels are present; no count of lost sample-to-transfer linkage is given.",
+      "unit": "human_serum_sample",
+      "source_location": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml :: /article/body/sec[4]/sec[1]/p",
+      "verbatim_anchor": "divided them pregnancy and RIF groups in accordance with the pregnancy outcome.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[1]/p"
+      }
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "not_quantified",
+      "note": "Analyzed samples have outcome-group labels; the unobserved or excluded transfer population is not enumerated.",
+      "unit": "transfer_attempt",
+      "source_location": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml :: /article/body/sec[4]/sec[1]/p",
+      "verbatim_anchor": "Another 69 serum samples were obtained from patients who underwent embryo transfer",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[1]/p"
+      }
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "not_quantified",
+      "note": "Embryos transferred are counted, but non-transferred candidate embryos are not explicitly enumerated; differences between developmental totals are not substituted.",
+      "unit": "embryo",
+      "source_location": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf :: page 1",
+      "verbatim_anchor": "Table 1 Basal information for pregnancy group(n=43) and pregnant failure group(n=26)",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+        "format": "pdf",
+        "page": 1
+      }
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "not_quantified_as_direct_failures",
+      "note": "Nested stage numerators and denominators appear in Table 2, but direct failure counts and the RIF denominator-change explanation are not supplied.",
+      "unit": "embryo",
+      "source_location": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf :: page 1",
+      "verbatim_anchor": "52.2 %(152/291) 50.7 %(71/140)",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+        "format": "pdf",
+        "page": 1
+      }
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "not_quantified_for_binary_phenotype",
+      "note": "Continuous hormones are supplied by group; a binary phenotype and its missingness are not defined.",
+      "unit": "human_serum_sample",
+      "source_location": "downloads_full/objects/4ae8069d4ad99f010767efa688a3b6abf443f7f3857ab2cf385bb7b9c615a309.xlsx :: human!A1:K2",
+      "verbatim_anchor": "NE Epi NE Epi Pregnancy Rif Pregnancy Rif Ctr Infertility Ctr Infertility",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4ae8069d4ad99f010767efa688a3b6abf443f7f3857ab2cf385bb7b9c615a309.xlsx",
+        "format": "xlsx",
+        "sheet": "human",
+        "cell_range": "A1:K2"
+      }
+    }
+  },
+  "count_evidence": [
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/0/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[4]/sec[1]/p",
+      "group": 1,
+      "pattern": "Another (69) serum samples",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/1/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[1]/p/fig/caption/p",
+      "group": 1,
+      "pattern": "pregnancy patients \\(n\\s*=\\s*(43)\\)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/2/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[1]/p/fig/caption/p",
+      "group": 1,
+      "pattern": "RIF patients \\(n\\s*=\\s*(26)\\)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/3/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[1]/p/fig/caption/p",
+      "group": 1,
+      "pattern": "control patients \\(n\\s*=\\s*(35)\\)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/4/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[1]/p/fig/caption/p",
+      "group": 1,
+      "pattern": "infertility patients \\(n\\s*=\\s*(35)\\)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/5/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[7]/p/fig/caption/p",
+      "group": 1,
+      "pattern": "stressed mice \\(n\\s*=\\s*(21)\\)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/6/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/c279d952a57669e784ec0f8eea2658140f6600bfa630c7d3f783225b6fdeca67.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[7]/p/fig/caption/p",
+      "group": 1,
+      "pattern": "control mice \\(n\\s*=\\s*(20)\\)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/7/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+      "format": "pdf",
+      "page": 1,
+      "group": 1,
+      "pattern": "\\(\\s*(393)\\s*/\\s*454\\s*\\)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/8/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+      "format": "pdf",
+      "page": 1,
+      "group": 1,
+      "pattern": "\\(\\s*393\\s*/\\s*(454)\\s*\\)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/9/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+      "format": "pdf",
+      "page": 1,
+      "group": 1,
+      "pattern": "\\(\\s*(231)\\s*/\\s*275\\s*\\)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/10/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+      "format": "pdf",
+      "page": 1,
+      "group": 1,
+      "pattern": "\\(\\s*231\\s*/\\s*(275)\\s*\\)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/11/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+      "format": "pdf",
+      "page": 1,
+      "group": 1,
+      "pattern": "\\(\\s*(328)\\s*/\\s*393\\s*\\)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/12/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+      "format": "pdf",
+      "page": 1,
+      "group": 1,
+      "pattern": "\\(\\s*328\\s*/\\s*(393)\\s*\\)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/13/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+      "format": "pdf",
+      "page": 1,
+      "group": 1,
+      "pattern": "\\(\\s*(185)\\s*/\\s*231\\s*\\)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/14/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+      "format": "pdf",
+      "page": 1,
+      "group": 1,
+      "pattern": "\\(\\s*185\\s*/\\s*(231)\\s*\\)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/15/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+      "format": "pdf",
+      "page": 1,
+      "group": 1,
+      "pattern": "\\(\\s*(291)\\s*/\\s*393\\s*\\)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/16/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+      "format": "pdf",
+      "page": 1,
+      "group": 1,
+      "pattern": "\\(\\s*291\\s*/\\s*(393)\\s*\\)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/17/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+      "format": "pdf",
+      "page": 1,
+      "group": 1,
+      "pattern": "\\(\\s*(167)\\s*/\\s*231\\s*\\)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/18/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+      "format": "pdf",
+      "page": 1,
+      "group": 1,
+      "pattern": "\\(\\s*167\\s*/\\s*(231)\\s*\\)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/19/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+      "format": "pdf",
+      "page": 1,
+      "group": 1,
+      "pattern": "\\(\\s*(152)\\s*/\\s*291\\s*\\)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/20/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+      "format": "pdf",
+      "page": 1,
+      "group": 1,
+      "pattern": "\\(\\s*152\\s*/\\s*(291)\\s*\\)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/21/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+      "format": "pdf",
+      "page": 1,
+      "group": 1,
+      "pattern": "\\(\\s*(71)\\s*/\\s*140\\s*\\)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/22/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+      "format": "pdf",
+      "page": 1,
+      "group": 1,
+      "pattern": "\\(\\s*71\\s*/\\s*(140)\\s*\\)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/23/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+      "format": "pdf",
+      "page": 1,
+      "group": 1,
+      "pattern": "（\\s*(52)\\s*/\\s*43\\s*）",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/24/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+      "format": "pdf",
+      "page": 1,
+      "group": 1,
+      "pattern": "（\\s*52\\s*/\\s*(43)\\s*）",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/25/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+      "format": "pdf",
+      "page": 1,
+      "group": 1,
+      "pattern": "（\\s*(36)\\s*/\\s*26\\s*）",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/26/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+      "format": "pdf",
+      "page": 1,
+      "group": 1,
+      "pattern": "（\\s*36\\s*/\\s*(26)\\s*）",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/27/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+      "format": "pdf",
+      "page": 1,
+      "group": 1,
+      "pattern": "control\\s*\\(n=(6)\\)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/28/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/c783dbdc9bab923b393ba840908ef2d25374bb516fda9713fe5acf181517b4ac.pdf",
+      "format": "pdf",
+      "page": 1,
+      "group": 1,
+      "pattern": "RIF\\s*\\(n=(7)\\)",
+      "derived_from_pct": false
+    }
+  ],
+  "human_verification_flags": [
+    "Adjudicate the RNA-seq allocation reversal: Results and Supplementary Table 3 give RIF 7/control 6; Methods and the RNA-seq workbook header point the other way. It remains an unresolved case, not error prevalence.",
+    "Retain the human sampling stratum while keeping mouse hormone and mating assays separate; mouse replicate Ns do not supply pregnancy counts.",
+    "Supplementary Table 2 prints RIF 2PN 167/231 and high-quality 71/140: request the cohort crosswalk before treating the denominator change as an error. Patient and embryo denominators must remain separate."
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "figures": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "files": [
+    {
+      "bytes": 26856,
+      "path": "Fig1.pdf",
+      "sha256": "e98366c4d4010826fb8be8e530af551fd9d37d81a024b9e963e4daa778a62f7f"
+    },
+    {
+      "bytes": 281590,
+      "path": "Fig1.png",
+      "sha256": "9ff79f9b240e5558a20a6336c246b447ba2419febc5f80b901f24c9945a9d1db"
+    },
+    {
+      "bytes": 14414,
+      "path": "Fig1.svg",
+      "sha256": "e25bb7fbaebe94c5abe3294253a6121686aaa7898b5b06c58e5df6fe09a1feea"
+    },
+    {
+      "bytes": 760,
+      "path": "Fig1_caption.md",
+      "sha256": "a32d0293236b90aad2ecbb9d1bd77c46f3ffd76f3c7ba166f443146052667b73"
+    },
+    {
+      "bytes": 4779,
+      "path": "Fig1_contract.json",
+      "sha256": "b6fac9591b79d0a20a334a661d85be5b3f56a84661293ef57bb95103b9585e27"
+    },
+    {
+      "bytes": 1350,
+      "path": "Fig1_values.csv",
+      "sha256": "afd1cc0d83ed74ab9b9df4ef54f8bfc720b271381786775e5a38e0486b91a9cc"
+    },
+    {
+      "bytes": 26307,
+      "path": "Fig2.pdf",
+      "sha256": "03d506d2bd04f5ccdc4c7608c67b824139237eab5fd59177d06baf35721af70d"
+    },
+    {
+      "bytes": 327290,
+      "path": "Fig2.png",
+      "sha256": "d1015759409935bb6bdb9e55b7931fdb6df2c596fc6327772b0104a01537d143"
+    },
+    {
+      "bytes": 41540,
+      "path": "Fig2.svg",
+      "sha256": "f2bffed3fd23ed6238d5e39a14b114819bbebdeaeae4e6cf5c4d963175094fbe"
+    },
+    {
+      "bytes": 1211,
+      "path": "Fig2_caption.md",
+      "sha256": "a5c142749a39f2b2f274066f3095098288ee0f26ac3c1d0db33d62f072f75738"
+    },
+    {
+      "bytes": 17435,
+      "path": "Fig2_contract.json",
+      "sha256": "024106f7946e5a21c512cf278a159810d9fb4c5b15886327dc7852c08f42344d"
+    },
+    {
+      "bytes": 6608,
+      "path": "Fig2_values.csv",
+      "sha256": "eedfc1489053c9ea40d25401c85cf1e6537b667fe56534cf7abf0bb09b365590"
+    },
+    {
+      "bytes": 26166,
+      "path": "Fig3.pdf",
+      "sha256": "9086e3ed54179a6c532aeaa9d55469bda58de2ce46c4a5284d2408f42b41fad7"
+    },
+    {
+      "bytes": 270370,
+      "path": "Fig3.png",
+      "sha256": "55ee1c16bb76d2d318da29a5fa7dbdc4927626f7c1f0dcfc4d00f30cc661a2db"
+    },
+    {
+      "bytes": 44214,
+      "path": "Fig3.svg",
+      "sha256": "4904cda8d2f429a17baaa66c9cdd4bfb751552ed2c1c47b6eacbba3f63e44dcf"
+    },
+    {
+      "bytes": 2711,
+      "path": "Fig3_caption.md",
+      "sha256": "cd88b38b767d9e2fca723079dd185fbf221abd9096a2891fa2129cec70e573e3"
+    },
+    {
+      "bytes": 23432,
+      "path": "Fig3_contract.json",
+      "sha256": "0b5161b12a6c451587d6e5afa7a9104932bd0f0fc636bf7f576a144e2c35aa65"
+    },
+    {
+      "bytes": 11629,
+      "path": "Fig3_values.csv",
+      "sha256": "e2b4d444b705f6807f3deda89780bf9a80c55555bbeda29a1e4240ce9381500b"
+    },
+    {
+      "bytes": 26254,
+      "path": "Fig4.pdf",
+      "sha256": "b0f901fa06babd3a723055cd52eb2e5f359b445e3a9be565a2ad1fd7c53fa7b8"
+    },
+    {
+      "bytes": 178968,
+      "path": "Fig4.png",
+      "sha256": "fc9fab3bf80351ba75f31119e95fcdc9d2c846a487b3b22608558317f80a5b5b"
+    },
+    {
+      "bytes": 48734,
+      "path": "Fig4.svg",
+      "sha256": "49f3e5e654d83252c8bb6ad1190fb7f2d8a228c3fa603af1a57df4d8643d3bd1"
+    },
+    {
+      "bytes": 1666,
+      "path": "Fig4_caption.md",
+      "sha256": "64ca83b7692fe38c798ec1d87273b69326847da8b571d3a7e96ceadcee52f240"
+    },
+    {
+      "bytes": 13833,
+      "path": "Fig4_contract.json",
+      "sha256": "9811aedfd584afcfa8a767adb3eaa0cd1a7fd78849c77c107c10d27b1c5510f5"
+    },
+    {
+      "bytes": 5842,
+      "path": "Fig4_values.csv",
+      "sha256": "89821807eb1c2b8f98677bb11be04cd4ae525ed4675f1bd42c3a84fb66883082"
+    },
+    {
+      "bytes": 25280,
+      "path": "Fig5.pdf",
+      "sha256": "f41f4dde4c70bd32e2f45a6e348217a5af200b3372874d4be83568293fb8f934"
+    },
+    {
+      "bytes": 255151,
+      "path": "Fig5.png",
+      "sha256": "55b69a2af52bf8a155b22f76a98df884db1391460ec380fce2537f4ec50d0043"
+    },
+    {
+      "bytes": 32320,
+      "path": "Fig5.svg",
+      "sha256": "29c8da23e85c949ac187ef7bb2e4bc782e9c6285950b9d34e1ea47a147909b36"
+    },
+    {
+      "bytes": 1213,
+      "path": "Fig5_caption.md",
+      "sha256": "c2c741da4e1522ab4b5ebdb58dd15570b173ef000013247e31b2ff386a2189de"
+    },
+    {
+      "bytes": 9015,
+      "path": "Fig5_contract.json",
+      "sha256": "a869213278003d6e97eaf12fc0b5eb087b24457590bc134802e8edeb66bae3e0"
+    },
+    {
+      "bytes": 3162,
+      "path": "Fig5_values.csv",
+      "sha256": "72c089f5e54d9c4545a6ab09d3366606f5fc92952f398d4b38ecbd9eed439bbb"
+    },
+    {
+      "bytes": 9787,
+      "path": "figure_captions.json",
+      "sha256": "be7df684a33d774cb8a540475315356a28d2c08bce76d2e57cac00c4cfa533e6"
+    }
+  ],
+  "generator": "scripts/make_round2_figures.py",
+  "generator_sha256": "24f7696f56d55b05dc02976a3c00b208a0bf81510d9eade2d5fee54062aeafe8",
+  "matplotlib_version": "3.10.8",
+  "python_version": "3.12.14",
+  "source_date_epoch": "0",
+  "sources": [
+    {
+      "path": "reports/all_audits_solver_results.json",
+      "sha256": "f56230934d11ffa1969a934accada0539a92b607c0b191a05d7dbce1f43f71c0"
+    },
+    {
+      "path": "audits/PMC13153255.audit.json",
+      "sha256": "9e54272f5a0e466215ef22636339a4fafdd189bfae31e66f68528187471a6d5d"
+    },
+    {
+      "path": "reports/operator_c_benchmark.json",
+      "sha256": "b4a345ae0ad4f08fd4a3afded3822b753d0b6f47ec5c177248fe9371162823b4"
+    },
+    {
+      "path": "reports/corpus_summary_round3.json",
+      "sha256": "a0aa5db0b5c40541f7a73e3ff849355406059c70f512415ed895db7c0b799fce"
+    },
+    {
+      "path": "reports/d1_benchmarks_exact_results.json",
+      "sha256": "86b9a0304dd69ce61e4c53dedcb09879f8e1dcbcebc9108dd01056402673e5fc"
+    },
+    {
+      "path": "Data/M6_D1_benchmarks_all.json",
+      "sha256": "e791d5b6a20384be6e8f055562be28a6579c4b1ba8b8a3de91b6c11516365729"
+    },
+    {
+      "path": "reports/historical_5_cases_recalculation.json",
+      "sha256": "d0abc92dfe9069e4a477e2e7880980f47c8e750691c4c8a8793c8b028d67cb6c"
+    },
+    {
+      "path": "audits/PMC13065755.audit.json",
+      "sha256": "9b7cddfbd0f1873d7a7fb262563be49164b9b9107ce0bf4e6dbb81a85948db9a"
+    }
+  ],
+  "svg_hashsalt": "GENESIS-Round3-Figures-v1",
+  "timestamp_policy": "No creation/modification timestamps in PDF/SVG metadata; no run timestamp in any artifact."
+}

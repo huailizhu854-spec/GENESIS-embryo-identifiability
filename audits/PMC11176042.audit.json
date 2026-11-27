@@ -1,0 +1,550 @@
+{
+  "paper_id": "10.1093/molehr/gaae020",
+  "metadata": {
+    "primary_claim_direction": "positive",
+    "primary_claim_verbatim": "These data strongly suggest that branched glands are necessary for pre-implantation glandular Lif expression for implantation success.",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml :: /article[1]/front[1]/article-meta[1]/abstract[1]",
+      "verbatim_anchor": "These data strongly suggest that branched glands are necessary for pre-implantation glandular Lif expression for implantation success.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/front[1]/article-meta[1]/abstract[1]"
+      }
+    },
+    "species_verification": {
+      "status": "confirmed_target_species",
+      "verified_species": "mouse",
+      "scope": "Cohort used in the selected body-table integer endpoint witness",
+      "source_location": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "Esr1flox/flox mice (C57Bl6 background) were provided by Dr Pierre Chambon (Gieske et al., 2008). These mice were bred with PgrCre (Soyal et al., 2005) (C57Bl6",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]"
+      }
+    },
+    "body_table_admission": {
+      "endpoint": "At least one implantation site after LIF rescue at GD4 1200 h",
+      "unit": "mouse_with_embryos",
+      "cohort": "Intraluminal LIF-treated XER mice with embryos present, as labelled in Table 4",
+      "n_total": 4,
+      "y_success": 3,
+      "derived_from_pct": false,
+      "four_conditions": {
+        "target_endpoint": true,
+        "analysis_unit": true,
+        "same_cohort_integer_numerator": true,
+        "direct_integer_denominator": true
+      },
+      "numerator_evidence": {
+        "source_location": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml :: /article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[2]",
+        "verbatim_anchor": "75% (3/4)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[2]"
+        }
+      },
+      "denominator_evidence": {
+        "source_location": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml :: /article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[2]",
+        "verbatim_anchor": "75% (3/4)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[2]"
+        }
+      },
+      "source_location": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml :: /article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]",
+      "verbatim_anchor": "Table 4.Implantation rescue in mice with embryonic epithelial deletion of estrogen receptor 1 supplemented with leukemia inhibitory factor.IntraluminalIntraperitonealNo. of miceNo. of embryos/ISNo. of miceNo. of",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]"
+      }
+    },
+    "dual_channel_accounting": {
+      "supplement_xlsx_csv": {
+        "frozen_passed": false,
+        "frozen_failure_category": "no_verified_numeric_supplement",
+        "frozen_failure_detail": "numeric_attachment_not_verified",
+        "state_preserved": true
+      },
+      "body_jats_table_wrap": {
+        "admission_status": "yes",
+        "independent_channel": true
+      },
+      "note": "Body-table admission does not rewrite the original attachment-channel failure."
+    },
+    "title": "Murine uterine gland branching is necessary for gland function in implantation",
+    "journal": "Molecular Human Reproduction",
+    "year": 2024,
+    "pmcid": "PMC11176042",
+    "doi": "10.1093/molehr/gaae020",
+    "species": "mouse",
+    "frozen_sampling_species": "mouse",
+    "evidence_channel": "body_jats_table_wrap",
+    "in_original_methodology_paper": false,
+    "frozen_failure_category": "no_verified_numeric_supplement",
+    "frozen_failure_detail": "numeric_attachment_not_verified",
+    "admission_recovery_type": "attachment_gate_recovery",
+    "recovery_origin": "attachment_gate",
+    "source_files": [
+      {
+        "path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+        "role": "full_text_jats_xml",
+        "sha256": "deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de"
+      }
+    ],
+    "audit_scope": "Cached full JATS article, including text, tables and captions. External supplementary files and original images were not reannotated or re-audited in this evidence channel.",
+    "reporting_status_scope": "Checklist codes assess what is reported in the cached full JATS article; this audit does not attribute its own new crosswalks or source hashes to the original authors.",
+    "audit_schema_version": "2.0.0"
+  },
+  "checklist_audit": [
+    {
+      "status": "partly_reported",
+      "deficiency_note": "数据可合理申请，正文无公开版本化逐鼠文件、哈希及计数入口；原附件渠道失败标签保留。",
+      "source_location": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml :: /article[1]/back[1]/sec[2]",
+      "verbatim_anchor": "Data availabilityData generated in the article is available upon reasonable request to the corresponding author.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/back[1]/sec[2]"
+      },
+      "item_id": 1,
+      "item_name": "source_and_version"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "Table4明确小鼠、胚胎及植入位点是不同列；逐鼠、子宫角与胚胎关联键未公开。",
+      "source_location": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml :: /article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]/table-wrap-foot[1]",
+      "verbatim_anchor": "Table indicates the total number of XER mice injected either intraluminally (1 μg) or intraperitoneally (10 μg) with leukemia inhibitory factor, the number of mice",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]/table-wrap-foot[1]"
+      },
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "给出给药小鼠、含胚胎小鼠及有着床位点小鼠数；完整繁育—配种—候选胚胎流程未全量计数。",
+      "source_location": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml :: /article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]",
+      "verbatim_anchor": "Table 4.Implantation rescue in mice with embryonic epithelial deletion of estrogen receptor 1 supplemented with leukemia inhibitory factor.IntraluminalIntraperitonealNo. of miceNo. of embryos/ISNo. of miceNo. of",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]"
+      },
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "遗传模型和给药途径有定义；结果段与Table4的给药途径救援率顺序不一致，保留未决。",
+      "source_location": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "For Lif rescue experiments, XER mice were injected i.p. at 1000 and 1800 h on GD3 with either PBS or 10 µg recombinant Lif (554006,",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+      },
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule"
+    },
+    {
+      "status": "reported",
+      "deficiency_note": "限定GD3给药、GD4蓝染及解剖观察；本见证是有着床位点的含胚胎小鼠，非活产率。",
+      "source_location": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "For Lif rescue experiments, XER mice were injected i.p. at 1000 and 1800 h on GD3 with either PBS or 10 µg recombinant Lif (554006,",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+      },
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window"
+    },
+    {
+      "status": "not_applicable",
+      "deficiency_note": "GD3与GD4为解剖观察队列，不证明同一入组胚胎的两阶段非配对边缘；不跨动物拼接。",
+      "source_location": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml :: /article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table-wrap-foot[1]",
+      "verbatim_anchor": "Table indicates location of embryos in control and XER mice at GD3 1200 h. Number of control and XER mice with and without embryos at",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table-wrap-foot[1]"
+      },
+      "item_id": 6,
+      "item_name": "two_stage_margins"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "按给药途径有直接总数和结局，未给组身份失联且已知失败的H。",
+      "source_location": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml :: /article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]",
+      "verbatim_anchor": "Table 4.Implantation rescue in mice with embryonic epithelial deletion of estrogen receptor 1 supplemented with leukemia inhibitory factor.IntraluminalIntraperitonealNo. of miceNo. of embryos/ISNo. of miceNo. of",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]"
+      },
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes"
+    },
+    {
+      "status": "not_applicable",
+      "deficiency_note": "未报告需按组分配的失联失败集合；注射鼠数和有胚胎鼠数不等于失联候选容量。",
+      "source_location": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml :: /article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]",
+      "verbatim_anchor": "Table 4.Implantation rescue in mice with embryonic epithelial deletion of estrogen receptor 1 supplemented with leukemia inhibitory factor.IntraluminalIntraperitonealNo. of miceNo. of embryos/ISNo. of miceNo. of",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]"
+      },
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "说明腔内单角给药及对侧角对照，未给逐鼠/角结局计数；不可把两种给药路线当批次。",
+      "source_location": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "For Lif rescue experiments, XER mice were injected i.p. at 1000 and 1800 h on GD3 with either PBS or 10 µg recombinant Lif (554006,",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+      },
+      "item_id": 9,
+      "item_name": "batch_and_clustering"
+    },
+    {
+      "status": "unreported",
+      "deficiency_note": "原文无源计数核对日志；本次记录结果段与Table4路线标签冲突，未裁定哪边正确。",
+      "source_location": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml :: /article[1]/back[1]/sec[2]",
+      "verbatim_anchor": "Data availabilityData generated in the article is available upon reasonable request to the corresponding author.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/back[1]/sec[2]"
+      },
+      "item_id": 10,
+      "item_name": "source_reconciliation"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "有无胚胎的小鼠分别报告，但并未按所有植入成功/失败列表型未知状态；无胚胎不等于表型阴性。",
+      "source_location": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml :: /article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]",
+      "verbatim_anchor": "Table 3.Embryo location in mice with embryonic epithelial deletion of estrogen receptor 1.GD3 1200 hGD4 1200 hNo. of Mice with embryos in oviductNo. of mice",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]"
+      },
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness"
+    },
+    {
+      "status": "unreported",
+      "deficiency_note": "给出检验和软件，无四算子可行域、隐藏失败枚举与端点见证。",
+      "source_location": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml :: /article[1]/body[1]/sec[2]/sec[10]/p[1]",
+      "verbatim_anchor": "To compare the numbers of implantation sites, gland length measurements of P21 treatment mice, embryo axis orientation, and Lif volume per gland volume, the Kruskal–Wallis",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[10]/p[1]"
+      },
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification"
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": false,
+      "reason": "解剖时点跨不同小鼠，不能确认共同入组胚胎；不把GD3与GD4汇总当A边缘。",
+      "execution_status": "not_applicable",
+      "unit": "embryo",
+      "strata": [],
+      "source_location": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml :: /article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table-wrap-foot[1]",
+      "verbatim_anchor": "Table indicates location of embryos in control and XER mice at GD3 1200 h. Number of control and XER mice with and without embryos at",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table-wrap-foot[1]"
+      }
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "reason": "自然交配与LIF挽救实验未报告移植结果组身份失联的已知失败H。",
+      "execution_status": "not_applicable",
+      "unit": "mouse_with_embryos",
+      "endpoint": "Implantation site at GD4",
+      "H_unlinked_known_failures": null,
+      "groups": [],
+      "source_location": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml :: /article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]",
+      "verbatim_anchor": "Table 4.Implantation rescue in mice with embryonic epithelial deletion of estrogen receptor 1 supplemented with leukemia inhibitory factor.IntraluminalIntraperitonealNo. of miceNo. of embryos/ISNo. of miceNo. of",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]"
+      }
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "reason": "C执行正文表与叙述的路线标签核对；无原始逐鼠文件、无期间×分层计数，因此不执行批次分解。",
+      "execution_status": "ready",
+      "batch_variable": null,
+      "batches_and_strata": [],
+      "source_discrepancies": [
+        {
+          "discrepancy_type": "internal_reporting",
+          "metric": "LIF route labels associated with reported rescue outcomes",
+          "locations": "Results LIF-rescue paragraph versus Table 4 route headers and % Rescue row",
+          "status": "unresolved",
+          "note": "正文先列i.p.再列intraluminal并用respectively连接百分比；Table4两路线对应顺序相反。只保留双边标签及直接n/N，不用百分比推整数，无法判定哪边正确。",
+          "value_a": "Result paragraph: i.p. and intraluminal routes, followed by 75% and 67%, respectively.",
+          "value_b": [
+            {
+              "route": "Intraluminal",
+              "y_success": 3,
+              "n_total": 4,
+              "source_location": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml :: /article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[2]",
+              "verbatim_anchor": "75% (3/4)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[2]"
+              }
+            },
+            {
+              "route": "Intraperitoneal",
+              "y_success": 4,
+              "n_total": 6,
+              "source_location": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml :: /article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[4]",
+              "verbatim_anchor": "67% (4/6)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[4]"
+              }
+            }
+          ],
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml :: /article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]",
+            "verbatim_anchor": "Table 4.Implantation rescue in mice with embryonic epithelial deletion of estrogen receptor 1 supplemented with leukemia inhibitory factor.IntraluminalIntraperitonealNo. of miceNo. of embryos/ISNo. of miceNo. of",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]"
+            }
+          },
+          "evidence_sides": [
+            {
+              "source_location": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml :: /article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]/table[1]/thead[1]/tr[1]",
+              "verbatim_anchor": "IntraluminalIntraperitoneal",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]/table[1]/thead[1]/tr[1]"
+              }
+            }
+          ],
+          "source_location": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml :: /article[1]/body[1]/sec[3]/sec[6]/p[1]",
+          "verbatim_anchor": "We observed almost no Lif expression in XERs, therefore we assessed whether recombinant Lif administration at GD3 could rescue implantation in XER mice at GD4",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[6]/p[1]"
+          }
+        }
+      ],
+      "submode_status": {
+        "source_reconciliation": "performed_within_cached_jats",
+        "batch_decomposition": "not_applicable",
+        "leave_one_batch": "not_applicable"
+      },
+      "source_reconciliation_status": "Internal published-table/text comparison only; original participant-level files not inspected.",
+      "reconciliation_records": [],
+      "reconciliation_scope": {
+        "evidence_channel": "body_jats_table_wrap",
+        "scope_note": "No raw workbook agreement is asserted. Batch/period inputs are not replaced by treatment-arm or age-group labels."
+      },
+      "source_location": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml :: /article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]",
+      "verbatim_anchor": "Table 4.Implantation rescue in mice with embryonic epithelial deletion of estrogen receptor 1 supplemented with leukemia inhibitory factor.IntraluminalIntraperitonealNo. of miceNo. of embryos/ISNo. of miceNo. of",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]"
+      }
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "reason": "Table4满足正文表准入，但两列均接受LIF且路线标签与正文有冲突；原主张对应的分支模型/对照比较没有相应直接二元成功分子分母，暂不构造D1两组。",
+      "execution_status": "applicable_missing_inputs",
+      "unit": "mouse_with_embryos",
+      "submode": "D1_masking",
+      "D1_arms": [],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "positive",
+      "benchmark_selection_reason": "Do not replace the genetic-model claim by a route comparison solely because the route table contains integer pairs. Both routes receive LIF and are not vehicle-versus-treatment groups.",
+      "benchmark_scope": "Selected comparison only; other contrasts were not exhaustively audited.",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "原文主张为腺体结构与着床关系，Table4路线对比并非该主张的完整基准，且路线标签未解。"
+      },
+      "D2_applicability_note": "未得到结局分层的未测表型人数；不把未公开个体表与实际未测表型混同。",
+      "missing_inputs": [
+        "Direct matched genetic-model versus control implantation-success counts and denominators",
+        "Resolution of the route-label conflict before any route-labelled sensitivity contrast"
+      ],
+      "source_location": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml :: /article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]",
+      "verbatim_anchor": "Table 4.Implantation rescue in mice with embryonic epithelial deletion of estrogen receptor 1 supplemented with leukemia inhibitory factor.IntraluminalIntraperitonealNo. of miceNo. of embryos/ISNo. of miceNo. of",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]"
+      }
+    }
+  },
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "not_reported",
+      "note": "未报告组身份遗失；小鼠、胚胎与植入位点列不互换。",
+      "unit": "mouse",
+      "source_location": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml :: /article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]",
+      "verbatim_anchor": "Table 4.Implantation rescue in mice with embryonic epithelial deletion of estrogen receptor 1 supplemented with leukemia inhibitory factor.IntraluminalIntraperitonealNo. of miceNo. of embryos/ISNo. of miceNo. of",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]"
+      }
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "not_reported_as_count",
+      "note": "固定时点蓝染/解剖已描述，未知观察结果人数未直接报告；不补零。",
+      "unit": "mouse",
+      "source_location": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "Esr1flox/flox mice (C57Bl6 background) were provided by Dr Pierre Chambon (Gieske et al., 2008). These mice were bred with PgrCre (Soyal et al., 2005) (C57Bl6",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]"
+      }
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "not_applicable_natural_mating",
+      "note": "当前准入为自然交配后的LIF救援，不是胚胎移植尝试队列。",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "Esr1flox/flox mice (C57Bl6 background) were provided by Dr Pierre Chambon (Gieske et al., 2008). These mice were bred with PgrCre (Soyal et al., 2005) (C57Bl6",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]"
+      }
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "no_embryos_category_reported_separately",
+      "note": "未见胚胎的小鼠是独立观察类别；不能推定每枚胚胎所停发育阶段。",
+      "unit": "mouse",
+      "source_location": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml :: /article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]",
+      "verbatim_anchor": "Table 3.Embryo location in mice with embryonic epithelial deletion of estrogen receptor 1.GD3 1200 hGD4 1200 hNo. of Mice with embryos in oviductNo. of mice",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]"
+      }
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "outcome_specific_missingness_unreported",
+      "note": "没有按有/无植入位点交叉给出未知腺体表型人数；不把没胚胎当表型阴性。",
+      "unit": "mouse",
+      "source_location": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml :: /article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]",
+      "verbatim_anchor": "Table 4.Implantation rescue in mice with embryonic epithelial deletion of estrogen receptor 1 supplemented with leukemia inhibitory factor.IntraluminalIntraperitonealNo. of miceNo. of embryos/ISNo. of miceNo. of",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]"
+      }
+    }
+  },
+  "human_verification_flags": [
+    "原附件失败保持原状态；Table4正文渠道yes独立记账。",
+    "表内以含胚胎小鼠为分母；不能用注射总鼠数替换或把小鼠数当胚胎数。",
+    "正文与Table4的i.p./intraluminal救援率对应关系相反，需作者原始记录裁定；本审计未修正。"
+  ],
+  "count_evidence": [
+    {
+      "field": "/metadata/body_table_admission/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[2]",
+      "pattern": "\\((\\d+)/(\\d+)\\)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/metadata/body_table_admission/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[2]",
+      "pattern": "\\((\\d+)/(\\d+)\\)",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/0/value_b/0/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[2]",
+      "pattern": "\\((\\d+)/(\\d+)\\)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/0/value_b/0/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[2]",
+      "pattern": "\\((\\d+)/(\\d+)\\)",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/0/value_b/1/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[4]",
+      "pattern": "\\((\\d+)/(\\d+)\\)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/0/value_b/1/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/deb2248e5a255176a6d2b5554fc228c8fc4835043ce643215680a4f6980283de.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[4]",
+      "pattern": "\\((\\d+)/(\\d+)\\)",
+      "group": 2,
+      "derived_from_pct": false
+    }
+  ]
+}

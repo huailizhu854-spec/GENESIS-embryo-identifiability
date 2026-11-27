@@ -1,0 +1,87 @@
+{
+  "scope": "Author-requested display-only normalization; existing verified metadata and raw API responses are preserved.",
+  "journal_display_names": {
+    "Development (Cambridge, England)": "Development",
+    "Human Reproduction (Oxford, England)": "Human Reproduction"
+  },
+  "title_display_names": {
+    "10.1080/01621459.1955.10501299": {
+      "source_title": "Components of a Difference Between Two Rates*",
+      "display_title": "Components of a Difference Between Two Rates",
+      "reason": "Remove the title footnote marker from the formatted reference; original API title retained."
+    },
+    "10.1111/j.1468-0262.2004.00555.x": {
+      "source_title": "Confidence Intervals for Partially Identified Parameters",
+      "display_title": "Confidence intervals for partially identified parameters",
+      "reason": "Sentence-case title for bibliography consistency (ChatGPT Round 4 audit m5); original API title retained."
+    },
+    "10.1111/j.1467-937x.2009.00536.x": {
+      "source_title": "Training, Wages, and Sample Selection: Estimating Sharp Bounds on Treatment Effects",
+      "display_title": "Training, wages, and sample selection: estimating sharp bounds on treatment effects",
+      "reason": "Sentence-case title for bibliography consistency (ChatGPT Round 4 audit m5); original API title retained."
+    },
+    "10.1214/13-sts415": {
+      "source_title": "What Is Meant by “Missing at Random”?",
+      "display_title": "What is meant by “missing at random”?",
+      "reason": "Sentence-case title for bibliography consistency (ChatGPT Round 4 audit m5); original API title retained."
+    }
+  },
+  "supplemental_bibliographic_fields": {
+    "10.1136/bmj.n71": {
+      "volume": {
+        "source_path": "References/api_responses/M22.volume.europepmc.json",
+        "source_sha256": "f5da9da3495e6a5525e841aa62c5490d66b2fa50b1d60c449de36fcbae1ab9b9",
+        "json_pointer": "/resultList/result/0/journalInfo/volume",
+        "value": "372",
+        "identity_pointer": "/resultList/result/0/doi",
+        "identity_value": "10.1136/bmj.n71"
+      }
+    },
+    "10.1016/j.rbmo.2023.103654": {
+      "pages": {
+        "source_path": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml",
+        "source_sha256": "b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17",
+        "source_format": "jats_xml",
+        "xpath": "/article/front/article-meta/article-id[@pub-id-type='publisher-id']",
+        "value": "103654",
+        "identity_xpath": "/article/front/article-meta/article-id[@pub-id-type='doi']",
+        "identity_value": "10.1016/j.rbmo.2023.103654",
+        "reason": "The archived JATS fpage and lpage contain the literal None; use the explicitly printed publisher article identifier as the formatted locator. Preserve the original metadata and XML."
+      }
+    },
+    "10.1126/scitranslmed.aaf5027": {
+      "pages": {
+        "source_path": "References/api_responses/M29.europepmc.json",
+        "source_sha256": "82237378d667c8f40d6cc5debefa43475be90ae25381bc13aef04ab5c9734579",
+        "json_pointer": "/resultList/result/0/pageInfo",
+        "value": "341ps12",
+        "identity_pointer": "/resultList/result/0/doi",
+        "identity_value": "10.1126/scitranslmed.aaf5027",
+        "reason": "Europe PMC record lists pageInfo 341ps12; the archived Crossref record has no article number (ChatGPT Round 4 audit m3)."
+      }
+    },
+    "10.2307/145818": {
+      "pages": {
+        "source_path": "References/page_evidence/round6_page_ranges.json",
+        "source_sha256": "8bce8afda97598baa18d737f573ae221764d89907ecea36c6313396f869867f7",
+        "json_pointer": "/records/M03/pages",
+        "value": "343-360",
+        "identity_pointer": "/records/M03/doi",
+        "identity_value": "10.2307/145818",
+        "reason": "Complete page range verified against the author publication list, matched by title, year and journal. Display only."
+      }
+    },
+    "10.2307/2951627": {
+      "pages": {
+        "source_path": "References/page_evidence/round6_page_ranges.json",
+        "source_sha256": "8bce8afda97598baa18d737f573ae221764d89907ecea36c6313396f869867f7",
+        "json_pointer": "/records/M10/pages",
+        "value": "281-302",
+        "identity_pointer": "/records/M10/doi",
+        "identity_value": "10.2307/2951627",
+        "reason": "Complete page range verified against the author publication list, matched by title, year and journal. Display only."
+      }
+    }
+  },
+  "punctuation_policy": "Do not append a full stop after a title ending in a question mark or exclamation mark."
+}

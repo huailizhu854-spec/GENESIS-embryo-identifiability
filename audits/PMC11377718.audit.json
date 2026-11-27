@@ -1,0 +1,513 @@
+{
+  "paper_id": "10.1038/s41467-024-52008-y",
+  "metadata": {
+    "pmcid": "PMC11377718",
+    "doi": "10.1038/s41467-024-52008-y",
+    "title": "Effect of single blastocyst-stage versus single cleavage-stage embryo transfer on cumulative live births in women with good prognosis undergoing in vitro fertilization: Multicenter Randomized Controlled Trial",
+    "journal": "Nature Communications",
+    "year": 2024,
+    "species": "human",
+    "frozen_sampling_species": "human",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "primary_claim_direction": "positive",
+    "primary_claim_verbatim": "Among good prognosis women, a strategy of single blastocyst transfer increases cumulative live-birth rates over single cleavage-stage transfer.",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml :: /article[1]/front[1]/article-meta[1]/abstract[1]/p[1]",
+      "verbatim_anchor": "Among good prognosis women, a strategy of single blastocyst transfer increases cumulative live-birth rates over single cleavage-stage transfer.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/front[1]/article-meta[1]/abstract[1]/p[1]"
+      }
+    },
+    "species_verification": {
+      "status": "target_species_confirmed",
+      "actual_species": "human",
+      "cohort_scope": "Good-prognosis women (<=40 years with >=3 cleavage-stage embryos) randomized to single blastocyst-stage vs single cleavage-stage embryo transfer across 11 centers.",
+      "source_location": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml :: /article[1]/body[1]/sec[2]/p[1]",
+      "verbatim_anchor": "992 women were randomized to transfer at the blastocyst stage (n = 497) or cleavage stage (n = 495)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/p[1]"
+      }
+    },
+    "source_files": [
+      {
+        "path": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml",
+        "role": "frozen_article_fulltext_jats",
+        "sha256": "afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778",
+        "original_filename": "PMC11377718.1.xml",
+        "pmc_version": 1
+      },
+      {
+        "path": "downloads_full/objects/73b296d72ba85ac7a95656102eaa18182bc0d6bb5fbbdb160906729c116ac6ef.xlsx",
+        "role": "source_data_workbook_xlsx",
+        "sha256": "73b296d72ba85ac7a95656102eaa18182bc0d6bb5fbbdb160906729c116ac6ef",
+        "original_filename": "41467_2024_52008_MOESM4_ESM.xlsx",
+        "pmc_version": 1
+      }
+    ],
+    "coding_provenance": {
+      "method": "AI-assisted full-text and workbook coding followed by deterministic offline source replay",
+      "independent_human_review_completed": false,
+      "frozen_rules_changed": false
+    }
+  },
+  "checklist_audit": [
+    {
+      "item_id": 1,
+      "item_name": "source_and_version",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/73b296d72ba85ac7a95656102eaa18182bc0d6bb5fbbdb160906729c116ac6ef.xlsx :: Fig.2 !A1:D3",
+      "verbatim_anchor": "id group status time (days) 1 blastocyst transfer 0 737 2 blastocyst transfer 1 235",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/73b296d72ba85ac7a95656102eaa18182bc0d6bb5fbbdb160906729c116ac6ef.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig.2 ",
+        "cell_range": "A1:D3"
+      },
+      "deficiency_note": "Article DOI/PMCID and Source Data workbook MOESM4_ESM.xlsx ('Fig.2 ' and 'Extended data Fig.1b') are provided, without file hashes or extraction specification."
+    },
+    {
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml :: /article[1]/body[1]/sec[2]/p[1]",
+      "verbatim_anchor": "992 women were randomized to transfer at the blastocyst stage (n = 497) or cleavage stage (n = 495)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/p[1]"
+      },
+      "deficiency_note": "Participant-level randomization IDs (1..992) appear in MOESM4_ESM.xlsx, whereas individual embryo-to-transfer-to-birth linkage across up to three transfers is aggregated at woman level."
+    },
+    {
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow",
+      "status": "reported",
+      "source_location": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml :: /article[1]/body[1]/sec[2]/p[1]",
+      "verbatim_anchor": "992 women were randomized to transfer at the blastocyst stage (n = 497) or cleavage stage (n = 495)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/p[1]"
+      },
+      "deficiency_note": "Participant screening (1439), eligibility (1105), randomization (497 vs 495), protocol crossovers, and non-transfer counts are reported, though total candidate embryos per woman are summarized as means."
+    },
+    {
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule",
+      "status": "reported",
+      "source_location": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml :: /article[1]/front[1]/article-meta[1]/abstract[1]/p[1]",
+      "verbatim_anchor": "Among good prognosis women, a strategy of single blastocyst transfer increases cumulative live-birth rates over single cleavage-stage transfer.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/front[1]/article-meta[1]/abstract[1]/p[1]"
+      },
+      "deficiency_note": "Day-3 cleavage-stage versus day-5/6 blastocyst-stage single embryo transfer rules and good-prognosis inclusion (>=3 cleavage embryos) are explicitly defined."
+    },
+    {
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window",
+      "status": "reported",
+      "source_location": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table-wrap-foot[1]/p[4]",
+      "verbatim_anchor": "Cumulative live births were calculated from up to the first 3 embryo transfers in 1 year after randomization",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table-wrap-foot[1]/p[4]"
+      },
+      "deficiency_note": "Primary outcome cumulative live birth (>=24 weeks gestation with heartbeat and breathing from up to 3 transfers within 1 year plus 3-month COVID-19 extension) is explicitly defined."
+    },
+    {
+      "item_id": 6,
+      "item_name": "two_stage_margins",
+      "status": "not_applicable",
+      "source_location": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]",
+      "verbatim_anchor": "Cumulative Live Births and Pregnancy Outcomes (Intention-to-Treat Analysis)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]"
+      },
+      "deficiency_note": "Clinical outcomes are tracked longitudinally at the randomized woman level rather than unpaired developmental stage margins."
+    },
+    {
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table-wrap-foot[1]/p[7]",
+      "verbatim_anchor": "One woman in the cleavage-stage group was lost to follow-up after confirmation of an ongoing pregnancy.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table-wrap-foot[1]/p[7]"
+      },
+      "deficiency_note": "Table 3 footnotes note loss to follow-up after clinical/ongoing pregnancy in the cleavage-stage group without specifying whether footnotes e and f represent one or two women or pre-pregnancy losses."
+    },
+    {
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals",
+      "status": "reported",
+      "source_location": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]",
+      "verbatim_anchor": "Blastocyst-stage embryo transfer group (n = 497)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]"
+      },
+      "deficiency_note": "ITT arm totals (n = 497 and n = 495) are directly printed in Table 3 and match row counts in MOESM4_ESM.xlsx ('Fig.2 ')."
+    },
+    {
+      "item_id": 9,
+      "item_name": "batch_and_clustering",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml :: /article[1]/body[1]/sec[4]/sec[1]/p[1]",
+      "verbatim_anchor": "multicenter, open-label, non-inferiority, randomized clinical trial conducted at 11 academic clinical centers throughout China",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[1]/p[1]"
+      },
+      "deficiency_note": "Randomization was stratified across 11 academic clinical centers, but center-by-arm live birth denominators and numerators are not reported in JATS or XLSX."
+    },
+    {
+      "item_id": 10,
+      "item_name": "source_reconciliation",
+      "status": "reported",
+      "source_location": "downloads_full/objects/73b296d72ba85ac7a95656102eaa18182bc0d6bb5fbbdb160906729c116ac6ef.xlsx :: Fig.2 !A1:D3",
+      "verbatim_anchor": "id group status time (days) 1 blastocyst transfer 0 737 2 blastocyst transfer 1 235",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/73b296d72ba85ac7a95656102eaa18182bc0d6bb5fbbdb160906729c116ac6ef.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig.2 ",
+        "cell_range": "A1:D3"
+      },
+      "deficiency_note": "Table 3 ITT cumulative live birth counts (372/497 and 328/495) match the participant-level survival rows in MOESM4_ESM.xlsx ('Fig.2 ') exactly."
+    },
+    {
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table-wrap-foot[1]/p[6]",
+      "verbatim_anchor": "One woman in the cleavage-stage group was lost to follow-up after confirmation of clinical pregnancy.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table-wrap-foot[1]/p[6]"
+      },
+      "deficiency_note": "Post-conception losses to follow-up are noted in footnotes, and baseline estradiol/endometrial missingness is bracketed in Tables 1-2, without an arm-level known-failure versus unknown-outcome split."
+    },
+    {
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification",
+      "status": "unreported",
+      "source_location": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml :: /article[1]/back[1]/notes[3]/p[1]",
+      "verbatim_anchor": "Clinical data are not publicly available due to the privacy of patients.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/back[1]/notes[3]/p[1]"
+      },
+      "deficiency_note": "Standard trial statistics and Kaplan-Meier source rows are provided, without partial-identification feasible sets, allocation witnesses, or public analytic code."
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": false,
+      "reason": "Participant-level clinical trial with nested pregnancy and live-birth endpoints rather than unpaired two-stage embryo margins.",
+      "execution_status": "not_applicable",
+      "unit": "participant",
+      "strata": [],
+      "source_location": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]",
+      "verbatim_anchor": "Cumulative Live Births and Pregnancy Outcomes (Intention-to-Treat Analysis)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]"
+      }
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "reason": "All randomized participants retain arm assignment; there is no pool of known failures with missing treatment-group labels.",
+      "execution_status": "not_applicable",
+      "unit": "participant",
+      "endpoint": "cumulative live birth within 1 year of randomization",
+      "H_unlinked_known_failures": null,
+      "groups": [],
+      "source_location": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]",
+      "verbatim_anchor": "Cumulative Live Births and Pregnancy Outcomes (Intention-to-Treat Analysis)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]"
+      }
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "reason": "Source reconciliation between JATS Table 3 and participant-level Source Data workbook MOESM4_ESM.xlsx ('Fig.2 ') is exact (372/497 and 328/495), whereas 11-center stratified counts are not reported for Kitagawa decomposition.",
+      "execution_status": "applicable_missing_inputs",
+      "unit": "participant",
+      "batch_variable": "clinical_center (11 academic fertility centers)",
+      "batches_and_strata": [],
+      "source_discrepancies": [],
+      "submode_status": {
+        "source_reconciliation": "ready",
+        "batch_decomposition": "applicable_missing_inputs"
+      },
+      "reconciliation_records": [
+        {
+          "metric": "ITT cumulative live births (blastocyst vs cleavage arm)",
+          "result": "matched_exactly",
+          "comparison": "Table 3 (372/497 vs 328/495) matches participant-level status=1/0 rows in MOESM4_ESM.xlsx sheet 'Fig.2 ' (372/497 vs 328/495).",
+          "source_location": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]",
+          "verbatim_anchor": "372 (74.8)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]"
+          },
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/73b296d72ba85ac7a95656102eaa18182bc0d6bb5fbbdb160906729c116ac6ef.xlsx :: Fig.2 !A1:D3",
+            "verbatim_anchor": "id group status time (days) 1 blastocyst transfer 0 737 2 blastocyst transfer 1 235",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/73b296d72ba85ac7a95656102eaa18182bc0d6bb5fbbdb160906729c116ac6ef.xlsx",
+              "format": "xlsx",
+              "sheet": "Fig.2 ",
+              "cell_range": "A1:D3"
+            }
+          }
+        }
+      ],
+      "missing_inputs": [
+        "Center-by-treatment-arm participant denominators and live-birth counts across the 11 randomized centers."
+      ],
+      "source_location": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml :: /article[1]/body[1]/sec[4]/sec[1]/p[1]",
+      "verbatim_anchor": "multicenter, open-label, non-inferiority, randomized clinical trial conducted at 11 academic clinical centers throughout China",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[1]/p[1]"
+      }
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "reason": "Table 3 reports direct ITT integers (372/497 vs 328/495), but footnotes e and f report participant loss to follow-up after clinical and ongoing pregnancy confirmation in the cleavage-stage group without confirming whether those footnotes refer to one or two women or whether all remaining non-live-births are verified failures; per frozen v3 rules, imputed/unknown follow-up outcomes are not treated as known failures.",
+      "execution_status": "applicable_missing_inputs",
+      "unit": "participant",
+      "submode": "D1_masking",
+      "D1_arms": [
+        {
+          "group_id": "1",
+          "group_label": "Blastocyst-stage single embryo transfer",
+          "group_role": "intervention",
+          "group_role_note": "Randomized experimental strategy (day 5/6 blastocyst-stage SET).",
+          "unit": "participant",
+          "endpoint": "cumulative live birth within 1 year of randomization",
+          "cohort": "Intention-to-treat randomized women",
+          "n_total": 497,
+          "y_success": 372,
+          "derived_from_pct": false,
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]",
+              "verbatim_anchor": "Blastocyst-stage embryo transfer group (n = 497)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]"
+              }
+            }
+          ],
+          "source_location": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]",
+          "verbatim_anchor": "372 (74.8)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]"
+          }
+        },
+        {
+          "group_id": "0",
+          "group_label": "Cleavage-stage single embryo transfer",
+          "group_role": "control",
+          "group_role_note": "Randomized reference strategy (day 3 cleavage-stage SET).",
+          "unit": "participant",
+          "endpoint": "cumulative live birth within 1 year of randomization",
+          "cohort": "Intention-to-treat randomized women",
+          "n_total": 495,
+          "y_success": 328,
+          "derived_from_pct": false,
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[3]",
+              "verbatim_anchor": "Cleavage-stage embryo transfer group (n = 495)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[3]"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table-wrap-foot[1]/p[7]",
+              "verbatim_anchor": "One woman in the cleavage-stage group was lost to follow-up after confirmation of an ongoing pregnancy.",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table-wrap-foot[1]/p[7]"
+              }
+            }
+          ],
+          "source_location": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[3]",
+          "verbatim_anchor": "328 (66.3)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[3]"
+          }
+        }
+      ],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "positive",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "Although primary claim and ITT live-birth contrast are positive, Table 3 footnotes e and f document post-conception loss to follow-up retained as non-live-birth in the cleavage-stage ITT denominator, leaving exact known-failure totals unverified."
+      },
+      "missing_inputs": [
+        "Arm-specific split of verified known live-birth failures versus lost-to-follow-up / unmeasured delivery outcomes in ITT (and per-protocol) denominators."
+      ],
+      "source_location": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table-wrap-foot[1]/p[7]",
+      "verbatim_anchor": "One woman in the cleavage-stage group was lost to follow-up after confirmation of an ongoing pregnancy.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table-wrap-foot[1]/p[7]"
+      }
+    }
+  },
+  "human_verification_flags": [
+    "Table 3 footnotes e and f report loss to follow-up after clinical pregnancy (1 woman) and after ongoing pregnancy (1 woman) in the cleavage-stage arm; verify with trial flow whether these refer to the same participant and whether she was retained in the 881-row PP sheet ('Extended data Fig.1b').",
+    "MOESM4_ESM.xlsx sheet name 'Fig.2 ' carries a trailing space and stores censored/non-event ITT follow-up rows as status=0."
+  ],
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "not_applicable_participant_level",
+      "note": "All 992 randomized participants retain treatment-arm assignment in Table 3 and MOESM4_ESM.xlsx.",
+      "source_location": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml :: /article[1]/body[1]/sec[2]/p[1]",
+      "verbatim_anchor": "992 women were randomized to transfer at the blastocyst stage (n = 497) or cleavage stage (n = 495)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/p[1]"
+      },
+      "unit": "participant"
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "partly_reported_in_footnotes",
+      "note": "Table 3 footnotes e and f state in prose ('One woman') loss to follow-up after clinical pregnancy and after ongoing pregnancy in the cleavage-stage group, without a digit summary of total unmeasured delivery outcomes.",
+      "source_location": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table-wrap-foot[1]/p[7]",
+      "verbatim_anchor": "One woman in the cleavage-stage group was lost to follow-up after confirmation of an ongoing pregnancy.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table-wrap-foot[1]/p[7]"
+      },
+      "unit": "participant",
+      "endpoint": "cumulative live birth"
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "reported_in_prose",
+      "note": "Fig. 1 caption states in prose that two women in the blastocyst group and one woman in the cleavage-stage group never underwent embryo transfer despite having frozen embryos.",
+      "source_location": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml :: /article[1]/body[1]/sec[2]/p[1]",
+      "verbatim_anchor": "Two women in the blastocyst group never had embryo transfer but had frozen blastocysts",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/p[1]"
+      },
+      "unit": "participant"
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "reported_in_prose",
+      "note": "Results state in prose ('Five women (1.0%)') that five women assigned to the blastocyst arm did not obtain blastocyst-stage embryos after extended culture.",
+      "source_location": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml :: /article[1]/body[1]/sec[2]/p[2]",
+      "verbatim_anchor": "Five women (1.0%) did not have blastocyst-stage embryos after extended culture.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/p[2]"
+      },
+      "unit": "participant"
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "bracketed_baseline_covariate_missingness",
+      "note": "Tables 1 and 2 bracket available sample sizes for trigger-day estradiol and endometrial thickness without crossing covariate missingness by live-birth outcome.",
+      "source_location": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]",
+      "verbatim_anchor": "Cumulative Live Births and Pregnancy Outcomes (Intention-to-Treat Analysis)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]"
+      },
+      "unit": "participant"
+    }
+  },
+  "count_evidence": [
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]",
+      "pattern": "\\(n\\s*=\\s*(\\d+)\\)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]",
+      "pattern": "^(\\d+)\\s*\\(",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[3]",
+      "pattern": "\\(n\\s*=\\s*(\\d+)\\)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/afab86e480d60480e7935b7f67eb24b75b30d6ec3ec0a6739e320511493e7778.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[3]",
+      "pattern": "^(\\d+)\\s*\\(",
+      "group": 1,
+      "derived_from_pct": false
+    }
+  ]
+}

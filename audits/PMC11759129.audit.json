@@ -1,0 +1,671 @@
+{
+  "paper_id": "10.1093/humrep/deae092",
+  "metadata": {
+    "primary_claim_direction": "positive",
+    "primary_claim_verbatim": "The mean number of oocytes retrieved was statistically significantly higher in the agonist group (11.1 ± 5.9) versus the antagonist group (9.6 ± 5.5), with an estimated mean difference of 1.31 oocytes (95% CI: 0.22; 2.40, P = 0.0185).",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/front[1]/article-meta[1]/abstract[1]",
+      "verbatim_anchor": "The mean number of oocytes retrieved was statistically significantly higher in the agonist group (11.1 ± 5.9) versus the antagonist group (9.6 ± 5.5), with",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/front[1]/article-meta[1]/abstract[1]"
+      }
+    },
+    "species_verification": {
+      "status": "confirmed_target_species",
+      "verified_species": "human",
+      "scope": "Cohort used in the selected body-table integer endpoint witness",
+      "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "Participants, 18–40 years old with AMH ≤35 pmol/l and BMI 17.5–32.0 kg/m2, were enrolled at specialist reproductive health clinics in Austria, Denmark, Israel, Italy, the",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+      }
+    },
+    "claim_direction_note": "The paper-level primary endpoint is oocyte yield and its stated direction is positive. The selected integer live-birth endpoint has a null significance conclusion, recorded separately; Operator D therefore uses null and excludes this benchmark from positive-claim-collapse aggregation.",
+    "selected_endpoint_claim_direction": "null",
+    "body_table_admission": {
+      "endpoint": "Participant with live birth after the fresh study cycle",
+      "unit": "participant_per_started_cycle",
+      "cohort": "Observed safety set with stimulation started; exclude the separately imputed full-analysis estimates",
+      "n_total": 202,
+      "y_success": 71,
+      "derived_from_pct": false,
+      "four_conditions": {
+        "target_endpoint": true,
+        "analysis_unit": true,
+        "same_cohort_integer_numerator": true,
+        "direct_integer_denominator": true
+      },
+      "numerator_evidence": {
+        "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/tbody[1]/tr[13]/td[2]",
+        "verbatim_anchor": "71 (35.1)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/tbody[1]/tr[13]/td[2]"
+        }
+      },
+      "denominator_evidence": {
+        "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[1]",
+        "verbatim_anchor": "n = 202",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[1]"
+        }
+      },
+      "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]",
+      "verbatim_anchor": "Table 5.Pregnancy, live birth, and neonatal outcomes (safety analysis set).GnRH agonist protocolGnRH antagonist protocolEstimated difference (95% CI) and P-valuen = 202n = 204Positive βhCG test91",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]"
+      }
+    },
+    "selected_endpoint_claim_verbatim": "Live birth rates following ovarian stimulation with individualized follitropin delta were not statistically different between the GnRH protocols; however, the trial was not powered to assess this endpoint.",
+    "selected_endpoint_claim_evidence": {
+      "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/front[1]/article-meta[1]/abstract[1]",
+      "verbatim_anchor": "Live birth rates following ovarian stimulation with individualized follitropin delta were not statistically different between the GnRH protocols; however, the trial was not powered to",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/front[1]/article-meta[1]/abstract[1]"
+      }
+    },
+    "title": "BEYOND: a randomized controlled trial comparing efficacy and safety of individualized follitropin delta dosing in a GnRH agonist versus antagonist protocol during the first ovarian stimulation cycle",
+    "journal": "Human Reproduction (Oxford, England)",
+    "year": 2024,
+    "pmcid": "PMC11759129",
+    "doi": "10.1093/humrep/deae092",
+    "species": "human",
+    "frozen_sampling_species": "human",
+    "evidence_channel": "body_jats_table_wrap",
+    "in_original_methodology_paper": false,
+    "frozen_failure_category": "no_verified_numeric_supplement",
+    "frozen_failure_detail": "no_discoverable_numeric_attachment",
+    "admission_recovery_type": "attachment_gate_recovery",
+    "recovery_origin": "attachment_gate",
+    "source_files": [
+      {
+        "path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+        "role": "full_text_jats_xml",
+        "sha256": "b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a"
+      }
+    ],
+    "audit_scope": "Cached full JATS article, including text, tables and captions. External supplementary files and original images were not reannotated or re-audited in this evidence channel.",
+    "reporting_status_scope": "Checklist codes assess what is reported in the cached full JATS article; this audit does not attribute its own new crosswalks or source hashes to the original authors.",
+    "audit_schema_version": "2.0.0"
+  },
+  "checklist_audit": [
+    {
+      "status": "partly_reported",
+      "deficiency_note": "数据可合理申请，论文含注册号；未提供公开版本化个体文件、哈希和直接计数回放入口。",
+      "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/back[1]/sec[1]",
+      "verbatim_anchor": "Data availabilityThe data underlying this article will be shared on reasonable request to the corresponding author.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/back[1]/sec[1]"
+      },
+      "item_id": 1,
+      "item_name": "source_and_version"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "表分别列参与者活产、出生婴儿及四周存活人数；未公开个体跨表键，不能把多胎婴儿数作参与者分子。",
+      "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]",
+      "verbatim_anchor": "Table 5.Pregnancy, live birth, and neonatal outcomes (safety analysis set).GnRH agonist protocolGnRH antagonist protocolEstimated difference (95% CI) and P-valuen = 202n = 204Positive βhCG test91",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]"
+      },
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "报告筛选、随机、开始刺激及退出原因，且分安全集与全分析集；完整逐人流程与缺失交叉表不公开。",
+      "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[3]/sec[1]/p[1]",
+      "verbatim_anchor": "Between 2 May 2019 and 16 February 2022, 532 subjects were screened and 437 of them were randomized: 221 subjects to the GnRH agonist protocol",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[1]/p[1]"
+      },
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow"
+    },
+    {
+      "status": "reported",
+      "deficiency_note": "明确激动剂/拮抗剂、按中心年龄分层随机和固定个体化给药；不以观察到的率高低改变角色。",
+      "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[2]/sec[4]/p[1]",
+      "verbatim_anchor": "Participants were randomized in a 1:1 ratio to ovarian stimulation with follitropin delta (REKOVELLE® [FE 999049], Ferring Pharmaceuticals A/S, Kastrup, Denmark) in either a GnRH",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[4]/p[1]"
+      },
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule"
+    },
+    {
+      "status": "reported",
+      "deficiency_note": "固定一轮刺激随访至活产及出生后四周；后续冻胚移植不在试验随访内。",
+      "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "The BEYOND trial was a randomized, controlled, open-label, parallel-group, multicentre trial comparing the efficacy and safety of individualized follitropin delta dosing in first-cycle patients aged",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]"
+      },
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "列卵母细胞、囊胚和妊娠终点，但正文未给逐胚胎共同队列的两阶段直接整数边缘。",
+      "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]",
+      "verbatim_anchor": "The primary endpoint was the number of oocytes retrieved. The main secondary and safety endpoints were: the total follitropin delta dose and the number of",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]"
+      },
+      "item_id": 6,
+      "item_name": "two_stage_margins"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "明确开始刺激前后退出的不同处理，安全集观察计数与全分析集多重插补估计分开；无已知失败组身份失联H。",
+      "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[2]",
+      "verbatim_anchor": "This exploratory trial was descriptive and no formal hypothesis was tested. For the primary endpoint, the mean number of oocytes retrieved was compared between the",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[2]"
+      },
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes"
+    },
+    {
+      "status": "not_applicable",
+      "deficiency_note": "所选安全集组总数已报告，没有需要重新分配的组身份失联失败池；随机人数不充当候选容量。",
+      "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]",
+      "verbatim_anchor": "Table 5.Pregnancy, live birth, and neonatal outcomes (safety analysis set).GnRH agonist protocolGnRH antagonist protocolEstimated difference (95% CI) and P-valuen = 202n = 204Positive βhCG test91",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]"
+      },
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "中心与年龄用于随机分层，但不提供中心×组别×活产直接整数表，无法执行C的批次分解。",
+      "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[2]/sec[4]/p[1]",
+      "verbatim_anchor": "Participants were randomized in a 1:1 ratio to ovarian stimulation with follitropin delta (REKOVELLE® [FE 999049], Ferring Pharmaceuticals A/S, Kastrup, Denmark) in either a GnRH",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[4]/p[1]"
+      },
+      "item_id": 9,
+      "item_name": "batch_and_clustering"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "说明e-CRF更正审计轨迹和监测；未公开逐源计数核对日志，本次保留Table5局部内部类别问题。",
+      "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[2]/sec[4]/sec[3]/p[1]",
+      "verbatim_anchor": "An electronic case report form (e-CRF) system provided by an independent third-party contract research organization (Target Health LLC, Carlstadt, NJ, USA) was used for data",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[4]/sec[3]/p[1]"
+      },
+      "item_id": 10,
+      "item_name": "source_reconciliation"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "描述退出者插补及不插补范围，但缺少成功/失败内未知表型数；不把未刺激者的插补结局当直接观察计数。",
+      "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[2]",
+      "verbatim_anchor": "This exploratory trial was descriptive and no formal hypothesis was tested. For the primary endpoint, the mean number of oocytes retrieved was compared between the",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[2]"
+      },
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness"
+    },
+    {
+      "status": "unreported",
+      "deficiency_note": "统计分析及插补策略有说明，无四算子可行域、隐藏失败配置或原计数执行入口。",
+      "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[3]",
+      "verbatim_anchor": "The analyses of pregnancy and live birth endpoints were revised after the trial was interrupted due to the COVID pandemic to exclude participants with transfers",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[3]"
+      },
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification"
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": false,
+      "reason": "卵母细胞/囊胚数量主要按受试者均值呈现，妊娠—活产为已知随访链；无符合A的同胚胎固定时点非配对边缘。",
+      "execution_status": "not_applicable",
+      "unit": "embryo",
+      "strata": [],
+      "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]",
+      "verbatim_anchor": "The primary endpoint was the number of oocytes retrieved. The main secondary and safety endpoints were: the total follitropin delta dose and the number of",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]"
+      }
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "reason": "退出和插补属于结局观察/流程处理，未报告已知失败但随机组身份失联的H。",
+      "execution_status": "not_applicable",
+      "unit": "participant_per_started_cycle",
+      "endpoint": "Live birth",
+      "H_unlinked_known_failures": null,
+      "groups": [],
+      "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[2]",
+      "verbatim_anchor": "This exploratory trial was descriptive and no formal hypothesis was tested. For the primary endpoint, the mean number of oocytes retrieved was compared between the",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[2]"
+      }
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "reason": "以安全集观察计数核对，明确排除旁列的全分析集插补估计；另保留同一表内持续妊娠分类尚未解释的差异。",
+      "execution_status": "ready",
+      "batch_variable": "study centre (centre-by-endpoint integer counts unavailable)",
+      "batches_and_strata": [],
+      "source_discrepancies": [
+        {
+          "discrepancy_type": "internal_reporting",
+          "metric": "GnRH antagonist ongoing pregnancy total versus singleton/twin categories",
+          "locations": "Table 5: ongoing pregnancy all participants; Singleton; Twins",
+          "status": "unresolved",
+          "note": "同一列总妊娠数与单胎/双胎分类不能直接对上；保留三个原文整数，不选择哪格正确。该问题不改变另行明确的参与者活产计数。",
+          "value_a": {
+            "value": 60,
+            "label": "All ongoing pregnancies",
+            "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[3]",
+            "verbatim_anchor": "60 (29.4)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[3]"
+            }
+          },
+          "value_b": {
+            "singleton": {
+              "value": 60,
+              "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/tbody[1]/tr[6]/td[3]",
+              "verbatim_anchor": "60",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/tbody[1]/tr[6]/td[3]"
+              }
+            },
+            "twin": {
+              "value": 1,
+              "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/tbody[1]/tr[7]/td[3]",
+              "verbatim_anchor": "1",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/tbody[1]/tr[7]/td[3]"
+              }
+            }
+          },
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/tbody[1]/tr[6]",
+            "verbatim_anchor": "Singleton6960 –",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/tbody[1]/tr[6]"
+            }
+          },
+          "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[3]",
+          "verbatim_anchor": "60 (29.4)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[3]"
+          }
+        }
+      ],
+      "submode_status": {
+        "source_reconciliation": "performed_within_cached_jats",
+        "batch_decomposition": "applicable_missing_inputs",
+        "leave_one_batch": "applicable_missing_inputs"
+      },
+      "source_reconciliation_status": "Internal published-table/text comparison only; original participant-level files not inspected.",
+      "reconciliation_records": [
+        {
+          "metric": "Observed safety set versus imputed full analysis set",
+          "result": "different_analysis_sets_not_a_discrepancy",
+          "comparison": "Table caption identifies the safety analysis set; the table footnote explicitly describes a separate imputed primary analysis. Rates from those different sets are not reverse-converted to counts.",
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table-wrap-foot[1]",
+            "verbatim_anchor": "aPrimary analysis was based on all randomized subjects using a multiple imputation method for randomized subjects withdrawing before start of stimulation but did not include",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table-wrap-foot[1]"
+            }
+          },
+          "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/caption[1]",
+          "verbatim_anchor": "Pregnancy, live birth, and neonatal outcomes (safety analysis set).",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/caption[1]"
+          }
+        }
+      ],
+      "reconciliation_scope": {
+        "evidence_channel": "body_jats_table_wrap",
+        "scope_note": "No raw workbook agreement is asserted. Batch/period inputs are not replaced by treatment-arm or age-group labels."
+      },
+      "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]",
+      "verbatim_anchor": "Table 5.Pregnancy, live birth, and neonatal outcomes (safety analysis set).GnRH agonist protocolGnRH antagonist protocolEstimated difference (95% CI) and P-valuen = 202n = 204Positive βhCG test91",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]"
+      }
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "reason": "原表给出所选互斥比较组的直接结局分子及分母，可作为固定队列的合成失败标签掩蔽基准；这不估计研究中的实际失联频率。",
+      "execution_status": "ready",
+      "unit": "participant_per_started_cycle",
+      "submode": "D1_masking",
+      "D1_arms": [
+        {
+          "group_id": "1",
+          "group_label": "GnRH agonist protocol",
+          "group_role": "intervention",
+          "n_total": 202,
+          "y_success": 71,
+          "unit": "participant_per_started_cycle",
+          "endpoint": "Participant with live birth",
+          "cohort": "Observed safety set of participants who started ovarian stimulation",
+          "derived_from_pct": false,
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[1]",
+              "verbatim_anchor": "n = 202",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[1]"
+              }
+            }
+          ],
+          "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/tbody[1]/tr[13]/td[2]",
+          "verbatim_anchor": "71 (35.1)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/tbody[1]/tr[13]/td[2]"
+          }
+        },
+        {
+          "group_id": "0",
+          "group_label": "GnRH antagonist protocol",
+          "group_role": "control",
+          "n_total": 204,
+          "y_success": 59,
+          "unit": "participant_per_started_cycle",
+          "endpoint": "Participant with live birth",
+          "cohort": "Observed safety set of participants who started ovarian stimulation",
+          "derived_from_pct": false,
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[2]",
+              "verbatim_anchor": "n = 204",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[2]"
+              }
+            }
+          ],
+          "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/tbody[1]/tr[13]/td[3]",
+          "verbatim_anchor": "59 (28.9)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/tbody[1]/tr[13]/td[3]"
+          }
+        }
+      ],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "null",
+      "benchmark_selection_reason": "Use the Table 5 observed participant live-birth endpoint, matching the Step 2 witness; never use model-estimated or imputed percentages from the full analysis set.",
+      "benchmark_scope": "Selected comparison only; other contrasts were not exhaustively audited.",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "本次仅记录基准；所选终点并非已核验的正向作者主张，不能纳入正向主张坍塌比例。"
+      },
+      "D2_applicability_note": "未得到结局分层的未测表型人数；不把未公开个体表与实际未测表型混同。",
+      "benchmark_observation_scope": {
+        "note": "The published safety-set classification defines no event for a stopped study cycle. This is a per-started-cycle benchmark, not a per-transfer or cumulative-outcome benchmark. It excludes multiple-imputation estimates for nonstarters.",
+        "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[2]",
+        "verbatim_anchor": "Data were not imputed for participants who discontinued the trial after starting stimulation.",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[2]"
+        }
+      },
+      "benchmark_followup_scope": {
+        "note": "Follow-up of ongoing pregnancies is described through live birth; late losses are reported by arm.",
+        "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[3]/sec[8]/sec[1]/p[3]",
+        "verbatim_anchor": "The post-trial follow-up analysis included all 133 participants with ongoing pregnancies",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[8]/sec[1]/p[3]"
+        }
+      },
+      "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]",
+      "verbatim_anchor": "Table 5.Pregnancy, live birth, and neonatal outcomes (safety analysis set).GnRH agonist protocolGnRH antagonist protocolEstimated difference (95% CI) and P-valuen = 202n = 204Positive βhCG test91",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]"
+      }
+    }
+  },
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "not_reported",
+      "note": "随机分组未被报告为失联；退出不等于组身份未知。",
+      "unit": "participant",
+      "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[2]",
+      "verbatim_anchor": "This exploratory trial was descriptive and no formal hypothesis was tested. For the primary endpoint, the mean number of oocytes retrieved was compared between the",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[2]"
+      }
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "subsequent_frozen_cycles_outside_trial",
+      "note": "后续冻胚移植结局在试验外，不能作为本次鲜胚周期活产失败；本字段不填推算人数。",
+      "unit": "subsequent_frozen_transfer",
+      "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[2]/sec[4]/sec[1]/p[4]",
+      "verbatim_anchor": "Participants <38 years at randomization had a single blastocyst transfer. Participants ≥38 years had a single blastocyst transfer if they had a good-quality blastocyst available",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[4]/sec[1]/p[4]"
+      }
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "cancellation_rules_reported",
+      "note": "OHSS及其他原因可能取消移植或freeze-all；本字段不以安全集减移植人数填充。",
+      "unit": "participant",
+      "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[2]/sec[4]/sec[1]/p[3]",
+      "verbatim_anchor": "The protocol for both treatment groups stipulated mandatory cycle cancellation if the participant had ≥25 follicles ≥12 mm at the end of stimulation, due to",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[4]/sec[1]/p[3]"
+      }
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "distinct_nonstarter_and_stopped_cycle_handling",
+      "note": "开始刺激前后退出分开处理；结构性无事件仅限所定义本周期终点，不等于生物学植入失败。",
+      "unit": "participant",
+      "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[2]",
+      "verbatim_anchor": "This exploratory trial was descriptive and no formal hypothesis was tested. For the primary endpoint, the mean number of oocytes retrieved was compared between the",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[2]"
+      }
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "outcome_by_phenotype_missingness_unreported",
+      "note": "没有按活产/未活产交叉列未知表型人数；多重插补对象是退出结局而非未知组身份。",
+      "unit": "participant",
+      "source_location": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[2]",
+      "verbatim_anchor": "This exploratory trial was descriptive and no formal hypothesis was tested. For the primary endpoint, the mean number of oocytes retrieved was compared between the",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[2]"
+      }
+    }
+  },
+  "human_verification_flags": [
+    "安全集观察活产整数与全分析集多重插补百分比不同；D1仅使用前者。",
+    "参与者活产数与出生婴儿数存在多胎单位差异；出生后四周存活另为终点。",
+    "Table5拮抗剂持续妊娠总数与单胎/双胎分类保留未解矛盾；请作者查e-CRF，不能静默修正。"
+  ],
+  "count_evidence": [
+    {
+      "field": "/metadata/body_table_admission/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/tbody[1]/tr[13]/td[2]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/metadata/body_table_admission/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[1]",
+      "pattern": "n = (\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/0/value_a/value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[3]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/0/value_b/singleton/value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/tbody[1]/tr[6]/td[3]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/source_discrepancies/0/value_b/twin/value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/tbody[1]/tr[7]/td[3]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/tbody[1]/tr[13]/td[2]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[1]",
+      "pattern": "n = (\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/tbody[1]/tr[13]/td[3]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/b918a124891d795697e585275c72789419b90426b866922f48d64fe051af955a.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[8]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[2]",
+      "pattern": "n = (\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    }
+  ]
+}

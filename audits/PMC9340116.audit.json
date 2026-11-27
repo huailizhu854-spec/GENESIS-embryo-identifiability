@@ -1,0 +1,458 @@
+{
+  "paper_id": "10.1093/humrep/deac131",
+  "metadata": {
+    "primary_claim_direction": "positive",
+    "primary_claim_verbatim": "Results demonstrated predictive accuracy for embryo euploidy and showed a significant correlation between AI score and euploidy rate, based on assessment of images of blastocysts at Day 5 after IVF.",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml :: /article[1]/front[1]/article-meta[1]/abstract[1]",
+      "verbatim_anchor": "Results demonstrated predictive accuracy for embryo euploidy and showed a significant correlation between AI score and euploidy rate, based on assessment of images of blastocysts",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/front[1]/article-meta[1]/abstract[1]"
+      }
+    },
+    "species_verification": {
+      "status": "confirmed_target_species",
+      "verified_species": "human",
+      "scope": "Cohort used in the selected body-table integer endpoint witness",
+      "source_location": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "This study was designed to collect and analyze data for the development of an AI model for the evaluation of embryo genetic (ploidy) status during",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]"
+      }
+    },
+    "body_table_admission": {
+      "endpoint": "Fetal heartbeat at first ultrasound",
+      "unit": "transferred_embryo_with_recorded_pregnancy_label",
+      "cohort": "Uncleansed Day 5 blind test dataset, transferred-embryo subset only",
+      "n_total": 156,
+      "y_success": 92,
+      "derived_from_pct": false,
+      "four_conditions": {
+        "target_endpoint": true,
+        "analysis_unit": true,
+        "same_cohort_integer_numerator": true,
+        "direct_integer_denominator": true
+      },
+      "numerator_evidence": {
+        "source_location": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml :: /article[1]/body[1]/sec[2]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[15]/td[3]",
+        "verbatim_anchor": "92 (59.0%)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[15]/td[3]"
+        }
+      },
+      "denominator_evidence": {
+        "source_location": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml :: /article[1]/body[1]/sec[2]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[11]/td[3]",
+        "verbatim_anchor": "156 (15.6%)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[11]/td[3]"
+        }
+      },
+      "source_location": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml :: /article[1]/body[1]/sec[2]/sec[4]/table-wrap[1]",
+      "verbatim_anchor": "Table IComposition of datasets used for development of the Day 5 genetics artificial intelligence model.DatasetsTotal Day 5 dataset (uncleansed)Day 5 blind test dataset (uncleansed)Day 5",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[4]/table-wrap[1]"
+      }
+    },
+    "unit_scope_note": "The paper links a pregnancy label to transferred embryos; these records are not recoded as independent recipients or transfer attempts. Cleansed and uncleansed test sets overlap.",
+    "title": "Development of an artificial intelligence model for predicting the likelihood of human embryo euploidy based on blastocyst images from multiple imaging systems during IVF",
+    "journal": "Human Reproduction (Oxford, England)",
+    "year": 2022,
+    "pmcid": "PMC9340116",
+    "doi": "10.1093/humrep/deac131",
+    "species": "human",
+    "frozen_sampling_species": "human",
+    "evidence_channel": "body_jats_table_wrap",
+    "in_original_methodology_paper": false,
+    "frozen_failure_category": "no_verified_numeric_supplement",
+    "frozen_failure_detail": "no_discoverable_numeric_attachment",
+    "admission_recovery_type": "attachment_gate_recovery",
+    "recovery_origin": "attachment_gate",
+    "source_files": [
+      {
+        "path": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml",
+        "role": "full_text_jats_xml",
+        "sha256": "9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf"
+      }
+    ],
+    "audit_scope": "Cached full JATS article, including text, tables and captions. External supplementary files and original images were not reannotated or re-audited in this evidence channel.",
+    "reporting_status_scope": "Checklist codes assess what is reported in the cached full JATS article; this audit does not attribute its own new crosswalks or source hashes to the original authors.",
+    "audit_schema_version": "2.0.0"
+  },
+  "checklist_audit": [
+    {
+      "status": "partly_reported",
+      "deficiency_note": "说明数据来源与采集年代及PGT标签，未给出可公开重建的逐记录版本化数据文件和哈希。",
+      "source_location": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "This study was designed to collect and analyze data for the development of an AI model for the evaluation of embryo genetic (ploidy) status during",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]"
+      },
+      "item_id": 1,
+      "item_name": "source_and_version"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "正文把胎心结局标签关联于已移植胚胎子集；不能把胚胎标签数直接当独立女性/受体数。",
+      "source_location": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml :: /article[1]/body[1]/sec[3]/sec[2]/p[5]",
+      "verbatim_anchor": "Studies have demonstrated improved clinical outcomes, such as pregnancy rates, for euploid embryos (Scott et al., 2012). As such, it might be expected that the",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[2]/p[5]"
+      },
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "列原始、盲测与清洗后图像/患者/周期及移植子集；清洗集合重叠，未移植与未知结局不能由列间差额直接构造。",
+      "source_location": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml :: /article[1]/body[1]/sec[2]/sec[4]/table-wrap[1]",
+      "verbatim_anchor": "Table IComposition of datasets used for development of the Day 5 genetics artificial intelligence model.DatasetsTotal Day 5 dataset (uncleansed)Day 5 blind test dataset (uncleansed)Day 5",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[4]/table-wrap[1]"
+      },
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow"
+    },
+    {
+      "status": "reported",
+      "deficiency_note": "定义AI阈值、PGT类别与临床妊娠标签；阈值阳性和成功妊娠不是同一变量。",
+      "source_location": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "This study involved standard statistical methods used in performance evaluation of machine learning classifiers, including accuracy, sensitivity, specificity, positive predictive value (PPV), negative predictive value",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+      },
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule"
+    },
+    {
+      "status": "reported",
+      "deficiency_note": "将成功妊娠定义为首次超声胎心；主模型终点则是PGT-A整倍体，不能混用。",
+      "source_location": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml :: /article[1]/body[1]/sec[3]/sec[2]/p[5]",
+      "verbatim_anchor": "Studies have demonstrated improved clinical outcomes, such as pregnancy rates, for euploid embryos (Scott et al., 2012). As such, it might be expected that the",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[2]/p[5]"
+      },
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window"
+    },
+    {
+      "status": "not_applicable",
+      "deficiency_note": "分析从囊胚图像开始，非同一胚胎队列的两阶段发育计数。",
+      "source_location": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "This study was designed to collect and analyze data for the development of an AI model for the evaluation of embryo genetic (ploidy) status during",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]"
+      },
+      "item_id": 6,
+      "item_name": "two_stage_margins"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "已移植盲测子集提供成功和失败标签总数；无组标签失联的已知失败H，完整主数据列ND不视作零。",
+      "source_location": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml :: /article[1]/body[1]/sec[2]/sec[4]/table-wrap[1]",
+      "verbatim_anchor": "Table IComposition of datasets used for development of the Day 5 genetics artificial intelligence model.DatasetsTotal Day 5 dataset (uncleansed)Day 5 blind test dataset (uncleansed)Day 5",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[4]/table-wrap[1]"
+      },
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes"
+    },
+    {
+      "status": "not_applicable",
+      "deficiency_note": "没有报告需要按AI组分配的已知失败集合及候选容量；测试集大小不能替代容量。",
+      "source_location": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml :: /article[1]/body[1]/sec[2]/sec[4]/table-wrap[1]",
+      "verbatim_anchor": "Table IComposition of datasets used for development of the Day 5 genetics artificial intelligence model.DatasetsTotal Day 5 dataset (uncleansed)Day 5 blind test dataset (uncleansed)Day 5",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[4]/table-wrap[1]"
+      },
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "有机构来源及患者/周期数，缺机构×AI分组×临床结局联合整数；不能以训练/测试集合当相互独立批次。",
+      "source_location": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml :: /article[1]/body[1]/sec[2]/sec[4]/table-wrap[1]",
+      "verbatim_anchor": "Table IComposition of datasets used for development of the Day 5 genetics artificial intelligence model.DatasetsTotal Day 5 dataset (uncleansed)Day 5 blind test dataset (uncleansed)Day 5",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[4]/table-wrap[1]"
+      },
+      "item_id": 9,
+      "item_name": "batch_and_clustering"
+    },
+    {
+      "status": "unreported",
+      "deficiency_note": "正文重复说明已移植子集大小，可做局部核对；未提供原始图像记录、表格与临床源数据交叉核对日志。",
+      "source_location": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml :: /article[1]/body[1]/sec[3]/sec[2]/p[5]",
+      "verbatim_anchor": "Studies have demonstrated improved clinical outcomes, such as pregnancy rates, for euploid embryos (Scott et al., 2012). As such, it might be expected that the",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[2]/p[5]"
+      },
+      "item_id": 10,
+      "item_name": "source_reconciliation"
+    },
+    {
+      "status": "partly_reported",
+      "deficiency_note": "PGT类别和妊娠结局各自汇总，但未给出按临床成功/失败分层的AI阈值类别与未知表型计数。",
+      "source_location": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml :: /article[1]/body[1]/sec[2]/sec[4]/table-wrap[1]",
+      "verbatim_anchor": "Table IComposition of datasets used for development of the Day 5 genetics artificial intelligence model.DatasetsTotal Day 5 dataset (uncleansed)Day 5 blind test dataset (uncleansed)Day 5",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[4]/table-wrap[1]"
+      },
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness"
+    },
+    {
+      "status": "unreported",
+      "deficiency_note": "机器学习指标及传统检验可查，但未提供部分识别、掩蔽方案和本框架所需的公开整数输入。",
+      "source_location": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[2]",
+      "verbatim_anchor": "Statistical analyses comparing groups were performed using GraphPad Prism version 9.0.0 (GraphPad Software, Inc., San Diego, CA, USA). Average AI scores for multiple groups were",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[2]"
+      },
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification"
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": false,
+      "reason": "囊胚图像的PGT类别不是第一发育阶段计数；移植子集也不是全部图像的共同已观测结局队列。",
+      "execution_status": "not_applicable",
+      "unit": "embryo",
+      "strata": [],
+      "source_location": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "This study was designed to collect and analyze data for the development of an AI model for the evaluation of embryo genetic (ploidy) status during",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]"
+      }
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "reason": "已移植子集的成功/失败总数被报告，但没有证据其组身份发生失联；公开AI分组交叉表不足不等于已知H。",
+      "execution_status": "not_applicable",
+      "unit": "transferred_embryo_with_recorded_pregnancy_label",
+      "endpoint": "Fetal heartbeat at first ultrasound",
+      "H_unlinked_known_failures": null,
+      "groups": [],
+      "source_location": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml :: /article[1]/body[1]/sec[2]/sec[4]/table-wrap[1]",
+      "verbatim_anchor": "Table IComposition of datasets used for development of the Day 5 genetics artificial intelligence model.DatasetsTotal Day 5 dataset (uncleansed)Day 5 blind test dataset (uncleansed)Day 5",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[4]/table-wrap[1]"
+      }
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "reason": "可对正文与Table I的已移植盲测子集整数作一致性核对；各机构的临床终点分层计数未公开。",
+      "execution_status": "ready",
+      "batch_variable": "IVF clinic / imaging system (endpoint-by-group cross-tabulation unavailable)",
+      "batches_and_strata": [],
+      "source_discrepancies": [],
+      "submode_status": {
+        "source_reconciliation": "performed_within_cached_jats",
+        "batch_decomposition": "applicable_missing_inputs",
+        "leave_one_batch": "applicable_missing_inputs"
+      },
+      "source_reconciliation_status": "Internal published-table/text comparison only; original participant-level files not inspected.",
+      "reconciliation_records": [
+        {
+          "metric": "Uncleansed Day 5 transferred subset",
+          "result": "matched",
+          "comparison": "The transferred-embryo subset size is printed in both the result paragraph and Table I.",
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml :: /article[1]/body[1]/sec[2]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[11]/td[3]",
+            "verbatim_anchor": "156 (15.6%)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[11]/td[3]"
+            }
+          },
+          "source_location": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml :: /article[1]/body[1]/sec[3]/sec[2]/p[5]",
+          "verbatim_anchor": "A subset of 156 transferred embryos",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[2]/p[5]"
+          }
+        }
+      ],
+      "reconciliation_scope": {
+        "evidence_channel": "body_jats_table_wrap",
+        "scope_note": "No raw workbook agreement is asserted. Batch/period inputs are not replaced by treatment-arm or age-group labels."
+      },
+      "source_location": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml :: /article[1]/body[1]/sec[3]/sec[2]/p[5]",
+      "verbatim_anchor": "Studies have demonstrated improved clinical outcomes, such as pregnancy rates, for euploid embryos (Scott et al., 2012). As such, it might be expected that the",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[2]/p[5]"
+      }
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "reason": "可定义同一已移植子集内AI阈值组的D1审计，但正文仅给准确率等比例及全子集计数，缺少两互斥AI组的直接n/y。清洗前后是重叠集合，不可作两独立组。",
+      "execution_status": "applicable_missing_inputs",
+      "unit": "transferred_embryo_with_recorded_pregnancy_label",
+      "submode": "D1_masking",
+      "D1_arms": [],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "positive",
+      "benchmark_selection_reason": "The target contrast would use the paper-defined disjoint AI score threshold groups within the same transferred subset, not cleansed versus uncleansed overlapping datasets.",
+      "benchmark_scope": "Selected comparison only; other contrasts were not exhaustively audited.",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "作者的正向主张主要涉及PGT-A预测，所选胎心终点没有完整AI分组基准；当前不满足正向主张坍塌汇总资格。"
+      },
+      "D2_applicability_note": "未得到结局分层的未测表型人数；不把未公开个体表与实际未测表型混同。",
+      "missing_inputs": [
+        "Direct total and successful-pregnancy counts within AI score >=5 versus <5 groups",
+        "Outcome and phenotype missingness disposition by score group"
+      ],
+      "source_location": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "This study involved standard statistical methods used in performance evaluation of machine learning classifiers, including accuracy, sensitivity, specificity, positive predictive value (PPV), negative predictive value",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+      }
+    }
+  },
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "aggregate_linkage_available_individual_crosswalk_unavailable",
+      "note": "临床标签关联于已移植胚胎子集，但逐胚胎—患者—转移映射未公开；不推定已知失败H。",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml :: /article[1]/body[1]/sec[3]/sec[2]/p[5]",
+      "verbatim_anchor": "Studies have demonstrated improved clinical outcomes, such as pregnancy rates, for euploid embryos (Scott et al., 2012). As such, it might be expected that the",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[2]/p[5]"
+      }
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "ND_in_total_dataset_not_zero",
+      "note": "全Day5数据列临床结局记ND，未移植胚胎的临床结局与已移植子集分开。",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml :: /article[1]/body[1]/sec[2]/sec[4]/table-wrap[1]",
+      "verbatim_anchor": "Table IComposition of datasets used for development of the Day 5 genetics artificial intelligence model.DatasetsTotal Day 5 dataset (uncleansed)Day 5 blind test dataset (uncleansed)Day 5",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[4]/table-wrap[1]"
+      }
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "not_directly_quantified",
+      "note": "表中只列已移植数；不以全部图像数相减填写未移植数。",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml :: /article[1]/body[1]/sec[2]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[11]",
+      "verbatim_anchor": "Number of transferred embryos (%)ND156 (15.6%)148 (18.8%)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[11]"
+      }
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "outside_blastocyst_image_sampling_frame",
+      "note": "从囊胚图像抽样，未达囊胚者不在观察框内；本字段不填零。",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "This study was designed to collect and analyze data for the development of an AI model for the evaluation of embryo genetic (ploidy) status during",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]"
+      }
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "subset_of_morphology_scores_unavailable",
+      "note": "Gardner评分仅对部分盲测胚胎可用，但其缺失未按妊娠成功/失败交叉报告。",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[5]",
+      "verbatim_anchor": "Gardner scores were only available for a subset of 918 of the 1001 embryos",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[5]"
+      }
+    }
+  },
+  "human_verification_flags": [
+    "清洗后盲测集是原盲测集的子集，不得当两互斥比较臂。",
+    "已移植胚胎标签数与独立受体数不同；不把全图像池中未移植者当作妊娠失败。",
+    "PGT-A模型的正向主张不能直接计作胎心临床结局的正向主张。"
+  ],
+  "count_evidence": [
+    {
+      "field": "/metadata/body_table_admission/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[15]/td[3]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/metadata/body_table_admission/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/9f399b4869579b9883de5733bd73bb1809ab3e8d7e5456c4957f0ba612a1e5bf.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[11]/td[3]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    }
+  ]
+}

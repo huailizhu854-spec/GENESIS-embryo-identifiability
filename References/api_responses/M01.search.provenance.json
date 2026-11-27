@@ -1,0 +1,8 @@
+{
+  "source_response_path": "References/api_responses/M01.search.json",
+  "source_sha256": "3839723f350ff93da6f76d7fc5e07dea4754b39e85f70a1d38edb5ea3ba32969",
+  "source_url": "https://api.crossref.org/works?query.bibliographic=Frechet+1951+Sur+les+tableaux+de+correlation+dont+les+marges+sont+donnees&rows=5",
+  "http_status": 200,
+  "retrieved_at_utc": "2026-11-26T03:15:44.829790+00:00",
+  "retrieval_mode": "live_official_api"
+}

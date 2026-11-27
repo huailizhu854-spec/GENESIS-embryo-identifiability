@@ -1,0 +1,251 @@
+{
+  "scope": "Nonblind coordinator provenance; do not give this file to coders before independent forms are locked.",
+  "seed": 20261126,
+  "population_external_n": 51,
+  "sample_n": 12,
+  "fraction_rational": "4/17",
+  "stratification_fields": [
+    "journal_tier",
+    "sampling_species",
+    "evidence_channel"
+  ],
+  "allocation_algorithm": "Constrained Hamilton: quota n*N_h/N; start max(1,floor(quota)) capped at N_h; fill largest quota-minus-allocation deficits or remove largest allocation-minus-quota excess above1; ties lexicographic stratum order.",
+  "selection_algorithm": "Python random.Random(seed); sorted stratum tuples; random.sample from sorted PMCID lists within strata; no status/outcome/discrepancy-informed selection.",
+  "population_includes_applicability_negative_cases": true,
+  "population_scope_note": "All51 external formal audits, including any paper whose operators are inapplicable; this reliability sample is not narrowed to the50 effective-applicability subset.",
+  "strata": [
+    {
+      "journal_tier": "Tier 1",
+      "sampling_species": "human",
+      "evidence_channel": "body_jats_table_wrap",
+      "population_n": 4,
+      "ideal_quota_rational": "16/17",
+      "allocated_n": 1,
+      "conditional_inclusion_probability_rational": "1/4",
+      "population_pmcids": [
+        "PMC11564097",
+        "PMC12137813",
+        "PMC12848059",
+        "PMC13013832"
+      ],
+      "selected_pmcids": [
+        "PMC13013832"
+      ]
+    },
+    {
+      "journal_tier": "Tier 1",
+      "sampling_species": "human",
+      "evidence_channel": "supplement_xlsx_csv",
+      "population_n": 7,
+      "ideal_quota_rational": "28/17",
+      "allocated_n": 1,
+      "conditional_inclusion_probability_rational": "1/7",
+      "population_pmcids": [
+        "PMC10940163",
+        "PMC11377718",
+        "PMC11711444",
+        "PMC13065755",
+        "PMC13168238",
+        "PMC13650144",
+        "PMC9388523"
+      ],
+      "selected_pmcids": [
+        "PMC13065755"
+      ]
+    },
+    {
+      "journal_tier": "Tier 1",
+      "sampling_species": "mouse",
+      "evidence_channel": "supplement_xlsx_csv",
+      "population_n": 19,
+      "ideal_quota_rational": "76/17",
+      "allocated_n": 4,
+      "conditional_inclusion_probability_rational": "4/19",
+      "population_pmcids": [
+        "PMC10866708",
+        "PMC11087473",
+        "PMC11881891",
+        "PMC11906357",
+        "PMC12000469",
+        "PMC12357936",
+        "PMC12687725",
+        "PMC12787582",
+        "PMC12807875",
+        "PMC12828018",
+        "PMC12913626",
+        "PMC13009206",
+        "PMC13153255",
+        "PMC13627692",
+        "PMC13680382",
+        "PMC13737210",
+        "PMC8217501",
+        "PMC9636173",
+        "PMC9755531"
+      ],
+      "selected_pmcids": [
+        "PMC11087473",
+        "PMC11881891",
+        "PMC12828018",
+        "PMC12913626"
+      ]
+    },
+    {
+      "journal_tier": "Tier 2",
+      "sampling_species": "human",
+      "evidence_channel": "body_jats_table_wrap",
+      "population_n": 14,
+      "ideal_quota_rational": "56/17",
+      "allocated_n": 3,
+      "conditional_inclusion_probability_rational": "3/14",
+      "population_pmcids": [
+        "PMC10694400",
+        "PMC11139661",
+        "PMC11532605",
+        "PMC11629973",
+        "PMC11700900",
+        "PMC11759129",
+        "PMC12769442",
+        "PMC13550666",
+        "PMC8719925",
+        "PMC8872833",
+        "PMC9340116",
+        "PMC9527461",
+        "PMC9627811",
+        "PMC9831660"
+      ],
+      "selected_pmcids": [
+        "PMC11629973",
+        "PMC9340116",
+        "PMC9831660"
+      ]
+    },
+    {
+      "journal_tier": "Tier 2",
+      "sampling_species": "human",
+      "evidence_channel": "supplement_xlsx_csv",
+      "population_n": 1,
+      "ideal_quota_rational": "4/17",
+      "allocated_n": 1,
+      "conditional_inclusion_probability_rational": "1",
+      "population_pmcids": [
+        "PMC11213519"
+      ],
+      "selected_pmcids": [
+        "PMC11213519"
+      ]
+    },
+    {
+      "journal_tier": "Tier 2",
+      "sampling_species": "mouse",
+      "evidence_channel": "body_jats_table_wrap",
+      "population_n": 5,
+      "ideal_quota_rational": "20/17",
+      "allocated_n": 1,
+      "conditional_inclusion_probability_rational": "1/5",
+      "population_pmcids": [
+        "PMC10978378",
+        "PMC11176042",
+        "PMC12835920",
+        "PMC13334922",
+        "PMC9433850"
+      ],
+      "selected_pmcids": [
+        "PMC10978378"
+      ]
+    },
+    {
+      "journal_tier": "Tier 2",
+      "sampling_species": "mouse",
+      "evidence_channel": "supplement_xlsx_csv",
+      "population_n": 1,
+      "ideal_quota_rational": "4/17",
+      "allocated_n": 1,
+      "conditional_inclusion_probability_rational": "1",
+      "population_pmcids": [
+        "PMC12848575"
+      ],
+      "selected_pmcids": [
+        "PMC12848575"
+      ]
+    }
+  ],
+  "selected_pmcids": [
+    "PMC10978378",
+    "PMC11087473",
+    "PMC11213519",
+    "PMC11629973",
+    "PMC11881891",
+    "PMC12828018",
+    "PMC12848575",
+    "PMC12913626",
+    "PMC13013832",
+    "PMC13065755",
+    "PMC9340116",
+    "PMC9831660"
+  ],
+  "input_registry_sha256": "fd520464af834294ca32e9225f055a429466cea2a15ffef9837af01eaefd7066",
+  "selected_audit_metadata_sources": [
+    {
+      "pmcid": "PMC10978378",
+      "path": "audits/PMC10978378.audit.json",
+      "sha256": "330e697d153bdd7a92dca5a5085dce3d04b1b41c08bc8921a699171bb1cb032a"
+    },
+    {
+      "pmcid": "PMC11087473",
+      "path": "audits/PMC11087473.audit.json",
+      "sha256": "d2f8bfa4ae70033f7a1ce7f18955724ba0b5454f918a9b753de76f29ebcda5a6"
+    },
+    {
+      "pmcid": "PMC11213519",
+      "path": "audits/PMC11213519.audit.json",
+      "sha256": "c7280b01aaf653fbee028a0550c586dfdae4f6c5ab3199710dd4084b523066e7"
+    },
+    {
+      "pmcid": "PMC11629973",
+      "path": "audits/PMC11629973.audit.json",
+      "sha256": "a6fd9ad17f9b546f9a4a26fd6f66e7bec82534bc18b72fc12ede41b175734e50"
+    },
+    {
+      "pmcid": "PMC11881891",
+      "path": "audits/PMC11881891.audit.json",
+      "sha256": "7b8e14c6606435af86d63f3ca08c80550e2e64add8e5c4cb4d9be38920968660"
+    },
+    {
+      "pmcid": "PMC12828018",
+      "path": "audits/PMC12828018.audit.json",
+      "sha256": "f78b289d23ed372d4dee4a4cfdf9734f357822b04422dd790dedb40cc13144f3"
+    },
+    {
+      "pmcid": "PMC12848575",
+      "path": "audits/PMC12848575.audit.json",
+      "sha256": "1d252b26b3d2a3b5e8ca722c612ceb0ee5868e56b79e7fb5c07b7126081d9821"
+    },
+    {
+      "pmcid": "PMC12913626",
+      "path": "audits/PMC12913626.audit.json",
+      "sha256": "859d8cdeed8bb9ab24e9f917f17ee8e4f483186ac0b5a490f8006fb1ebbc1a16"
+    },
+    {
+      "pmcid": "PMC13013832",
+      "path": "audits/PMC13013832.audit.json",
+      "sha256": "c434e88d383ba9a537c196ae563e965557af35639a8a2f591e52c0794abefb6d"
+    },
+    {
+      "pmcid": "PMC13065755",
+      "path": "audits/PMC13065755.audit.json",
+      "sha256": "9b7cddfbd0f1873d7a7fb262563be49164b9b9107ce0bf4e6dbb81a85948db9a"
+    },
+    {
+      "pmcid": "PMC9340116",
+      "path": "audits/PMC9340116.audit.json",
+      "sha256": "3f97534df6e8e503f1001f3c89cad39cae13ccc76a80f42a7e8602c46cde708d"
+    },
+    {
+      "pmcid": "PMC9831660",
+      "path": "audits/PMC9831660.audit.json",
+      "sha256": "52c50a880b0139ebc2862517b300d2fe6d5d2d1d909bb1d808c1e970f51de5d2"
+    }
+  ],
+  "human_independent_coding_completed": false,
+  "human_adjudication_completed": false
+}

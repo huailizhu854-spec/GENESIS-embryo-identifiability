@@ -1,0 +1,1247 @@
+{
+  "paper_id": "10.1038/s41467-024-55301-y",
+  "metadata": {
+    "pmcid": "PMC11711444",
+    "doi": "10.1038/s41467-024-55301-y",
+    "title": "Explainable artificial intelligence to identify follicles that optimize clinical outcomes during assisted conception",
+    "journal": "Nature Communications",
+    "year": 2025,
+    "species": "human",
+    "frozen_sampling_species": "human",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "primary_claim_direction": "positive",
+    "primary_claim_verbatim": "maximizing the proportion of follicles within this size range could further optimize the number of mature oocytes retrieved to improve IVF outcomes",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml :: /article[1]/body[1]/sec[3]/p[1]",
+      "verbatim_anchor": "maximizing the proportion of follicles within this size range could further optimize the number of mature oocytes retrieved to improve IVF outcomes",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/p[1]"
+      }
+    },
+    "claim_direction_note": "Maximizing the proportion of day-of-trigger follicles sized 13–18 mm is positively associated with mature oocyte yield and fresh-transfer live birth rate.",
+    "species_verification": {
+      "status": "target_species_confirmed",
+      "actual_species": "human",
+      "cohort_scope": "19,082 treatment-naive women undergoing first IVF/ICSI cycles across 11 clinics in the UK and Poland (2005–2023).",
+      "source_location": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml :: /article[1]/body[1]/sec[4]/sec[1]/p[1]",
+      "verbatim_anchor": "multi-ethnic cohort of 19,082 female participants who had treatment in one of eleven clinics geographically distributed across the United Kingdom",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[1]/p[1]"
+      }
+    },
+    "source_files": [
+      {
+        "path": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml",
+        "role": "frozen_article_fulltext_jats",
+        "sha256": "ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab",
+        "original_filename": "PMC11711444.1.xml",
+        "pmc_version": 1
+      },
+      {
+        "path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+        "role": "source_data_workbook_xlsx",
+        "sha256": "93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272",
+        "original_filename": "41467_2024_55301_MOESM4_ESM.xlsx",
+        "pmc_version": 1
+      }
+    ],
+    "coding_provenance": {
+      "method": "AI-assisted full-text and workbook coding followed by deterministic offline source replay",
+      "independent_human_review_completed": false,
+      "frozen_rules_changed": false
+    },
+    "audit_scope_note": "Full registered workbook inspected: Key!A1:B10 defines abbreviations; Figure 4a!A1:Y5 gives rule-specific integer n/n_trues/n_falses and continuous MII-yield summaries; Figure 4b (13-18mm)!A1:Y20 and Figure 4b (15-18mm)!A1:Y15 give the same fields for nested threshold rules, not independent cohorts; Figure 5a!A1:D52 and Figure 5b!A1:D52 give modeled LBR and confidence limits, without directly printed live-birth integers; Figure 5c!A1:G10 gives P4-bin Ns for LBR and MII yield with means/SDs; Figure 5d!A1:I25 gives Dunnett comparisons, including subgroup n1/n2 for a continuous progesterone endpoint. Core total and LBR-evaluable patient Ns, Figure 4a rule-group Ns, and Figure 5c endpoint-specific Ns are recorded as direct count_evidence. No binary-success count was inferred from LBR means, percentages, model predictions, or confidence limits. Existing internal count discrepancies remain unresolved."
+  },
+  "checklist_audit": [
+    {
+      "item_id": 1,
+      "item_name": "source_and_version",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx :: Figure 4a!A1:J3",
+      "verbatim_anchor": "rule test_type mw_estimate mw_ci_l mw_ci_u pvalue n n_trues n_falses mean_trues",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+        "format": "xlsx",
+        "sheet": "Figure 4a",
+        "cell_range": "A1:J3"
+      },
+      "deficiency_note": "DOI/PMCID and Source Data workbook MOESM4_ESM.xlsx ('Figure 4a'–'Figure 5d') are provided, without file hashes or raw patient/clinic tables."
+    },
+    {
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage",
+      "status": "reported",
+      "source_location": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml :: /article[1]/body[1]/sec[4]/sec[1]/p[1]",
+      "verbatim_anchor": "multi-ethnic cohort of 19,082 female participants who had treatment in one of eleven clinics geographically distributed across the United Kingdom",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[1]/p[1]"
+      },
+      "deficiency_note": "Methods specify inclusion of only the first treatment cycle per treatment-naive patient, aligning participant and cycle units (n = 19,082)."
+    },
+    {
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml :: /article[1]/body[1]/sec[4]/sec[1]/p[1]",
+      "verbatim_anchor": "multi-ethnic cohort of 19,082 female participants who had treatment in one of eleven clinics geographically distributed across the United Kingdom",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[1]/p[1]"
+      },
+      "deficiency_note": "Subcohort sizes for ICSI MII grading (14,140), outlier-restricted MII<=DoT follicles (11,819), 2PN (17,822), HQ blastocysts (17,488), LBR recorded (12,724), and logistic regression complete cases (9,843 / 9,209) are given without a unified exclusion tree."
+    },
+    {
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule",
+      "status": "reported",
+      "source_location": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx :: Figure 4a!A1:J3",
+      "verbatim_anchor": "rule test_type mw_estimate mw_ci_l mw_ci_u pvalue n n_trues n_falses mean_trues",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+        "format": "xlsx",
+        "sheet": "Figure 4a",
+        "cell_range": "A1:J3"
+      },
+      "deficiency_note": "Lead-follicle threshold rules (2 or 3 follicles >=17 or >=18 mm) and optimal follicle-proportion cutoffs (13–18 mm, 15–18 mm) on day of trigger are explicitly defined."
+    },
+    {
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml :: /article[1]/body[1]/sec[2]/sec[6]/p[1]",
+      "verbatim_anchor": "LBR was 30.48% (95% CI: 29.68%–31.29%) in the patient cohort (n = 12,724).",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[6]/p[1]"
+      },
+      "deficiency_note": "Mature oocyte yield (MII / DoT follicles) and fresh-transfer live birth rate are analyzed, without gestational-age cutoff details for LBR."
+    },
+    {
+      "item_id": 6,
+      "item_name": "two_stage_margins",
+      "status": "not_applicable",
+      "source_location": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml :: /article[1]/body[1]/sec[4]/sec[1]/p[1]",
+      "verbatim_anchor": "multi-ethnic cohort of 19,082 female participants who had treatment in one of eleven clinics geographically distributed across the United Kingdom",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[1]/p[1]"
+      },
+      "deficiency_note": "Retrospective patient-cycle cohort modeling follicle-profile predictors rather than unpaired embryo developmental margins."
+    },
+    {
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes",
+      "status": "not_applicable",
+      "source_location": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml :: /article[1]/body[1]/sec[4]/sec[1]/p[1]",
+      "verbatim_anchor": "multi-ethnic cohort of 19,082 female participants who had treatment in one of eleven clinics geographically distributed across the United Kingdom",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[1]/p[1]"
+      },
+      "deficiency_note": "Patient-level EHR cohort with no pool of unlinked known failures lacking group labels."
+    },
+    {
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx :: Figure 4a!A1:J3",
+      "verbatim_anchor": "rule test_type mw_estimate mw_ci_l mw_ci_u pvalue n n_trues n_falses mean_trues",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+        "format": "xlsx",
+        "sheet": "Figure 4a",
+        "cell_range": "A1:J3"
+      },
+      "deficiency_note": "Integer denominators (n, n_trues, n_falses) are printed in 'Figure 4a'/'Figure 4b' and bin Ns in 'Figure 5c', whereas binary live-birth counts are printed only as percentages/decimals."
+    },
+    {
+      "item_id": 9,
+      "item_name": "batch_and_clustering",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml :: /article[1]/body[1]/sec[4]/sec[4]/sec[2]/p[1]",
+      "verbatim_anchor": "We employed leave-one-clinic-out cross-validation (LOCO-CV) procedure to train, validate, and test the models",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[4]/sec[2]/p[1]"
+      },
+      "deficiency_note": "11 clinics across the UK (9) and Poland (2) define LOCO-CV folds, but per-clinic sample sizes and outcome counts are not tabulated."
+    },
+    {
+      "item_id": 10,
+      "item_name": "source_reconciliation",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml :: /article[1]/body[1]/sec[4]/sec[4]/sec[2]/p[2]",
+      "verbatim_anchor": "compare the results for all oocytes collected in both cohorts (i.e., 19,092 patients of which 14,140 had ICSI treatment).",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[4]/sec[2]/p[2]"
+      },
+      "deficiency_note": "Two internal numeric inconsistencies appear in JATS XML: Methods sec[4]/sec[4]/sec[2]/p[2] prints '19,092 patients' vs '19,082' everywhere else, and Results sec[2]/sec[6]/p prints logistic regression 'n = 9209' vs Fig. 5 caption and Methods 'n = 9843'."
+    },
+    {
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml :: /article[1]/body[1]/sec[4]/sec[1]/p[1]",
+      "verbatim_anchor": "Patient demographics and treatment cycle information from the total population of 19,082 participants.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[1]/p[1]"
+      },
+      "deficiency_note": "Table 2 lists missingness percentages (e.g., BMI 43%, AFC 50%, MII 26%, LBR 33%), without integer missingness counts crossed by trigger rule or outcome."
+    },
+    {
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification",
+      "status": "unreported",
+      "source_location": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml :: /article[1]/body[1]/sec[4]/sec[4]/sec[2]/p[1]",
+      "verbatim_anchor": "We employed leave-one-clinic-out cross-validation (LOCO-CV) procedure to train, validate, and test the models",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[4]/sec[2]/p[1]"
+      },
+      "deficiency_note": "ML hyperparameters and SHAP/permutation methods are described without public code or partial-identification bounds."
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": false,
+      "reason": "Patient-cycle observational ML cohort analyzing oocyte yield and fresh-transfer LBR rather than unpaired embryo developmental margins.",
+      "execution_status": "not_applicable",
+      "unit": "patient_first_cycle",
+      "strata": [],
+      "source_location": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml :: /article[1]/body[1]/sec[4]/sec[1]/p[1]",
+      "verbatim_anchor": "multi-ethnic cohort of 19,082 female participants who had treatment in one of eleven clinics geographically distributed across the United Kingdom",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[1]/p[1]"
+      }
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "reason": "Electronic health record cohort keyed to individual first treatment cycles without unlinked failure pools.",
+      "execution_status": "not_applicable",
+      "unit": "patient_first_cycle",
+      "endpoint": "fresh-transfer live birth rate",
+      "H_unlinked_known_failures": null,
+      "groups": [],
+      "source_location": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml :: /article[1]/body[1]/sec[2]/sec[6]/p[1]",
+      "verbatim_anchor": "LBR was 30.48% (95% CI: 29.68%–31.29%) in the patient cohort (n = 12,724).",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[6]/p[1]"
+      }
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "reason": "11 clinics across the UK and Poland form the LOCO-CV batch structure without per-clinic outcome counts; JATS internal reconciliation identifies two text-level sample-size discrepancies (19,092 vs 19,082; logistic regression n = 9209 vs n = 9843).",
+      "execution_status": "applicable_missing_inputs",
+      "unit": "patient_first_cycle",
+      "batch_variable": "clinic (11 UK and Polish ART clinics in LOCO-CV)",
+      "batches_and_strata": [],
+      "source_discrepancies": [
+        {
+          "discrepancy_type": "internal_reporting",
+          "metric": "Total patient cohort size in Methods model-comparison sentence vs Abstract/Results/Table 2",
+          "unit": "patient_first_cycle",
+          "text_value": 19082,
+          "methods_value": 19092,
+          "locations": "JATS Methods :: sec[4]/sec[4]/sec[2]/p[2] ('19,092 patients') vs Abstract / Results / Table 2 ('19,082')",
+          "status": "unresolved_pending_adjudication",
+          "note": "Methods sec[4]/sec[4]/sec[2]/p[2] prints '19,092 patients of which 14,140 had ICSI treatment', whereas all other sections and Table 2 report 19,082.",
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml :: /article[1]/body[1]/sec[4]/sec[1]/p[1]",
+            "verbatim_anchor": "multi-ethnic cohort of 19,082 female participants who had treatment in one of eleven clinics geographically distributed across the United Kingdom",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[4]/sec[1]/p[1]"
+            }
+          },
+          "evidence_sides": [
+            {
+              "source_location": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml :: /article[1]/body[1]/sec[4]/sec[4]/sec[2]/p[2]",
+              "verbatim_anchor": "compare the results for all oocytes collected in both cohorts (i.e., 19,092 patients of which 14,140 had ICSI treatment).",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[4]/sec[4]/sec[2]/p[2]"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml :: /article[1]/body[1]/sec[4]/sec[1]/p[1]",
+              "verbatim_anchor": "multi-ethnic cohort of 19,082 female participants who had treatment in one of eleven clinics geographically distributed across the United Kingdom",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[4]/sec[1]/p[1]"
+              }
+            }
+          ],
+          "source_location": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml :: /article[1]/body[1]/sec[4]/sec[4]/sec[2]/p[2]",
+          "verbatim_anchor": "compare the results for all oocytes collected in both cohorts (i.e., 19,092 patients of which 14,140 had ICSI treatment).",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[4]/sec[4]/sec[2]/p[2]"
+          }
+        },
+        {
+          "discrepancy_type": "internal_reporting",
+          "metric": "Logistic regression sample size for LBR (Results text n = 9209 vs Fig. 5 caption and Methods n = 9843)",
+          "unit": "patient_first_cycle",
+          "value_a": "n = 9209 (Results sec[2]/sec[6]/p[1])",
+          "value_b": "n = 9843 (Fig. 5 caption and Methods sec[4]/sec[4]/sec[6]/p[1])",
+          "locations": "JATS Results sec[2]/sec[6]/p[1] vs Fig. 5 caption and Methods sec[4]/sec[4]/sec[6]/p[1]",
+          "status": "unresolved_pending_adjudication",
+          "note": "Results prose states 'Using a logistic regression model (n = 9209)' immediately before Fig. 5 caption and Methods which both state 'under logistic regression modeling (n = 9843)' for the same OR 1.03 (1.00–1.06), p = 0.048 model.",
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml :: /article[1]/body[1]/sec[2]/sec[6]/p[1]",
+            "verbatim_anchor": "LBR was 30.48% (95% CI: 29.68%–31.29%) in the patient cohort (n = 12,724).",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[6]/p[1]"
+            }
+          },
+          "evidence_sides": [
+            {
+              "source_location": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml :: /article[1]/body[1]/sec[2]/sec[6]/p[1]",
+              "verbatim_anchor": "LBR was 30.48% (95% CI: 29.68%–31.29%) in the patient cohort (n = 12,724).",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[2]/sec[6]/p[1]"
+              }
+            }
+          ],
+          "source_location": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml :: /article[1]/body[1]/sec[2]/sec[6]/p[1]",
+          "verbatim_anchor": "LBR was 30.48% (95% CI: 29.68%–31.29%) in the patient cohort (n = 12,724).",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[6]/p[1]"
+          }
+        }
+      ],
+      "submode_status": {
+        "source_reconciliation": "performed_with_discrepancies",
+        "batch_decomposition": "applicable_missing_inputs"
+      },
+      "missing_inputs": [
+        "Clinic-by-trigger-criterion denominators and binary outcome counts across the 11 clinics."
+      ],
+      "source_location": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml :: /article[1]/body[1]/sec[4]/sec[4]/sec[2]/p[1]",
+      "verbatim_anchor": "We employed leave-one-clinic-out cross-validation (LOCO-CV) procedure to train, validate, and test the models",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[4]/sec[2]/p[1]"
+      },
+      "reconciliation_records": [
+        {
+          "metric": "Total first-treatment-cycle patient cohort",
+          "unit": "patient_first_cycle",
+          "table_value": 19082,
+          "result": "direct_source_count_extracted",
+          "note": "Direct total cohort size; the conflicting 19,092 Methods record is retained unresolved in source_discrepancies.",
+          "source_location": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml :: /article[1]/body[1]/sec[4]/sec[1]/p[1]",
+          "verbatim_anchor": "multi-ethnic cohort of 19,082 female participants",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[4]/sec[1]/p[1]"
+          }
+        },
+        {
+          "metric": "Patients with a recorded fresh-transfer live-birth outcome",
+          "unit": "patient_first_cycle",
+          "table_value": 12724,
+          "result": "direct_source_count_extracted",
+          "note": "Direct denominator only. The printed LBR percentage is not converted into a live-birth count.",
+          "source_location": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml :: /article[1]/body[1]/sec[2]/sec[6]/p[1]",
+          "verbatim_anchor": "in the patient cohort (n = 12,724)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[6]/p[1]"
+          }
+        },
+        {
+          "metric": "Figure 4a: 2≥17mm; all rule-evaluable cycles",
+          "unit": "patient_first_cycle",
+          "table_value": 14140,
+          "result": "direct_source_count_extracted",
+          "note": "The Key sheet defines _trues/_falses as rule fulfillment, not embryo success/failure. Repeated cohort Ns across rules are not additive.",
+          "source_location": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx :: Figure 4a!G2:I2",
+          "verbatim_anchor": "14140 13975 165",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+            "format": "xlsx",
+            "sheet": "Figure 4a",
+            "cell_range": "G2:I2"
+          }
+        },
+        {
+          "metric": "Figure 4a: 2≥17mm; rule fulfilled",
+          "unit": "patient_first_cycle",
+          "table_value": 13975,
+          "result": "direct_source_count_extracted",
+          "note": "The Key sheet defines _trues/_falses as rule fulfillment, not embryo success/failure. Repeated cohort Ns across rules are not additive.",
+          "source_location": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx :: Figure 4a!G2:I2",
+          "verbatim_anchor": "14140 13975 165",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+            "format": "xlsx",
+            "sheet": "Figure 4a",
+            "cell_range": "G2:I2"
+          }
+        },
+        {
+          "metric": "Figure 4a: 2≥17mm; rule not fulfilled",
+          "unit": "patient_first_cycle",
+          "table_value": 165,
+          "result": "direct_source_count_extracted",
+          "note": "The Key sheet defines _trues/_falses as rule fulfillment, not embryo success/failure. Repeated cohort Ns across rules are not additive.",
+          "source_location": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx :: Figure 4a!G2:I2",
+          "verbatim_anchor": "14140 13975 165",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+            "format": "xlsx",
+            "sheet": "Figure 4a",
+            "cell_range": "G2:I2"
+          }
+        },
+        {
+          "metric": "Figure 4a: 3≥17mm; all rule-evaluable cycles",
+          "unit": "patient_first_cycle",
+          "table_value": 14140,
+          "result": "direct_source_count_extracted",
+          "note": "The Key sheet defines _trues/_falses as rule fulfillment, not embryo success/failure. Repeated cohort Ns across rules are not additive.",
+          "source_location": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx :: Figure 4a!G3:I3",
+          "verbatim_anchor": "14140 13178 962",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+            "format": "xlsx",
+            "sheet": "Figure 4a",
+            "cell_range": "G3:I3"
+          }
+        },
+        {
+          "metric": "Figure 4a: 3≥17mm; rule fulfilled",
+          "unit": "patient_first_cycle",
+          "table_value": 13178,
+          "result": "direct_source_count_extracted",
+          "note": "The Key sheet defines _trues/_falses as rule fulfillment, not embryo success/failure. Repeated cohort Ns across rules are not additive.",
+          "source_location": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx :: Figure 4a!G3:I3",
+          "verbatim_anchor": "14140 13178 962",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+            "format": "xlsx",
+            "sheet": "Figure 4a",
+            "cell_range": "G3:I3"
+          }
+        },
+        {
+          "metric": "Figure 4a: 3≥17mm; rule not fulfilled",
+          "unit": "patient_first_cycle",
+          "table_value": 962,
+          "result": "direct_source_count_extracted",
+          "note": "The Key sheet defines _trues/_falses as rule fulfillment, not embryo success/failure. Repeated cohort Ns across rules are not additive.",
+          "source_location": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx :: Figure 4a!G3:I3",
+          "verbatim_anchor": "14140 13178 962",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+            "format": "xlsx",
+            "sheet": "Figure 4a",
+            "cell_range": "G3:I3"
+          }
+        },
+        {
+          "metric": "Figure 4a: 2≥18mm; all rule-evaluable cycles",
+          "unit": "patient_first_cycle",
+          "table_value": 14140,
+          "result": "direct_source_count_extracted",
+          "note": "The Key sheet defines _trues/_falses as rule fulfillment, not embryo success/failure. Repeated cohort Ns across rules are not additive.",
+          "source_location": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx :: Figure 4a!G4:I4",
+          "verbatim_anchor": "14140 13446 694",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+            "format": "xlsx",
+            "sheet": "Figure 4a",
+            "cell_range": "G4:I4"
+          }
+        },
+        {
+          "metric": "Figure 4a: 2≥18mm; rule fulfilled",
+          "unit": "patient_first_cycle",
+          "table_value": 13446,
+          "result": "direct_source_count_extracted",
+          "note": "The Key sheet defines _trues/_falses as rule fulfillment, not embryo success/failure. Repeated cohort Ns across rules are not additive.",
+          "source_location": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx :: Figure 4a!G4:I4",
+          "verbatim_anchor": "14140 13446 694",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+            "format": "xlsx",
+            "sheet": "Figure 4a",
+            "cell_range": "G4:I4"
+          }
+        },
+        {
+          "metric": "Figure 4a: 2≥18mm; rule not fulfilled",
+          "unit": "patient_first_cycle",
+          "table_value": 694,
+          "result": "direct_source_count_extracted",
+          "note": "The Key sheet defines _trues/_falses as rule fulfillment, not embryo success/failure. Repeated cohort Ns across rules are not additive.",
+          "source_location": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx :: Figure 4a!G4:I4",
+          "verbatim_anchor": "14140 13446 694",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+            "format": "xlsx",
+            "sheet": "Figure 4a",
+            "cell_range": "G4:I4"
+          }
+        },
+        {
+          "metric": "Figure 4a: 3≥18mm; all rule-evaluable cycles",
+          "unit": "patient_first_cycle",
+          "table_value": 14140,
+          "result": "direct_source_count_extracted",
+          "note": "The Key sheet defines _trues/_falses as rule fulfillment, not embryo success/failure. Repeated cohort Ns across rules are not additive.",
+          "source_location": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx :: Figure 4a!G5:I5",
+          "verbatim_anchor": "14140 11824 2316",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+            "format": "xlsx",
+            "sheet": "Figure 4a",
+            "cell_range": "G5:I5"
+          }
+        },
+        {
+          "metric": "Figure 4a: 3≥18mm; rule fulfilled",
+          "unit": "patient_first_cycle",
+          "table_value": 11824,
+          "result": "direct_source_count_extracted",
+          "note": "The Key sheet defines _trues/_falses as rule fulfillment, not embryo success/failure. Repeated cohort Ns across rules are not additive.",
+          "source_location": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx :: Figure 4a!G5:I5",
+          "verbatim_anchor": "14140 11824 2316",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+            "format": "xlsx",
+            "sheet": "Figure 4a",
+            "cell_range": "G5:I5"
+          }
+        },
+        {
+          "metric": "Figure 4a: 3≥18mm; rule not fulfilled",
+          "unit": "patient_first_cycle",
+          "table_value": 2316,
+          "result": "direct_source_count_extracted",
+          "note": "The Key sheet defines _trues/_falses as rule fulfillment, not embryo success/failure. Repeated cohort Ns across rules are not additive.",
+          "source_location": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx :: Figure 4a!G5:I5",
+          "verbatim_anchor": "14140 11824 2316",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+            "format": "xlsx",
+            "sheet": "Figure 4a",
+            "cell_range": "G5:I5"
+          }
+        },
+        {
+          "metric": "Figure 5c: serum P4 category <2 nmol/L; live-birth outcome denominator",
+          "unit": "patient_first_cycle",
+          "table_value": 54,
+          "result": "direct_source_count_extracted",
+          "note": "Direct subgroup N; mean and SD columns are not direct binary-success counts.",
+          "source_location": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx :: Figure 5c!D3",
+          "verbatim_anchor": "54",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+            "format": "xlsx",
+            "sheet": "Figure 5c",
+            "cell_range": "D3"
+          }
+        },
+        {
+          "metric": "Figure 5c: serum P4 category <2 nmol/L; mature-oocyte yield denominator",
+          "unit": "patient_first_cycle",
+          "table_value": 62,
+          "result": "direct_source_count_extracted",
+          "note": "Direct subgroup N; mean and SD columns are not direct binary-success counts.",
+          "source_location": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx :: Figure 5c!G3",
+          "verbatim_anchor": "62",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+            "format": "xlsx",
+            "sheet": "Figure 5c",
+            "cell_range": "G3"
+          }
+        },
+        {
+          "metric": "Figure 5c: serum P4 category 2-3 nmol/L; live-birth outcome denominator",
+          "unit": "patient_first_cycle",
+          "table_value": 109,
+          "result": "direct_source_count_extracted",
+          "note": "Direct subgroup N; mean and SD columns are not direct binary-success counts.",
+          "source_location": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx :: Figure 5c!D4",
+          "verbatim_anchor": "109",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+            "format": "xlsx",
+            "sheet": "Figure 5c",
+            "cell_range": "D4"
+          }
+        },
+        {
+          "metric": "Figure 5c: serum P4 category 2-3 nmol/L; mature-oocyte yield denominator",
+          "unit": "patient_first_cycle",
+          "table_value": 131,
+          "result": "direct_source_count_extracted",
+          "note": "Direct subgroup N; mean and SD columns are not direct binary-success counts.",
+          "source_location": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx :: Figure 5c!G4",
+          "verbatim_anchor": "131",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+            "format": "xlsx",
+            "sheet": "Figure 5c",
+            "cell_range": "G4"
+          }
+        },
+        {
+          "metric": "Figure 5c: serum P4 category 3-4 nmol/L; live-birth outcome denominator",
+          "unit": "patient_first_cycle",
+          "table_value": 104,
+          "result": "direct_source_count_extracted",
+          "note": "Direct subgroup N; mean and SD columns are not direct binary-success counts.",
+          "source_location": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx :: Figure 5c!D5",
+          "verbatim_anchor": "104",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+            "format": "xlsx",
+            "sheet": "Figure 5c",
+            "cell_range": "D5"
+          }
+        },
+        {
+          "metric": "Figure 5c: serum P4 category 3-4 nmol/L; mature-oocyte yield denominator",
+          "unit": "patient_first_cycle",
+          "table_value": 146,
+          "result": "direct_source_count_extracted",
+          "note": "Direct subgroup N; mean and SD columns are not direct binary-success counts.",
+          "source_location": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx :: Figure 5c!G5",
+          "verbatim_anchor": "146",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+            "format": "xlsx",
+            "sheet": "Figure 5c",
+            "cell_range": "G5"
+          }
+        },
+        {
+          "metric": "Figure 5c: serum P4 category 4-5 nmol/L; live-birth outcome denominator",
+          "unit": "patient_first_cycle",
+          "table_value": 73,
+          "result": "direct_source_count_extracted",
+          "note": "Direct subgroup N; mean and SD columns are not direct binary-success counts.",
+          "source_location": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx :: Figure 5c!D6",
+          "verbatim_anchor": "73",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+            "format": "xlsx",
+            "sheet": "Figure 5c",
+            "cell_range": "D6"
+          }
+        },
+        {
+          "metric": "Figure 5c: serum P4 category 4-5 nmol/L; mature-oocyte yield denominator",
+          "unit": "patient_first_cycle",
+          "table_value": 109,
+          "result": "direct_source_count_extracted",
+          "note": "Direct subgroup N; mean and SD columns are not direct binary-success counts.",
+          "source_location": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx :: Figure 5c!G6",
+          "verbatim_anchor": "109",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+            "format": "xlsx",
+            "sheet": "Figure 5c",
+            "cell_range": "G6"
+          }
+        },
+        {
+          "metric": "Figure 5c: serum P4 category 5-6 nmol/L; live-birth outcome denominator",
+          "unit": "patient_first_cycle",
+          "table_value": 39,
+          "result": "direct_source_count_extracted",
+          "note": "Direct subgroup N; mean and SD columns are not direct binary-success counts.",
+          "source_location": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx :: Figure 5c!D7",
+          "verbatim_anchor": "39",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+            "format": "xlsx",
+            "sheet": "Figure 5c",
+            "cell_range": "D7"
+          }
+        },
+        {
+          "metric": "Figure 5c: serum P4 category 5-6 nmol/L; mature-oocyte yield denominator",
+          "unit": "patient_first_cycle",
+          "table_value": 62,
+          "result": "direct_source_count_extracted",
+          "note": "Direct subgroup N; mean and SD columns are not direct binary-success counts.",
+          "source_location": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx :: Figure 5c!G7",
+          "verbatim_anchor": "62",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+            "format": "xlsx",
+            "sheet": "Figure 5c",
+            "cell_range": "G7"
+          }
+        },
+        {
+          "metric": "Figure 5c: serum P4 category 6-7 nmol/L; live-birth outcome denominator",
+          "unit": "patient_first_cycle",
+          "table_value": 19,
+          "result": "direct_source_count_extracted",
+          "note": "Direct subgroup N; mean and SD columns are not direct binary-success counts.",
+          "source_location": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx :: Figure 5c!D8",
+          "verbatim_anchor": "19",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+            "format": "xlsx",
+            "sheet": "Figure 5c",
+            "cell_range": "D8"
+          }
+        },
+        {
+          "metric": "Figure 5c: serum P4 category 6-7 nmol/L; mature-oocyte yield denominator",
+          "unit": "patient_first_cycle",
+          "table_value": 46,
+          "result": "direct_source_count_extracted",
+          "note": "Direct subgroup N; mean and SD columns are not direct binary-success counts.",
+          "source_location": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx :: Figure 5c!G8",
+          "verbatim_anchor": "46",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+            "format": "xlsx",
+            "sheet": "Figure 5c",
+            "cell_range": "G8"
+          }
+        },
+        {
+          "metric": "Figure 5c: serum P4 category 7-8 nmol/L; live-birth outcome denominator",
+          "unit": "patient_first_cycle",
+          "table_value": 14,
+          "result": "direct_source_count_extracted",
+          "note": "Direct subgroup N; mean and SD columns are not direct binary-success counts.",
+          "source_location": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx :: Figure 5c!D9",
+          "verbatim_anchor": "14",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+            "format": "xlsx",
+            "sheet": "Figure 5c",
+            "cell_range": "D9"
+          }
+        },
+        {
+          "metric": "Figure 5c: serum P4 category 7-8 nmol/L; mature-oocyte yield denominator",
+          "unit": "patient_first_cycle",
+          "table_value": 42,
+          "result": "direct_source_count_extracted",
+          "note": "Direct subgroup N; mean and SD columns are not direct binary-success counts.",
+          "source_location": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx :: Figure 5c!G9",
+          "verbatim_anchor": "42",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+            "format": "xlsx",
+            "sheet": "Figure 5c",
+            "cell_range": "G9"
+          }
+        },
+        {
+          "metric": "Figure 5c: serum P4 category >8 nmol/L; live-birth outcome denominator",
+          "unit": "patient_first_cycle",
+          "table_value": 15,
+          "result": "direct_source_count_extracted",
+          "note": "Direct subgroup N; mean and SD columns are not direct binary-success counts.",
+          "source_location": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx :: Figure 5c!D10",
+          "verbatim_anchor": "15",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+            "format": "xlsx",
+            "sheet": "Figure 5c",
+            "cell_range": "D10"
+          }
+        },
+        {
+          "metric": "Figure 5c: serum P4 category >8 nmol/L; mature-oocyte yield denominator",
+          "unit": "patient_first_cycle",
+          "table_value": 48,
+          "result": "direct_source_count_extracted",
+          "note": "Direct subgroup N; mean and SD columns are not direct binary-success counts.",
+          "source_location": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx :: Figure 5c!G10",
+          "verbatim_anchor": "48",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+            "format": "xlsx",
+            "sheet": "Figure 5c",
+            "cell_range": "G10"
+          }
+        }
+      ]
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "reason": "MOESM4_ESM.xlsx prints integer rule denominators ('Figure 4a'/'4b': n=14140, n_trues, n_falses) only for continuous mature oocyte yield, whereas binary live birth in Table 2 (30.48% of 12,724, 33% missing) and 'Figure 5c' (decimal Mean and bin N) has zero directly printed integer success numerators; percentage-to-integer reconstruction is strictly prohibited.",
+      "execution_status": "applicable_missing_inputs",
+      "unit": "patient_first_cycle",
+      "submode": "D1_masking",
+      "D1_arms": [],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "positive",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "Primary outcome (mature oocyte yield) is continuous, and downstream live birth is reported only as percentages/decimals without direct integer y_success counts and with 33% EHR missingness."
+      },
+      "missing_inputs": [
+        "Direct integer live-birth numerators and denominators stratified by follicle-size rule (13–18 mm vs lead-follicle threshold)",
+        "Integer counts of excluded/missing LBR cycles (33% of 19,082) crossed by follicle-size exposure"
+      ],
+      "source_location": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx :: Figure 5c!A1:G4",
+      "verbatim_anchor": "Serum P4 on DoT (nmol/L) Live Birth Rate Mature Oocyte Yield Mean SD N",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+        "format": "xlsx",
+        "sheet": "Figure 5c",
+        "cell_range": "A1:G4"
+      }
+    }
+  },
+  "human_verification_flags": [
+    "Adjudicate JATS internal sample-size discrepancies: '19,092 patients' (Methods sec[4]/sec[4]/sec[2]/p[2]) vs '19,082', and logistic regression 'n = 9209' (Results sec[2]/sec[6]/p[1]) vs 'n = 9843' (Fig. 5 caption and Methods).",
+    "Note measurement-error cohort exclusion sensitivity reported by authors: in 2,321 of 14,140 ICSI cycles (14,140 - 11,819), retrieved MII oocytes exceeded recorded DoT follicles (Table 2 max mature oocyte yield = 5.86).",
+    "Do not reconstruct live-birth integers from Table 2 (30.48% of 12,724) or 'Figure 5c' decimal means (derived_from_pct = false)."
+  ],
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "none_first_cycle_per_patient",
+      "note": "Only the first recorded treatment cycle per patient was extracted from clinic EHRs.",
+      "source_location": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml :: /article[1]/body[1]/sec[4]/sec[1]/p[1]",
+      "verbatim_anchor": "multi-ethnic cohort of 19,082 female participants who had treatment in one of eleven clinics geographically distributed across the United Kingdom",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[1]/p[1]"
+      },
+      "unit": "patient_first_cycle"
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "reported_as_percentage_in_table2",
+      "note": "Table 2 reports LBR available for N = 12,724 (Missing = 33%, including freeze-all, failed fertilization/transfer, or unrecorded EHR outcomes) without an integer split.",
+      "source_location": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml :: /article[1]/body[1]/sec[4]/sec[1]/p[1]",
+      "verbatim_anchor": "Patient demographics and treatment cycle information from the total population of 19,082 participants.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[1]/p[1]"
+      },
+      "unit": "patient_first_cycle",
+      "endpoint": "fresh-transfer live birth"
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "pooled_within_table2_missing_lbr",
+      "note": "Freeze-all cycles (e.g., OHSS risk or progesterone elevation) and non-transfer cycles are excluded from fresh-transfer LBR without separate integer counts.",
+      "source_location": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml :: /article[1]/body[1]/sec[4]/sec[1]/p[1]",
+      "verbatim_anchor": "Patient demographics and treatment cycle information from the total population of 19,082 participants.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[1]/p[1]"
+      },
+      "unit": "patient_first_cycle"
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "partial_denominators_in_table2",
+      "note": "Table 2 lists 2PN (17,822) and HQ blastocyst (17,488) cycle availability with minimum count 0.00.",
+      "source_location": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml :: /article[1]/body[1]/sec[4]/sec[1]/p[1]",
+      "verbatim_anchor": "Patient demographics and treatment cycle information from the total population of 19,082 participants.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[1]/p[1]"
+      },
+      "unit": "patient_first_cycle"
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "ehr_covariate_missingness_percentages_only",
+      "note": "Table 2 reports Missing percentages for BMI (43%), AFC (50%), and MII grading in non-ICSI cycles (26%), and 2,321 cycles had unrecorded small DoT follicles (MII > DoT follicles).",
+      "source_location": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml :: /article[1]/body[1]/sec[4]/sec[4]/sec[2]/p[2]",
+      "verbatim_anchor": "where the number of follicles on the DoT was at least equal to the number of MII oocytes retrieved (n = 11,819 patients).",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[4]/sec[2]/p[2]"
+      },
+      "unit": "patient_first_cycle"
+    }
+  },
+  "count_evidence": [
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/0/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[4]/sec[1]/p[1]",
+      "group": 1,
+      "derived_from_pct": false,
+      "pattern": "cohort of (19,082) female participants"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/1/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/ee159b477194a20d591ba82e554751f043851785694b5a1a2d2ba0b895cb5dab.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[6]/p[1]",
+      "group": 1,
+      "derived_from_pct": false,
+      "pattern": "patient cohort \\(n\\s*=\\s*(12,724)\\)"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/2/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+      "format": "xlsx",
+      "sheet": "Figure 4a",
+      "cell_range": "G2:I2",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "G2"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/3/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+      "format": "xlsx",
+      "sheet": "Figure 4a",
+      "cell_range": "G2:I2",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "H2"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/4/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+      "format": "xlsx",
+      "sheet": "Figure 4a",
+      "cell_range": "G2:I2",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "I2"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/5/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+      "format": "xlsx",
+      "sheet": "Figure 4a",
+      "cell_range": "G3:I3",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "G3"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/6/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+      "format": "xlsx",
+      "sheet": "Figure 4a",
+      "cell_range": "G3:I3",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "H3"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/7/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+      "format": "xlsx",
+      "sheet": "Figure 4a",
+      "cell_range": "G3:I3",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "I3"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/8/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+      "format": "xlsx",
+      "sheet": "Figure 4a",
+      "cell_range": "G4:I4",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "G4"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/9/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+      "format": "xlsx",
+      "sheet": "Figure 4a",
+      "cell_range": "G4:I4",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "H4"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/10/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+      "format": "xlsx",
+      "sheet": "Figure 4a",
+      "cell_range": "G4:I4",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "I4"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/11/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+      "format": "xlsx",
+      "sheet": "Figure 4a",
+      "cell_range": "G5:I5",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "G5"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/12/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+      "format": "xlsx",
+      "sheet": "Figure 4a",
+      "cell_range": "G5:I5",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "H5"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/13/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+      "format": "xlsx",
+      "sheet": "Figure 4a",
+      "cell_range": "G5:I5",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "I5"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/14/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+      "format": "xlsx",
+      "sheet": "Figure 5c",
+      "cell_range": "D3",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "D3"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/15/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+      "format": "xlsx",
+      "sheet": "Figure 5c",
+      "cell_range": "G3",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "G3"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/16/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+      "format": "xlsx",
+      "sheet": "Figure 5c",
+      "cell_range": "D4",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "D4"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/17/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+      "format": "xlsx",
+      "sheet": "Figure 5c",
+      "cell_range": "G4",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "G4"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/18/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+      "format": "xlsx",
+      "sheet": "Figure 5c",
+      "cell_range": "D5",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "D5"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/19/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+      "format": "xlsx",
+      "sheet": "Figure 5c",
+      "cell_range": "G5",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "G5"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/20/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+      "format": "xlsx",
+      "sheet": "Figure 5c",
+      "cell_range": "D6",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "D6"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/21/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+      "format": "xlsx",
+      "sheet": "Figure 5c",
+      "cell_range": "G6",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "G6"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/22/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+      "format": "xlsx",
+      "sheet": "Figure 5c",
+      "cell_range": "D7",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "D7"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/23/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+      "format": "xlsx",
+      "sheet": "Figure 5c",
+      "cell_range": "G7",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "G7"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/24/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+      "format": "xlsx",
+      "sheet": "Figure 5c",
+      "cell_range": "D8",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "D8"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/25/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+      "format": "xlsx",
+      "sheet": "Figure 5c",
+      "cell_range": "G8",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "G8"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/26/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+      "format": "xlsx",
+      "sheet": "Figure 5c",
+      "cell_range": "D9",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "D9"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/27/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+      "format": "xlsx",
+      "sheet": "Figure 5c",
+      "cell_range": "G9",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "G9"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/28/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+      "format": "xlsx",
+      "sheet": "Figure 5c",
+      "cell_range": "D10",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "D10"
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/29/table_value",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/93c3898c30d68403f12ea8ea204505245ff21aea0948724409ccff4a0f1a2272.xlsx",
+      "format": "xlsx",
+      "sheet": "Figure 5c",
+      "cell_range": "G10",
+      "group": null,
+      "derived_from_pct": false,
+      "cell": "G10"
+    }
+  ]
+}

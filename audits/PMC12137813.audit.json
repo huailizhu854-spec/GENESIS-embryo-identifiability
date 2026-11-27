@@ -1,0 +1,628 @@
+{
+  "paper_id": "10.1038/s41467-025-60205-6",
+  "metadata": {
+    "title": "Efficacy of clindamycin and LACTIN-V for in vitro fertilization patients with vaginal dysbiosis: a randomised double-blind, placebo-controlled multicentre trial",
+    "journal": "Nature Communications",
+    "year": 2025,
+    "species": "human",
+    "primary_claim_direction": "null",
+    "primary_claim_verbatim": "Thus, treatment of AVM did not improve reproductive outcome.",
+    "claim_direction_note": "The main randomized comparison did not improve reproductive outcomes. Raw differences and subgroup microbiota associations do not convert this null treatment claim into a positive claim.",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/front[1]/article-meta[1]/abstract[1]/p[1]",
+      "verbatim_anchor": "Thus, treatment of AVM did not improve reproductive outcome.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/front[1]/article-meta[1]/abstract[1]/p[1]"
+      }
+    },
+    "source_files": [
+      {
+        "path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+        "role": "full_text_jats_xml",
+        "sha256": "7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81"
+      }
+    ],
+    "in_original_methodology_paper": false,
+    "evidence_channel": "body_jats_table_wrap",
+    "doi": "10.1038/s41467-025-60205-6",
+    "pmcid": "PMC12137813",
+    "journal_tier": "Tier 1",
+    "frozen_sampling_species": "human",
+    "frozen_failure_category": "no_verified_numeric_supplement",
+    "frozen_failure_detail": "no_discoverable_numeric_attachment",
+    "recovery_origin": "attachment_gate",
+    "species_verification": {
+      "status": "verified_target_species",
+      "verified_species": "human",
+      "reviewed_cohort": "Table 2 mITT, clindamycin/LACTIN-V, transfer within the specified treatment-to-cycle interval",
+      "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[4]/sec[2]/p[1]",
+      "verbatim_anchor": "female aged 18–42 years old",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[2]/p[1]"
+      }
+    },
+    "body_table_admission": {
+      "endpoint": "live_birth",
+      "unit": "participant",
+      "cohort": "Table 2 mITT, clindamycin/LACTIN-V, transfer within the specified treatment-to-cycle interval",
+      "n_total": 94,
+      "y_success": 37,
+      "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: Table 2, Live birth row, clindamycin/LACTIN-V :: /article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/caption[1]/p[1]",
+      "verbatim_anchor": "Crude and adjusted chance/risk of reproductive outcomes based on modified intention to treat criteria",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/caption[1]/p[1]"
+      },
+      "four_conditions": {
+        "target_endpoint": true,
+        "analysis_unit": true,
+        "same_cohort_integer_numerator": true,
+        "direct_integer_denominator": true
+      },
+      "numerator_evidence": {
+        "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]",
+        "verbatim_anchor": "37 (39%)40% (30–50%)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]"
+        }
+      },
+      "denominator_evidence": {
+        "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]",
+        "verbatim_anchor": "Clindamycin/LACTIN-V (N = 94)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]"
+        }
+      },
+      "cohort_alignment_note": "The top line is the directly printed crude outcome count; the N in the same treatment-column header supplies the participant denominator. Adjusted proportions and ITT safety denominators are kept separate.",
+      "derived_from_pct": false
+    },
+    "audit_scope": {
+      "reviewed_files": [
+        "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml"
+      ],
+      "reviewed_material": "Full cached JATS article, including body tables, text captions, methods, results and data-availability statements.",
+      "not_reviewed": "Linked supplementary attachments and image pixels not embedded as text in this JATS file; no new downloads, relabelling or probes.",
+      "admission_scope": "A directly printed compatible endpoint pair proves body-channel availability; it does not establish completeness of every operator input.",
+      "coding_process": "Single AI-assisted extraction with deterministic source replay; external human adjudication remains pending."
+    }
+  },
+  "checklist_audit": [
+    {
+      "item_id": 1,
+      "item_name": "source_and_version",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[4]/sec[1]/p[1]",
+      "verbatim_anchor": "The current version of the protocol is 11, 2021-04-29.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[1]/p[1]"
+      },
+      "deficiency_note": "文章给出注册号、方案版本日期和正文表；无本文计数提取映射与独立源表版本清单，本次文件哈希为审计生成。"
+    },
+    {
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[4]/sec[3]/p[4]",
+      "verbatim_anchor": "The randomisation number was continuous and unique for each patient",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[3]/p[4]"
+      },
+      "deficiency_note": "患者随机编号和一次参加规则明确；公开正文只有汇总表，不能提供患者-胚胎-移植记录的完整可重放链接。"
+    },
+    {
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[3]",
+      "verbatim_anchor": "59 patients who did not undergo embryo transfer <63 days from randomisation",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[3]"
+      },
+      "deficiency_note": "ITT、mITT、PP与未在规定窗内移植的排除有说明；未公开逐参加者分组排除记录和所有胚胎候选流，不能把排除等同已知失败。"
+    },
+    {
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule",
+      "status": "reported",
+      "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[4]/sec[3]/p[3]",
+      "verbatim_anchor": "the inactive treatment arm (PLPL) consisted of an identically appearing clindamycin placebo and a LACTIN-V placebo.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[3]/p[3]"
+      },
+      "deficiency_note": "三臂治疗和安慰剂规则、AVM qPCR界值及随机方法有描述；本D1仅第一活性臂对双安慰剂，不合并另一活性臂。"
+    },
+    {
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window",
+      "status": "reported",
+      "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[4]/sec[4]/p[1]",
+      "verbatim_anchor": "defined as an ultrasound-proven intrauterine fetal heartbeat at gestational week 7–9.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[4]/p[1]"
+      },
+      "deficiency_note": "主要终点为孕7–9周宫内胎心临床妊娠；活产是次要终点，mITT转移窗口另单列，粗人数与调整概率分开。"
+    },
+    {
+      "item_id": 6,
+      "item_name": "two_stage_margins",
+      "status": "not_applicable",
+      "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[4]/sec[4]/p[1]",
+      "verbatim_anchor": "The primary outcome was clinical pregnancy rate",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[4]/p[1]"
+      },
+      "deficiency_note": "该RCT主要是已移植参加者临床结局，不是A的同一胚胎队列两个未配对发育边缘。不能用临床妊娠与嵌套活产替代胚胎阶段。"
+    },
+    {
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[2]",
+      "verbatim_anchor": "we did not record further data in our database.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[2]"
+      },
+      "deficiency_note": "早期撤出者无后续记录，另有未在mITT窗内移植者；正文未给出已知失败但分组失联集合，未知结局与未移植不并入B。"
+    },
+    {
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]",
+      "verbatim_anchor": "Clindamycin/LACTIN-V (N = 94)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]"
+      },
+      "deficiency_note": "mITT三臂分母和粗结局计数可读；全随机组与mITT不是同分母，也无可用于B的候选容量交叉表。"
+    },
+    {
+      "item_id": 9,
+      "item_name": "batch_and_clustering",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[4]/sec[3]/p[4]",
+      "verbatim_anchor": "in blocks of 15, five of each of the three treatments",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[3]/p[4]"
+      },
+      "deficiency_note": "四中心、分配块和随机编号有说明；正文没有中心×处理×结局整数表。随机三臂不被命名为三个批次。"
+    },
+    {
+      "item_id": 10,
+      "item_name": "source_reconciliation",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table-wrap-foot[1]",
+      "verbatim_anchor": "top line is the crude number of outcome N (%)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table-wrap-foot[1]"
+      },
+      "deficiency_note": "Table 2注明上行粗结局数、下行调整比例；本次内部核对mITT人数与正文，但未取得和核验补充表S1的逐记录源数据。"
+    },
+    {
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[2]/sec[6]/p[1]",
+      "verbatim_anchor": "the total number of AVM positives on the randomisation day was 78% (204/261, 95%CI 73–83%).",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[6]/p[1]"
+      },
+      "deficiency_note": "AVM/CST按时点及部分结局报告；不能由mITT总数与已测样本差额推算未测表型整数，按结局的未知表型交叉数缺失。"
+    },
+    {
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[4]/sec[6]/p[1]",
+      "verbatim_anchor": "All these analyses were performed in STATA version 18 (StataCorp LLC).",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[6]/p[1]"
+      },
+      "deficiency_note": "注册方案、统计模型、分析集划分、软件版本有报告；缺可直接重放本文所有计数与分层分析的执行入口和数据版本。"
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": false,
+      "execution_status": "not_applicable",
+      "reason": "The trial compares reproductive outcomes per transferred participant; nested pregnancy milestones are not the unpaired embryo-development intersection in Operator A.",
+      "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[4]/sec[4]/p[1]",
+      "verbatim_anchor": "The primary outcome was clinical pregnancy rate",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[4]/p[1]"
+      },
+      "unit": "participant",
+      "strata": []
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "execution_status": "not_applicable",
+      "reason": "Withdrawals without further data and transfers outside the mITT window are not known failed outcomes with lost arm identity. No such allocation problem is established.",
+      "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[2]",
+      "verbatim_anchor": "we did not record further data in our database.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[2]"
+      },
+      "endpoint": "clinical_pregnancy_week_7_9",
+      "unit": "participant",
+      "H_unlinked_known_failures": null,
+      "groups": []
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "execution_status": "ready",
+      "reason": "The mITT denominator and crude/adjusted table convention can be reconciled internally. Center-adjusted methods do not supply a center-by-arm integer decomposition.",
+      "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]",
+      "verbatim_anchor": "Clindamycin/LACTIN-V (N = 94)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]"
+      },
+      "batch_variable": "clinical_center_not_cross_tabulated",
+      "batches_and_strata": [],
+      "source_discrepancies": [],
+      "submode_status": {
+        "source_reconciliation": "ready_internal_text_table_only",
+        "batch_decomposition": "applicable_missing_inputs",
+        "leave_one_batch_out": "applicable_missing_inputs"
+      },
+      "reconciliation_records": [
+        {
+          "metric": "Clindamycin/LACTIN-V mITT denominator",
+          "result": "matched",
+          "comparison": "The Results mITT description and Table 2 treatment header directly state 94.",
+          "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[3]",
+          "verbatim_anchor": "94 patients allocated to clindamycin and LACTIN-V",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[3]"
+          },
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]",
+            "verbatim_anchor": "Clindamycin/LACTIN-V (N = 94)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]"
+            }
+          }
+        },
+        {
+          "metric": "Crude outcome count versus adjusted probability",
+          "result": "distinct_estimands_not_a_discrepancy",
+          "comparison": "Only the top-line crude count is transcribed; the second-line modeled probability is not converted to an integer.",
+          "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table-wrap-foot[1]",
+          "verbatim_anchor": "top line is the crude number of outcome N (%)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table-wrap-foot[1]"
+          },
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]",
+            "verbatim_anchor": "37 (39%)40% (30–50%)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]"
+            }
+          }
+        }
+      ],
+      "source_reconciliation_status": "internal_reporting_checked_raw_supplement_not_verified",
+      "reconciliation_scope": {
+        "evidence_channel": "body_jats_table_wrap",
+        "scope": "Body table versus matching article text or explicit table header/footnote; no claim of verification against an unreviewed raw spreadsheet.",
+        "limitations": "Internal JATS text and table only; supplementary S1 and raw participant records were not reviewed."
+      }
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "execution_status": "ready",
+      "reason": "Two directly reported mITT clinical-pregnancy benchmarks are available. This is a synthetic hidden-failure stress test of reported transferred-patient outcomes, not an attribution of original exclusions to failure. The author primary claim is null.",
+      "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[4]/sec[4]/p[1]",
+      "verbatim_anchor": "defined as an ultrasound-proven intrauterine fetal heartbeat at gestational week 7–9.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[4]/p[1]"
+      },
+      "submode": "D1_masking",
+      "D1_arms": [
+        {
+          "group_id": "1",
+          "group_label": "Clindamycin/LACTIN-V (CLLA)",
+          "group_role": "intervention",
+          "group_role_note": "Treatment role is taken from the randomized allocation described in the article.",
+          "n_total": 94,
+          "y_success": 39,
+          "unit": "participant",
+          "endpoint": "clinical_pregnancy_week_7_9",
+          "cohort": "mITT CLLA arm",
+          "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]",
+          "verbatim_anchor": "39 (41%)42% (32–52%)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]"
+          },
+          "derived_from_pct": false,
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]",
+              "verbatim_anchor": "Clindamycin/LACTIN-V (N = 94)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[4]/sec[3]/p[1]",
+              "verbatim_anchor": "The first active treatment arm (CLLA)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[4]/sec[3]/p[1]"
+              }
+            }
+          ]
+        },
+        {
+          "group_id": "0",
+          "group_label": "Placebo/Placebo (PLPL)",
+          "group_role": "control",
+          "group_role_note": "Treatment role is taken from the randomized allocation described in the article.",
+          "n_total": 84,
+          "y_success": 38,
+          "unit": "participant",
+          "endpoint": "clinical_pregnancy_week_7_9",
+          "cohort": "mITT PLPL arm",
+          "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[4]",
+          "verbatim_anchor": "38 (45%)45% (35–56%)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[4]"
+          },
+          "derived_from_pct": false,
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[4]",
+              "verbatim_anchor": "Placebo/Placebo (N = 84)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[4]"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[4]/sec[3]/p[3]",
+              "verbatim_anchor": "the inactive treatment arm (PLPL)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[4]/sec[3]/p[3]"
+              }
+            }
+          ]
+        }
+      ],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "null",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "The author primary claim is null; the fixed CLLA-minus-PLPL contrast is not initially positive. It cannot enter a positive-claim-collapse denominator or numerator."
+      },
+      "benchmark_selection": "First active arm CLLA versus the double-placebo arm for the declared primary endpoint. CLPL is a different active arm and is not pooled or chosen to maximize the difference.",
+      "submode_status": {
+        "D1_masking": "ready_reported_mITT_benchmark",
+        "D2_missing_phenotype": "unavailable_outcome_cross_classified_missingness"
+      }
+    }
+  },
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "not_reported_as_known_failure_pool",
+      "note": "随机编号唯一；未见已知失败且随机臂身份失联池。不能把退出或无移植者放入H。",
+      "unit": "participant",
+      "endpoint": "clinical_pregnancy_week_7_9",
+      "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[4]/sec[3]/p[4]",
+      "verbatim_anchor": "The randomisation number was continuous and unique for each patient",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[3]/p[4]"
+      }
+    },
+    "unknown_outcome": {
+      "count": 3,
+      "status": "early_withdrawal_without_further_record",
+      "note": "仅指随机后24小时内排除且数据库不再记录的患者，不是mITT的已确认失败，也不是所有未知结局的全量计数。",
+      "unit": "participant",
+      "endpoint": "post_randomisation_follow_up",
+      "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[2]",
+      "verbatim_anchor": "we excluded 3 patients within 24 h after randomisation",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[2]"
+      }
+    },
+    "not_transferred": {
+      "count": 59,
+      "status": "not_transferred_within_mITT_time_window",
+      "note": "该数仅指未在mITT规定窗内接受移植者；不能解释为永未移植或known failure，不能换成胚胎数。",
+      "unit": "participant",
+      "endpoint": "transfer_within_mITT_time_window",
+      "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[3]",
+      "verbatim_anchor": "59 patients who did not undergo embryo transfer <63 days from randomisation",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[3]"
+      }
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "not_reported_as_embryo_count",
+      "note": "文本描述无可用移植胚胎会影响入组分析，但未给出同初始胚胎队列的阶段未达数；不从患者排除反推。",
+      "unit": "embryo",
+      "endpoint": "preimplantation_development",
+      "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[4]/sec[4]/p[2]",
+      "verbatim_anchor": "patients needed to fulfil in/exclusion criteria",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[4]/p[2]"
+      }
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "outcome_cross_classification_unavailable",
+      "note": "AVM测量分母及诊断错误有记录，但按阳性/阴性结局分别未测表型数未给出；不以样本差额填入u。",
+      "unit": "participant",
+      "endpoint": "AVM_at_randomisation",
+      "source_location": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml :: /article[1]/body[1]/sec[2]/sec[6]/p[1]",
+      "verbatim_anchor": "the total number of AVM positives on the randomisation day was 78% (204/261, 95%CI 73–83%).",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[6]/p[1]"
+      }
+    }
+  },
+  "human_verification_flags": [
+    "Table2每格上行为粗结局整数、下行为调整概率；不可由摘要42%或调整率反推人数，也不可把ITT安全集分母替换mITT。",
+    "核对早期退出和限定窗内未移植者：二者分别编码unknown_outcome与not_transferred，不属于B的已知失败身份失联池。",
+    "作者主结论null，预设D1的CLLA对PLPL并非正差；不可更换为CLPL或合并臂来制造正向坍塌结果。"
+  ],
+  "count_evidence": [
+    {
+      "field": "/metadata/body_table_admission/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]",
+      "pattern": "N = (\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/metadata/body_table_admission/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]",
+      "pattern": "N = (\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[4]",
+      "pattern": "N = (\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[4]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/missingness_states/unknown_outcome/count",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[2]",
+      "pattern": "excluded (3) patients within 24 h",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/missingness_states/not_transferred/count",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/7ed6f349549241509d35c0db804245a226df2d2b5a2ba45e9ed5f958a659bc81.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[3]",
+      "pattern": "(59) patients who did not undergo embryo transfer",
+      "group": 1,
+      "derived_from_pct": false
+    }
+  ]
+}

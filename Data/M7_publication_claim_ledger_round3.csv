@@ -1,0 +1,14 @@
+claim_id,value,source,interpretation
+evidence_availability_candidates,53,reports/corpus_summary_round3.json#/corpus/candidate_n,Evidence-availability candidates; all have formal audit records in Round 3.
+formal_audits_completed,53,reports/corpus_summary_round3.json#/corpus/formal_completed_n,Unique completed audit JSONs.
+attachment_candidates_pending,0,reports/corpus_summary_round3.json#/corpus/pending_n,No pending audit in the frozen candidate pool.
+external_completed_audits,51,reports/corpus_summary_round3.json#/corpus/external_completed_n,Exclude both methodology-overlap examples.
+checklist_status_records,636,reports/corpus_summary_round3.json#/checklist/item_status_rows,Twelve items per completed audit.
+source_linked_integer_mappings,1941,reports/corpus_summary_round3.json#/source_linked_integer_evidence/mapping_count,"Mappings, not independent observations."
+source_reconciliation_available_or_performed,48,reports/corpus_summary_round3.json#/operators/C_source_comparable_available_or_performed_n,Limited definition-only reviews excluded; distinct from batch decomposition.
+executed_batch_decomposition,2,reports/corpus_summary_round3.json#/operators/C_batch_executed_n,Numerical result present in recomputed solver output.
+confirmed_complete_table_batch_decomposition,1,reports/corpus_summary_round3.json#/operators/C_batch_confirmed_complete_table_n,Executed decomposition with a confirmed complete printed input table; not a claim of human adjudication.
+conditional_batch_decomposition_quality_hold,1,reports/corpus_summary_round3.json#/operators/C_batch_conditional_quality_hold_n,Numerical descriptive decomposition retained with unresolved training-split reporting; excluded from confirmed-input interpretation.
+executed_D1_benchmarks,27,reports/corpus_summary_round3.json#/operators/D1_executed_benchmark_n,Includes nonpositive descriptive contrasts; does not imply positive-claim collapse.
+eligible_positive_claim_D1,2,reports/corpus_summary_round3.json#/operators/D1_eligible_positive_primary_claim_n,Confirmed-in-summary aligned positive claims; a protocol-eligible conditional comparison is held pending denominator adjudication.
+unresolved_registered_records,33,reports/corpus_summary_round3.json#/unresolved_records/registered_record_n,No confirmed-error prevalence follows from this count.

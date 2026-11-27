@@ -1,0 +1,613 @@
+{
+  "PMC13627692": {
+    "reference_key": "PMC13627692",
+    "pmcid": "PMC13627692",
+    "title": "High-throughput functional characterization of enhancers in totipotent-like cells",
+    "authors": [
+      "Yang L",
+      "Peng T",
+      "Zhu Y",
+      "Zhai X",
+      "Huang B",
+      "Zhou H",
+      "Tao D",
+      "Li L",
+      "Zhang T",
+      "Cao Y",
+      "Chen J",
+      "Liang D",
+      "He J",
+      "Zhang M"
+    ],
+    "authors_structured": [
+      {
+        "family": "Yang",
+        "given": "Lingyue"
+      },
+      {
+        "family": "Peng",
+        "given": "Tianran"
+      },
+      {
+        "family": "Zhu",
+        "given": "Yating"
+      },
+      {
+        "family": "Zhai",
+        "given": "Xuzhao"
+      },
+      {
+        "family": "Huang",
+        "given": "Boyan"
+      },
+      {
+        "family": "Zhou",
+        "given": "Hai"
+      },
+      {
+        "family": "Tao",
+        "given": "Dafeng"
+      },
+      {
+        "family": "Li",
+        "given": "Ling"
+      },
+      {
+        "family": "Zhang",
+        "given": "Tao"
+      },
+      {
+        "family": "Cao",
+        "given": "Yunxia"
+      },
+      {
+        "family": "Chen",
+        "given": "Jiekai"
+      },
+      {
+        "family": "Liang",
+        "given": "Dan"
+      },
+      {
+        "family": "He",
+        "given": "Jiangping"
+      },
+      {
+        "family": "Zhang",
+        "given": "Man"
+      }
+    ],
+    "journal": "Nature Communications",
+    "year": 2026,
+    "sampling_year_preserved": 2026,
+    "year_basis": "JATS print/collection date, otherwise first archived publication date",
+    "doi": "10.1038/s41467-026-77311-8",
+    "volume": "17",
+    "page": "10399",
+    "source_path": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml",
+    "source_sha256": "e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead",
+    "source_location": "downloads_full/objects/e3baddae307dcb78aff7a7586b4c62e202a3b2b2ba1ee0db4626d39df9e53ead.xml :: /article/front/article-meta"
+  },
+  "PMC13009206": {
+    "reference_key": "PMC13009206",
+    "pmcid": "PMC13009206",
+    "title": "Optimizing CRISPR precision in mouse embryos via microhomology-mediated end joining-dominant targeting",
+    "authors": [
+      "Lkhagvadorj K",
+      "Okamura E",
+      "Taki T",
+      "Suzuki H",
+      "Kuno A",
+      "Itoh Y",
+      "Mizuno S",
+      "Woltjen K",
+      "Ema M"
+    ],
+    "authors_structured": [
+      {
+        "family": "Lkhagvadorj",
+        "given": "Khanui"
+      },
+      {
+        "family": "Okamura",
+        "given": "Eiichi"
+      },
+      {
+        "family": "Taki",
+        "given": "Taito"
+      },
+      {
+        "family": "Suzuki",
+        "given": "Hayate"
+      },
+      {
+        "family": "Kuno",
+        "given": "Akihiro"
+      },
+      {
+        "family": "Itoh",
+        "given": "Yasushi"
+      },
+      {
+        "family": "Mizuno",
+        "given": "Seiya"
+      },
+      {
+        "family": "Woltjen",
+        "given": "Knut"
+      },
+      {
+        "family": "Ema",
+        "given": "Masatsugu"
+      }
+    ],
+    "journal": "Communications Biology",
+    "year": 2026,
+    "sampling_year_preserved": 2026,
+    "year_basis": "JATS print/collection date, otherwise first archived publication date",
+    "doi": "10.1038/s42003-026-09771-z",
+    "volume": "9",
+    "page": "371",
+    "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+    "source_sha256": "38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464",
+    "source_location": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml :: /article/front/article-meta"
+  },
+  "PMC13153255": {
+    "reference_key": "PMC13153255",
+    "pmcid": "PMC13153255",
+    "title": "Polycomb repressive-deubiquitinase complex safeguards oocyte epigenome and female fertility by restraining Polycomb activity",
+    "authors": [
+      "Kang J",
+      "Liu P",
+      "Ichimura S",
+      "Cook L",
+      "Hu M",
+      "Namekawa SH",
+      "Chen Z"
+    ],
+    "authors_structured": [
+      {
+        "family": "Kang",
+        "given": "Jinwen"
+      },
+      {
+        "family": "Liu",
+        "given": "Peiyao"
+      },
+      {
+        "family": "Ichimura",
+        "given": "Shoko"
+      },
+      {
+        "family": "Cook",
+        "given": "Lauryn"
+      },
+      {
+        "family": "Hu",
+        "given": "Mengwen"
+      },
+      {
+        "family": "Namekawa",
+        "given": "Satoshi H."
+      },
+      {
+        "family": "Chen",
+        "given": "Zhiyuan"
+      }
+    ],
+    "journal": "Nature Communications",
+    "year": 2026,
+    "sampling_year_preserved": 2026,
+    "year_basis": "JATS print/collection date, otherwise first archived publication date",
+    "doi": "10.1038/s41467-026-70845-x",
+    "volume": "17",
+    "page": "4149",
+    "source_path": "downloads_full/objects/b0c3dd6decef1d5f810edff278587642f861f935fd0115638743b8be7a269116.xml",
+    "source_sha256": "b0c3dd6decef1d5f810edff278587642f861f935fd0115638743b8be7a269116",
+    "source_location": "downloads_full/objects/b0c3dd6decef1d5f810edff278587642f861f935fd0115638743b8be7a269116.xml :: /article/front/article-meta"
+  },
+  "PMC13065755": {
+    "reference_key": "PMC13065755",
+    "pmcid": "PMC13065755",
+    "title": "Embryo metabolite analysis and implantation potential prediction using chemiluminescent microfluidic chips with dielectric wetting valves",
+    "authors": [
+      "Tong W",
+      "Shi J",
+      "Yu Z",
+      "Ran B",
+      "Du J",
+      "Wang Z",
+      "Zhong H",
+      "Sun Q",
+      "Xiong F",
+      "Zhu Y",
+      "Chen P",
+      "Chen H"
+    ],
+    "authors_structured": [
+      {
+        "family": "Tong",
+        "given": "Wenqiang"
+      },
+      {
+        "family": "Shi",
+        "given": "Jiaming"
+      },
+      {
+        "family": "Yu",
+        "given": "Zhihang"
+      },
+      {
+        "family": "Ran",
+        "given": "Bin"
+      },
+      {
+        "family": "Du",
+        "given": "Jiaxi"
+      },
+      {
+        "family": "Wang",
+        "given": "Zhicheng"
+      },
+      {
+        "family": "Zhong",
+        "given": "Huixian"
+      },
+      {
+        "family": "Sun",
+        "given": "Qing"
+      },
+      {
+        "family": "Xiong",
+        "given": "Feng"
+      },
+      {
+        "family": "Zhu",
+        "given": "Yonggang"
+      },
+      {
+        "family": "Chen",
+        "given": "Peilin"
+      },
+      {
+        "family": "Chen",
+        "given": "Huaying"
+      }
+    ],
+    "journal": "Nature Communications",
+    "year": 2026,
+    "sampling_year_preserved": 2026,
+    "year_basis": "JATS print/collection date, otherwise first archived publication date",
+    "doi": "10.1038/s41467-026-69999-5",
+    "volume": "17",
+    "page": "3331",
+    "source_path": "downloads_full/objects/920dff401746d8b55234ac4e35c70ecf61e2a338066abcd1367935e164580a49.xml",
+    "source_sha256": "920dff401746d8b55234ac4e35c70ecf61e2a338066abcd1367935e164580a49",
+    "source_location": "downloads_full/objects/920dff401746d8b55234ac4e35c70ecf61e2a338066abcd1367935e164580a49.xml :: /article/front/article-meta"
+  },
+  "PMC13737210": {
+    "reference_key": "PMC13737210",
+    "pmcid": "PMC13737210",
+    "title": "Ex utero 3D culture system illuminates post-implantation development and functions of the mouse yolk sac",
+    "authors": [
+      "Jin S",
+      "Liang Y",
+      "Yu Z",
+      "Yan Y",
+      "Li J",
+      "Du S",
+      "Lv H",
+      "Gao D",
+      "Guo Y",
+      "Liang W",
+      "Peng Z",
+      "Zhao H",
+      "Liu Z",
+      "Yang H",
+      "Xie J"
+    ],
+    "authors_structured": [
+      {
+        "family": "Jin",
+        "given": "Shanshan"
+      },
+      {
+        "family": "Liang",
+        "given": "Yuxiang"
+      },
+      {
+        "family": "Yu",
+        "given": "Zhaowei"
+      },
+      {
+        "family": "Yan",
+        "given": "Yujia"
+      },
+      {
+        "family": "Li",
+        "given": "Jing"
+      },
+      {
+        "family": "Du",
+        "given": "Shaobo"
+      },
+      {
+        "family": "Lv",
+        "given": "Huimin"
+      },
+      {
+        "family": "Gao",
+        "given": "Dongqin"
+      },
+      {
+        "family": "Guo",
+        "given": "Yuqian"
+      },
+      {
+        "family": "Liang",
+        "given": "Wenjing"
+      },
+      {
+        "family": "Peng",
+        "given": "Zhiwei"
+      },
+      {
+        "family": "Zhao",
+        "given": "Hong"
+      },
+      {
+        "family": "Liu",
+        "given": "Zhizhen"
+      },
+      {
+        "family": "Yang",
+        "given": "Hailan"
+      },
+      {
+        "family": "Xie",
+        "given": "Jun"
+      }
+    ],
+    "journal": "Communications Biology",
+    "year": 2026,
+    "sampling_year_preserved": 2026,
+    "year_basis": "JATS print/collection date, otherwise first archived publication date",
+    "doi": "10.1038/s42003-026-10656-4",
+    "volume": "9",
+    "page": "1469",
+    "source_path": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml",
+    "source_sha256": "06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf",
+    "source_location": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml :: /article/front/article-meta"
+  },
+  "PMC11213519": {
+    "reference_key": "PMC11213519",
+    "pmcid": "PMC11213519",
+    "title": "Branching topology of the human embryo transcriptome revealed by Entropy Sort Feature Weighting",
+    "authors": [
+      "Radley A",
+      "Boeing S",
+      "Smith A"
+    ],
+    "authors_structured": [
+      {
+        "family": "Radley",
+        "given": "Arthur"
+      },
+      {
+        "family": "Boeing",
+        "given": "Stefan"
+      },
+      {
+        "family": "Smith",
+        "given": "Austin"
+      }
+    ],
+    "journal": "Development (Cambridge, England)",
+    "year": 2024,
+    "sampling_year_preserved": 2024,
+    "year_basis": "JATS print/collection date, otherwise first archived publication date",
+    "doi": "10.1242/dev.202832",
+    "volume": "151",
+    "page": "dev202832",
+    "source_path": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml",
+    "source_sha256": "cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98",
+    "source_location": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml :: /article/front/article-meta"
+  },
+  "PMC12828018": {
+    "reference_key": "PMC12828018",
+    "pmcid": "PMC12828018",
+    "title": "Crosstalk between H3K4me3 and oxidative stress is a potential target for the improvement of ART-derived embryos",
+    "authors": [
+      "Zhang C",
+      "Tian H",
+      "Yin X",
+      "Dong X",
+      "Wang N",
+      "Zhang Y",
+      "Wang J",
+      "Song J",
+      "Li C",
+      "Chen ZJ",
+      "Liu B",
+      "Wu K"
+    ],
+    "authors_structured": [
+      {
+        "family": "Zhang",
+        "given": "Chuanxin"
+      },
+      {
+        "family": "Tian",
+        "given": "Hao"
+      },
+      {
+        "family": "Yin",
+        "given": "Xiaoyu"
+      },
+      {
+        "family": "Dong",
+        "given": "Xueqi"
+      },
+      {
+        "family": "Wang",
+        "given": "Ning"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yiwen"
+      },
+      {
+        "family": "Wang",
+        "given": "Jiawei"
+      },
+      {
+        "family": "Song",
+        "given": "Jinzhu"
+      },
+      {
+        "family": "Li",
+        "given": "Cheng"
+      },
+      {
+        "family": "Chen",
+        "given": "Zi-Jiang"
+      },
+      {
+        "family": "Liu",
+        "given": "Boyang"
+      },
+      {
+        "family": "Wu",
+        "given": "Keliang"
+      }
+    ],
+    "journal": "Nature Communications",
+    "year": 2026,
+    "sampling_year_preserved": 2025,
+    "year_basis": "JATS print/collection date, otherwise first archived publication date",
+    "doi": "10.1038/s41467-025-67560-4",
+    "volume": "17",
+    "page": "852",
+    "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+    "source_sha256": "7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac",
+    "source_location": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml :: /article/front/article-meta"
+  },
+  "PMC12687725": {
+    "reference_key": "PMC12687725",
+    "pmcid": "PMC12687725",
+    "title": "Preventing CpG hypermethylation in oocytes safeguards mouse development",
+    "authors": [
+      "Kawamura YK",
+      "Ozonov EA",
+      "Papasaikas P",
+      "Kondo T",
+      "Nguyen NV",
+      "Stadler MB",
+      "Smallwood SA",
+      "Koseki H",
+      "Peters AH"
+    ],
+    "authors_structured": [
+      {
+        "family": "Kawamura",
+        "given": "Yumiko K."
+      },
+      {
+        "family": "Ozonov",
+        "given": "Evgeniy A."
+      },
+      {
+        "family": "Papasaikas",
+        "given": "Panagiotis"
+      },
+      {
+        "family": "Kondo",
+        "given": "Takashi"
+      },
+      {
+        "family": "Nguyen",
+        "given": "Nhuong V."
+      },
+      {
+        "family": "Stadler",
+        "given": "Michael B."
+      },
+      {
+        "family": "Smallwood",
+        "given": "Sebastien A."
+      },
+      {
+        "family": "Koseki",
+        "given": "Haruhiko"
+      },
+      {
+        "family": "Peters",
+        "given": "Antoine H.F.M."
+      }
+    ],
+    "journal": "Developmental Cell",
+    "year": 2025,
+    "sampling_year_preserved": 2025,
+    "year_basis": "JATS print/collection date, otherwise first archived publication date",
+    "doi": "10.1016/j.devcel.2025.08.005",
+    "volume": "60",
+    "page": "3285–3303.e9",
+    "source_path": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml",
+    "source_sha256": "aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143",
+    "source_location": "downloads_full/objects/aae6e9d4c035b0b9fdde563ffc7ccd39eb69eb524b195fe3ad2bf6d94fa29143.xml :: /article/front/article-meta"
+  },
+  "PMC11906357": {
+    "reference_key": "PMC11906357",
+    "pmcid": "PMC11906357",
+    "title": "Coupling of cell shape, matrix and tissue dynamics ensures embryonic patterning robustness",
+    "authors": [
+      "Moghe P",
+      "Belousov R",
+      "Ichikawa T",
+      "Iwatani C",
+      "Tsukiyama T",
+      "Erzberger A",
+      "Hiiragi T"
+    ],
+    "authors_structured": [
+      {
+        "family": "Moghe",
+        "given": "Prachiti"
+      },
+      {
+        "family": "Belousov",
+        "given": "Roman"
+      },
+      {
+        "family": "Ichikawa",
+        "given": "Takafumi"
+      },
+      {
+        "family": "Iwatani",
+        "given": "Chizuru"
+      },
+      {
+        "family": "Tsukiyama",
+        "given": "Tomoyuki"
+      },
+      {
+        "family": "Erzberger",
+        "given": "Anna"
+      },
+      {
+        "family": "Hiiragi",
+        "given": "Takashi"
+      }
+    ],
+    "journal": "Nature Cell Biology",
+    "year": 2025,
+    "sampling_year_preserved": 2025,
+    "year_basis": "JATS print/collection date, otherwise first archived publication date",
+    "doi": "10.1038/s41556-025-01618-9",
+    "volume": "27",
+    "page": "408–423",
+    "source_path": "downloads_full/objects/f9d70d7d47a2f57509f329cfe1ebd5e47816d4f08ed52142253c31af69fa83e4.xml",
+    "source_sha256": "f9d70d7d47a2f57509f329cfe1ebd5e47816d4f08ed52142253c31af69fa83e4",
+    "source_location": "downloads_full/objects/f9d70d7d47a2f57509f329cfe1ebd5e47816d4f08ed52142253c31af69fa83e4.xml :: /article/front/article-meta"
+  }
+}

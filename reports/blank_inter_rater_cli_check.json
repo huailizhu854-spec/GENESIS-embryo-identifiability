@@ -1,0 +1,1082 @@
+{
+  "analysis_status": "awaiting_human_coding_no_complete_pairs",
+  "bootstrap_reps": 4000,
+  "confidence_level": 0.95,
+  "items": [
+    {
+      "coding_domain": "checklist",
+      "confidence_intervals": {
+        "agreement": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        },
+        "cohen_kappa": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        },
+        "gwet_ac1": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        }
+      },
+      "fixed_categories": [
+        "reported",
+        "partly_reported",
+        "unreported",
+        "not_applicable"
+      ],
+      "item_id": "checklist_01",
+      "item_name": "source_and_version",
+      "n_blank_coder_A": 12,
+      "n_blank_coder_B": 12,
+      "n_complete_paper_pairs": 0,
+      "n_pairs_excluded_missing": 12,
+      "n_paper_clusters": 12,
+      "point_estimates": {
+        "K_fixed": 4,
+        "agreement": null,
+        "cohen_kappa": null,
+        "exact": {
+          "agreement": null,
+          "cohen_kappa": null,
+          "gwet_ac1": null
+        },
+        "gwet_ac1": null,
+        "n_agree": 0,
+        "n_pairs": 0,
+        "undefined_reason": "no_complete_pairs"
+      }
+    },
+    {
+      "coding_domain": "checklist",
+      "confidence_intervals": {
+        "agreement": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        },
+        "cohen_kappa": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        },
+        "gwet_ac1": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        }
+      },
+      "fixed_categories": [
+        "reported",
+        "partly_reported",
+        "unreported",
+        "not_applicable"
+      ],
+      "item_id": "checklist_02",
+      "item_name": "analysis_unit_and_linkage",
+      "n_blank_coder_A": 12,
+      "n_blank_coder_B": 12,
+      "n_complete_paper_pairs": 0,
+      "n_pairs_excluded_missing": 12,
+      "n_paper_clusters": 12,
+      "point_estimates": {
+        "K_fixed": 4,
+        "agreement": null,
+        "cohen_kappa": null,
+        "exact": {
+          "agreement": null,
+          "cohen_kappa": null,
+          "gwet_ac1": null
+        },
+        "gwet_ac1": null,
+        "n_agree": 0,
+        "n_pairs": 0,
+        "undefined_reason": "no_complete_pairs"
+      }
+    },
+    {
+      "coding_domain": "checklist",
+      "confidence_intervals": {
+        "agreement": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        },
+        "cohen_kappa": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        },
+        "gwet_ac1": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        }
+      },
+      "fixed_categories": [
+        "reported",
+        "partly_reported",
+        "unreported",
+        "not_applicable"
+      ],
+      "item_id": "checklist_03",
+      "item_name": "cohort_and_candidate_flow",
+      "n_blank_coder_A": 12,
+      "n_blank_coder_B": 12,
+      "n_complete_paper_pairs": 0,
+      "n_pairs_excluded_missing": 12,
+      "n_paper_clusters": 12,
+      "point_estimates": {
+        "K_fixed": 4,
+        "agreement": null,
+        "cohen_kappa": null,
+        "exact": {
+          "agreement": null,
+          "cohen_kappa": null,
+          "gwet_ac1": null
+        },
+        "gwet_ac1": null,
+        "n_agree": 0,
+        "n_pairs": 0,
+        "undefined_reason": "no_complete_pairs"
+      }
+    },
+    {
+      "coding_domain": "checklist",
+      "confidence_intervals": {
+        "agreement": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        },
+        "cohen_kappa": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        },
+        "gwet_ac1": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        }
+      },
+      "fixed_categories": [
+        "reported",
+        "partly_reported",
+        "unreported",
+        "not_applicable"
+      ],
+      "item_id": "checklist_04",
+      "item_name": "group_and_phenotype_rule",
+      "n_blank_coder_A": 12,
+      "n_blank_coder_B": 12,
+      "n_complete_paper_pairs": 0,
+      "n_pairs_excluded_missing": 12,
+      "n_paper_clusters": 12,
+      "point_estimates": {
+        "K_fixed": 4,
+        "agreement": null,
+        "cohen_kappa": null,
+        "exact": {
+          "agreement": null,
+          "cohen_kappa": null,
+          "gwet_ac1": null
+        },
+        "gwet_ac1": null,
+        "n_agree": 0,
+        "n_pairs": 0,
+        "undefined_reason": "no_complete_pairs"
+      }
+    },
+    {
+      "coding_domain": "checklist",
+      "confidence_intervals": {
+        "agreement": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        },
+        "cohen_kappa": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        },
+        "gwet_ac1": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        }
+      },
+      "fixed_categories": [
+        "reported",
+        "partly_reported",
+        "unreported",
+        "not_applicable"
+      ],
+      "item_id": "checklist_05",
+      "item_name": "endpoint_and_observation_window",
+      "n_blank_coder_A": 12,
+      "n_blank_coder_B": 12,
+      "n_complete_paper_pairs": 0,
+      "n_pairs_excluded_missing": 12,
+      "n_paper_clusters": 12,
+      "point_estimates": {
+        "K_fixed": 4,
+        "agreement": null,
+        "cohen_kappa": null,
+        "exact": {
+          "agreement": null,
+          "cohen_kappa": null,
+          "gwet_ac1": null
+        },
+        "gwet_ac1": null,
+        "n_agree": 0,
+        "n_pairs": 0,
+        "undefined_reason": "no_complete_pairs"
+      }
+    },
+    {
+      "coding_domain": "checklist",
+      "confidence_intervals": {
+        "agreement": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        },
+        "cohen_kappa": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        },
+        "gwet_ac1": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        }
+      },
+      "fixed_categories": [
+        "reported",
+        "partly_reported",
+        "unreported",
+        "not_applicable"
+      ],
+      "item_id": "checklist_06",
+      "item_name": "two_stage_margins",
+      "n_blank_coder_A": 12,
+      "n_blank_coder_B": 12,
+      "n_complete_paper_pairs": 0,
+      "n_pairs_excluded_missing": 12,
+      "n_paper_clusters": 12,
+      "point_estimates": {
+        "K_fixed": 4,
+        "agreement": null,
+        "cohen_kappa": null,
+        "exact": {
+          "agreement": null,
+          "cohen_kappa": null,
+          "gwet_ac1": null
+        },
+        "gwet_ac1": null,
+        "n_agree": 0,
+        "n_pairs": 0,
+        "undefined_reason": "no_complete_pairs"
+      }
+    },
+    {
+      "coding_domain": "checklist",
+      "confidence_intervals": {
+        "agreement": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        },
+        "cohen_kappa": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        },
+        "gwet_ac1": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        }
+      },
+      "fixed_categories": [
+        "reported",
+        "partly_reported",
+        "unreported",
+        "not_applicable"
+      ],
+      "item_id": "checklist_07",
+      "item_name": "linked_and_unlinked_outcomes",
+      "n_blank_coder_A": 12,
+      "n_blank_coder_B": 12,
+      "n_complete_paper_pairs": 0,
+      "n_pairs_excluded_missing": 12,
+      "n_paper_clusters": 12,
+      "point_estimates": {
+        "K_fixed": 4,
+        "agreement": null,
+        "cohen_kappa": null,
+        "exact": {
+          "agreement": null,
+          "cohen_kappa": null,
+          "gwet_ac1": null
+        },
+        "gwet_ac1": null,
+        "n_agree": 0,
+        "n_pairs": 0,
+        "undefined_reason": "no_complete_pairs"
+      }
+    },
+    {
+      "coding_domain": "checklist",
+      "confidence_intervals": {
+        "agreement": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        },
+        "cohen_kappa": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        },
+        "gwet_ac1": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        }
+      },
+      "fixed_categories": [
+        "reported",
+        "partly_reported",
+        "unreported",
+        "not_applicable"
+      ],
+      "item_id": "checklist_08",
+      "item_name": "capacities_and_group_totals",
+      "n_blank_coder_A": 12,
+      "n_blank_coder_B": 12,
+      "n_complete_paper_pairs": 0,
+      "n_pairs_excluded_missing": 12,
+      "n_paper_clusters": 12,
+      "point_estimates": {
+        "K_fixed": 4,
+        "agreement": null,
+        "cohen_kappa": null,
+        "exact": {
+          "agreement": null,
+          "cohen_kappa": null,
+          "gwet_ac1": null
+        },
+        "gwet_ac1": null,
+        "n_agree": 0,
+        "n_pairs": 0,
+        "undefined_reason": "no_complete_pairs"
+      }
+    },
+    {
+      "coding_domain": "checklist",
+      "confidence_intervals": {
+        "agreement": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        },
+        "cohen_kappa": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        },
+        "gwet_ac1": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        }
+      },
+      "fixed_categories": [
+        "reported",
+        "partly_reported",
+        "unreported",
+        "not_applicable"
+      ],
+      "item_id": "checklist_09",
+      "item_name": "batch_and_clustering",
+      "n_blank_coder_A": 12,
+      "n_blank_coder_B": 12,
+      "n_complete_paper_pairs": 0,
+      "n_pairs_excluded_missing": 12,
+      "n_paper_clusters": 12,
+      "point_estimates": {
+        "K_fixed": 4,
+        "agreement": null,
+        "cohen_kappa": null,
+        "exact": {
+          "agreement": null,
+          "cohen_kappa": null,
+          "gwet_ac1": null
+        },
+        "gwet_ac1": null,
+        "n_agree": 0,
+        "n_pairs": 0,
+        "undefined_reason": "no_complete_pairs"
+      }
+    },
+    {
+      "coding_domain": "checklist",
+      "confidence_intervals": {
+        "agreement": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        },
+        "cohen_kappa": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        },
+        "gwet_ac1": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        }
+      },
+      "fixed_categories": [
+        "reported",
+        "partly_reported",
+        "unreported",
+        "not_applicable"
+      ],
+      "item_id": "checklist_10",
+      "item_name": "source_reconciliation",
+      "n_blank_coder_A": 12,
+      "n_blank_coder_B": 12,
+      "n_complete_paper_pairs": 0,
+      "n_pairs_excluded_missing": 12,
+      "n_paper_clusters": 12,
+      "point_estimates": {
+        "K_fixed": 4,
+        "agreement": null,
+        "cohen_kappa": null,
+        "exact": {
+          "agreement": null,
+          "cohen_kappa": null,
+          "gwet_ac1": null
+        },
+        "gwet_ac1": null,
+        "n_agree": 0,
+        "n_pairs": 0,
+        "undefined_reason": "no_complete_pairs"
+      }
+    },
+    {
+      "coding_domain": "checklist",
+      "confidence_intervals": {
+        "agreement": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        },
+        "cohen_kappa": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        },
+        "gwet_ac1": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        }
+      },
+      "fixed_categories": [
+        "reported",
+        "partly_reported",
+        "unreported",
+        "not_applicable"
+      ],
+      "item_id": "checklist_11",
+      "item_name": "outcome_by_phenotype_missingness",
+      "n_blank_coder_A": 12,
+      "n_blank_coder_B": 12,
+      "n_complete_paper_pairs": 0,
+      "n_pairs_excluded_missing": 12,
+      "n_paper_clusters": 12,
+      "point_estimates": {
+        "K_fixed": 4,
+        "agreement": null,
+        "cohen_kappa": null,
+        "exact": {
+          "agreement": null,
+          "cohen_kappa": null,
+          "gwet_ac1": null
+        },
+        "gwet_ac1": null,
+        "n_agree": 0,
+        "n_pairs": 0,
+        "undefined_reason": "no_complete_pairs"
+      }
+    },
+    {
+      "coding_domain": "checklist",
+      "confidence_intervals": {
+        "agreement": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        },
+        "cohen_kappa": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        },
+        "gwet_ac1": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        }
+      },
+      "fixed_categories": [
+        "reported",
+        "partly_reported",
+        "unreported",
+        "not_applicable"
+      ],
+      "item_id": "checklist_12",
+      "item_name": "reproducible_audit_specification",
+      "n_blank_coder_A": 12,
+      "n_blank_coder_B": 12,
+      "n_complete_paper_pairs": 0,
+      "n_pairs_excluded_missing": 12,
+      "n_paper_clusters": 12,
+      "point_estimates": {
+        "K_fixed": 4,
+        "agreement": null,
+        "cohen_kappa": null,
+        "exact": {
+          "agreement": null,
+          "cohen_kappa": null,
+          "gwet_ac1": null
+        },
+        "gwet_ac1": null,
+        "n_agree": 0,
+        "n_pairs": 0,
+        "undefined_reason": "no_complete_pairs"
+      }
+    },
+    {
+      "coding_domain": "operator_applicability",
+      "confidence_intervals": {
+        "agreement": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        },
+        "cohen_kappa": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        },
+        "gwet_ac1": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        }
+      },
+      "fixed_categories": [
+        "applicable",
+        "not_applicable",
+        "undetermined"
+      ],
+      "item_id": "operator_A_applicability",
+      "item_name": "operator_A_applicability",
+      "n_blank_coder_A": 12,
+      "n_blank_coder_B": 12,
+      "n_complete_paper_pairs": 0,
+      "n_pairs_excluded_missing": 12,
+      "n_paper_clusters": 12,
+      "point_estimates": {
+        "K_fixed": 3,
+        "agreement": null,
+        "cohen_kappa": null,
+        "exact": {
+          "agreement": null,
+          "cohen_kappa": null,
+          "gwet_ac1": null
+        },
+        "gwet_ac1": null,
+        "n_agree": 0,
+        "n_pairs": 0,
+        "undefined_reason": "no_complete_pairs"
+      }
+    },
+    {
+      "coding_domain": "operator_applicability",
+      "confidence_intervals": {
+        "agreement": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        },
+        "cohen_kappa": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        },
+        "gwet_ac1": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        }
+      },
+      "fixed_categories": [
+        "applicable",
+        "not_applicable",
+        "undetermined"
+      ],
+      "item_id": "operator_B_applicability",
+      "item_name": "operator_B_applicability",
+      "n_blank_coder_A": 12,
+      "n_blank_coder_B": 12,
+      "n_complete_paper_pairs": 0,
+      "n_pairs_excluded_missing": 12,
+      "n_paper_clusters": 12,
+      "point_estimates": {
+        "K_fixed": 3,
+        "agreement": null,
+        "cohen_kappa": null,
+        "exact": {
+          "agreement": null,
+          "cohen_kappa": null,
+          "gwet_ac1": null
+        },
+        "gwet_ac1": null,
+        "n_agree": 0,
+        "n_pairs": 0,
+        "undefined_reason": "no_complete_pairs"
+      }
+    },
+    {
+      "coding_domain": "operator_applicability",
+      "confidence_intervals": {
+        "agreement": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        },
+        "cohen_kappa": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        },
+        "gwet_ac1": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        }
+      },
+      "fixed_categories": [
+        "applicable",
+        "not_applicable",
+        "undetermined"
+      ],
+      "item_id": "operator_C_applicability",
+      "item_name": "operator_C_applicability",
+      "n_blank_coder_A": 12,
+      "n_blank_coder_B": 12,
+      "n_complete_paper_pairs": 0,
+      "n_pairs_excluded_missing": 12,
+      "n_paper_clusters": 12,
+      "point_estimates": {
+        "K_fixed": 3,
+        "agreement": null,
+        "cohen_kappa": null,
+        "exact": {
+          "agreement": null,
+          "cohen_kappa": null,
+          "gwet_ac1": null
+        },
+        "gwet_ac1": null,
+        "n_agree": 0,
+        "n_pairs": 0,
+        "undefined_reason": "no_complete_pairs"
+      }
+    },
+    {
+      "coding_domain": "operator_applicability",
+      "confidence_intervals": {
+        "agreement": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        },
+        "cohen_kappa": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        },
+        "gwet_ac1": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        }
+      },
+      "fixed_categories": [
+        "applicable",
+        "not_applicable",
+        "undetermined"
+      ],
+      "item_id": "operator_D_applicability",
+      "item_name": "operator_D_applicability",
+      "n_blank_coder_A": 12,
+      "n_blank_coder_B": 12,
+      "n_complete_paper_pairs": 0,
+      "n_pairs_excluded_missing": 12,
+      "n_paper_clusters": 12,
+      "point_estimates": {
+        "K_fixed": 3,
+        "agreement": null,
+        "cohen_kappa": null,
+        "exact": {
+          "agreement": null,
+          "cohen_kappa": null,
+          "gwet_ac1": null
+        },
+        "gwet_ac1": null,
+        "n_agree": 0,
+        "n_pairs": 0,
+        "undefined_reason": "no_complete_pairs"
+      }
+    },
+    {
+      "coding_domain": "operator_C_submode",
+      "confidence_intervals": {
+        "agreement": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        },
+        "cohen_kappa": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        },
+        "gwet_ac1": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        }
+      },
+      "fixed_categories": [
+        "ready",
+        "applicable_missing_inputs",
+        "not_applicable"
+      ],
+      "item_id": "operator_C_source_reconciliation",
+      "item_name": "operator_C_source_reconciliation",
+      "n_blank_coder_A": 12,
+      "n_blank_coder_B": 12,
+      "n_complete_paper_pairs": 0,
+      "n_pairs_excluded_missing": 12,
+      "n_paper_clusters": 12,
+      "point_estimates": {
+        "K_fixed": 3,
+        "agreement": null,
+        "cohen_kappa": null,
+        "exact": {
+          "agreement": null,
+          "cohen_kappa": null,
+          "gwet_ac1": null
+        },
+        "gwet_ac1": null,
+        "n_agree": 0,
+        "n_pairs": 0,
+        "undefined_reason": "no_complete_pairs"
+      }
+    },
+    {
+      "coding_domain": "operator_C_submode",
+      "confidence_intervals": {
+        "agreement": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        },
+        "cohen_kappa": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        },
+        "gwet_ac1": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        }
+      },
+      "fixed_categories": [
+        "ready",
+        "applicable_missing_inputs",
+        "not_applicable"
+      ],
+      "item_id": "operator_C_batch_decomposition",
+      "item_name": "operator_C_batch_decomposition",
+      "n_blank_coder_A": 12,
+      "n_blank_coder_B": 12,
+      "n_complete_paper_pairs": 0,
+      "n_pairs_excluded_missing": 12,
+      "n_paper_clusters": 12,
+      "point_estimates": {
+        "K_fixed": 3,
+        "agreement": null,
+        "cohen_kappa": null,
+        "exact": {
+          "agreement": null,
+          "cohen_kappa": null,
+          "gwet_ac1": null
+        },
+        "gwet_ac1": null,
+        "n_agree": 0,
+        "n_pairs": 0,
+        "undefined_reason": "no_complete_pairs"
+      }
+    },
+    {
+      "coding_domain": "D1_eligibility",
+      "confidence_intervals": {
+        "agreement": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        },
+        "cohen_kappa": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        },
+        "gwet_ac1": {
+          "bootstrap_estimates_conditioned_on_being_defined": false,
+          "interval": null,
+          "invalid_resamples": null,
+          "level": 0.95,
+          "status": "point_estimate_undefined",
+          "valid_resamples": 0
+        }
+      },
+      "fixed_categories": [
+        "eligible",
+        "ineligible",
+        "undetermined"
+      ],
+      "item_id": "D1_positive_claim_eligibility",
+      "item_name": "D1_positive_claim_eligibility",
+      "n_blank_coder_A": 12,
+      "n_blank_coder_B": 12,
+      "n_complete_paper_pairs": 0,
+      "n_pairs_excluded_missing": 12,
+      "n_paper_clusters": 12,
+      "point_estimates": {
+        "K_fixed": 3,
+        "agreement": null,
+        "cohen_kappa": null,
+        "exact": {
+          "agreement": null,
+          "cohen_kappa": null,
+          "gwet_ac1": null
+        },
+        "gwet_ac1": null,
+        "n_agree": 0,
+        "n_pairs": 0,
+        "undefined_reason": "no_complete_pairs"
+      }
+    }
+  ],
+  "limitations": [
+    "Only12 papers are planned. Sparse categories, singleton sampling strata and undefined bootstrap kappas limit precision.",
+    "The unstratified paper-cluster bootstrap describes the reviewed sample; it is not a finite-population design-based confidence interval for the disproportionate stratified sampling scheme.",
+    "Nominal codes have no assumed ordering. No cross-item pooled kappa is calculated.",
+    "AI coding, operator solver outputs and source-discrepancy adjudication are not inputs. Human independent completion is an external procedural requirement."
+  ],
+  "method": {
+    "agreement": "Observed nominal exact agreement among paired nonblank responses.",
+    "categories": "Fixed full nominal category set, including not_applicable; unused categories remain in K.",
+    "cohen_kappa": "(Po - sum_k p_Ak p_Bk) / (1 - sum_k p_Ak p_Bk).",
+    "gwet_ac1": "(Po - Pe_AC1) / (1 - Pe_AC1), Pe_AC1 = sum_k pbar_k(1-pbar_k)/(K-1), pbar=(p_A+p_B)/2.",
+    "intervals": "Two-sided percentile paper-cluster bootstrap, type-7 quantiles. Whole-paper draws shared across items. Undefined resamples are disclosed; no CI when fewer than half are defined or the bootstrap has no variation.",
+    "missingness": "Empty status is a missing code, not not_applicable; omit only incomplete pairs within an item.",
+    "sampling_scope": "Unweighted descriptive agreement within the stratified double-coded sample; not a weighted population estimate across all51 external papers."
+  },
+  "n_items": 19,
+  "n_papers": 12,
+  "paper_cluster_seed": 20261126
+}

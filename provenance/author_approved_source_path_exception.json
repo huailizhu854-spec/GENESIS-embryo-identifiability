@@ -1,0 +1,893 @@
+{
+  "authorization_id": "GENESIS_R3_AUTHOR_PATH_EXCEPTION_2026-11-27",
+  "status": "author_approved",
+  "author_decision_date": "2026-11-27",
+  "decision_source": "Explicit author instruction in this conversation",
+  "scope": "official_original_xlsx_internal_metadata_only",
+  "author_decision_verbatim": "对 36 份已核验、SHA-256 固定的官方原件 XLSX 内部的作者电脑绝对路径元数据（53 处，分布在 39 个内部 XML 组件；冻结原件 21 份、独立补抓原件 15 份）设置明确例外，完整正式包照常签发；项目生成文件仍须零路径残留。",
+  "previous_conflict_report_sha256": "382668991b9bb05618705a6058c84c4f30f4e89c03cd9802fa693e800dbda02a",
+  "project_generated_files_zero_residue_required": true,
+  "new_sources_or_other_members_exempted": false,
+  "original_bytes_must_remain_unchanged": true,
+  "files": [
+    {
+      "path": "downloads_full/objects/017d44da7c5add3a1d5684b878d0a13e3a364d7f38891a66274748342745d601.xlsx",
+      "origin": "frozen_source",
+      "bytes": 50315,
+      "sha256": "017d44da7c5add3a1d5684b878d0a13e3a364d7f38891a66274748342745d601",
+      "components": [
+        {
+          "xml_member": "xl/workbook.xml",
+          "xml_sha256": "7254bf378eb6a3c235cd439067127b446e3c4cf784a9ea24251c09cb5fa1fbcb",
+          "attribute_count": 1,
+          "attributes": [
+            {
+              "element_ordinal": 6,
+              "element_tag": "{http://schemas.microsoft.com/office/spreadsheetml/2010/11/ac}absPath",
+              "attribute_name": "url",
+              "value_sha256": "d6017e2046bf39016d7276fdb228e5a8116fc943efcca9c47104f42c22ebb959"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "downloads_full/objects/177688ffd9179f8d3f8289f7bd8148c3aba0f3368b20cfb560f8e02c7c588c73.xlsx",
+      "origin": "frozen_source",
+      "bytes": 22433,
+      "sha256": "177688ffd9179f8d3f8289f7bd8148c3aba0f3368b20cfb560f8e02c7c588c73",
+      "components": [
+        {
+          "xml_member": "xl/workbook.xml",
+          "xml_sha256": "dc62e77f9242b510b39b856f2ecd64b73074af224ec68a057f2fa03269fdfd61",
+          "attribute_count": 1,
+          "attributes": [
+            {
+              "element_ordinal": 6,
+              "element_tag": "{http://schemas.microsoft.com/office/spreadsheetml/2010/11/ac}absPath",
+              "attribute_name": "url",
+              "value_sha256": "bc5a1a6c2bf374073d090a2b7715fe7adb6feb4a6af813f44e23c8d7fc328f58"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "downloads_full/objects/1dee32aa2c4145454b1b73fb4dc10bc46abf83ba4e4a3be068ddc4403a2c8156.xlsx",
+      "origin": "frozen_source",
+      "bytes": 219393,
+      "sha256": "1dee32aa2c4145454b1b73fb4dc10bc46abf83ba4e4a3be068ddc4403a2c8156",
+      "components": [
+        {
+          "xml_member": "xl/workbook.xml",
+          "xml_sha256": "6c79fab1d510592ecdccf532833320b6d808604b94486fd07d6abbde3598530e",
+          "attribute_count": 1,
+          "attributes": [
+            {
+              "element_ordinal": 6,
+              "element_tag": "{http://schemas.microsoft.com/office/spreadsheetml/2010/11/ac}absPath",
+              "attribute_name": "url",
+              "value_sha256": "611d51724f7a17c953301f6d7251ce673d18a70115dd30520089ac71484795d6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "downloads_full/objects/2d68a85397347181bf3189acf800c50af2ea029ff364eed490bb45ea741c4499.xlsx",
+      "origin": "frozen_source",
+      "bytes": 14152,
+      "sha256": "2d68a85397347181bf3189acf800c50af2ea029ff364eed490bb45ea741c4499",
+      "components": [
+        {
+          "xml_member": "xl/workbook.xml",
+          "xml_sha256": "3233868ac60973302dc532ac8705b0bd971331cf241d01b6e0c6c9027bbf74bc",
+          "attribute_count": 1,
+          "attributes": [
+            {
+              "element_ordinal": 6,
+              "element_tag": "{http://schemas.microsoft.com/office/spreadsheetml/2010/11/ac}absPath",
+              "attribute_name": "url",
+              "value_sha256": "d016aa1ec660383778aa3ab45ff5ab733ec6bc35779e0a25b1cf87db0891d02c"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "downloads_full/objects/2f4d9fc82da94a5b37b950d30f6f748bded67f80b1377f552f525a184cc6f827.xlsx",
+      "origin": "frozen_source",
+      "bytes": 74952,
+      "sha256": "2f4d9fc82da94a5b37b950d30f6f748bded67f80b1377f552f525a184cc6f827",
+      "components": [
+        {
+          "xml_member": "xl/workbook.xml",
+          "xml_sha256": "8786d5f126b2a1a02919c144889760d62cf68130f8b2c03e0671087e85d3d8c6",
+          "attribute_count": 1,
+          "attributes": [
+            {
+              "element_ordinal": 6,
+              "element_tag": "{http://schemas.microsoft.com/office/spreadsheetml/2010/11/ac}absPath",
+              "attribute_name": "url",
+              "value_sha256": "d9ac93c33b3a628980a0978f410c259ac0d19e7cc09ffd66eb16ef531e5a7eff"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "downloads_full/objects/44ece6df1b2f6b2dbc33de38879ddc440e94c6ce9e632c706f43f42ce5b599a1.xlsx",
+      "origin": "frozen_source",
+      "bytes": 20076186,
+      "sha256": "44ece6df1b2f6b2dbc33de38879ddc440e94c6ce9e632c706f43f42ce5b599a1",
+      "components": [
+        {
+          "xml_member": "xl/workbook.xml",
+          "xml_sha256": "3bd6ba7d6f58e9efd7c461c534a10e6ca0c57a7d188111d761b3812b4bad09b0",
+          "attribute_count": 1,
+          "attributes": [
+            {
+              "element_ordinal": 6,
+              "element_tag": "{http://schemas.microsoft.com/office/spreadsheetml/2010/11/ac}absPath",
+              "attribute_name": "url",
+              "value_sha256": "bc5a1a6c2bf374073d090a2b7715fe7adb6feb4a6af813f44e23c8d7fc328f58"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "downloads_full/objects/462c77327d5dcd423ce6e0c2ba03c6af77f9ae02bbfc50f2a779ca7f78f0d08f.xlsx",
+      "origin": "frozen_source",
+      "bytes": 158475,
+      "sha256": "462c77327d5dcd423ce6e0c2ba03c6af77f9ae02bbfc50f2a779ca7f78f0d08f",
+      "components": [
+        {
+          "xml_member": "xl/workbook.xml",
+          "xml_sha256": "675597f7f9e6a527df1ffd84295ce93b7206c3355f8fadd0b5f4afa7952db763",
+          "attribute_count": 1,
+          "attributes": [
+            {
+              "element_ordinal": 6,
+              "element_tag": "{http://schemas.microsoft.com/office/spreadsheetml/2010/11/ac}absPath",
+              "attribute_name": "url",
+              "value_sha256": "7a1592662b42cddcaf40b3eed32d0c76d39c573e4ed018b8917b63aab988d32e"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "downloads_full/objects/486956839eb402f13134c26aa4497f67b1e0c8d3764b8fe3f54340d10fb1b29d.xlsx",
+      "origin": "frozen_source",
+      "bytes": 7892864,
+      "sha256": "486956839eb402f13134c26aa4497f67b1e0c8d3764b8fe3f54340d10fb1b29d",
+      "components": [
+        {
+          "xml_member": "xl/workbook.xml",
+          "xml_sha256": "84686172677b620064e8ddc17a3991049f412be56aa2905e45a9b9d926628d1a",
+          "attribute_count": 1,
+          "attributes": [
+            {
+              "element_ordinal": 6,
+              "element_tag": "{http://schemas.microsoft.com/office/spreadsheetml/2010/11/ac}absPath",
+              "attribute_name": "url",
+              "value_sha256": "925bc09da18c2e721ef3160f64ed109e24251f73789156b4c3f3b2cf91aa0661"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "origin": "frozen_source",
+      "bytes": 15553,
+      "sha256": "4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8",
+      "components": [
+        {
+          "xml_member": "xl/workbook.xml",
+          "xml_sha256": "15626208a929dbc94189be34ed210346b7762d9a244ebf733b5fc97736463038",
+          "attribute_count": 1,
+          "attributes": [
+            {
+              "element_ordinal": 6,
+              "element_tag": "{http://schemas.microsoft.com/office/spreadsheetml/2010/11/ac}absPath",
+              "attribute_name": "url",
+              "value_sha256": "d6017e2046bf39016d7276fdb228e5a8116fc943efcca9c47104f42c22ebb959"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "downloads_full/objects/50592e7839ad7854154f03faf0140559fbb17a103715074aa2a414f156f33b3b.xlsx",
+      "origin": "frozen_source",
+      "bytes": 1052996,
+      "sha256": "50592e7839ad7854154f03faf0140559fbb17a103715074aa2a414f156f33b3b",
+      "components": [
+        {
+          "xml_member": "xl/workbook.xml",
+          "xml_sha256": "094f402efdd29958ab2669b3130f220c6e7342286bb3d457a2ee653d18f2a395",
+          "attribute_count": 1,
+          "attributes": [
+            {
+              "element_ordinal": 6,
+              "element_tag": "{http://schemas.microsoft.com/office/spreadsheetml/2010/11/ac}absPath",
+              "attribute_name": "url",
+              "value_sha256": "7ae5b703bd142c7b9fcf367dbf11dc9693158c807f30c28f625f06da50611f18"
+            }
+          ]
+        },
+        {
+          "xml_member": "xl/connections.xml",
+          "xml_sha256": "ee0c8374b751530cb14105ea22b928213982142366c9f81b809a31cdc6a2192a",
+          "attribute_count": 15,
+          "attributes": [
+            {
+              "element_ordinal": 3,
+              "element_tag": "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}textPr",
+              "attribute_name": "sourceFile",
+              "value_sha256": "d5aacf912e5f2bb179cc4546704db019ba2dc81c4b7b84381b4d91845be9d84a"
+            },
+            {
+              "element_ordinal": 12,
+              "element_tag": "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}textPr",
+              "attribute_name": "sourceFile",
+              "value_sha256": "d5aacf912e5f2bb179cc4546704db019ba2dc81c4b7b84381b4d91845be9d84a"
+            },
+            {
+              "element_ordinal": 21,
+              "element_tag": "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}textPr",
+              "attribute_name": "sourceFile",
+              "value_sha256": "d5aacf912e5f2bb179cc4546704db019ba2dc81c4b7b84381b4d91845be9d84a"
+            },
+            {
+              "element_ordinal": 30,
+              "element_tag": "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}textPr",
+              "attribute_name": "sourceFile",
+              "value_sha256": "05cd5cc79ff214275db467fada07fafd23130ee1d67d44651da5a2758037e27a"
+            },
+            {
+              "element_ordinal": 37,
+              "element_tag": "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}textPr",
+              "attribute_name": "sourceFile",
+              "value_sha256": "05cd5cc79ff214275db467fada07fafd23130ee1d67d44651da5a2758037e27a"
+            },
+            {
+              "element_ordinal": 44,
+              "element_tag": "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}textPr",
+              "attribute_name": "sourceFile",
+              "value_sha256": "3fddb684074f60d4ff1bcfe1b72619dd1d8442c78f13396b868070638b06f17d"
+            },
+            {
+              "element_ordinal": 49,
+              "element_tag": "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}textPr",
+              "attribute_name": "sourceFile",
+              "value_sha256": "1d45500a1701068f95f34d15a0d96fc322991e576bbab6537a7934449a404775"
+            },
+            {
+              "element_ordinal": 54,
+              "element_tag": "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}textPr",
+              "attribute_name": "sourceFile",
+              "value_sha256": "d2f8bc808694ca66a35ace6b7a521657b713833e5907d6d0684c927e26e18608"
+            },
+            {
+              "element_ordinal": 59,
+              "element_tag": "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}textPr",
+              "attribute_name": "sourceFile",
+              "value_sha256": "04261918558b2df6ba42c424e18689440244c3b648763b117c8b4db564d166d7"
+            },
+            {
+              "element_ordinal": 84,
+              "element_tag": "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}textPr",
+              "attribute_name": "sourceFile",
+              "value_sha256": "68bd7e0ea9603ca172a065bac010058cf6e74ca487540c1b9f77bfbfdcb4cc62"
+            },
+            {
+              "element_ordinal": 94,
+              "element_tag": "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}textPr",
+              "attribute_name": "sourceFile",
+              "value_sha256": "158352f5f488cb0476e97c43a43f9e6c5f9bf2190498cfd4a78b27152a0eb21b"
+            },
+            {
+              "element_ordinal": 105,
+              "element_tag": "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}textPr",
+              "attribute_name": "sourceFile",
+              "value_sha256": "95c21433d8242a613884180d6a77cd76f6b3674e3c6df3cab13216bbf0b12071"
+            },
+            {
+              "element_ordinal": 120,
+              "element_tag": "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}textPr",
+              "attribute_name": "sourceFile",
+              "value_sha256": "7ac48bbcd4a58c1a3c663dd0d6dec0a0f7ee87f8a368369d143ce43eea8d6c16"
+            },
+            {
+              "element_ordinal": 179,
+              "element_tag": "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}textPr",
+              "attribute_name": "sourceFile",
+              "value_sha256": "2d534eb8773d99392f39ae6d54c78fac08612314971d3fd9985cf07a22fb8232"
+            },
+            {
+              "element_ordinal": 202,
+              "element_tag": "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}textPr",
+              "attribute_name": "sourceFile",
+              "value_sha256": "ac41a34832688a8c8f61ca1d541a5353714ccf5b1a9adf535980ac85d23bbffe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "downloads_full/objects/5dbaadbb529d1ed6493e2760eaa277155898b46140df4c3e32b6b1739fc386a7.xlsx",
+      "origin": "frozen_source",
+      "bytes": 22105,
+      "sha256": "5dbaadbb529d1ed6493e2760eaa277155898b46140df4c3e32b6b1739fc386a7",
+      "components": [
+        {
+          "xml_member": "xl/workbook.xml",
+          "xml_sha256": "2bf3dea9255393b5cba129458549e91ebce522385db818e1b103fe9d9514ce65",
+          "attribute_count": 1,
+          "attributes": [
+            {
+              "element_ordinal": 6,
+              "element_tag": "{http://schemas.microsoft.com/office/spreadsheetml/2010/11/ac}absPath",
+              "attribute_name": "url",
+              "value_sha256": "59a93a345be5a25dbf6b1678c3d73ae409fc6ef0b2a733d117d67a893bdb75d4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "downloads_full/objects/6ec8b3dafb7f90b9e6115246aa672b05c3a3473a275de3f303ba31a58e1f5f48.xlsx",
+      "origin": "frozen_source",
+      "bytes": 99626,
+      "sha256": "6ec8b3dafb7f90b9e6115246aa672b05c3a3473a275de3f303ba31a58e1f5f48",
+      "components": [
+        {
+          "xml_member": "xl/workbook.xml",
+          "xml_sha256": "eb6c78e1ae3a2cf0ebc00e361759580dd315c9874ae0308708e694a4ca356c57",
+          "attribute_count": 1,
+          "attributes": [
+            {
+              "element_ordinal": 6,
+              "element_tag": "{http://schemas.microsoft.com/office/spreadsheetml/2010/11/ac}absPath",
+              "attribute_name": "url",
+              "value_sha256": "925bc09da18c2e721ef3160f64ed109e24251f73789156b4c3f3b2cf91aa0661"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "downloads_full/objects/8e5271189f4cd7d0bc4796dca4fe2a920533b887c259487a7396de5d850db784.xlsx",
+      "origin": "frozen_source",
+      "bytes": 2986168,
+      "sha256": "8e5271189f4cd7d0bc4796dca4fe2a920533b887c259487a7396de5d850db784",
+      "components": [
+        {
+          "xml_member": "xl/workbook.xml",
+          "xml_sha256": "87078d1bb1860593bd697acf0df755e41725867b46612433d48c45e57a4500f5",
+          "attribute_count": 1,
+          "attributes": [
+            {
+              "element_ordinal": 6,
+              "element_tag": "{http://schemas.microsoft.com/office/spreadsheetml/2010/11/ac}absPath",
+              "attribute_name": "url",
+              "value_sha256": "98adc6b9c28d45254380b6f1430c1d8c89089a218e253c42b695753d014e45fa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "downloads_full/objects/8ec9849f3bb04dbbc0043c2cca96dcae1e88b114994e21f7389bb9e1321cbf07.xlsx",
+      "origin": "frozen_source",
+      "bytes": 2711740,
+      "sha256": "8ec9849f3bb04dbbc0043c2cca96dcae1e88b114994e21f7389bb9e1321cbf07",
+      "components": [
+        {
+          "xml_member": "xl/workbook.xml",
+          "xml_sha256": "33037470bd39fce016cbb827d68eecd87183e2dca29cc844c166744eff9abaf4",
+          "attribute_count": 1,
+          "attributes": [
+            {
+              "element_ordinal": 6,
+              "element_tag": "{http://schemas.microsoft.com/office/spreadsheetml/2010/11/ac}absPath",
+              "attribute_name": "url",
+              "value_sha256": "98adc6b9c28d45254380b6f1430c1d8c89089a218e253c42b695753d014e45fa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "downloads_full/objects/930429da88b16b48822e5396becda06ed890cd3e6801befe543ff3f932fffa3d.xlsx",
+      "origin": "frozen_source",
+      "bytes": 78049,
+      "sha256": "930429da88b16b48822e5396becda06ed890cd3e6801befe543ff3f932fffa3d",
+      "components": [
+        {
+          "xml_member": "xl/workbook.xml",
+          "xml_sha256": "f3e52bf8f7846911a82ea1e1edebfe34968659e66b302e7349ade61c7838bfc0",
+          "attribute_count": 1,
+          "attributes": [
+            {
+              "element_ordinal": 6,
+              "element_tag": "{http://schemas.microsoft.com/office/spreadsheetml/2010/11/ac}absPath",
+              "attribute_name": "url",
+              "value_sha256": "d6017e2046bf39016d7276fdb228e5a8116fc943efcca9c47104f42c22ebb959"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "downloads_full/objects/9fb135379463e03c980317e5813f8994193a4383adbf1a11ad736c9e707cb56a.xlsx",
+      "origin": "frozen_source",
+      "bytes": 79748,
+      "sha256": "9fb135379463e03c980317e5813f8994193a4383adbf1a11ad736c9e707cb56a",
+      "components": [
+        {
+          "xml_member": "xl/workbook.xml",
+          "xml_sha256": "e9450724c9a69717dae2c4c4378bb29b6d987809f68a4582fa1992ed8de6657e",
+          "attribute_count": 1,
+          "attributes": [
+            {
+              "element_ordinal": 6,
+              "element_tag": "{http://schemas.microsoft.com/office/spreadsheetml/2010/11/ac}absPath",
+              "attribute_name": "url",
+              "value_sha256": "d6017e2046bf39016d7276fdb228e5a8116fc943efcca9c47104f42c22ebb959"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "downloads_full/objects/b1b871671e8ce8b927b4b6738d97767ecb3df3a9d2805b00e2f6e5848f34dee6.xlsx",
+      "origin": "frozen_source",
+      "bytes": 467606,
+      "sha256": "b1b871671e8ce8b927b4b6738d97767ecb3df3a9d2805b00e2f6e5848f34dee6",
+      "components": [
+        {
+          "xml_member": "xl/workbook.xml",
+          "xml_sha256": "704719690bbbdead474ecb145f251138743573f35a19ea908e8db3af87f49ac5",
+          "attribute_count": 1,
+          "attributes": [
+            {
+              "element_ordinal": 6,
+              "element_tag": "{http://schemas.microsoft.com/office/spreadsheetml/2010/11/ac}absPath",
+              "attribute_name": "url",
+              "value_sha256": "1c40f6017bcd6d1fe2fdc27b4211b977262a353522f89228f6d28c67bba768c0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "downloads_full/objects/e74b72ec3e100a593c46a11045a6cbe654ee93b173a11700d93eb08f4fa5dedf.xlsx",
+      "origin": "frozen_source",
+      "bytes": 565105,
+      "sha256": "e74b72ec3e100a593c46a11045a6cbe654ee93b173a11700d93eb08f4fa5dedf",
+      "components": [
+        {
+          "xml_member": "xl/workbook.xml",
+          "xml_sha256": "51d9331e2e2de197663cbc37f3138c5127a9895971e8d19b1f74a291bdc9fb84",
+          "attribute_count": 1,
+          "attributes": [
+            {
+              "element_ordinal": 6,
+              "element_tag": "{http://schemas.microsoft.com/office/spreadsheetml/2010/11/ac}absPath",
+              "attribute_name": "url",
+              "value_sha256": "d016aa1ec660383778aa3ab45ff5ab733ec6bc35779e0a25b1cf87db0891d02c"
+            }
+          ]
+        },
+        {
+          "xml_member": "xl/connections.xml",
+          "xml_sha256": "bf601eba6fa4098707c35754183def3a4a6825d3d0c47230b98c3715d2c16033",
+          "attribute_count": 1,
+          "attributes": [
+            {
+              "element_ordinal": 9,
+              "element_tag": "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}textPr",
+              "attribute_name": "sourceFile",
+              "value_sha256": "8dd52d23ea4d638d9be8df21518931df68adb387c8a331e8b90eec2ed9db38d6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "downloads_full/objects/ee9de85947624ced8521b6a6be26b0e5958eba38fcebbdcbf62f2878fb2fa99c.xlsx",
+      "origin": "frozen_source",
+      "bytes": 183897,
+      "sha256": "ee9de85947624ced8521b6a6be26b0e5958eba38fcebbdcbf62f2878fb2fa99c",
+      "components": [
+        {
+          "xml_member": "xl/workbook.xml",
+          "xml_sha256": "a17b6b566bd867fd62f9e05dc1968ce40332e39058a90a658d2fcd3277ff73fa",
+          "attribute_count": 1,
+          "attributes": [
+            {
+              "element_ordinal": 6,
+              "element_tag": "{http://schemas.microsoft.com/office/spreadsheetml/2010/11/ac}absPath",
+              "attribute_name": "url",
+              "value_sha256": "bc5a1a6c2bf374073d090a2b7715fe7adb6feb4a6af813f44e23c8d7fc328f58"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "downloads_full/objects/ef8eb77931163b524c75a2ce28c778adc872c560848c6e95711c77bd455b7555.xlsx",
+      "origin": "frozen_source",
+      "bytes": 457401,
+      "sha256": "ef8eb77931163b524c75a2ce28c778adc872c560848c6e95711c77bd455b7555",
+      "components": [
+        {
+          "xml_member": "xl/workbook.xml",
+          "xml_sha256": "bc3333788f4a0dd8f0f1848b9ad09777f6dc7d0911fd9a9b0041e901320b98d0",
+          "attribute_count": 1,
+          "attributes": [
+            {
+              "element_ordinal": 6,
+              "element_tag": "{http://schemas.microsoft.com/office/spreadsheetml/2010/11/ac}absPath",
+              "attribute_name": "url",
+              "value_sha256": "c495f2dbd4ae748006f6378b244007658f2e09226b343417d65a95d0935c7654"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "downloads_full/objects/f9665b231c8966dcfd441cdcc8d6c4da4ab246182a80096c7d9c24b276699c2d.xlsx",
+      "origin": "frozen_source",
+      "bytes": 3138204,
+      "sha256": "f9665b231c8966dcfd441cdcc8d6c4da4ab246182a80096c7d9c24b276699c2d",
+      "components": [
+        {
+          "xml_member": "xl/workbook.xml",
+          "xml_sha256": "25a9203b4d883e14a428ac0094d4f1419eea35540078bb83db8275b0a8105aaa",
+          "attribute_count": 1,
+          "attributes": [
+            {
+              "element_ordinal": 6,
+              "element_tag": "{http://schemas.microsoft.com/office/spreadsheetml/2010/11/ac}absPath",
+              "attribute_name": "url",
+              "value_sha256": "f3116d086d721ecad23671bef69ab3e5d926c91d72f8842cd1ec22b263d9140d"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "supplemental_fetched_objects/243f12a3ef6da43910c04d46e14f5991b8ebbe7a992d18d8751e51992a6ae1a8.xlsx",
+      "origin": "supplemental_source",
+      "bytes": 155241,
+      "sha256": "243f12a3ef6da43910c04d46e14f5991b8ebbe7a992d18d8751e51992a6ae1a8",
+      "components": [
+        {
+          "xml_member": "xl/workbook.xml",
+          "xml_sha256": "62ec687fc9eae29616077fa55fd25565ea6996a1b428911976ff6580c4bf509e",
+          "attribute_count": 1,
+          "attributes": [
+            {
+              "element_ordinal": 6,
+              "element_tag": "{http://schemas.microsoft.com/office/spreadsheetml/2010/11/ac}absPath",
+              "attribute_name": "url",
+              "value_sha256": "f3116d086d721ecad23671bef69ab3e5d926c91d72f8842cd1ec22b263d9140d"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "supplemental_fetched_objects/2fc29fed14450a9657ba340d5edb9e3808898782d973434b2634dc2bffc1cf26.xlsx",
+      "origin": "supplemental_source",
+      "bytes": 88235,
+      "sha256": "2fc29fed14450a9657ba340d5edb9e3808898782d973434b2634dc2bffc1cf26",
+      "components": [
+        {
+          "xml_member": "xl/workbook.xml",
+          "xml_sha256": "dba20545282beea4cddbb1f5a2bf8472a3a4a3a320a1fb376172ad03d68f7e21",
+          "attribute_count": 1,
+          "attributes": [
+            {
+              "element_ordinal": 6,
+              "element_tag": "{http://schemas.microsoft.com/office/spreadsheetml/2010/11/ac}absPath",
+              "attribute_name": "url",
+              "value_sha256": "f3116d086d721ecad23671bef69ab3e5d926c91d72f8842cd1ec22b263d9140d"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "supplemental_fetched_objects/31c0df4916e7672a5027d2e75ec6879b12d29858e25c9051158433f3ebae7021.xlsx",
+      "origin": "supplemental_source",
+      "bytes": 280094,
+      "sha256": "31c0df4916e7672a5027d2e75ec6879b12d29858e25c9051158433f3ebae7021",
+      "components": [
+        {
+          "xml_member": "xl/workbook.xml",
+          "xml_sha256": "6c39d7c1eb4aa900ae834224664fae9425ea5b70e6d7bfdb1a3a1d15c4a25805",
+          "attribute_count": 1,
+          "attributes": [
+            {
+              "element_ordinal": 6,
+              "element_tag": "{http://schemas.microsoft.com/office/spreadsheetml/2010/11/ac}absPath",
+              "attribute_name": "url",
+              "value_sha256": "925bc09da18c2e721ef3160f64ed109e24251f73789156b4c3f3b2cf91aa0661"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "supplemental_fetched_objects/3f15bb0283d7829d88e5d8a08090915035a0150b6900d0a74e6d45644577a109.xlsx",
+      "origin": "supplemental_source",
+      "bytes": 9644,
+      "sha256": "3f15bb0283d7829d88e5d8a08090915035a0150b6900d0a74e6d45644577a109",
+      "components": [
+        {
+          "xml_member": "xl/workbook.xml",
+          "xml_sha256": "9ca1419a7d376bfaa73d657d4d0641a2bf304dc6c9fcf4b41c573f1ba2415d6c",
+          "attribute_count": 1,
+          "attributes": [
+            {
+              "element_ordinal": 6,
+              "element_tag": "{http://schemas.microsoft.com/office/spreadsheetml/2010/11/ac}absPath",
+              "attribute_name": "url",
+              "value_sha256": "98adc6b9c28d45254380b6f1430c1d8c89089a218e253c42b695753d014e45fa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "supplemental_fetched_objects/3ff571e49704f4da18c8faa4b7900b00defffe809b5afdecf0009f6fdda6e9d4.xlsx",
+      "origin": "supplemental_source",
+      "bytes": 417799,
+      "sha256": "3ff571e49704f4da18c8faa4b7900b00defffe809b5afdecf0009f6fdda6e9d4",
+      "components": [
+        {
+          "xml_member": "xl/workbook.xml",
+          "xml_sha256": "7b6d4fa2819e29bac165b1ba508e21cda4699e0d77c400e65df41470157632b0",
+          "attribute_count": 1,
+          "attributes": [
+            {
+              "element_ordinal": 6,
+              "element_tag": "{http://schemas.microsoft.com/office/spreadsheetml/2010/11/ac}absPath",
+              "attribute_name": "url",
+              "value_sha256": "59a93a345be5a25dbf6b1678c3d73ae409fc6ef0b2a733d117d67a893bdb75d4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "supplemental_fetched_objects/472676900f2bc610ee2153f1e9139623ecd29d0185955ae5d4bf248762f90699.xlsx",
+      "origin": "supplemental_source",
+      "bytes": 49365397,
+      "sha256": "472676900f2bc610ee2153f1e9139623ecd29d0185955ae5d4bf248762f90699",
+      "components": [
+        {
+          "xml_member": "xl/workbook.xml",
+          "xml_sha256": "4119711f3316b9dc2910807943bb9de0f8cb549cd1bb22a22f1192cb10848ef5",
+          "attribute_count": 1,
+          "attributes": [
+            {
+              "element_ordinal": 6,
+              "element_tag": "{http://schemas.microsoft.com/office/spreadsheetml/2010/11/ac}absPath",
+              "attribute_name": "url",
+              "value_sha256": "925bc09da18c2e721ef3160f64ed109e24251f73789156b4c3f3b2cf91aa0661"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "supplemental_fetched_objects/55b0d894977ec280f1932661170beec5446bcdbb63623ee790d5dd913c0998b3.xlsx",
+      "origin": "supplemental_source",
+      "bytes": 44710,
+      "sha256": "55b0d894977ec280f1932661170beec5446bcdbb63623ee790d5dd913c0998b3",
+      "components": [
+        {
+          "xml_member": "xl/workbook.xml",
+          "xml_sha256": "fcbeece07eba641262341e8c53a12a632d65ad8994da01b000415ba25f34a56b",
+          "attribute_count": 1,
+          "attributes": [
+            {
+              "element_ordinal": 6,
+              "element_tag": "{http://schemas.microsoft.com/office/spreadsheetml/2010/11/ac}absPath",
+              "attribute_name": "url",
+              "value_sha256": "46f2a2d7e767295e9f7b64b1bbf1e8cdb56172e170d00e09cb93ff7afd7290bc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "supplemental_fetched_objects/6364c8787fb35864fb9f6e2388493b93f5b748886227cd31f4568ed52a40a027.xlsx",
+      "origin": "supplemental_source",
+      "bytes": 80384,
+      "sha256": "6364c8787fb35864fb9f6e2388493b93f5b748886227cd31f4568ed52a40a027",
+      "components": [
+        {
+          "xml_member": "xl/workbook.xml",
+          "xml_sha256": "a28ddb2a57bae0d5a853b033f7fdcc2b56e9a0a31fb5bc2d0266a1632b81fb4a",
+          "attribute_count": 1,
+          "attributes": [
+            {
+              "element_ordinal": 6,
+              "element_tag": "{http://schemas.microsoft.com/office/spreadsheetml/2010/11/ac}absPath",
+              "attribute_name": "url",
+              "value_sha256": "925bc09da18c2e721ef3160f64ed109e24251f73789156b4c3f3b2cf91aa0661"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "supplemental_fetched_objects/6dfaf57f9d08b0d0d11c37e04109b1f5959dcd680a3f5bc2822b731f96047b31.xlsx",
+      "origin": "supplemental_source",
+      "bytes": 94001,
+      "sha256": "6dfaf57f9d08b0d0d11c37e04109b1f5959dcd680a3f5bc2822b731f96047b31",
+      "components": [
+        {
+          "xml_member": "xl/workbook.xml",
+          "xml_sha256": "656e35c196b442737922c98f88877cd284ea45642c003227dc2731c9f9a186c3",
+          "attribute_count": 1,
+          "attributes": [
+            {
+              "element_ordinal": 6,
+              "element_tag": "{http://schemas.microsoft.com/office/spreadsheetml/2010/11/ac}absPath",
+              "attribute_name": "url",
+              "value_sha256": "925bc09da18c2e721ef3160f64ed109e24251f73789156b4c3f3b2cf91aa0661"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "supplemental_fetched_objects/b12f3e6a1aa5e3ea27c2ff5fb9b4302f1c4a204284b60a6d4322d6ab87125e4d.xlsx",
+      "origin": "supplemental_source",
+      "bytes": 413213,
+      "sha256": "b12f3e6a1aa5e3ea27c2ff5fb9b4302f1c4a204284b60a6d4322d6ab87125e4d",
+      "components": [
+        {
+          "xml_member": "xl/workbook.xml",
+          "xml_sha256": "93b850188702e815f729ae29178f2b7405aef96dfe9bf9fe2529e3027ed8f2fc",
+          "attribute_count": 1,
+          "attributes": [
+            {
+              "element_ordinal": 6,
+              "element_tag": "{http://schemas.microsoft.com/office/spreadsheetml/2010/11/ac}absPath",
+              "attribute_name": "url",
+              "value_sha256": "f0fa9df8743ba9646ec8fe2ebd275a7d3b05e93d31cc815c3637f5bcce890c02"
+            }
+          ]
+        },
+        {
+          "xml_member": "xl/connections.xml",
+          "xml_sha256": "fe6ed8896b557087415b4911d99c10a39cc2472d20fb531dc2f757b5f197d9c7",
+          "attribute_count": 1,
+          "attributes": [
+            {
+              "element_ordinal": 3,
+              "element_tag": "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}textPr",
+              "attribute_name": "sourceFile",
+              "value_sha256": "98377bbd9fbab533f1207241b7831540fcefa2885c5ae0b8915a53448f49c465"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "supplemental_fetched_objects/b2bd434213007dfab98df41c864db53a474aa74bf382f156ef0340c44a35ac6a.xlsx",
+      "origin": "supplemental_source",
+      "bytes": 19088,
+      "sha256": "b2bd434213007dfab98df41c864db53a474aa74bf382f156ef0340c44a35ac6a",
+      "components": [
+        {
+          "xml_member": "xl/workbook.xml",
+          "xml_sha256": "f01335f11047d5fc3f27071443e6940ce4141ab3d846c2012b3821d8741faf59",
+          "attribute_count": 1,
+          "attributes": [
+            {
+              "element_ordinal": 6,
+              "element_tag": "{http://schemas.microsoft.com/office/spreadsheetml/2010/11/ac}absPath",
+              "attribute_name": "url",
+              "value_sha256": "606d1c6ece735023321db82e921a2b34c83710ea8984a7c30f81c299c1639d70"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "supplemental_fetched_objects/bbe7a589ead9d9738ea7cec04ac1c31ac985660b3b8a5f371a628d42bfb90fb8.xlsx",
+      "origin": "supplemental_source",
+      "bytes": 4353158,
+      "sha256": "bbe7a589ead9d9738ea7cec04ac1c31ac985660b3b8a5f371a628d42bfb90fb8",
+      "components": [
+        {
+          "xml_member": "xl/workbook.xml",
+          "xml_sha256": "6ec6789689546ee7b075cd6e84d86c373f3905a1ccf32d54e15675205fd4f82c",
+          "attribute_count": 1,
+          "attributes": [
+            {
+              "element_ordinal": 6,
+              "element_tag": "{http://schemas.microsoft.com/office/spreadsheetml/2010/11/ac}absPath",
+              "attribute_name": "url",
+              "value_sha256": "925bc09da18c2e721ef3160f64ed109e24251f73789156b4c3f3b2cf91aa0661"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "supplemental_fetched_objects/cc1be2d4f6198ca1b33e0871fa8f05e32e4ef362c92445ed2263ba5fe213da70.xlsx",
+      "origin": "supplemental_source",
+      "bytes": 29253,
+      "sha256": "cc1be2d4f6198ca1b33e0871fa8f05e32e4ef362c92445ed2263ba5fe213da70",
+      "components": [
+        {
+          "xml_member": "xl/workbook.xml",
+          "xml_sha256": "c8e668a1544a4476fc7a539153932a6e15fa8c6eb1cd353937d57ac91d6bff92",
+          "attribute_count": 1,
+          "attributes": [
+            {
+              "element_ordinal": 6,
+              "element_tag": "{http://schemas.microsoft.com/office/spreadsheetml/2010/11/ac}absPath",
+              "attribute_name": "url",
+              "value_sha256": "2d2c744bbaf32e24056b0e679fb839970397cb6127252e291054f9092e535303"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "supplemental_fetched_objects/eb811c9c41d4c8e97757876171a5d5e44a1fbc090a61cea48ecbf9cf7fab892c.xlsx",
+      "origin": "supplemental_source",
+      "bytes": 394344,
+      "sha256": "eb811c9c41d4c8e97757876171a5d5e44a1fbc090a61cea48ecbf9cf7fab892c",
+      "components": [
+        {
+          "xml_member": "xl/workbook.xml",
+          "xml_sha256": "4973046379200eaec8099712aa1affad37bd576bab062b698690efeb249960c1",
+          "attribute_count": 1,
+          "attributes": [
+            {
+              "element_ordinal": 6,
+              "element_tag": "{http://schemas.microsoft.com/office/spreadsheetml/2010/11/ac}absPath",
+              "attribute_name": "url",
+              "value_sha256": "925bc09da18c2e721ef3160f64ed109e24251f73789156b4c3f3b2cf91aa0661"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "supplemental_fetched_objects/f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16.xlsx",
+      "origin": "supplemental_source",
+      "bytes": 678469,
+      "sha256": "f7f6820d7ad1f1d2cd049a296602b8477f6208c52269225e627b8550cf120d16",
+      "components": [
+        {
+          "xml_member": "xl/workbook.xml",
+          "xml_sha256": "b3e6aceab05cf3221c09fb7cc9acd42c62518663bf50d7c7a92c76fcb3e01038",
+          "attribute_count": 1,
+          "attributes": [
+            {
+              "element_ordinal": 6,
+              "element_tag": "{http://schemas.microsoft.com/office/spreadsheetml/2010/11/ac}absPath",
+              "attribute_name": "url",
+              "value_sha256": "2d2c744bbaf32e24056b0e679fb839970397cb6127252e291054f9092e535303"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

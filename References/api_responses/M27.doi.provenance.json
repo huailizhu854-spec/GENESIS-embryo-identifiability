@@ -1,0 +1,8 @@
+{
+  "source_response_path": "References/api_responses/M27.doi.json",
+  "source_sha256": "5126c1dc80d570e5e71f91353f648931c01df05323bbdf87286a836e52d6457e",
+  "source_url": "https://api.crossref.org/works/10.1126%2Fscience.aab2374",
+  "http_status": 200,
+  "retrieved_at_utc": "2026-11-26T03:16:07.432900+00:00",
+  "retrieval_mode": "live_official_api"
+}

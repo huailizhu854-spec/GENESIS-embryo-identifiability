@@ -1,0 +1,703 @@
+{
+  "paper_id": "10.1038/s41467-026-70964-5",
+  "metadata": {
+    "pmcid": "PMC13168238",
+    "doi": "10.1038/s41467-026-70964-5",
+    "title": "Modified letrozole vs GnRH antagonist protocols in ovarian aging women for IVF: an open-label, multicenter, randomized controlled trial",
+    "journal": "Nature Communications",
+    "year": 2026,
+    "species": "human",
+    "frozen_sampling_species": "human",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "primary_claim_direction": "null",
+    "primary_claim_verbatim": "FAS analysis demonstrated no significant difference in CLBR between the mLP and GnRH-ant groups (24.5% vs 22.6%; RR 1.08",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[2]",
+      "verbatim_anchor": "FAS analysis demonstrated no significant difference in CLBR between the mLP and GnRH-ant groups (24.5% vs 22.6%; RR 1.08",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[2]"
+      }
+    },
+    "claim_direction_note": "Co-primary FAS and PPS CCPR and CLBR comparisons between mLP and GnRH-ant protocols are statistically non-significant (comparable efficacy).",
+    "species_verification": {
+      "status": "target_species_confirmed",
+      "actual_species": "human",
+      "cohort_scope": "Ovarian-aging women (DOR <40 years or age 40–45 years) randomized across 6 academic fertility centers to mLP vs GnRH-ant IVF stimulation.",
+      "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[4]/sec[3]/p[1]",
+      "verbatim_anchor": "predefined stratification for age (<40 years vs ≥40 years) and study center (six academic fertility centers).",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[3]/p[1]"
+      }
+    },
+    "source_files": [
+      {
+        "path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+        "role": "frozen_article_fulltext_jats",
+        "sha256": "245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360",
+        "original_filename": "PMC13168238.1.xml",
+        "pmc_version": 1
+      },
+      {
+        "path": "downloads_full/objects/08d4fcbd8ce613e68296919e250c2a70a6105fbe48d76b2097d7e3c67347fa5f.xlsx",
+        "role": "source_data_workbook_xlsx",
+        "sha256": "08d4fcbd8ce613e68296919e250c2a70a6105fbe48d76b2097d7e3c67347fa5f",
+        "original_filename": "41467_2026_70964_MOESM4_ESM.xlsx",
+        "pmc_version": 1
+      }
+    ],
+    "coding_provenance": {
+      "method": "AI-assisted full-text and workbook coding followed by deterministic offline source replay",
+      "independent_human_review_completed": false,
+      "frozen_rules_changed": false
+    }
+  },
+  "checklist_audit": [
+    {
+      "item_id": 1,
+      "item_name": "source_and_version",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/08d4fcbd8ce613e68296919e250c2a70a6105fbe48d76b2097d7e3c67347fa5f.xlsx :: Fig2.D-F data!A1:C2",
+      "verbatim_anchor": "Overall GnRH-anta group mLP group 321 163 158",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/08d4fcbd8ce613e68296919e250c2a70a6105fbe48d76b2097d7e3c67347fa5f.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig2.D-F data",
+        "cell_range": "A1:C2"
+      },
+      "deficiency_note": "DOI/PMCID and Source Data workbook MOESM4_ESM.xlsx are provided, without file hashes or extraction specification."
+    },
+    {
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage",
+      "status": "reported",
+      "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[4]/sec[7]/p[1]",
+      "verbatim_anchor": "had fully documented case report forms (CRFs) without critical omissions in primary efficacy data.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[7]/p[1]"
+      },
+      "deficiency_note": "Outcomes in Tables 3 and 4 are explicitly keyed to randomized woman / initiated COS cycle (FAS, PPS, embryo-available COS, and fresh-ET PPS denominators)."
+    },
+    {
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]",
+      "verbatim_anchor": "Main outcomes of the mLP and GnRH-ant group (FAS and PPS)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]"
+      },
+      "deficiency_note": "FAS (159 vs 159), PPS (153 vs 150), embryo-available (112 vs 131), and fresh-ET (94 vs 99) denominators are printed in Table 3, but MOESM4_ESM.xlsx 'Fig2.D-F data' lists n=321 (163 vs 158) exceeding FAS=318."
+    },
+    {
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule",
+      "status": "reported",
+      "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[4]/sec[3]/p[1]",
+      "verbatim_anchor": "predefined stratification for age (<40 years vs ≥40 years) and study center (six academic fertility centers).",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[3]/p[1]"
+      },
+      "deficiency_note": "Modified letrozole (mLP) versus GnRH antagonist (GnRH-ant) protocols and prespecified age/ovarian-reserve strata (DOR <40y vs Age 40–45y) are explicitly defined."
+    },
+    {
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window",
+      "status": "reported",
+      "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[4]/sec[7]/p[1]",
+      "verbatim_anchor": "had fully documented case report forms (CRFs) without critical omissions in primary efficacy data.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[7]/p[1]"
+      },
+      "deficiency_note": "Co-primary cumulative clinical pregnancy (CCPR) and cumulative live birth (CLBR) from fresh and frozen transfers within a single COS cycle are defined, with PPS requiring fully documented CRFs without omissions in primary efficacy data."
+    },
+    {
+      "item_id": 6,
+      "item_name": "two_stage_margins",
+      "status": "not_applicable",
+      "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]",
+      "verbatim_anchor": "Main outcomes of the mLP and GnRH-ant group (FAS and PPS)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]"
+      },
+      "deficiency_note": "Participant-level clinical trial with nested pregnancy/live-birth endpoints rather than unpaired developmental stage margins."
+    },
+    {
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes",
+      "status": "not_applicable",
+      "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[4]/sec[7]/p[1]",
+      "verbatim_anchor": "had fully documented case report forms (CRFs) without critical omissions in primary efficacy data.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[7]/p[1]"
+      },
+      "deficiency_note": "All participants retain randomized protocol labels; there is no unlinked known-failure pool."
+    },
+    {
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals",
+      "status": "reported",
+      "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[3]",
+      "verbatim_anchor": "25.5 (39/153)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[3]"
+      },
+      "deficiency_note": "Complete arm and stratum denominators are printed across Tables 1–4."
+    },
+    {
+      "item_id": 9,
+      "item_name": "batch_and_clustering",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[4]/sec[3]/p[1]",
+      "verbatim_anchor": "predefined stratification for age (<40 years vs ≥40 years) and study center (six academic fertility centers).",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[3]/p[1]"
+      },
+      "deficiency_note": "Randomization stratified by age (<40y vs >=40y) and 6 clinical centers; Table 4 provides complete age-stratum counts (51+43=94 and 55+44=99), whereas 6-center counts are omitted."
+    },
+    {
+      "item_id": 10,
+      "item_name": "source_reconciliation",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/08d4fcbd8ce613e68296919e250c2a70a6105fbe48d76b2097d7e3c67347fa5f.xlsx :: Fig2.D-F data!A1:C2",
+      "verbatim_anchor": "Overall GnRH-anta group mLP group 321 163 158",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/08d4fcbd8ce613e68296919e250c2a70a6105fbe48d76b2097d7e3c67347fa5f.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig2.D-F data",
+        "cell_range": "A1:C2"
+      },
+      "deficiency_note": "Reconciliation detects two discrepancies: MOESM4_ESM.xlsx 'Fig2.D-F data' reports n=321 (163 GnRH-anta, 158 mLP) > randomized FAS n=318 (159+159), and Table 3 prints 34.3% for 13/35 (=37.14%)."
+    },
+    {
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[2]/sec[4]/p[1]",
+      "verbatim_anchor": "Total n = 303, including mLP Group (n = 153) and GnRH-ant Group (n = 150).",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[4]/p[1]"
+      },
+      "deficiency_note": "Fig. 2 caption subgroups sum to 82+86+81+46=295 out of Total n=303 (8 cycles with missing AMH/stratum), without crossing missing AMH against live birth."
+    },
+    {
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/back[1]/notes[3]/p[1]",
+      "verbatim_anchor": "analytic codes used to generate figures and tables are accessible at the GitHub platform immediately following the paper publication.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/back[1]/notes[3]/p[1]"
+      },
+      "deficiency_note": "Data availability notes analytic code on GitHub without repository URL/DOI, version tag, or partial-identification specifications."
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": false,
+      "reason": "Participant-level IVF trial with nested clinical pregnancy and live-birth endpoints rather than unpaired embryo stage margins.",
+      "execution_status": "not_applicable",
+      "unit": "participant_cos_cycle",
+      "strata": [],
+      "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]",
+      "verbatim_anchor": "Main outcomes of the mLP and GnRH-ant group (FAS and PPS)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]"
+      }
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "reason": "All randomized cycles retain treatment-group assignment; no unlinked failure pool exists.",
+      "execution_status": "not_applicable",
+      "unit": "participant_cos_cycle",
+      "endpoint": "cumulative live birth per COS cycle",
+      "H_unlinked_known_failures": null,
+      "groups": [],
+      "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]",
+      "verbatim_anchor": "Main outcomes of the mLP and GnRH-ant group (FAS and PPS)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]"
+      }
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "reason": "Table 4 partitions the complete fresh-ET PPS cohort (Table 3: 32/94 mLP vs 22/99 GnRH-ant) across the two prespecified randomization age/reserve strata (DOR <40y: 23/51 vs 16/55; Age 40–45y: 9/43 vs 6/44; 51+43=94, 55+44=99), enabling exact symmetric Kitagawa decomposition (H=0), while 6-center counts remain unreported and reconciliation identifies 2 source discrepancies.",
+      "execution_status": "ready",
+      "unit": "fresh_embryo_transfer_pps_participant",
+      "batch_variable": "prespecified_randomization_age_reserve_stratum (DOR_<40y vs Age_40_45y; 6-center counts unreported)",
+      "batches_and_strata": [
+        {
+          "stratum_id": "DOR_under_40y",
+          "l1": 51,
+          "y1": 23,
+          "l0": 55,
+          "y0": 16,
+          "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[3]",
+          "verbatim_anchor": "45.1 (23/51)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[3]"
+          }
+        },
+        {
+          "stratum_id": "Age_40_to_45y",
+          "l1": 43,
+          "y1": 9,
+          "l0": 44,
+          "y0": 6,
+          "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[8]/td[3]",
+          "verbatim_anchor": "20.9 (9/43)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[8]/td[3]"
+          }
+        }
+      ],
+      "source_discrepancies": [
+        {
+          "discrepancy_type": "source_vs_text",
+          "metric": "Sample size in MOESM4_ESM.xlsx 'Fig2.D-F data' vs randomized FAS and PPS totals in text/Table 1/Fig. 2",
+          "unit": "participant",
+          "table_value": 321,
+          "text_value": 318,
+          "locations": "MOESM4_ESM.xlsx :: 'Fig2.D-F data'!A2:C2 (Overall n=321: GnRH-anta n=163, mLP n=158) vs JATS Table 1/Table 3 FAS n=318 (159+159) and Fig. 2 caption PPS Total n=303 (153+150)",
+          "status": "unresolved_pending_adjudication",
+          "note": "MOESM4_ESM.xlsx 'Fig2.D-F data' header prints Overall (n=321), GnRH-anta (n=163), mLP (n=158), exceeding randomized FAS (159+159=318) and Fig. 2 caption Total n=303 (153+150).",
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[2]/sec[4]/p[1]",
+            "verbatim_anchor": "Total n = 303, including mLP Group (n = 153) and GnRH-ant Group (n = 150).",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[4]/p[1]"
+            }
+          },
+          "evidence_sides": [
+            {
+              "source_location": "downloads_full/objects/08d4fcbd8ce613e68296919e250c2a70a6105fbe48d76b2097d7e3c67347fa5f.xlsx :: Fig2.D-F data!A1:C2",
+              "verbatim_anchor": "Overall GnRH-anta group mLP group 321 163 158",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/08d4fcbd8ce613e68296919e250c2a70a6105fbe48d76b2097d7e3c67347fa5f.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig2.D-F data",
+                "cell_range": "A1:C2"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[2]/sec[4]/p[1]",
+              "verbatim_anchor": "Total n = 303, including mLP Group (n = 153) and GnRH-ant Group (n = 150).",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[2]/sec[4]/p[1]"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]",
+              "verbatim_anchor": "Main outcomes of the mLP and GnRH-ant group (FAS and PPS)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]"
+              }
+            }
+          ],
+          "source_location": "downloads_full/objects/08d4fcbd8ce613e68296919e250c2a70a6105fbe48d76b2097d7e3c67347fa5f.xlsx :: Fig2.D-F data!A1:C2",
+          "verbatim_anchor": "Overall GnRH-anta group mLP group 321 163 158",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/08d4fcbd8ce613e68296919e250c2a70a6105fbe48d76b2097d7e3c67347fa5f.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig2.D-F data",
+            "cell_range": "A1:C2"
+          }
+        },
+        {
+          "discrepancy_type": "internal_reporting",
+          "metric": "GnRH-ant pregnancy loss rate among biochemical pregnancies in fresh ET (Table 3 row 12)",
+          "unit": "biochemical_pregnancy",
+          "value_a": "34.3 (13/35)",
+          "value_b": "13/35 = 37.14% (whereas 12/35 = 34.29%, and reported difference -15.19 equals 9/41 - 13/35 = 21.95% - 37.14%)",
+          "locations": "JATS Table 3 :: /article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[12]/td[4] and Results sec[2]/sec[3]/p[1]",
+          "status": "unresolved_pending_adjudication",
+          "note": "Table 3 and Results print 34.3% alongside fraction 13/35 (=37.14%), while the adjacent risk difference -15.19 pp corresponds to 9/41 (21.95%) minus 13/35 (37.14%).",
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[12]/td[4]",
+            "verbatim_anchor": "34.3 (13/35)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[12]/td[4]"
+            }
+          },
+          "evidence_sides": [
+            {
+              "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[12]/td[4]",
+              "verbatim_anchor": "34.3 (13/35)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[12]/td[4]"
+              }
+            }
+          ],
+          "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[12]/td[4]",
+          "verbatim_anchor": "34.3 (13/35)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[12]/td[4]"
+          }
+        }
+      ],
+      "submode_status": {
+        "source_reconciliation": "performed_with_discrepancies",
+        "batch_decomposition": "ready"
+      },
+      "reconciliation_records": [
+        {
+          "metric": "Fresh-ET PPS live birth sum across Table 4 strata vs Table 3 total",
+          "result": "matched_exactly",
+          "comparison": "Table 4 strata sum exactly to Table 3 fresh-ET PPS LBR: mLP 23/51 + 9/43 = 32/94; GnRH-ant 16/55 + 6/44 = 22/99.",
+          "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[9]/td[3]",
+          "verbatim_anchor": "34.0 (32/94)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[9]/td[3]"
+          },
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[3]",
+            "verbatim_anchor": "45.1 (23/51)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[3]"
+            }
+          }
+        }
+      ],
+      "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[3]",
+      "verbatim_anchor": "45.1 (23/51)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[3]"
+      }
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "reason": "Co-primary PPS CLBR per COS cycle (Table 3: mLP 39/153 vs GnRH-ant 36/150) has direct integers and Methods explicitly define PPS as subjects with fully documented CRFs without critical omissions in primary efficacy data; excluded from positive-claim collapse summary because primary claim is null.",
+      "execution_status": "ready",
+      "unit": "participant_cos_cycle",
+      "submode": "D1_masking",
+      "D1_arms": [
+        {
+          "group_id": "1",
+          "group_label": "Modified letrozole protocol (mLP)",
+          "group_role": "intervention",
+          "group_role_note": "Experimental mild/letrozole ovarian stimulation arm.",
+          "unit": "participant_cos_cycle",
+          "endpoint": "cumulative live birth per COS cycle",
+          "cohort": "Per-protocol set (PPS) with fully documented primary efficacy data",
+          "n_total": 153,
+          "y_success": 39,
+          "derived_from_pct": false,
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[4]/sec[7]/p[1]",
+              "verbatim_anchor": "had fully documented case report forms (CRFs) without critical omissions in primary efficacy data.",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[4]/sec[7]/p[1]"
+              }
+            }
+          ],
+          "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[3]",
+          "verbatim_anchor": "25.5 (39/153)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[3]"
+          }
+        },
+        {
+          "group_id": "0",
+          "group_label": "GnRH antagonist protocol (GnRH-ant)",
+          "group_role": "control",
+          "group_role_note": "Conventional GnRH antagonist control stimulation arm.",
+          "unit": "participant_cos_cycle",
+          "endpoint": "cumulative live birth per COS cycle",
+          "cohort": "Per-protocol set (PPS) with fully documented primary efficacy data",
+          "n_total": 150,
+          "y_success": 36,
+          "derived_from_pct": false,
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[4]/sec[7]/p[1]",
+              "verbatim_anchor": "had fully documented case report forms (CRFs) without critical omissions in primary efficacy data.",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[4]/sec[7]/p[1]"
+              }
+            }
+          ],
+          "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[4]",
+          "verbatim_anchor": "24.0 (36/150)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[4]"
+          }
+        }
+      ],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "null",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "Primary trial conclusion is null (no significant CLBR difference: 39/153 vs 36/150, P = 0.991)."
+      },
+      "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[3]",
+      "verbatim_anchor": "25.5 (39/153)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[3]"
+      }
+    }
+  },
+  "human_verification_flags": [
+    "Adjudicate MOESM4_ESM.xlsx 'Fig2.D-F data' sample size n=321 (GnRH-anta=163, mLP=158) exceeding randomized FAS n=318 (159+159) and PPS n=303 (153+150).",
+    "Adjudicate Table 3 row 12 GnRH-ant biochemical pregnancy loss rate printed as '34.3 (13/35)' where 13/35 = 37.14% and risk difference -15.19 pp uses 13/35.",
+    "Note that Operator C Kitagawa decomposition uses the prespecified randomization age/reserve strata (Table 4); 6-center site-by-arm counts are not reported."
+  ],
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "not_applicable_participant_level",
+      "note": "All FAS and PPS participants retain randomized treatment-arm labels.",
+      "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]",
+      "verbatim_anchor": "Main outcomes of the mLP and GnRH-ant group (FAS and PPS)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]"
+      },
+      "unit": "participant_cos_cycle"
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "excluded_from_pps_by_definition",
+      "note": "Methods state PPS required fully documented CRFs without critical omissions in primary efficacy data (153 mLP and 150 GnRH-ant out of 159 and 159 FAS).",
+      "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[4]/sec[7]/p[1]",
+      "verbatim_anchor": "had fully documented case report forms (CRFs) without critical omissions in primary efficacy data.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[7]/p[1]"
+      },
+      "unit": "participant_cos_cycle",
+      "endpoint": "cumulative live birth per COS cycle"
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "implicit_between_pps_and_embryo_available_denominators",
+      "note": "Table 3 reports 112/153 mLP and 131/150 GnRH-ant cycles with >=1 transferable embryo and 94 and 99 fresh ET cycles.",
+      "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]",
+      "verbatim_anchor": "Main outcomes of the mLP and GnRH-ant group (FAS and PPS)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]"
+      },
+      "unit": "participant_cos_cycle"
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "implicit_cycles_without_transferable_embryo",
+      "note": "Cycles not yielding >=1 transferable embryo account for the difference between PPS (153, 150) and embryo-available COS cycles (112, 131).",
+      "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]",
+      "verbatim_anchor": "Main outcomes of the mLP and GnRH-ant group (FAS and PPS)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]"
+      },
+      "unit": "participant_cos_cycle"
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "subgroup_amh_missingness_in_fig2",
+      "note": "Fig. 2A-C age-by-AMH subgroups sum to 295 (82+86+81+46) out of Total n = 303 PPS participants, without outcome-stratified missingness counts.",
+      "source_location": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml :: /article[1]/body[1]/sec[2]/sec[4]/p[1]",
+      "verbatim_anchor": "Total n = 303, including mLP Group (n = 153) and GnRH-ant Group (n = 150).",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[4]/p[1]"
+      },
+      "unit": "participant_cos_cycle"
+    }
+  },
+  "count_evidence": [
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/batches_and_strata/0/y1",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[3]",
+      "pattern": "\\((\\d+)/(\\d+)\\)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/batches_and_strata/0/l1",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[3]",
+      "pattern": "\\((\\d+)/(\\d+)\\)",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/batches_and_strata/0/y0",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[4]",
+      "pattern": "\\((\\d+)/(\\d+)\\)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/batches_and_strata/0/l0",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[4]",
+      "pattern": "\\((\\d+)/(\\d+)\\)",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/batches_and_strata/1/y1",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[8]/td[3]",
+      "pattern": "\\((\\d+)/(\\d+)\\)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/batches_and_strata/1/l1",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[8]/td[3]",
+      "pattern": "\\((\\d+)/(\\d+)\\)",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/batches_and_strata/1/y0",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[8]/td[4]",
+      "pattern": "\\((\\d+)/(\\d+)\\)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/batches_and_strata/1/l0",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[8]/td[4]",
+      "pattern": "\\((\\d+)/(\\d+)\\)",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[3]",
+      "pattern": "\\((\\d+)/(\\d+)\\)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[3]",
+      "pattern": "\\((\\d+)/(\\d+)\\)",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[4]",
+      "pattern": "\\((\\d+)/(\\d+)\\)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/245dd2a2014c875d812dc5e5f878b13d8bcd05d580f3207d939c746d59cca360.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[2]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[4]",
+      "pattern": "\\((\\d+)/(\\d+)\\)",
+      "group": 2,
+      "derived_from_pct": false
+    }
+  ]
+}

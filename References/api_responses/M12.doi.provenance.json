@@ -1,0 +1,8 @@
+{
+  "source_response_path": "References/api_responses/M12.doi.json",
+  "source_sha256": "8be19af47b3abcf6cacccd50499d430efa65a04edf53fc7b76db5b728e8469cf",
+  "source_url": "https://api.crossref.org/works/10.1093%2Fbiomet%2F63.3.581",
+  "http_status": 200,
+  "retrieved_at_utc": "2026-11-26T03:15:55.401568+00:00",
+  "retrieval_mode": "live_official_api"
+}

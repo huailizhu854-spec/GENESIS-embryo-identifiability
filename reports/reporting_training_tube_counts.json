@@ -1,0 +1,13 @@
+{
+  "study_id": "PMC13065755",
+  "published_file": "41467_2026_69999_MOESM5_ESM.xlsx",
+  "source_path": "downloads_full/objects/559899e98cd655173ddbfaf72d36054c17cf70d2e845417a473233f6e0804c44.xlsx",
+  "sha256": "559899e98cd655173ddbfaf72d36054c17cf70d2e845417a473233f6e0804c44",
+  "sheet": "Training set",
+  "key_column": "culture medium tube number",
+  "outcome_column": "clinical pregnancy",
+  "records": 61,
+  "unique_tube_numbers": 61,
+  "clinical_pregnancy": 33,
+  "nonpregnancy": 28
+}

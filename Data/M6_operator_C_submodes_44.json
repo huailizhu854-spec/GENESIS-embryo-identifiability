@@ -1,0 +1,1230 @@
+[
+  {
+    "pmcid": "PMC11718296",
+    "audit_phase": "v3_original_26",
+    "audit_batch": "prior_supplement_3",
+    "raw_top_level_status": "applicable_missing_inputs",
+    "raw_source_reconciliation_submode": "ready",
+    "raw_all_submode_status": {
+      "source_reconciliation": "ready",
+      "period_grade_kitagawa": "not_applicable_to_reported_design"
+    },
+    "source_reconciliation_interpretation": "ready",
+    "interpretation_basis": "frozen_Step4_submode_and_scope_interpretation_retained",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": null,
+    "other_batch_submodes": {
+      "period_grade_kitagawa": "not_applicable_to_reported_design"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 0,
+    "source_location": "audits/PMC11718296.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": null,
+    "missing_inputs": [
+      "predefined comparison periods for the template's period-by-grade decomposition",
+      "period-by-common-grade linked denominators and successes",
+      "a defined set of unlinked known failures and eligible capacities"
+    ],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC13650144",
+    "audit_phase": "v3_original_26",
+    "audit_batch": "prior_supplement_3",
+    "raw_top_level_status": "applicable_missing_inputs",
+    "raw_source_reconciliation_submode": "ready",
+    "raw_all_submode_status": {
+      "source_reconciliation": "ready",
+      "within_center_and_composition_decomposition": "applicable_missing_inputs",
+      "leave_one_center": "applicable_missing_inputs"
+    },
+    "source_reconciliation_interpretation": "ready",
+    "interpretation_basis": "frozen_Step4_submode_and_scope_interpretation_retained",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": null,
+    "other_batch_submodes": {
+      "within_center_and_composition_decomposition": "applicable_missing_inputs",
+      "leave_one_center": "applicable_missing_inputs"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 1,
+    "source_location": "audits/PMC13650144.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": {
+      "checked": "Table1 mITT/actual-transfer/not-transferred margins and Table2 five outcome numerators for both arms",
+      "not_checked": "Unprovided Supplementary Information PDF and quantitative values rendered only in Fig.2 image",
+      "all_checked_margins_match": true,
+      "reconciliation_file": "audits/PMC13650144.reconciliation.csv",
+      "derivation_note": "Row aggregations are explicitly computed verification values; operator inputs use directly printed integers."
+    },
+    "missing_inputs": [
+      "Patient-to-center identifiers and center-by-arm denominator/outcome counts",
+      "Recorded batch/date mapping if a date-omission analysis is intended"
+    ],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC13334922",
+    "audit_phase": "v3_original_26",
+    "audit_batch": "new_body_23",
+    "raw_top_level_status": "ready",
+    "raw_source_reconciliation_submode": "internal_reporting_review_performed",
+    "raw_all_submode_status": {
+      "source_reconciliation": "internal_reporting_review_performed",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_reconciliation_interpretation": "internal_reporting_review_performed",
+    "interpretation_basis": "frozen_Step4_submode_and_scope_interpretation_retained",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": "applicable_missing_inputs",
+    "other_batch_submodes": {
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 0,
+    "source_location": "audits/PMC13334922.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": {
+      "evidence_channel": "body_jats_table_wrap",
+      "scope": "Only the specifically listed JATS table/text/caption comparisons were checked. No external workbook or image transcription was used.",
+      "external_source_workbook_checked": false
+    },
+    "missing_inputs": [
+      "Recipient-by-treatment-by-experimental-replicate integer outcomes; no allocation of known unlinked failures supplied."
+    ],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC9527461",
+    "audit_phase": "v3_original_26",
+    "audit_batch": "new_body_23",
+    "raw_top_level_status": "ready",
+    "raw_source_reconciliation_submode": "internal_reporting_review_performed",
+    "raw_all_submode_status": {
+      "source_reconciliation": "internal_reporting_review_performed",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_reconciliation_interpretation": "internal_reporting_review_performed",
+    "interpretation_basis": "frozen_Step4_submode_and_scope_interpretation_retained",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": "applicable_missing_inputs",
+    "other_batch_submodes": {
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 0,
+    "source_location": "audits/PMC9527461.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": {
+      "evidence_channel": "body_jats_table_wrap",
+      "scope": "Only the specifically listed JATS table/text/caption comparisons were checked. No external workbook or image transcription was used.",
+      "external_source_workbook_checked": false
+    },
+    "missing_inputs": [
+      "Centre-by-treatment live birth integers, stage composition and linkage keys."
+    ],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC11881891",
+    "audit_phase": "v3_original_26",
+    "audit_batch": "prior_supplement_3",
+    "raw_top_level_status": "applicable_missing_inputs",
+    "raw_source_reconciliation_submode": null,
+    "raw_all_submode_status": {},
+    "source_reconciliation_interpretation": "performed_with_unresolved_discrepancies",
+    "interpretation_basis": "frozen_Step4_submode_and_scope_interpretation_retained",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": null,
+    "other_batch_submodes": {},
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 2,
+    "source_location": "audits/PMC11881891.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": null,
+    "missing_inputs": [
+      "明确定义的比较时期和批次变量",
+      "共同分层的结局分子与分母",
+      "相应候选容量和如适用的已知失联失败总数"
+    ],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC11377718",
+    "audit_phase": "round1_supplement_9",
+    "audit_batch": "round1_supplement_9",
+    "raw_top_level_status": "applicable_missing_inputs",
+    "raw_source_reconciliation_submode": "ready",
+    "raw_all_submode_status": {
+      "source_reconciliation": "ready",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_reconciliation_interpretation": "ready",
+    "interpretation_basis": "explicit_submode_status",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": "applicable_missing_inputs",
+    "other_batch_submodes": {
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 0,
+    "source_location": "audits/PMC11377718.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": null,
+    "missing_inputs": [
+      "Center-by-treatment-arm participant denominators and live-birth counts across the 11 randomized centers."
+    ],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC10978378",
+    "audit_phase": "v3_original_26",
+    "audit_batch": "new_body_23",
+    "raw_top_level_status": "ready",
+    "raw_source_reconciliation_submode": "internal_reporting_review_performed",
+    "raw_all_submode_status": {
+      "source_reconciliation": "internal_reporting_review_performed",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_reconciliation_interpretation": "internal_reporting_review_performed",
+    "interpretation_basis": "frozen_Step4_submode_and_scope_interpretation_retained",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": "applicable_missing_inputs",
+    "other_batch_submodes": {
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 0,
+    "source_location": "audits/PMC10978378.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": {
+      "evidence_channel": "body_jats_table_wrap",
+      "scope": "Only the specifically listed JATS table/text/caption comparisons were checked. No external workbook or image transcription was used.",
+      "external_source_workbook_checked": false
+    },
+    "missing_inputs": [
+      "Replicate-by-scan-status endpoint counts and clustering identifiers."
+    ],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC13550666",
+    "audit_phase": "v3_original_26",
+    "audit_batch": "new_body_23",
+    "raw_top_level_status": "ready",
+    "raw_source_reconciliation_submode": "internal_reporting_review_performed",
+    "raw_all_submode_status": {
+      "source_reconciliation": "internal_reporting_review_performed",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_reconciliation_interpretation": "internal_reporting_review_performed",
+    "interpretation_basis": "frozen_Step4_submode_and_scope_interpretation_retained",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": "applicable_missing_inputs",
+    "other_batch_submodes": {
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 0,
+    "source_location": "audits/PMC13550666.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": {
+      "evidence_channel": "body_jats_table_wrap",
+      "scope": "Only the specifically listed JATS table/text/caption comparisons were checked. No external workbook or image transcription was used.",
+      "external_source_workbook_checked": false
+    },
+    "missing_inputs": [
+      "Year-by-oocyte-origin endpoint integers and per-patient crosswalks."
+    ],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC9643329",
+    "audit_phase": "round1_supplement_9",
+    "audit_batch": "round1_supplement_9",
+    "raw_top_level_status": "applicable_missing_inputs",
+    "raw_source_reconciliation_submode": "performed_with_discrepancies",
+    "raw_all_submode_status": {
+      "source_reconciliation": "performed_with_discrepancies",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_reconciliation_interpretation": "performed_with_discrepancies",
+    "interpretation_basis": "explicit_submode_status",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": "applicable_missing_inputs",
+    "other_batch_submodes": {
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 1,
+    "source_location": "audits/PMC9643329.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": null,
+    "missing_inputs": [
+      "Imaging period or patient-batch stratification variables across the 80 heartbeat-positive and 76 heartbeat-negative single embryo transfers."
+    ],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC12835920",
+    "audit_phase": "v3_original_26",
+    "audit_batch": "new_body_23",
+    "raw_top_level_status": "applicable_missing_inputs",
+    "raw_source_reconciliation_submode": "internal_reporting_review_performed",
+    "raw_all_submode_status": {
+      "source_reconciliation": "internal_reporting_review_performed",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_reconciliation_interpretation": "internal_reporting_review_performed",
+    "interpretation_basis": "frozen_Step4_submode_and_scope_interpretation_retained",
+    "count_reconciliation_available_or_performed": false,
+    "batch_decomposition_raw_status": "applicable_missing_inputs",
+    "other_batch_submodes": {
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 0,
+    "source_location": "audits/PMC12835920.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": {
+      "evidence_channel": "body_jats_table_wrap",
+      "scope": "Only the specifically listed JATS table/text/caption comparisons were checked. No external workbook or image transcription was used.",
+      "external_source_workbook_checked": false
+    },
+    "missing_inputs": [
+      "Recipient-by-treatment transfer and pup counts; a second directly printed count pair or external source table for integer reconciliation."
+    ],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC11700900",
+    "audit_phase": "v3_original_26",
+    "audit_batch": "new_body_23",
+    "raw_top_level_status": "ready",
+    "raw_source_reconciliation_submode": "internal_reporting_review_performed",
+    "raw_all_submode_status": {
+      "source_reconciliation": "internal_reporting_review_performed",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_reconciliation_interpretation": "internal_reporting_review_performed",
+    "interpretation_basis": "frozen_Step4_submode_and_scope_interpretation_retained",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": "applicable_missing_inputs",
+    "other_batch_submodes": {
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 1,
+    "source_location": "audits/PMC11700900.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": {
+      "evidence_channel": "body_jats_table_wrap",
+      "scope": "Only the specifically listed JATS table/text/caption comparisons were checked. No external workbook or image transcription was used.",
+      "external_source_workbook_checked": false
+    },
+    "missing_inputs": [
+      "Same-cohort clarification for FET header totals and reproductive-outcome denominators; period-by-treatment integer endpoints."
+    ],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC9636173",
+    "audit_phase": "round1_supplement_9",
+    "audit_batch": "round1_supplement_9",
+    "raw_top_level_status": "applicable_missing_inputs",
+    "raw_source_reconciliation_submode": "performed_with_discrepancies",
+    "raw_all_submode_status": {
+      "source_reconciliation": "performed_with_discrepancies",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_reconciliation_interpretation": "performed_with_discrepancies",
+    "interpretation_basis": "explicit_submode_status",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": "applicable_missing_inputs",
+    "other_batch_submodes": {
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 2,
+    "source_location": "audits/PMC9636173.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": null,
+    "missing_inputs": [
+      "Shared experimental date/litter batch identifiers across siCtrl and siBzw1 replicates and stratified subtype counts."
+    ],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC13168238",
+    "audit_phase": "round1_supplement_9",
+    "audit_batch": "round1_supplement_9",
+    "raw_top_level_status": "ready",
+    "raw_source_reconciliation_submode": "performed_with_discrepancies",
+    "raw_all_submode_status": {
+      "source_reconciliation": "performed_with_discrepancies",
+      "batch_decomposition": "ready"
+    },
+    "source_reconciliation_interpretation": "performed_with_discrepancies",
+    "interpretation_basis": "explicit_submode_status",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": "ready",
+    "other_batch_submodes": {
+      "batch_decomposition": "ready"
+    },
+    "kitagawa_executable": true,
+    "source_discrepancies_count": 2,
+    "source_location": "audits/PMC13168238.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": null,
+    "missing_inputs": [],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC12000469",
+    "audit_phase": "round1_supplement_9",
+    "audit_batch": "round1_supplement_9",
+    "raw_top_level_status": "applicable_missing_inputs",
+    "raw_source_reconciliation_submode": "ready",
+    "raw_all_submode_status": {
+      "source_reconciliation": "ready",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_reconciliation_interpretation": "ready",
+    "interpretation_basis": "explicit_submode_status",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": "applicable_missing_inputs",
+    "other_batch_submodes": {
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 0,
+    "source_location": "audits/PMC12000469.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": null,
+    "missing_inputs": [
+      "Imaging-run / commercial-lot batch identifiers per embryo in MOESM12_ESM.xlsx Sheet1",
+      "Binary exposure/group classification for discrete Kitagawa decomposition"
+    ],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC12848059",
+    "audit_phase": "v3_original_26",
+    "audit_batch": "new_body_23",
+    "raw_top_level_status": "ready",
+    "raw_source_reconciliation_submode": "internal_reporting_review_performed",
+    "raw_all_submode_status": {
+      "source_reconciliation": "internal_reporting_review_performed",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_reconciliation_interpretation": "internal_reporting_review_performed",
+    "interpretation_basis": "frozen_Step4_submode_and_scope_interpretation_retained",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": "applicable_missing_inputs",
+    "other_batch_submodes": {
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 1,
+    "source_location": "audits/PMC12848059.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": {
+      "evidence_channel": "body_jats_table_wrap",
+      "scope": "Only the specifically listed JATS table/text/caption comparisons were checked. No external workbook or image transcription was used.",
+      "external_source_workbook_checked": false
+    },
+    "missing_inputs": [
+      "PP membership of post-transfer unknown outcomes; centre-by-treatment endpoint counts."
+    ],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC12769442",
+    "audit_phase": "v3_original_26",
+    "audit_batch": "new_body_23",
+    "raw_top_level_status": "ready",
+    "raw_source_reconciliation_submode": "internal_reporting_review_performed",
+    "raw_all_submode_status": {
+      "source_reconciliation": "internal_reporting_review_performed",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_reconciliation_interpretation": "internal_reporting_review_performed",
+    "interpretation_basis": "frozen_Step4_submode_and_scope_interpretation_retained",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": "applicable_missing_inputs",
+    "other_batch_submodes": {
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 1,
+    "source_location": "audits/PMC12769442.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": {
+      "evidence_channel": "body_jats_table_wrap",
+      "scope": "Only the specifically listed JATS table/text/caption comparisons were checked. No external workbook or image transcription was used.",
+      "external_source_workbook_checked": false
+    },
+    "missing_inputs": [
+      "Clinic-by-period-by-exposure integer live-birth counts and patient clustering keys."
+    ],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC9433850",
+    "audit_phase": "v3_original_26",
+    "audit_batch": "new_body_23",
+    "raw_top_level_status": "ready",
+    "raw_source_reconciliation_submode": "performed_within_cached_jats",
+    "raw_all_submode_status": {
+      "source_reconciliation": "performed_within_cached_jats",
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch": "applicable_missing_inputs"
+    },
+    "source_reconciliation_interpretation": "performed_within_cached_jats",
+    "interpretation_basis": "frozen_Step4_submode_and_scope_interpretation_retained",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": "applicable_missing_inputs",
+    "other_batch_submodes": {
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch": "applicable_missing_inputs"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 0,
+    "source_location": "audits/PMC9433850.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": {
+      "evidence_channel": "body_jats_table_wrap",
+      "scope_note": "No raw workbook agreement is asserted. Batch/period inputs are not replaced by treatment-arm or age-group labels."
+    },
+    "missing_inputs": [],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC10866708",
+    "audit_phase": "round1_supplement_9",
+    "audit_batch": "round1_supplement_9",
+    "raw_top_level_status": "applicable_missing_inputs",
+    "raw_source_reconciliation_submode": "performed_with_discrepancies",
+    "raw_all_submode_status": {
+      "source_reconciliation": "performed_with_discrepancies",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_reconciliation_interpretation": "performed_with_discrepancies",
+    "interpretation_basis": "explicit_submode_status",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": "applicable_missing_inputs",
+    "other_batch_submodes": {
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 1,
+    "source_location": "audits/PMC10866708.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": null,
+    "missing_inputs": [
+      "Batch/replicate identifiers and binary survival/transfer endpoint counts stratified by batch."
+    ],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC13013832",
+    "audit_phase": "v3_original_26",
+    "audit_batch": "new_body_23",
+    "raw_top_level_status": "ready",
+    "raw_source_reconciliation_submode": "performed_within_cached_jats",
+    "raw_all_submode_status": {
+      "source_reconciliation": "performed_within_cached_jats",
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch": "applicable_missing_inputs"
+    },
+    "source_reconciliation_interpretation": "performed_within_cached_jats",
+    "interpretation_basis": "frozen_Step4_submode_and_scope_interpretation_retained",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": "applicable_missing_inputs",
+    "other_batch_submodes": {
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch": "applicable_missing_inputs"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 1,
+    "source_location": "audits/PMC13013832.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": {
+      "evidence_channel": "body_jats_table_wrap",
+      "scope_note": "No raw workbook agreement is asserted. Batch/period inputs are not replaced by treatment-arm or age-group labels."
+    },
+    "missing_inputs": [],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC9755531",
+    "audit_phase": "round1_supplement_9",
+    "audit_batch": "round1_supplement_9",
+    "raw_top_level_status": "applicable_missing_inputs",
+    "raw_source_reconciliation_submode": "performed_with_discrepancies",
+    "raw_all_submode_status": {
+      "source_reconciliation": "performed_with_discrepancies",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_reconciliation_interpretation": "performed_with_discrepancies",
+    "interpretation_basis": "explicit_submode_status",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": "applicable_missing_inputs",
+    "other_batch_submodes": {
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 2,
+    "source_location": "audits/PMC9755531.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": null,
+    "missing_inputs": [
+      "Shared experimental batch/date identifiers linking replicate rows across treatment arms."
+    ],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC11532605",
+    "audit_phase": "v3_original_26",
+    "audit_batch": "new_body_23",
+    "raw_top_level_status": "applicable_missing_inputs",
+    "raw_source_reconciliation_submode": "definition_review_only_count_crosswalk_unavailable",
+    "raw_all_submode_status": {
+      "source_reconciliation": "definition_review_only_count_crosswalk_unavailable",
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch": "applicable_missing_inputs"
+    },
+    "source_reconciliation_interpretation": "definition_review_only_count_crosswalk_unavailable",
+    "interpretation_basis": "frozen_Step4_submode_and_scope_interpretation_retained",
+    "count_reconciliation_available_or_performed": false,
+    "batch_decomposition_raw_status": "applicable_missing_inputs",
+    "other_batch_submodes": {
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch": "applicable_missing_inputs"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 0,
+    "source_location": "audits/PMC11532605.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": {
+      "evidence_channel": "body_jats_table_wrap",
+      "scope_note": "No raw workbook agreement is asserted. Batch/period inputs are not replaced by treatment-arm or age-group labels."
+    },
+    "missing_inputs": [
+      "Calendar-period or registry-centre by stratum direct endpoint integers",
+      "Independent source count crosswalk for matching numerator-denominator pairs"
+    ],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC11711444",
+    "audit_phase": "round1_supplement_9",
+    "audit_batch": "round1_supplement_9",
+    "raw_top_level_status": "applicable_missing_inputs",
+    "raw_source_reconciliation_submode": "performed_with_discrepancies",
+    "raw_all_submode_status": {
+      "source_reconciliation": "performed_with_discrepancies",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_reconciliation_interpretation": "performed_with_discrepancies",
+    "interpretation_basis": "explicit_submode_status",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": "applicable_missing_inputs",
+    "other_batch_submodes": {
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 2,
+    "source_location": "audits/PMC11711444.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": null,
+    "missing_inputs": [
+      "Clinic-by-trigger-criterion denominators and binary outcome counts across the 11 clinics."
+    ],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC9340116",
+    "audit_phase": "v3_original_26",
+    "audit_batch": "new_body_23",
+    "raw_top_level_status": "ready",
+    "raw_source_reconciliation_submode": "performed_within_cached_jats",
+    "raw_all_submode_status": {
+      "source_reconciliation": "performed_within_cached_jats",
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch": "applicable_missing_inputs"
+    },
+    "source_reconciliation_interpretation": "performed_within_cached_jats",
+    "interpretation_basis": "frozen_Step4_submode_and_scope_interpretation_retained",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": "applicable_missing_inputs",
+    "other_batch_submodes": {
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch": "applicable_missing_inputs"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 0,
+    "source_location": "audits/PMC9340116.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": {
+      "evidence_channel": "body_jats_table_wrap",
+      "scope_note": "No raw workbook agreement is asserted. Batch/period inputs are not replaced by treatment-arm or age-group labels."
+    },
+    "missing_inputs": [],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC13680382",
+    "audit_phase": "round1_supplement_9",
+    "audit_batch": "round1_supplement_9",
+    "raw_top_level_status": "applicable_missing_inputs",
+    "raw_source_reconciliation_submode": "performed_with_discrepancies",
+    "raw_all_submode_status": {
+      "source_reconciliation": "performed_with_discrepancies",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_reconciliation_interpretation": "performed_with_discrepancies",
+    "interpretation_basis": "explicit_submode_status",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": "applicable_missing_inputs",
+    "other_batch_submodes": {
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 1,
+    "source_location": "audits/PMC13680382.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": null,
+    "missing_inputs": [
+      "Single-cell printed Day 3 denominators for replicate experiments #2 ('Sup. Fig 2F') and #3 ('Sup. Fig 6D')."
+    ],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC11759129",
+    "audit_phase": "v3_original_26",
+    "audit_batch": "new_body_23",
+    "raw_top_level_status": "ready",
+    "raw_source_reconciliation_submode": "performed_within_cached_jats",
+    "raw_all_submode_status": {
+      "source_reconciliation": "performed_within_cached_jats",
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch": "applicable_missing_inputs"
+    },
+    "source_reconciliation_interpretation": "performed_within_cached_jats",
+    "interpretation_basis": "frozen_Step4_submode_and_scope_interpretation_retained",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": "applicable_missing_inputs",
+    "other_batch_submodes": {
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch": "applicable_missing_inputs"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 1,
+    "source_location": "audits/PMC11759129.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": {
+      "evidence_channel": "body_jats_table_wrap",
+      "scope_note": "No raw workbook agreement is asserted. Batch/period inputs are not replaced by treatment-arm or age-group labels."
+    },
+    "missing_inputs": [],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC12913626",
+    "audit_phase": "round2_supplement_9",
+    "audit_batch": "round2_supplement_9",
+    "raw_top_level_status": "ready",
+    "raw_source_reconciliation_submode": "ready",
+    "raw_all_submode_status": {
+      "source_reconciliation": "ready",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_reconciliation_interpretation": "ready",
+    "interpretation_basis": "explicit_submode_status",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": "applicable_missing_inputs",
+    "other_batch_submodes": {
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 0,
+    "source_location": "audits/PMC12913626.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": null,
+    "missing_inputs": [],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC10940163",
+    "audit_phase": "round2_supplement_9",
+    "audit_batch": "round2_supplement_9",
+    "raw_top_level_status": "ready",
+    "raw_source_reconciliation_submode": "ready",
+    "raw_all_submode_status": {
+      "source_reconciliation": "ready",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_reconciliation_interpretation": "ready",
+    "interpretation_basis": "explicit_submode_status",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": "applicable_missing_inputs",
+    "other_batch_submodes": {
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 0,
+    "source_location": "audits/PMC10940163.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": null,
+    "missing_inputs": [],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC11629973",
+    "audit_phase": "v3_original_26",
+    "audit_batch": "new_body_23",
+    "raw_top_level_status": "ready",
+    "raw_source_reconciliation_submode": "performed_within_cached_jats",
+    "raw_all_submode_status": {
+      "source_reconciliation": "performed_within_cached_jats",
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch": "applicable_missing_inputs"
+    },
+    "source_reconciliation_interpretation": "performed_within_cached_jats",
+    "interpretation_basis": "frozen_Step4_submode_and_scope_interpretation_retained",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": "applicable_missing_inputs",
+    "other_batch_submodes": {
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch": "applicable_missing_inputs"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 0,
+    "source_location": "audits/PMC11629973.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": {
+      "evidence_channel": "body_jats_table_wrap",
+      "scope_note": "No raw workbook agreement is asserted. Batch/period inputs are not replaced by treatment-arm or age-group labels."
+    },
+    "missing_inputs": [],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC12357936",
+    "audit_phase": "round2_supplement_9",
+    "audit_batch": "round2_supplement_9",
+    "raw_top_level_status": "ready",
+    "raw_source_reconciliation_submode": "ready",
+    "raw_all_submode_status": {
+      "source_reconciliation": "ready",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_reconciliation_interpretation": "ready",
+    "interpretation_basis": "explicit_submode_status",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": "applicable_missing_inputs",
+    "other_batch_submodes": {
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 0,
+    "source_location": "audits/PMC12357936.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": null,
+    "missing_inputs": [],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC9388523",
+    "audit_phase": "round2_supplement_9",
+    "audit_batch": "round2_supplement_9",
+    "raw_top_level_status": "applicable_missing_inputs",
+    "raw_source_reconciliation_submode": "performed_with_discrepancies",
+    "raw_all_submode_status": {
+      "source_reconciliation": "performed_with_discrepancies",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_reconciliation_interpretation": "performed_with_discrepancies",
+    "interpretation_basis": "explicit_submode_status",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": "applicable_missing_inputs",
+    "other_batch_submodes": {
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 1,
+    "source_location": "audits/PMC9388523.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": null,
+    "missing_inputs": [],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC11176042",
+    "audit_phase": "v3_original_26",
+    "audit_batch": "new_body_23",
+    "raw_top_level_status": "ready",
+    "raw_source_reconciliation_submode": "performed_within_cached_jats",
+    "raw_all_submode_status": {
+      "source_reconciliation": "performed_within_cached_jats",
+      "batch_decomposition": "not_applicable",
+      "leave_one_batch": "not_applicable"
+    },
+    "source_reconciliation_interpretation": "performed_within_cached_jats",
+    "interpretation_basis": "frozen_Step4_submode_and_scope_interpretation_retained",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": "not_applicable",
+    "other_batch_submodes": {
+      "batch_decomposition": "not_applicable",
+      "leave_one_batch": "not_applicable"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 1,
+    "source_location": "audits/PMC11176042.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": {
+      "evidence_channel": "body_jats_table_wrap",
+      "scope_note": "No raw workbook agreement is asserted. Batch/period inputs are not replaced by treatment-arm or age-group labels."
+    },
+    "missing_inputs": [],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC10694400",
+    "audit_phase": "v3_original_26",
+    "audit_batch": "new_body_23",
+    "raw_top_level_status": "ready",
+    "raw_source_reconciliation_submode": "performed_within_cached_jats",
+    "raw_all_submode_status": {
+      "source_reconciliation": "performed_within_cached_jats",
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch": "applicable_missing_inputs"
+    },
+    "source_reconciliation_interpretation": "performed_within_cached_jats",
+    "interpretation_basis": "frozen_Step4_submode_and_scope_interpretation_retained",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": "applicable_missing_inputs",
+    "other_batch_submodes": {
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch": "applicable_missing_inputs"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 0,
+    "source_location": "audits/PMC10694400.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": {
+      "evidence_channel": "body_jats_table_wrap",
+      "scope_note": "No raw workbook agreement is asserted. Batch/period inputs are not replaced by treatment-arm or age-group labels."
+    },
+    "missing_inputs": [],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC11087473",
+    "audit_phase": "round2_supplement_9",
+    "audit_batch": "round2_supplement_9",
+    "raw_top_level_status": "applicable_missing_inputs",
+    "raw_source_reconciliation_submode": "ready",
+    "raw_all_submode_status": {
+      "source_reconciliation": "ready",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_reconciliation_interpretation": "ready",
+    "interpretation_basis": "explicit_submode_status",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": "applicable_missing_inputs",
+    "other_batch_submodes": {
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 0,
+    "source_location": "audits/PMC11087473.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": null,
+    "missing_inputs": [],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC9627811",
+    "audit_phase": "v3_original_26",
+    "audit_batch": "new_body_23",
+    "raw_top_level_status": "ready",
+    "raw_source_reconciliation_submode": "ready_internal_text_table_only",
+    "raw_all_submode_status": {
+      "source_reconciliation": "ready_internal_text_table_only",
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch_out": "applicable_missing_inputs"
+    },
+    "source_reconciliation_interpretation": "ready_internal_text_table_only",
+    "interpretation_basis": "frozen_Step4_submode_and_scope_interpretation_retained",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": "applicable_missing_inputs",
+    "other_batch_submodes": {
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch_out": "applicable_missing_inputs"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 1,
+    "source_location": "audits/PMC9627811.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": {
+      "evidence_channel": "body_jats_table_wrap",
+      "scope": "Body table versus matching article text or explicit table header/footnote; no claim of verification against an unreviewed raw spreadsheet.",
+      "limitations": "The unresolved Discussion percentage is kept. The low-SBP n/N cell and outcome definitions are authoritative evidence for transcription only, not a correction to the Discussion."
+    },
+    "missing_inputs": [],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC8217501",
+    "audit_phase": "round2_supplement_9",
+    "audit_batch": "round2_supplement_9",
+    "raw_top_level_status": "applicable_missing_inputs",
+    "raw_source_reconciliation_submode": "ready",
+    "raw_all_submode_status": {
+      "source_reconciliation": "ready",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_reconciliation_interpretation": "ready",
+    "interpretation_basis": "explicit_submode_status",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": "applicable_missing_inputs",
+    "other_batch_submodes": {
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 0,
+    "source_location": "audits/PMC8217501.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": null,
+    "missing_inputs": [],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC12848575",
+    "audit_phase": "round2_supplement_9",
+    "audit_batch": "round2_supplement_9",
+    "raw_top_level_status": "applicable_missing_inputs",
+    "raw_source_reconciliation_submode": "applicable_missing_inputs",
+    "raw_all_submode_status": {
+      "source_reconciliation": "applicable_missing_inputs",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_reconciliation_interpretation": "applicable_missing_inputs",
+    "interpretation_basis": "explicit_submode_status",
+    "count_reconciliation_available_or_performed": false,
+    "batch_decomposition_raw_status": "applicable_missing_inputs",
+    "other_batch_submodes": {
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 0,
+    "source_location": "audits/PMC12848575.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": null,
+    "missing_inputs": [
+      "Developmental outcome numerators by replicate and treatment",
+      "Shared experimental batch identifiers"
+    ],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC12787582",
+    "audit_phase": "round2_supplement_9",
+    "audit_batch": "round2_supplement_9",
+    "raw_top_level_status": "applicable_missing_inputs",
+    "raw_source_reconciliation_submode": "applicable_missing_inputs",
+    "raw_all_submode_status": {
+      "source_reconciliation": "applicable_missing_inputs",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_reconciliation_interpretation": "applicable_missing_inputs",
+    "interpretation_basis": "explicit_submode_status",
+    "count_reconciliation_available_or_performed": false,
+    "batch_decomposition_raw_status": "applicable_missing_inputs",
+    "other_batch_submodes": {
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 0,
+    "source_location": "audits/PMC12787582.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": null,
+    "missing_inputs": [
+      "Machine-readable Fig.5B integer-count table",
+      "Embryo derivation or recipient batch identifiers and integer successes"
+    ],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC12807875",
+    "audit_phase": "round2_supplement_9",
+    "audit_batch": "round2_supplement_9",
+    "raw_top_level_status": "ready",
+    "raw_source_reconciliation_submode": "ready",
+    "raw_all_submode_status": {
+      "source_reconciliation": "ready",
+      "batch_decomposition": "not_applicable"
+    },
+    "source_reconciliation_interpretation": "ready",
+    "interpretation_basis": "explicit_submode_status",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": "not_applicable",
+    "other_batch_submodes": {
+      "batch_decomposition": "not_applicable"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 2,
+    "source_location": "audits/PMC12807875.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": {
+      "reconciliation_file": "reports/round2_sheet_coverage/PMC12807875_row_label_replay.json"
+    },
+    "missing_inputs": [],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC12137813",
+    "audit_phase": "v3_original_26",
+    "audit_batch": "new_body_23",
+    "raw_top_level_status": "ready",
+    "raw_source_reconciliation_submode": "ready_internal_text_table_only",
+    "raw_all_submode_status": {
+      "source_reconciliation": "ready_internal_text_table_only",
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch_out": "applicable_missing_inputs"
+    },
+    "source_reconciliation_interpretation": "ready_internal_text_table_only",
+    "interpretation_basis": "frozen_Step4_submode_and_scope_interpretation_retained",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": "applicable_missing_inputs",
+    "other_batch_submodes": {
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch_out": "applicable_missing_inputs"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 0,
+    "source_location": "audits/PMC12137813.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": {
+      "evidence_channel": "body_jats_table_wrap",
+      "scope": "Body table versus matching article text or explicit table header/footnote; no claim of verification against an unreviewed raw spreadsheet.",
+      "limitations": "Internal JATS text and table only; supplementary S1 and raw participant records were not reviewed."
+    },
+    "missing_inputs": [],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC9831660",
+    "audit_phase": "v3_original_26",
+    "audit_batch": "new_body_23",
+    "raw_top_level_status": "ready",
+    "raw_source_reconciliation_submode": "ready_internal_text_table_only",
+    "raw_all_submode_status": {
+      "source_reconciliation": "ready_internal_text_table_only",
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch_out": "applicable_missing_inputs"
+    },
+    "source_reconciliation_interpretation": "ready_internal_text_table_only",
+    "interpretation_basis": "frozen_Step4_submode_and_scope_interpretation_retained",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": "applicable_missing_inputs",
+    "other_batch_submodes": {
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch_out": "applicable_missing_inputs"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 1,
+    "source_location": "audits/PMC9831660.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": {
+      "evidence_channel": "body_jats_table_wrap",
+      "scope": "Body table versus matching article text or explicit table header/footnote; no claim of verification against an unreviewed raw spreadsheet.",
+      "limitations": "Body-only review. Independent recipient groups are preserved; paired statistical test labels are not rewritten."
+    },
+    "missing_inputs": [],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC11564097",
+    "audit_phase": "v3_original_26",
+    "audit_batch": "new_body_23",
+    "raw_top_level_status": "ready",
+    "raw_source_reconciliation_submode": "ready_internal_text_table_only",
+    "raw_all_submode_status": {
+      "source_reconciliation": "ready_internal_text_table_only",
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch_out": "applicable_missing_inputs"
+    },
+    "source_reconciliation_interpretation": "ready_internal_text_table_only",
+    "interpretation_basis": "frozen_Step4_submode_and_scope_interpretation_retained",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": "applicable_missing_inputs",
+    "other_batch_submodes": {
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch_out": "applicable_missing_inputs"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 0,
+    "source_location": "audits/PMC11564097.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": {
+      "evidence_channel": "body_jats_table_wrap",
+      "scope": "Body table versus matching article text or explicit table header/footnote; no claim of verification against an unreviewed raw spreadsheet.",
+      "limitations": "Table 2 and prose only. No image-derived center count, no Supplementary Table integer extrapolation and no adjudication of original ITT missing-outcome treatment."
+    },
+    "missing_inputs": [],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC8872833",
+    "audit_phase": "v3_original_26",
+    "audit_batch": "new_body_23",
+    "raw_top_level_status": "ready",
+    "raw_source_reconciliation_submode": "ready_internal_text_table_only",
+    "raw_all_submode_status": {
+      "source_reconciliation": "ready_internal_text_table_only",
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch_out": "applicable_missing_inputs"
+    },
+    "source_reconciliation_interpretation": "ready_internal_text_table_only",
+    "interpretation_basis": "frozen_Step4_submode_and_scope_interpretation_retained",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": "applicable_missing_inputs",
+    "other_batch_submodes": {
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch_out": "applicable_missing_inputs"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 0,
+    "source_location": "audits/PMC8872833.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": {
+      "evidence_channel": "body_jats_table_wrap",
+      "scope": "Body table versus matching article text or explicit table header/footnote; no claim of verification against an unreviewed raw spreadsheet.",
+      "limitations": "The independent check is abstract versus body table, not a comparison against an independently obtained spreadsheet."
+    },
+    "missing_inputs": [],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC8719925",
+    "audit_phase": "v3_original_26",
+    "audit_batch": "new_body_23",
+    "raw_top_level_status": "ready",
+    "raw_source_reconciliation_submode": "ready_internal_text_table_only",
+    "raw_all_submode_status": {
+      "source_reconciliation": "ready_internal_text_table_only",
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch_out": "applicable_missing_inputs"
+    },
+    "source_reconciliation_interpretation": "ready_internal_text_table_only",
+    "interpretation_basis": "frozen_Step4_submode_and_scope_interpretation_retained",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": "applicable_missing_inputs",
+    "other_batch_submodes": {
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch_out": "applicable_missing_inputs"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 0,
+    "source_location": "audits/PMC8719925.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": {
+      "evidence_channel": "body_jats_table_wrap",
+      "scope": "Body table versus matching article text or explicit table header/footnote; no claim of verification against an unreviewed raw spreadsheet.",
+      "limitations": "Reconciliation is internal article text, not a source workbook. Day-3 intervention and known adjusted-denominator footnotes are retained as scope differences, not corrected."
+    },
+    "missing_inputs": [],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  },
+  {
+    "pmcid": "PMC11139661",
+    "audit_phase": "v3_original_26",
+    "audit_batch": "new_body_23",
+    "raw_top_level_status": "ready",
+    "raw_source_reconciliation_submode": "ready_internal_text_table_only",
+    "raw_all_submode_status": {
+      "source_reconciliation": "ready_internal_text_table_only",
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch_out": "applicable_missing_inputs"
+    },
+    "source_reconciliation_interpretation": "ready_internal_text_table_only",
+    "interpretation_basis": "frozen_Step4_submode_and_scope_interpretation_retained",
+    "count_reconciliation_available_or_performed": true,
+    "batch_decomposition_raw_status": "applicable_missing_inputs",
+    "other_batch_submodes": {
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch_out": "applicable_missing_inputs"
+    },
+    "kitagawa_executable": false,
+    "source_discrepancies_count": 0,
+    "source_location": "audits/PMC11139661.audit.json#/operator_inputs/operator_C_batch_and_reconciliation",
+    "reconciliation_scope": {
+      "evidence_channel": "body_jats_table_wrap",
+      "scope": "Body table versus matching article text or explicit table header/footnote; no claim of verification against an unreviewed raw spreadsheet.",
+      "limitations": "Internal publication totals only. No reconstruction is rerun and no confidential source data is represented as reviewed."
+    },
+    "missing_inputs": [],
+    "limited_scope_note": "Reconciliation availability is distinct from an executed batch rate decomposition. Limited definition-only reviews remain separate."
+  }
+]

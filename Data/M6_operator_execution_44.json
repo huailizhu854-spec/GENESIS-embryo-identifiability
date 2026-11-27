@@ -1,0 +1,1203 @@
+[
+  {
+    "pmcid": "PMC11718296",
+    "audit_phase": "v3_original_26",
+    "species": "mouse",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": true,
+    "raw_status": {
+      "A": "ready",
+      "B": "not_applicable",
+      "C": "applicable_missing_inputs",
+      "D": "ready"
+    },
+    "numerically_executed": {
+      "A": true,
+      "B": false,
+      "C_batch": false,
+      "D1": true,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "ready",
+      "period_grade_kitagawa": "not_applicable_to_reported_design"
+    },
+    "source_audit": "audits/PMC11718296.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC11718296"
+  },
+  {
+    "pmcid": "PMC13650144",
+    "audit_phase": "v3_original_26",
+    "species": "human",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "not_applicable",
+      "B": "not_applicable",
+      "C": "applicable_missing_inputs",
+      "D": "ready"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": true,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "ready",
+      "within_center_and_composition_decomposition": "applicable_missing_inputs",
+      "leave_one_center": "applicable_missing_inputs"
+    },
+    "source_audit": "audits/PMC13650144.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC13650144"
+  },
+  {
+    "pmcid": "PMC13334922",
+    "audit_phase": "v3_original_26",
+    "species": "mouse",
+    "journal_tier": "Tier 2",
+    "evidence_channel": "body_jats_table_wrap",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "not_applicable",
+      "B": "not_applicable",
+      "C": "ready",
+      "D": "ready"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": true,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "internal_reporting_review_performed",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_audit": "audits/PMC13334922.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC13334922"
+  },
+  {
+    "pmcid": "PMC9527461",
+    "audit_phase": "v3_original_26",
+    "species": "human",
+    "journal_tier": "Tier 2",
+    "evidence_channel": "body_jats_table_wrap",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "not_applicable",
+      "B": "not_applicable",
+      "C": "ready",
+      "D": "ready"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": true,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "internal_reporting_review_performed",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_audit": "audits/PMC9527461.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC9527461"
+  },
+  {
+    "pmcid": "PMC11881891",
+    "audit_phase": "v3_original_26",
+    "species": "mouse",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "not_applicable",
+      "B": "not_applicable",
+      "C": "applicable_missing_inputs",
+      "D": "ready"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": true,
+      "D2": false
+    },
+    "C_submode_status": {},
+    "source_audit": "audits/PMC11881891.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC11881891"
+  },
+  {
+    "pmcid": "PMC11377718",
+    "audit_phase": "round1_supplement_9",
+    "species": "human",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "not_applicable",
+      "B": "not_applicable",
+      "C": "applicable_missing_inputs",
+      "D": "applicable_missing_inputs"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": false,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "ready",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_audit": "audits/PMC11377718.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC11377718"
+  },
+  {
+    "pmcid": "PMC10978378",
+    "audit_phase": "v3_original_26",
+    "species": "mouse",
+    "journal_tier": "Tier 2",
+    "evidence_channel": "body_jats_table_wrap",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "not_applicable",
+      "B": "not_applicable",
+      "C": "ready",
+      "D": "ready"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": true,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "internal_reporting_review_performed",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_audit": "audits/PMC10978378.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC10978378"
+  },
+  {
+    "pmcid": "PMC13550666",
+    "audit_phase": "v3_original_26",
+    "species": "human",
+    "journal_tier": "Tier 2",
+    "evidence_channel": "body_jats_table_wrap",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "not_applicable",
+      "B": "not_applicable",
+      "C": "ready",
+      "D": "ready"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": true,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "internal_reporting_review_performed",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_audit": "audits/PMC13550666.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC13550666"
+  },
+  {
+    "pmcid": "PMC9643329",
+    "audit_phase": "round1_supplement_9",
+    "species": "human",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": true,
+    "raw_status": {
+      "A": "not_applicable",
+      "B": "not_applicable",
+      "C": "applicable_missing_inputs",
+      "D": "applicable_missing_inputs"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": false,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "performed_with_discrepancies",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_audit": "audits/PMC9643329.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC9643329"
+  },
+  {
+    "pmcid": "PMC12835920",
+    "audit_phase": "v3_original_26",
+    "species": "mouse",
+    "journal_tier": "Tier 2",
+    "evidence_channel": "body_jats_table_wrap",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "not_applicable",
+      "B": "not_applicable",
+      "C": "applicable_missing_inputs",
+      "D": "ready"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": true,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "internal_reporting_review_performed",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_audit": "audits/PMC12835920.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC12835920"
+  },
+  {
+    "pmcid": "PMC11700900",
+    "audit_phase": "v3_original_26",
+    "species": "human",
+    "journal_tier": "Tier 2",
+    "evidence_channel": "body_jats_table_wrap",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "not_applicable",
+      "B": "not_applicable",
+      "C": "ready",
+      "D": "ready"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": true,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "internal_reporting_review_performed",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_audit": "audits/PMC11700900.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC11700900"
+  },
+  {
+    "pmcid": "PMC9636173",
+    "audit_phase": "round1_supplement_9",
+    "species": "mouse",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "ready",
+      "B": "not_applicable",
+      "C": "applicable_missing_inputs",
+      "D": "ready"
+    },
+    "numerically_executed": {
+      "A": true,
+      "B": false,
+      "C_batch": false,
+      "D1": true,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "performed_with_discrepancies",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_audit": "audits/PMC9636173.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC9636173"
+  },
+  {
+    "pmcid": "PMC13168238",
+    "audit_phase": "round1_supplement_9",
+    "species": "human",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "not_applicable",
+      "B": "not_applicable",
+      "C": "ready",
+      "D": "ready"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": true,
+      "D1": true,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "performed_with_discrepancies",
+      "batch_decomposition": "ready"
+    },
+    "source_audit": "audits/PMC13168238.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC13168238"
+  },
+  {
+    "pmcid": "PMC12000469",
+    "audit_phase": "round1_supplement_9",
+    "species": "mouse",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "not_applicable",
+      "B": "not_applicable",
+      "C": "applicable_missing_inputs",
+      "D": "applicable_missing_inputs"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": false,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "ready",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_audit": "audits/PMC12000469.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC12000469"
+  },
+  {
+    "pmcid": "PMC12848059",
+    "audit_phase": "v3_original_26",
+    "species": "human",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "body_jats_table_wrap",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "not_applicable",
+      "B": "not_applicable",
+      "C": "ready",
+      "D": "applicable_missing_inputs"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": false,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "internal_reporting_review_performed",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_audit": "audits/PMC12848059.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC12848059"
+  },
+  {
+    "pmcid": "PMC12769442",
+    "audit_phase": "v3_original_26",
+    "species": "human",
+    "journal_tier": "Tier 2",
+    "evidence_channel": "body_jats_table_wrap",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "not_applicable",
+      "B": "not_applicable",
+      "C": "ready",
+      "D": "ready"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": true,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "internal_reporting_review_performed",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_audit": "audits/PMC12769442.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC12769442"
+  },
+  {
+    "pmcid": "PMC9433850",
+    "audit_phase": "v3_original_26",
+    "species": "mouse",
+    "journal_tier": "Tier 2",
+    "evidence_channel": "body_jats_table_wrap",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "applicable_missing_inputs",
+      "B": "not_applicable",
+      "C": "ready",
+      "D": "ready"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": true,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "performed_within_cached_jats",
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch": "applicable_missing_inputs"
+    },
+    "source_audit": "audits/PMC9433850.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC9433850"
+  },
+  {
+    "pmcid": "PMC10866708",
+    "audit_phase": "round1_supplement_9",
+    "species": "mouse",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "not_applicable",
+      "B": "not_applicable",
+      "C": "applicable_missing_inputs",
+      "D": "applicable_missing_inputs"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": false,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "performed_with_discrepancies",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_audit": "audits/PMC10866708.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC10866708"
+  },
+  {
+    "pmcid": "PMC13013832",
+    "audit_phase": "v3_original_26",
+    "species": "human",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "body_jats_table_wrap",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "not_applicable",
+      "B": "not_applicable",
+      "C": "ready",
+      "D": "applicable_missing_inputs"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": false,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "performed_within_cached_jats",
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch": "applicable_missing_inputs"
+    },
+    "source_audit": "audits/PMC13013832.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC13013832"
+  },
+  {
+    "pmcid": "PMC9755531",
+    "audit_phase": "round1_supplement_9",
+    "species": "mouse",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "applicable_missing_inputs",
+      "B": "not_applicable",
+      "C": "applicable_missing_inputs",
+      "D": "applicable_missing_inputs"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": false,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "performed_with_discrepancies",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_audit": "audits/PMC9755531.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC9755531"
+  },
+  {
+    "pmcid": "PMC11532605",
+    "audit_phase": "v3_original_26",
+    "species": "human",
+    "journal_tier": "Tier 2",
+    "evidence_channel": "body_jats_table_wrap",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "not_applicable",
+      "B": "not_applicable",
+      "C": "applicable_missing_inputs",
+      "D": "ready"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": true,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "definition_review_only_count_crosswalk_unavailable",
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch": "applicable_missing_inputs"
+    },
+    "source_audit": "audits/PMC11532605.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC11532605"
+  },
+  {
+    "pmcid": "PMC11711444",
+    "audit_phase": "round1_supplement_9",
+    "species": "human",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "not_applicable",
+      "B": "not_applicable",
+      "C": "applicable_missing_inputs",
+      "D": "applicable_missing_inputs"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": false,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "performed_with_discrepancies",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_audit": "audits/PMC11711444.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC11711444"
+  },
+  {
+    "pmcid": "PMC9340116",
+    "audit_phase": "v3_original_26",
+    "species": "human",
+    "journal_tier": "Tier 2",
+    "evidence_channel": "body_jats_table_wrap",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "not_applicable",
+      "B": "not_applicable",
+      "C": "ready",
+      "D": "applicable_missing_inputs"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": false,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "performed_within_cached_jats",
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch": "applicable_missing_inputs"
+    },
+    "source_audit": "audits/PMC9340116.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC9340116"
+  },
+  {
+    "pmcid": "PMC13680382",
+    "audit_phase": "round1_supplement_9",
+    "species": "mouse",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "applicable_missing_inputs",
+      "B": "not_applicable",
+      "C": "applicable_missing_inputs",
+      "D": "ready"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": true,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "performed_with_discrepancies",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_audit": "audits/PMC13680382.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC13680382"
+  },
+  {
+    "pmcid": "PMC11759129",
+    "audit_phase": "v3_original_26",
+    "species": "human",
+    "journal_tier": "Tier 2",
+    "evidence_channel": "body_jats_table_wrap",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "not_applicable",
+      "B": "not_applicable",
+      "C": "ready",
+      "D": "ready"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": true,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "performed_within_cached_jats",
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch": "applicable_missing_inputs"
+    },
+    "source_audit": "audits/PMC11759129.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC11759129"
+  },
+  {
+    "pmcid": "PMC12913626",
+    "audit_phase": "round2_supplement_9",
+    "species": "mouse",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "not_applicable",
+      "B": "not_applicable",
+      "C": "ready",
+      "D": "applicable_missing_inputs"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": false,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "ready",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_audit": "audits/PMC12913626.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC12913626"
+  },
+  {
+    "pmcid": "PMC10940163",
+    "audit_phase": "round2_supplement_9",
+    "species": "human",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "not_applicable",
+      "B": "not_applicable",
+      "C": "ready",
+      "D": "applicable_missing_inputs"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": false,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "ready",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_audit": "audits/PMC10940163.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC10940163"
+  },
+  {
+    "pmcid": "PMC11629973",
+    "audit_phase": "v3_original_26",
+    "species": "human",
+    "journal_tier": "Tier 2",
+    "evidence_channel": "body_jats_table_wrap",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "applicable_missing_inputs",
+      "B": "applicable_missing_inputs",
+      "C": "ready",
+      "D": "applicable_missing_inputs"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": false,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "performed_within_cached_jats",
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch": "applicable_missing_inputs"
+    },
+    "source_audit": "audits/PMC11629973.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC11629973"
+  },
+  {
+    "pmcid": "PMC12357936",
+    "audit_phase": "round2_supplement_9",
+    "species": "mouse",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "not_applicable",
+      "B": "not_applicable",
+      "C": "ready",
+      "D": "applicable_missing_inputs"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": false,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "ready",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_audit": "audits/PMC12357936.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC12357936"
+  },
+  {
+    "pmcid": "PMC9388523",
+    "audit_phase": "round2_supplement_9",
+    "species": "human",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "not_applicable",
+      "B": "not_applicable",
+      "C": "applicable_missing_inputs",
+      "D": "not_applicable"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": false,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "performed_with_discrepancies",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_audit": "audits/PMC9388523.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC9388523"
+  },
+  {
+    "pmcid": "PMC11176042",
+    "audit_phase": "v3_original_26",
+    "species": "mouse",
+    "journal_tier": "Tier 2",
+    "evidence_channel": "body_jats_table_wrap",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "not_applicable",
+      "B": "not_applicable",
+      "C": "ready",
+      "D": "applicable_missing_inputs"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": false,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "performed_within_cached_jats",
+      "batch_decomposition": "not_applicable",
+      "leave_one_batch": "not_applicable"
+    },
+    "source_audit": "audits/PMC11176042.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC11176042"
+  },
+  {
+    "pmcid": "PMC10694400",
+    "audit_phase": "v3_original_26",
+    "species": "human",
+    "journal_tier": "Tier 2",
+    "evidence_channel": "body_jats_table_wrap",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "not_applicable",
+      "B": "not_applicable",
+      "C": "ready",
+      "D": "ready"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": true,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "performed_within_cached_jats",
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch": "applicable_missing_inputs"
+    },
+    "source_audit": "audits/PMC10694400.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC10694400"
+  },
+  {
+    "pmcid": "PMC11087473",
+    "audit_phase": "round2_supplement_9",
+    "species": "mouse",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "not_applicable",
+      "B": "not_applicable",
+      "C": "applicable_missing_inputs",
+      "D": "not_applicable"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": false,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "ready",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_audit": "audits/PMC11087473.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC11087473"
+  },
+  {
+    "pmcid": "PMC9627811",
+    "audit_phase": "v3_original_26",
+    "species": "human",
+    "journal_tier": "Tier 2",
+    "evidence_channel": "body_jats_table_wrap",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "not_applicable",
+      "B": "not_applicable",
+      "C": "ready",
+      "D": "ready"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": true,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "ready_internal_text_table_only",
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch_out": "applicable_missing_inputs"
+    },
+    "source_audit": "audits/PMC9627811.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC9627811"
+  },
+  {
+    "pmcid": "PMC8217501",
+    "audit_phase": "round2_supplement_9",
+    "species": "mouse",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "not_applicable",
+      "B": "not_applicable",
+      "C": "applicable_missing_inputs",
+      "D": "ready"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": true,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "ready",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_audit": "audits/PMC8217501.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC8217501"
+  },
+  {
+    "pmcid": "PMC12848575",
+    "audit_phase": "round2_supplement_9",
+    "species": "mouse",
+    "journal_tier": "Tier 2",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "applicable_missing_inputs",
+      "B": "not_applicable",
+      "C": "applicable_missing_inputs",
+      "D": "applicable_missing_inputs"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": false,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "applicable_missing_inputs",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_audit": "audits/PMC12848575.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC12848575"
+  },
+  {
+    "pmcid": "PMC12787582",
+    "audit_phase": "round2_supplement_9",
+    "species": "mouse",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "applicable_missing_inputs",
+      "B": "not_applicable",
+      "C": "applicable_missing_inputs",
+      "D": "applicable_missing_inputs"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": false,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "applicable_missing_inputs",
+      "batch_decomposition": "applicable_missing_inputs"
+    },
+    "source_audit": "audits/PMC12787582.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC12787582"
+  },
+  {
+    "pmcid": "PMC12807875",
+    "audit_phase": "round2_supplement_9",
+    "species": "mouse",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "not_applicable",
+      "B": "not_applicable",
+      "C": "ready",
+      "D": "not_applicable"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": false,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "ready",
+      "batch_decomposition": "not_applicable"
+    },
+    "source_audit": "audits/PMC12807875.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC12807875"
+  },
+  {
+    "pmcid": "PMC12137813",
+    "audit_phase": "v3_original_26",
+    "species": "human",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "body_jats_table_wrap",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "not_applicable",
+      "B": "not_applicable",
+      "C": "ready",
+      "D": "ready"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": true,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "ready_internal_text_table_only",
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch_out": "applicable_missing_inputs"
+    },
+    "source_audit": "audits/PMC12137813.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC12137813"
+  },
+  {
+    "pmcid": "PMC9831660",
+    "audit_phase": "v3_original_26",
+    "species": "human",
+    "journal_tier": "Tier 2",
+    "evidence_channel": "body_jats_table_wrap",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "not_applicable",
+      "B": "not_applicable",
+      "C": "ready",
+      "D": "ready"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": true,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "ready_internal_text_table_only",
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch_out": "applicable_missing_inputs"
+    },
+    "source_audit": "audits/PMC9831660.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC9831660"
+  },
+  {
+    "pmcid": "PMC11564097",
+    "audit_phase": "v3_original_26",
+    "species": "human",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "body_jats_table_wrap",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "not_applicable",
+      "B": "not_applicable",
+      "C": "ready",
+      "D": "applicable_missing_inputs"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": false,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "ready_internal_text_table_only",
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch_out": "applicable_missing_inputs"
+    },
+    "source_audit": "audits/PMC11564097.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC11564097"
+  },
+  {
+    "pmcid": "PMC8872833",
+    "audit_phase": "v3_original_26",
+    "species": "human",
+    "journal_tier": "Tier 2",
+    "evidence_channel": "body_jats_table_wrap",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "not_applicable",
+      "B": "not_applicable",
+      "C": "ready",
+      "D": "ready"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": true,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "ready_internal_text_table_only",
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch_out": "applicable_missing_inputs"
+    },
+    "source_audit": "audits/PMC8872833.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC8872833"
+  },
+  {
+    "pmcid": "PMC8719925",
+    "audit_phase": "v3_original_26",
+    "species": "human",
+    "journal_tier": "Tier 2",
+    "evidence_channel": "body_jats_table_wrap",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "applicable_missing_inputs",
+      "B": "not_applicable",
+      "C": "ready",
+      "D": "applicable_missing_inputs"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": false,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "ready_internal_text_table_only",
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch_out": "applicable_missing_inputs"
+    },
+    "source_audit": "audits/PMC8719925.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC8719925"
+  },
+  {
+    "pmcid": "PMC11139661",
+    "audit_phase": "v3_original_26",
+    "species": "human",
+    "journal_tier": "Tier 2",
+    "evidence_channel": "body_jats_table_wrap",
+    "in_original_methodology_paper": false,
+    "raw_status": {
+      "A": "not_applicable",
+      "B": "not_applicable",
+      "C": "ready",
+      "D": "applicable_missing_inputs"
+    },
+    "numerically_executed": {
+      "A": false,
+      "B": false,
+      "C_batch": false,
+      "D1": false,
+      "D2": false
+    },
+    "C_submode_status": {
+      "source_reconciliation": "ready_internal_text_table_only",
+      "batch_decomposition": "applicable_missing_inputs",
+      "leave_one_batch_out": "applicable_missing_inputs"
+    },
+    "source_audit": "audits/PMC11139661.audit.json",
+    "source_solver": "reports/all_audits_solver_results.json#/PMC11139661"
+  }
+]

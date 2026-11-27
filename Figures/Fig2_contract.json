@@ -1,0 +1,550 @@
+{
+  "analysis_unit": "Specified separately for each series; never pooled across studies or units.",
+  "assumptions": [
+    "The denominator is the fully audited assigned registry.",
+    "C source-review and batch-decomposition submodes are not added.",
+    "Numerical C execution includes one confirmed complete table and one conditional descriptive decomposition; execution does not resolve the latter source discrepancy.",
+    "D1 execution does not imply positive-primary-claim eligibility; the original rule and later quality hold are distinct.",
+    "Checklist results are descriptive AI-assisted coding without human agreement statistics.",
+    "Evidence-availability selection and incomplete independent human coding prevent prevalence inference."
+  ],
+  "confidence_level": null,
+  "data_origin": "Verified published aggregate counts and exact audit reconstructions; Fig5 is a separate synthetic computation benchmark.",
+  "figure": "Fig2",
+  "format_scope": {
+    "checked_date": "2026-11-27",
+    "compliance_claim": "No blanket journal-compliance claim. The 180-mm manuscript-layout width and documented type sizes are draft choices; the guide lists 183-mm double-column width and 5–7-pt text for final Nature figures.",
+    "figure_role": "main figure",
+    "guideline_url": "https://research-figure-guide.nature.com/figures/building-and-exporting-figure-panels/",
+    "journal_context": "Nature / Nature Communications manuscript planning",
+    "official_guide_read": true,
+    "official_guide_retrieval": "Official research figure guide retrieved during merged-final figure preparation; editable text, vector export, and maximum-height requirements reviewed.",
+    "submission_stage": "manuscript draft"
+  },
+  "height_mm": 165,
+  "interval_type": "not_a_statistical_interval_figure",
+  "numeric_policy": "Read source JSON; retain exact rational endpoints and signed near-zero labels; no percentage reverse-calculation; no smoothing across uncomputed Gamma values.",
+  "plotted_values": [
+    {
+      "count": 3,
+      "denominator": 53,
+      "figure": 2,
+      "json_pointer": "/operators/numerically_executed_counts/A",
+      "panel": "a",
+      "scope": "numerical_execution",
+      "series": "A · Marginal bounds",
+      "source_path": "reports/corpus_summary_round3.json",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 0,
+      "denominator": 53,
+      "figure": 2,
+      "json_pointer": "/operators/numerically_executed_counts/B",
+      "panel": "a",
+      "scope": "numerical_execution",
+      "series": "B · Failure allocations",
+      "source_path": "reports/corpus_summary_round3.json",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 48,
+      "denominator": 53,
+      "figure": 2,
+      "json_pointer": "/operators/C_source_comparable_available_or_performed_n",
+      "panel": "a",
+      "scope": "scope_qualified_available_or_performed",
+      "series": "C · Source comparison",
+      "source_path": "reports/corpus_summary_round3.json",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 2,
+      "denominator": 53,
+      "figure": 2,
+      "json_pointer": "/operators/C_batch_executed_n",
+      "panel": "a",
+      "scope": "numerical_execution",
+      "series": "C · Batch decomposition",
+      "source_path": "reports/corpus_summary_round3.json",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 27,
+      "denominator": 53,
+      "figure": 2,
+      "json_pointer": "/operators/D1_executed_benchmark_n",
+      "panel": "a",
+      "scope": "numerical_execution",
+      "series": "D1 · Masking benchmark",
+      "source_path": "reports/corpus_summary_round3.json",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 0,
+      "denominator": 53,
+      "figure": 2,
+      "json_pointer": "/operators/numerically_executed_counts/D2",
+      "panel": "a",
+      "scope": "numerical_execution",
+      "series": "D2 · Phenotype bounds",
+      "source_path": "reports/corpus_summary_round3.json",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 12,
+      "denominator": 53,
+      "figure": 2,
+      "json_pointer": "/checklist/status_counts/1",
+      "panel": "b",
+      "series": "source_and_version",
+      "source_path": "reports/corpus_summary_round3.json",
+      "status": "reported",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 41,
+      "denominator": 53,
+      "figure": 2,
+      "json_pointer": "/checklist/status_counts/0",
+      "panel": "b",
+      "series": "source_and_version",
+      "source_path": "reports/corpus_summary_round3.json",
+      "status": "partly_reported",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 10,
+      "denominator": 53,
+      "figure": 2,
+      "json_pointer": "/checklist/status_counts/3",
+      "panel": "b",
+      "series": "analysis_unit_and_linkage",
+      "source_path": "reports/corpus_summary_round3.json",
+      "status": "reported",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 43,
+      "denominator": 53,
+      "figure": 2,
+      "json_pointer": "/checklist/status_counts/2",
+      "panel": "b",
+      "series": "analysis_unit_and_linkage",
+      "source_path": "reports/corpus_summary_round3.json",
+      "status": "partly_reported",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 2,
+      "denominator": 53,
+      "figure": 2,
+      "json_pointer": "/checklist/status_counts/5",
+      "panel": "b",
+      "series": "cohort_and_candidate_flow",
+      "source_path": "reports/corpus_summary_round3.json",
+      "status": "reported",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 51,
+      "denominator": 53,
+      "figure": 2,
+      "json_pointer": "/checklist/status_counts/4",
+      "panel": "b",
+      "series": "cohort_and_candidate_flow",
+      "source_path": "reports/corpus_summary_round3.json",
+      "status": "partly_reported",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 45,
+      "denominator": 53,
+      "figure": 2,
+      "json_pointer": "/checklist/status_counts/7",
+      "panel": "b",
+      "series": "group_and_phenotype_rule",
+      "source_path": "reports/corpus_summary_round3.json",
+      "status": "reported",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 8,
+      "denominator": 53,
+      "figure": 2,
+      "json_pointer": "/checklist/status_counts/6",
+      "panel": "b",
+      "series": "group_and_phenotype_rule",
+      "source_path": "reports/corpus_summary_round3.json",
+      "status": "partly_reported",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 41,
+      "denominator": 53,
+      "figure": 2,
+      "json_pointer": "/checklist/status_counts/9",
+      "panel": "b",
+      "series": "endpoint_and_observation_window",
+      "source_path": "reports/corpus_summary_round3.json",
+      "status": "reported",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 12,
+      "denominator": 53,
+      "figure": 2,
+      "json_pointer": "/checklist/status_counts/8",
+      "panel": "b",
+      "series": "endpoint_and_observation_window",
+      "source_path": "reports/corpus_summary_round3.json",
+      "status": "partly_reported",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 4,
+      "denominator": 53,
+      "figure": 2,
+      "json_pointer": "/checklist/status_counts/12",
+      "panel": "b",
+      "series": "two_stage_margins",
+      "source_path": "reports/corpus_summary_round3.json",
+      "status": "reported",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 22,
+      "denominator": 53,
+      "figure": 2,
+      "json_pointer": "/checklist/status_counts/11",
+      "panel": "b",
+      "series": "two_stage_margins",
+      "source_path": "reports/corpus_summary_round3.json",
+      "status": "partly_reported",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 27,
+      "denominator": 53,
+      "figure": 2,
+      "json_pointer": "/checklist/status_counts/10",
+      "panel": "b",
+      "series": "two_stage_margins",
+      "source_path": "reports/corpus_summary_round3.json",
+      "status": "not_applicable",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 33,
+      "denominator": 53,
+      "figure": 2,
+      "json_pointer": "/checklist/status_counts/14",
+      "panel": "b",
+      "series": "linked_and_unlinked_outcomes",
+      "source_path": "reports/corpus_summary_round3.json",
+      "status": "partly_reported",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 4,
+      "denominator": 53,
+      "figure": 2,
+      "json_pointer": "/checklist/status_counts/15",
+      "panel": "b",
+      "series": "linked_and_unlinked_outcomes",
+      "source_path": "reports/corpus_summary_round3.json",
+      "status": "unreported",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 16,
+      "denominator": 53,
+      "figure": 2,
+      "json_pointer": "/checklist/status_counts/13",
+      "panel": "b",
+      "series": "linked_and_unlinked_outcomes",
+      "source_path": "reports/corpus_summary_round3.json",
+      "status": "not_applicable",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 3,
+      "denominator": 53,
+      "figure": 2,
+      "json_pointer": "/checklist/status_counts/18",
+      "panel": "b",
+      "series": "capacities_and_group_totals",
+      "source_path": "reports/corpus_summary_round3.json",
+      "status": "reported",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 41,
+      "denominator": 53,
+      "figure": 2,
+      "json_pointer": "/checklist/status_counts/17",
+      "panel": "b",
+      "series": "capacities_and_group_totals",
+      "source_path": "reports/corpus_summary_round3.json",
+      "status": "partly_reported",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 9,
+      "denominator": 53,
+      "figure": 2,
+      "json_pointer": "/checklist/status_counts/16",
+      "panel": "b",
+      "series": "capacities_and_group_totals",
+      "source_path": "reports/corpus_summary_round3.json",
+      "status": "not_applicable",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 2,
+      "denominator": 53,
+      "figure": 2,
+      "json_pointer": "/checklist/status_counts/20",
+      "panel": "b",
+      "series": "batch_and_clustering",
+      "source_path": "reports/corpus_summary_round3.json",
+      "status": "reported",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 51,
+      "denominator": 53,
+      "figure": 2,
+      "json_pointer": "/checklist/status_counts/19",
+      "panel": "b",
+      "series": "batch_and_clustering",
+      "source_path": "reports/corpus_summary_round3.json",
+      "status": "partly_reported",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 3,
+      "denominator": 53,
+      "figure": 2,
+      "json_pointer": "/checklist/status_counts/22",
+      "panel": "b",
+      "series": "source_reconciliation",
+      "source_path": "reports/corpus_summary_round3.json",
+      "status": "reported",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 43,
+      "denominator": 53,
+      "figure": 2,
+      "json_pointer": "/checklist/status_counts/21",
+      "panel": "b",
+      "series": "source_reconciliation",
+      "source_path": "reports/corpus_summary_round3.json",
+      "status": "partly_reported",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 7,
+      "denominator": 53,
+      "figure": 2,
+      "json_pointer": "/checklist/status_counts/23",
+      "panel": "b",
+      "series": "source_reconciliation",
+      "source_path": "reports/corpus_summary_round3.json",
+      "status": "unreported",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 1,
+      "denominator": 53,
+      "figure": 2,
+      "json_pointer": "/checklist/status_counts/26",
+      "panel": "b",
+      "series": "outcome_by_phenotype_missingness",
+      "source_path": "reports/corpus_summary_round3.json",
+      "status": "reported",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 42,
+      "denominator": 53,
+      "figure": 2,
+      "json_pointer": "/checklist/status_counts/25",
+      "panel": "b",
+      "series": "outcome_by_phenotype_missingness",
+      "source_path": "reports/corpus_summary_round3.json",
+      "status": "partly_reported",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 4,
+      "denominator": 53,
+      "figure": 2,
+      "json_pointer": "/checklist/status_counts/27",
+      "panel": "b",
+      "series": "outcome_by_phenotype_missingness",
+      "source_path": "reports/corpus_summary_round3.json",
+      "status": "unreported",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 6,
+      "denominator": 53,
+      "figure": 2,
+      "json_pointer": "/checklist/status_counts/24",
+      "panel": "b",
+      "series": "outcome_by_phenotype_missingness",
+      "source_path": "reports/corpus_summary_round3.json",
+      "status": "not_applicable",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 1,
+      "denominator": 53,
+      "figure": 2,
+      "json_pointer": "/checklist/status_counts/29",
+      "panel": "b",
+      "series": "reproducible_audit_specification",
+      "source_path": "reports/corpus_summary_round3.json",
+      "status": "reported",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 22,
+      "denominator": 53,
+      "figure": 2,
+      "json_pointer": "/checklist/status_counts/28",
+      "panel": "b",
+      "series": "reproducible_audit_specification",
+      "source_path": "reports/corpus_summary_round3.json",
+      "status": "partly_reported",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 30,
+      "denominator": 53,
+      "figure": 2,
+      "json_pointer": "/checklist/status_counts/30",
+      "panel": "b",
+      "series": "reproducible_audit_specification",
+      "source_path": "reports/corpus_summary_round3.json",
+      "status": "unreported",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 1,
+      "figure": 2,
+      "json_pointer": "/operators/C_batch_confirmed_complete_table_n",
+      "panel": "a_annotation",
+      "scope": "eligibility_and_quality_hold_not_prevalence",
+      "series": "C_batch_confirmed_complete_table_n",
+      "source_path": "reports/corpus_summary_round3.json",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 1,
+      "figure": 2,
+      "json_pointer": "/operators/C_batch_conditional_quality_hold_n",
+      "panel": "a_annotation",
+      "scope": "eligibility_and_quality_hold_not_prevalence",
+      "series": "C_batch_conditional_quality_hold_n",
+      "source_path": "reports/corpus_summary_round3.json",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 31,
+      "figure": 2,
+      "json_pointer": "/operators/D1_two_integer_pairs_available_n",
+      "panel": "a_annotation",
+      "scope": "eligibility_and_quality_hold_not_prevalence",
+      "series": "D1_two_integer_pairs_available_n",
+      "source_path": "reports/corpus_summary_round3.json",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 4,
+      "figure": 2,
+      "json_pointer": "/operators/D1_integer_pairs_withheld_for_incomplete_benchmark_n",
+      "panel": "a_annotation",
+      "scope": "eligibility_and_quality_hold_not_prevalence",
+      "series": "D1_integer_pairs_withheld_for_incomplete_benchmark_n",
+      "source_path": "reports/corpus_summary_round3.json",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 3,
+      "figure": 2,
+      "json_pointer": "/operators/D1_protocol_positive_claim_n",
+      "panel": "a_annotation",
+      "scope": "eligibility_and_quality_hold_not_prevalence",
+      "series": "D1_protocol_positive_claim_n",
+      "source_path": "reports/corpus_summary_round3.json",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 1,
+      "figure": 2,
+      "json_pointer": "/operators/D1_quality_hold_n",
+      "panel": "a_annotation",
+      "scope": "eligibility_and_quality_hold_not_prevalence",
+      "series": "D1_quality_hold_n",
+      "source_path": "reports/corpus_summary_round3.json",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 2,
+      "figure": 2,
+      "json_pointer": "/operators/D1_eligible_positive_primary_claim_n",
+      "panel": "a_annotation",
+      "scope": "eligibility_and_quality_hold_not_prevalence",
+      "series": "D1_eligible_positive_primary_claim_n",
+      "source_path": "reports/corpus_summary_round3.json",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 27,
+      "figure": 2,
+      "json_pointer": "/corpus/completed_species/human",
+      "panel": "b_annotation",
+      "series": "human",
+      "source_path": "reports/corpus_summary_round3.json",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 26,
+      "figure": 2,
+      "json_pointer": "/corpus/completed_species/mouse",
+      "panel": "b_annotation",
+      "series": "mouse",
+      "source_path": "reports/corpus_summary_round3.json",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 32,
+      "figure": 2,
+      "json_pointer": "/corpus/completed_tiers/Tier 1",
+      "panel": "b_annotation",
+      "series": "Tier 1",
+      "source_path": "reports/corpus_summary_round3.json",
+      "unit": "formal_audit"
+    },
+    {
+      "count": 21,
+      "figure": 2,
+      "json_pointer": "/corpus/completed_tiers/Tier 2",
+      "panel": "b_annotation",
+      "series": "Tier 2",
+      "source_path": "reports/corpus_summary_round3.json",
+      "unit": "formal_audit"
+    }
+  ],
+  "source_base": "delivery_root",
+  "sources": [
+    {
+      "path": "reports/corpus_summary_round3.json",
+      "sha256": "a0aa5db0b5c40541f7a73e3ff849355406059c70f512415ed895db7c0b799fce"
+    }
+  ],
+  "width_mm": 180
+}

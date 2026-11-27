@@ -1,0 +1,608 @@
+{
+  "paper_id": "10.1093/molehr/gaae012",
+  "metadata": {
+    "pmcid": "PMC10978378",
+    "doi": "10.1093/molehr/gaae012",
+    "title": "The number of nuclei in compacted embryos, assessed by optical coherence microscopy, is a non-invasive and robust marker of mouse embryo quality",
+    "journal": "Molecular Human Reproduction",
+    "year": 2024,
+    "publication_year_basis": "Electronic publication year in the frozen JATS front matter; issue/collection year may differ.",
+    "species": "mouse",
+    "primary_claim_direction": "positive",
+    "primary_claim_verbatim": "Our data indicate that OCM imaging provides important information on embryo quality.",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/front[1]/article-meta[1]/abstract[1]/p[1]",
+      "verbatim_anchor": "Our data indicate that OCM imaging provides important information on embryo quality.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/front[1]/article-meta[1]/abstract[1]/p[1]"
+      }
+    },
+    "claim_direction_note": "论文主要主张 OCM 核数提供胚胎质量信息；所选 Table 4 扫描安全性比较为无显著差异，不能替代核数预测主张。",
+    "source_files": [
+      {
+        "path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+        "role": "frozen_article_fulltext_jats",
+        "sha256": "8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936"
+      }
+    ],
+    "in_original_methodology_paper": false,
+    "evidence_channel": "body_jats_table_wrap",
+    "frozen_sampling_species": "mouse",
+    "journal_tier": "Tier 2",
+    "frozen_failure_category": "no_verified_numeric_supplement",
+    "frozen_failure_detail": "no_discoverable_numeric_attachment",
+    "species_verification": {
+      "status": "target_species_confirmed",
+      "actual_species": "mouse",
+      "cohort_scope": "F1 小鼠的胚胎培养/移植研究；所选首行终点是胚胎 E4.0 成腔，而非受体妊娠。",
+      "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "Superovulation of 2- to 4-month-old F1 (C57Bl6/Tar × CBA/Tar) female mice was achieved with an i.p. injection of 7.5 IU",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+      }
+    },
+    "selection_reason": "按首个合格正文表 Table 4 的首个终点 E4.0 cavitation 选择 OCM-scanned versus Control，保留原表次序；未按获仔或其他阶段的差异择优。",
+    "audit_scope_note": "Checklist coding covers the frozen article text and body-table reporting. Operator inputs cover the explicitly selected same-cohort benchmark only; other endpoints and subgroups are not claimed to have been exhaustively extracted. No original images were reannotated.",
+    "original_failure_preserved": true,
+    "recovery_origin": "attachment_gate",
+    "coding_provenance": {
+      "method": "AI-assisted full-text coding followed by deterministic source replay",
+      "independent_human_review_completed": false,
+      "frozen_rules_changed": false
+    },
+    "body_table_admission": {
+      "unit": "embryo",
+      "endpoint": "cavitation at E4.0 (96 hours from insemination)",
+      "cohort": "OCM-scanned compacted embryos cultured individually to E4.0",
+      "n_total": 97,
+      "y_success": 71,
+      "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2] ; denominator /article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+      "verbatim_anchor": "73.2 (71/97)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]"
+      },
+      "additional_evidence": [
+        {
+          "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+          "verbatim_anchor": "73.2 (71/97)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]"
+          }
+        },
+        {
+          "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/caption[1]",
+          "verbatim_anchor": "Cavitation, hatching, implantation in vitro, and live birth rates in scanned and control mouse embryos.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/caption[1]"
+          }
+        }
+      ],
+      "four_conditions": {
+        "target_endpoint": true,
+        "analysis_unit": true,
+        "same_cohort_integer_numerator": true,
+        "direct_integer_denominator": true
+      },
+      "numerator_evidence": {
+        "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+        "verbatim_anchor": "73.2 (71/97)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]"
+        },
+        "pattern": "(\\d+)/(\\d+)",
+        "group": 1
+      },
+      "denominator_evidence": {
+        "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+        "verbatim_anchor": "73.2 (71/97)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]"
+        },
+        "pattern": "(\\d+)/(\\d+)",
+        "group": 2
+      },
+      "note": "Directly printed integer numerator and denominator with same-cohort table context; values are not reconstructed from percentages."
+    }
+  },
+  "checklist_audit": [
+    {
+      "item_id": 1,
+      "item_name": "source_and_version",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/back[1]/sec[2]",
+      "verbatim_anchor": "Data availabilityThe datasets generated and/or analyzed during the current study are available from the corresponding author at a reasonable request.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/back[1]/sec[2]"
+      },
+      "deficiency_note": "数据按合理请求提供；冻结 XML 的哈希属于审计记录，并非原作者公开版本化输入。"
+    },
+    {
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[1]",
+      "verbatim_anchor": "Only compacted embryos were used for OCM imaging. Embryos that at E3.0 were arrested at the 2–8-cell stage and remained",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[1]"
+      },
+      "deficiency_note": "扫描后单胚胎培养明确；移植实验有受体层级，但正文未给跨实验分支的个体键。"
+    },
+    {
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[1]",
+      "verbatim_anchor": "Only compacted embryos were used for OCM imaging. Embryos that at E3.0 were arrested at the 2–8-cell stage and remained",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[1]"
+      },
+      "deficiency_note": "未致密化胚胎事先剔除，终点队列限于已致密化胚胎；未列出所有未进入扫描的候选整数。"
+    },
+    {
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule",
+      "status": "reported",
+      "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[3]",
+      "verbatim_anchor": "When the quality of OCM-scanned and control embryos was compared, both groups of embryos were kept in the same conditions",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[3]"
+      },
+      "deficiency_note": "扫描与未扫描对照在同条件处理；核数阈值分析是另一个分组，不与扫描安全性基准混并。"
+    },
+    {
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window",
+      "status": "reported",
+      "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]",
+      "verbatim_anchor": "Table 4.Cavitation, hatching, implantation in vitro, and live birth rates in scanned and control mouse embryos.OCM-scanned embryosControl embryos% of cavitation",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]"
+      },
+      "deficiency_note": "表明确 E4.0/E5.0、体外外生长与出生的不同终点；所选 E4.0 成腔时间原点由 Methods 界定。"
+    },
+    {
+      "item_id": 6,
+      "item_name": "two_stage_margins",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]",
+      "verbatim_anchor": "Table 4.Cavitation, hatching, implantation in vitro, and live birth rates in scanned and control mouse embryos.OCM-scanned embryosControl embryos% of cavitation",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]"
+      },
+      "deficiency_note": "不同时间点、外生长和移植拥有不同分母；不可将其拼为共同入组胚胎的未配对阶段边缘。"
+    },
+    {
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[2]/sec[9]/p[1]",
+      "verbatim_anchor": "E4.0 embryos were transferred to pseudopregnant 8- to 12-week-old F1 females obtained by mating with vasectomized 6- to 12-month-old F1",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[9]/p[1]"
+      },
+      "deficiency_note": "移植数量因受体而异，正文有总体获仔配对；无已知失败且组标签失联的事件汇总。"
+    },
+    {
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]",
+      "verbatim_anchor": "Table 4.Cavitation, hatching, implantation in vitro, and live birth rates in scanned and control mouse embryos.OCM-scanned embryosControl embryos% of cavitation",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]"
+      },
+      "deficiency_note": "终点分母直接列出；未知组归属候选容量未报告，不用平均移植数代替。"
+    },
+    {
+      "item_id": 9,
+      "item_name": "batch_and_clustering",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[3]/sec[4]/p[3]",
+      "verbatim_anchor": "Next, we compared the ability to complete pre- and postimplantation development by embryos that were or were not imaged by",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[4]/p[3]"
+      },
+      "deficiency_note": "报告实验重复和母鼠样本范围，但未公开逐批次×处理的成腔整数及个体聚类键。"
+    },
+    {
+      "item_id": 10,
+      "item_name": "source_reconciliation",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[3]/sec[2]/fig[1]/caption[1]",
+      "verbatim_anchor": "Relation between the number of cells assessed by optical coherence microscopy in E3.0 mouse embryos and their preimplantation development. (A)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[2]/fig[1]/caption[1]"
+      },
+      "deficiency_note": "OCM E4.0 成腔配对与 Fig.2 图注的胚胎总数/成腔数核对；图像本身未重标注。"
+    },
+    {
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[1]",
+      "verbatim_anchor": "Only compacted embryos were used for OCM imaging. Embryos that at E3.0 were arrested at the 2–8-cell stage and remained",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[1]"
+      },
+      "deficiency_note": "事前排除未致密化胚胎，公开正文不能给出所有结局组中的核数表型缺失表；选中队列不代表全部候选。"
+    },
+    {
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification",
+      "status": "unreported",
+      "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[2]/sec[11]/p[1]",
+      "verbatim_anchor": "Stata/SE 18.0 software (StataCorp LLC, College Station, TX, USA) was used for statistical analysis. The datasets were tested for normal",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[11]/p[1]"
+      },
+      "deficiency_note": "软件及检验有报告，未提供部分识别可行域或可复验审计执行规格。"
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": false,
+      "reason": "各时间点及体外/移植实验分母不同，已报告个体培养关联；不存在可由所选表直接确认的共同队列未配对 N/M/B。",
+      "execution_status": "not_applicable",
+      "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]",
+      "verbatim_anchor": "Table 4.Cavitation, hatching, implantation in vitro, and live birth rates in scanned and control mouse embryos.OCM-scanned embryosControl embryos% of cavitation",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]"
+      },
+      "unit": "embryo",
+      "strata": []
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "reason": "没有已知获仔失败而组身份缺失的事件池；未移植及未致密化者不得计作 H。",
+      "execution_status": "not_applicable",
+      "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[2]/sec[9]/p[1]",
+      "verbatim_anchor": "E4.0 embryos were transferred to pseudopregnant 8- to 12-week-old F1 females obtained by mating with vasectomized 6- to 12-month-old F1",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[9]/p[1]"
+      },
+      "endpoint": "cavitation at E4.0 (96 hours from insemination)",
+      "H_unlinked_known_failures": null,
+      "groups": []
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "reason": "核对 Table 4 与 Fig.2 文本图注的 OCM E4.0 配对；未读图估数，批次分解仍缺计数。",
+      "execution_status": "ready",
+      "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]",
+      "verbatim_anchor": "Table 4.Cavitation, hatching, implantation in vitro, and live birth rates in scanned and control mouse embryos.OCM-scanned embryosControl embryos% of cavitation",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]"
+      },
+      "batch_variable": "experimental replicate / donor mouse / recipient",
+      "batches_and_strata": [],
+      "source_discrepancies": [],
+      "submode_status": {
+        "source_reconciliation": "internal_reporting_review_performed",
+        "batch_decomposition": "applicable_missing_inputs"
+      },
+      "source_reconciliation_status": "limited_internal_comparison_only",
+      "reconciliation_scope": {
+        "evidence_channel": "body_jats_table_wrap",
+        "scope": "Only the specifically listed JATS table/text/caption comparisons were checked. No external workbook or image transcription was used.",
+        "external_source_workbook_checked": false
+      },
+      "reconciliation_records": [
+        {
+          "metric": "OCM E4.0 cavitation: Table 4 versus Fig.2 caption",
+          "result": "matched_exactly",
+          "comparison": "The table pair corresponds to the caption’s directly printed total and cavitated embryos; other timepoints remain separate.",
+          "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+          "verbatim_anchor": "73.2 (71/97)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]"
+          },
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[3]/sec[2]/fig[1]/caption[1]",
+            "verbatim_anchor": "Relation between the number of cells assessed by optical coherence microscopy in E3.0 mouse embryos and their preimplantation development. (A)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[2]/fig[1]/caption[1]"
+            }
+          }
+        }
+      ],
+      "missing_inputs": [
+        "Replicate-by-scan-status endpoint counts and clustering identifiers."
+      ]
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "reason": "两组同单位、同观察窗的原文整数 n/y 可构造已报告结局基准的合成失败标签掩蔽实验；这不是对该研究真实失联频率的估计。",
+      "execution_status": "ready",
+      "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]",
+      "verbatim_anchor": "Table 4.Cavitation, hatching, implantation in vitro, and live birth rates in scanned and control mouse embryos.OCM-scanned embryosControl embryos% of cavitation",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]"
+      },
+      "unit": "embryo",
+      "submode": "D1_masking",
+      "D1_arms": [
+        {
+          "unit": "embryo",
+          "endpoint": "cavitation at E4.0 (96 hours from insemination)",
+          "cohort": "OCM-scanned compacted embryos cultured individually to E4.0",
+          "n_total": 97,
+          "y_success": 71,
+          "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2] ; denominator /article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+          "verbatim_anchor": "73.2 (71/97)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+              "verbatim_anchor": "73.2 (71/97)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/caption[1]",
+              "verbatim_anchor": "Cavitation, hatching, implantation in vitro, and live birth rates in scanned and control mouse embryos.",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/caption[1]"
+              }
+            }
+          ],
+          "group_id": "1",
+          "group_label": "OCM-scanned embryos",
+          "group_role": "intervention",
+          "group_role_note": "The group role records the reported comparison; it does not establish a causal estimand.",
+          "derived_from_pct": false
+        },
+        {
+          "unit": "embryo",
+          "endpoint": "cavitation at E4.0 (96 hours from insemination)",
+          "cohort": "Unscanned control embryos cultured to E4.0",
+          "n_total": 103,
+          "y_success": 64,
+          "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[3] ; denominator /article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[3]",
+          "verbatim_anchor": "62.1 (64/103)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[3]"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[3]",
+              "verbatim_anchor": "62.1 (64/103)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[3]"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/caption[1]",
+              "verbatim_anchor": "Cavitation, hatching, implantation in vitro, and live birth rates in scanned and control mouse embryos.",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/caption[1]"
+              }
+            }
+          ],
+          "group_id": "0",
+          "group_label": "Control embryos",
+          "group_role": "control",
+          "group_role_note": "The group role records the reported comparison; it does not establish a causal estimand.",
+          "derived_from_pct": false
+        }
+      ],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "positive",
+      "benchmark_claim_direction": "null",
+      "selection_reason": "按首个合格正文表 Table 4 的首个终点 E4.0 cavitation 选择 OCM-scanned versus Control，保留原表次序；未按获仔或其他阶段的差异择优。",
+      "D2_status": "not_applied_to_selected_exposure_contrast",
+      "D2_note": "No outcome-by-phenotype missingness table is asserted for the selected treatment/exposure contrast. Unmeasured phenotypes are not equated with negative outcomes.",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "The selected benchmark tests imaging safety (null comparison), not the paper’s positive predictive-marker claim; positive-claim-collapse aggregation would conflate different claims."
+      },
+      "complete_benchmark_note": "The reported aggregate endpoint defines the benchmark. Hypothetical masking concerns group labels of known benchmark failures, not an estimate of actual missing outcomes.",
+      "masking_threshold_recheck": {
+        "kappa_id": null,
+        "value_kind": "audit_computation",
+        "status": "not_computed_in_count_extraction",
+        "note": "No observed count is inferred from a masking computation. A strictly positive full-benchmark contrast and known-outcome benchmark are prerequisites."
+      }
+    }
+  },
+  "human_verification_flags": [
+    "所选扫描安全性 null 比较不等于论文核数预测的正向主张，不能纳入正向主张坍塌汇总。",
+    "E4.0、E5.0、外生长及移植分母不相同；禁止拼接共同队列或由百分比补数。",
+    "正文引用的逐受体 Supplementary Table S1 未在该正文证据渠道复核；受体内聚类不作独立性假设。"
+  ],
+  "count_evidence": [
+    {
+      "field": "/metadata/body_table_admission/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+      "pattern": "(\\d+)/(\\d+)",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/metadata/body_table_admission/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+      "pattern": "(\\d+)/(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+      "pattern": "(\\d+)/(\\d+)",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+      "pattern": "(\\d+)/(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[3]",
+      "pattern": "(\\d+)/(\\d+)",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[3]",
+      "pattern": "(\\d+)/(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    }
+  ],
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "not_separately_enumerated",
+      "note": "所选扫描安全性分组已标记，未知个体链接未单独枚举。",
+      "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]",
+      "verbatim_anchor": "Table 4.Cavitation, hatching, implantation in vitro, and live birth rates in scanned and control mouse embryos.OCM-scanned embryosControl embryos% of cavitation",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]"
+      }
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "not_separately_enumerated",
+      "note": "所选成腔终点有总体整数配对，但未独立给出丢失观测分类；不据差值制造失访。",
+      "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]",
+      "verbatim_anchor": "Table 4.Cavitation, hatching, implantation in vitro, and live birth rates in scanned and control mouse embryos.OCM-scanned embryosControl embryos% of cavitation",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[4]/table-wrap[1]"
+      }
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "not_separately_enumerated",
+      "note": "存在多个实验分支，优先移植囊胚；未移植候选未按同一原始队列列总数。",
+      "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[2]/sec[9]/p[1]",
+      "verbatim_anchor": "E4.0 embryos were transferred to pseudopregnant 8- to 12-week-old F1 females obtained by mating with vasectomized 6- to 12-month-old F1",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[9]/p[1]"
+      }
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "not_separately_enumerated",
+      "note": "未致密化者在扫描前排除，未给其直接整数总数。",
+      "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[1]",
+      "verbatim_anchor": "Only compacted embryos were used for OCM imaging. Embryos that at E3.0 were arrested at the 2–8-cell stage and remained",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[1]"
+      }
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "not_separately_enumerated",
+      "note": "排除/未扫描与阴性核数表型不同；未提供逐结局组未知表型数。",
+      "source_location": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[1]",
+      "verbatim_anchor": "Only compacted embryos were used for OCM imaging. Embryos that at E3.0 were arrested at the 2–8-cell stage and remained",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8e2aed6c1ab5460ab82cd8d4501a9a1562a819a099e196ed04b9a0e2b6819936.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[1]"
+      }
+    }
+  }
+}

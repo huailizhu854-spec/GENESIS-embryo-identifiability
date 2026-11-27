@@ -1,0 +1,643 @@
+{
+  "paper_id": "10.1093/humrep/deaf219",
+  "metadata": {
+    "pmcid": "PMC12769442",
+    "doi": "10.1093/humrep/deaf219",
+    "title": "A comparison of progesterone via vaginal oil capsules versus pessaries for luteal phase support in assisted reproduction treatment: a multicentre cohort study of 42 291 cycles",
+    "journal": "Human Reproduction",
+    "year": 2025,
+    "publication_year_basis": "Electronic publication year in the frozen JATS front matter; issue/collection year may differ.",
+    "species": "human",
+    "primary_claim_direction": "positive",
+    "primary_claim_verbatim": "Our study findings indicate a higher live birth rate with vaginal oil capsules compared with pessaries, in both fresh and frozen cycles; in the frozen cycles, a lower miscarriage rate was observed with vaginal oil capsules compared with pessaries.",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/front[1]/article-meta[1]/abstract[1]/sec[2]/p[1]",
+      "verbatim_anchor": "Our study findings indicate a higher live birth rate with vaginal oil capsules compared with pessaries",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/front[1]/article-meta[1]/abstract[1]/sec[2]/p[1]"
+      }
+    },
+    "claim_direction_note": "原文报告回顾性队列中 Utrogestan 活产率较高；D1 使用直接报告的已观测鲜胚周期基准，不能视为随机干预因果效果或外推到有缺失全队列。",
+    "source_files": [
+      {
+        "path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+        "role": "frozen_article_fulltext_jats",
+        "sha256": "8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6"
+      }
+    ],
+    "in_original_methodology_paper": false,
+    "evidence_channel": "body_jats_table_wrap",
+    "frozen_sampling_species": "human",
+    "journal_tier": "Tier 2",
+    "frozen_failure_category": "no_verified_numeric_supplement",
+    "frozen_failure_detail": "no_discoverable_numeric_attachment",
+    "species_verification": {
+      "status": "target_species_confirmed",
+      "actual_species": "human",
+      "cohort_scope": "人类 ART 治疗周期；一名女性可有多个周期，活产成功按周期一次事件计而非新生儿数。",
+      "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "This is a retrospective cohort study which included all women undergoing autologous cycles of IVF, ICSI, or frozen embryo transfer",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]"
+      }
+    },
+    "selection_reason": "按原文事先分开的周期类型与表顺序，选择 Table 3 的鲜胚 IVF/ICSI primary live-birth 终点，不混入 Table 4 HRT-FET，不按效应大小选择。",
+    "audit_scope_note": "Checklist coding covers the frozen article text and body-table reporting. Operator inputs cover the explicitly selected same-cohort benchmark only; other endpoints and subgroups are not claimed to have been exhaustively extracted. No original images were reannotated.",
+    "original_failure_preserved": true,
+    "recovery_origin": "attachment_gate",
+    "coding_provenance": {
+      "method": "AI-assisted full-text coding followed by deterministic source replay",
+      "independent_human_review_completed": false,
+      "frozen_rules_changed": false
+    },
+    "body_table_admission": {
+      "unit": "treatment_cycle",
+      "endpoint": "live birth event after 24 weeks per fresh IVF/ICSI cycle",
+      "cohort": "Fresh IVF/ICSI cycles with available live-birth outcome in Cyclogest group",
+      "n_total": 6170,
+      "y_success": 1715,
+      "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[2] ; denominator /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[1]",
+      "verbatim_anchor": "1715 (27.8%)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[2]"
+      },
+      "additional_evidence": [
+        {
+          "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[1]",
+          "verbatim_anchor": "(n = 6170)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[1]"
+          }
+        },
+        {
+          "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/caption[1]",
+          "verbatim_anchor": "Clinical outcome data for stimulated IVF/ICSI cycles with fresh embryo transfer in the two luteal support groups.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/caption[1]"
+          }
+        }
+      ],
+      "four_conditions": {
+        "target_endpoint": true,
+        "analysis_unit": true,
+        "same_cohort_integer_numerator": true,
+        "direct_integer_denominator": true
+      },
+      "numerator_evidence": {
+        "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[2]",
+        "verbatim_anchor": "1715 (27.8%)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[2]"
+        },
+        "pattern": "^(\\d+)",
+        "group": 1
+      },
+      "denominator_evidence": {
+        "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[1]",
+        "verbatim_anchor": "(n = 6170)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[1]"
+        },
+        "pattern": "n\\s*=\\s*(\\d+)",
+        "group": 1
+      },
+      "note": "The table reports cycles with available live-birth data, as stated in Results. Unknown outcomes in the wider eligible corpus are not treated as failures. A cycle can represent one live-birth event regardless of plurality."
+    }
+  },
+  "checklist_audit": [
+    {
+      "item_id": 1,
+      "item_name": "source_and_version",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/back[1]/sec[1]",
+      "verbatim_anchor": "Data availabilityThe data underlying this article will be shared upon reasonable request to the corresponding author. Only a fully anonymized",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/back[1]/sec[1]"
+      },
+      "deficiency_note": "作者仅承诺按请求提供匿名数据；没有公开审计所需逐周期版本、哈希与来源映射。"
+    },
+    {
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage",
+      "status": "reported",
+      "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[2]/sec[6]/p[1]",
+      "verbatim_anchor": "The primary outcomes of the study were live birth rate (LBR) per cycle and miscarriage rate (MR) per cycle, with",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[6]/p[1]"
+      },
+      "deficiency_note": "明确定义每治疗周期至多一次活产事件，活产婴儿数与周期数分开；原文同时报告女性与周期总量。"
+    },
+    {
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[3]/p[1]",
+      "verbatim_anchor": "Live birth outcome data were available in 17 923 IVF/ICSI cycles and 18 209 HRT-FET cycles.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/p[1]"
+      },
+      "deficiency_note": "全合格周期与有活产结局的鲜/冻周期分别列出；结局缺失未按治疗、周期类型直接给出完整整数表。"
+    },
+    {
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule",
+      "status": "reported",
+      "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[2]",
+      "verbatim_anchor": "The luteal support in the stimulated cycle was initiated on the evening of the day of oocyte retrieval with either",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[2]"
+      },
+      "deficiency_note": "药物来源、剂量及由医师/患者选择分组明确，非随机化；暴露定义不混合联合黄体支持。"
+    },
+    {
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[2]/sec[6]/p[1]",
+      "verbatim_anchor": "The primary outcomes of the study were live birth rate (LBR) per cycle and miscarriage rate (MR) per cycle, with",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[6]/p[1]"
+      },
+      "deficiency_note": "活产孕周和按周期事件定义明确；临床妊娠 Methods 与表脚注的胎心/孕囊要求不同，记录为内部定义分歧。"
+    },
+    {
+      "item_id": 6,
+      "item_name": "two_stage_margins",
+      "status": "not_applicable",
+      "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[2]/sec[6]/p[1]",
+      "verbatim_anchor": "The primary outcomes of the study were live birth rate (LBR) per cycle and miscarriage rate (MR) per cycle, with",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[6]/p[1]"
+      },
+      "deficiency_note": "所选主要终点是治疗周期活产；这不是胚胎阶段非配对边缘设计，临床结局嵌套不作 A。"
+    },
+    {
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[3]/p[1]",
+      "verbatim_anchor": "A total of 42 291 cycles in 23 149 women were found to be eligible for inclusion during the study",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/p[1]"
+      },
+      "deficiency_note": "已观测活产子集总数公开，未知结局存在并在其他分析插补；未报告已知失败但标签失联池。"
+    },
+    {
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]",
+      "verbatim_anchor": "Table 3.Clinical outcome data for stimulated IVF/ICSI cycles with fresh embryo transfer in the two luteal support groups. Cyclogest ©",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]"
+      },
+      "deficiency_note": "已观测鲜胚周期各组直接分母可用；不能把全队列与已观测表差额当作失联失败容量。"
+    },
+    {
+      "item_id": 9,
+      "item_name": "batch_and_clustering",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[3]/p[1]",
+      "verbatim_anchor": "A total of 42 291 cycles in 23 149 women were found to be eligible for inclusion during the study",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/p[1]"
+      },
+      "deficiency_note": "多中心且一人多周期；正文未公开中心×时期×暴露的成功和分母交叉表或隐私保护患者键。"
+    },
+    {
+      "item_id": 10,
+      "item_name": "source_reconciliation",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table-wrap-foot[1]",
+      "verbatim_anchor": "*Defined as the presence of a gestational sac by ultrasound during the first trimester.aExpressed as a percentage of all cycles.bEarly",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table-wrap-foot[1]"
+      },
+      "deficiency_note": "核对周期活产分母说明与 Methods，同时保留临床妊娠定义冲突；不将内部一致视为外部 Source Data 已核对。"
+    },
+    {
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[2]/sec[7]/p[2]",
+      "verbatim_anchor": "Multivariable regression analyses, to test the interaction between the luteal support regimen and BMI, categorical age groups, and number of",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[7]/p[2]"
+      },
+      "deficiency_note": "原文承认结局及协变量缺失并作插补，但没有各结局组中表型正/负/未知的完整整数列联表。"
+    },
+    {
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification",
+      "status": "unreported",
+      "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[2]/sec[8]/p[2]",
+      "verbatim_anchor": "A P-value of less than 0.05 was considered as the cut-off for statistical significance. For all regression analyses, propensity score",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[8]/p[2]"
+      },
+      "deficiency_note": "报告软件、调整和匹配流程，未给部分识别可行域、联合分配标识或执行代码。"
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": false,
+      "reason": "治疗周期活产比较没有同队列胚胎阶段 N/M/B 未配对问题；不把患者、周期和胚胎混合。",
+      "execution_status": "not_applicable",
+      "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[2]/sec[6]/p[1]",
+      "verbatim_anchor": "The primary outcomes of the study were live birth rate (LBR) per cycle and miscarriage rate (MR) per cycle, with",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[6]/p[1]"
+      },
+      "unit": "treatment_cycle",
+      "strata": []
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "reason": "报告的是未知结局/协变量，而不是已知失败且组身份缺失；不能以插补或全队列差额构造 H。",
+      "execution_status": "not_applicable",
+      "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[2]/sec[7]/p[2]",
+      "verbatim_anchor": "Multivariable regression analyses, to test the interaction between the luteal support regimen and BMI, categorical age groups, and number of",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[7]/p[2]"
+      },
+      "endpoint": "live birth event after 24 weeks per fresh IVF/ICSI cycle",
+      "H_unlinked_known_failures": null,
+      "groups": []
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "reason": "核对同一已观测鲜胚周期终点定义，并保留临床妊娠定义的正文/脚注差异；缺少完整中心时期交叉计数。",
+      "execution_status": "ready",
+      "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]",
+      "verbatim_anchor": "Table 3.Clinical outcome data for stimulated IVF/ICSI cycles with fresh embryo transfer in the two luteal support groups. Cyclogest ©",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]"
+      },
+      "batch_variable": "clinic / calendar period / patient",
+      "batches_and_strata": [],
+      "source_discrepancies": [
+        {
+          "discrepancy_type": "internal_reporting",
+          "metric": "Clinical-pregnancy definition: fetal cardiac activity versus gestational sac",
+          "value_a": "Methods: any viable pregnancy with demonstrable foetal heart pulsations on transvaginal ultrasound.",
+          "value_b": "Table 3 footnote: presence of a gestational sac by ultrasound during the first trimester.",
+          "status": "unresolved_endpoint_definition",
+          "note": "No integer is altered. The selected live-birth benchmark is not redefined using the clinical-pregnancy row.",
+          "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[2]/sec[6]/p[1]",
+          "verbatim_anchor": "Clinical pregnancy was defined as any viable pregnancy with demonstrable foetal heart pulsations on transvaginal ultrasound.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[6]/p[1]"
+          },
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table-wrap-foot[1]",
+            "verbatim_anchor": "Defined as the presence of a gestational sac by ultrasound during the first trimester.",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table-wrap-foot[1]"
+            }
+          },
+          "locations": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[2]/sec[6]/p[1] ; downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table-wrap-foot[1]"
+        }
+      ],
+      "submode_status": {
+        "source_reconciliation": "internal_reporting_review_performed",
+        "batch_decomposition": "applicable_missing_inputs"
+      },
+      "source_reconciliation_status": "limited_internal_comparison_only",
+      "reconciliation_scope": {
+        "evidence_channel": "body_jats_table_wrap",
+        "scope": "Only the specifically listed JATS table/text/caption comparisons were checked. No external workbook or image transcription was used.",
+        "external_source_workbook_checked": false
+      },
+      "reconciliation_records": [
+        {
+          "metric": "Live-birth analysis unit: Methods versus Table 3 footnote",
+          "result": "definition_matched",
+          "comparison": "Methods counts one live-birth event per treatment cycle; Table 3 footnote expresses live birth over all cycles in that table.",
+          "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table-wrap-foot[1]",
+          "verbatim_anchor": "*Defined as the presence of a gestational sac by ultrasound during the first trimester.aExpressed as a percentage of all cycles.bEarly",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table-wrap-foot[1]"
+          },
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[2]/sec[6]/p[1]",
+            "verbatim_anchor": "The primary outcomes of the study were live birth rate (LBR) per cycle and miscarriage rate (MR) per cycle, with",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[6]/p[1]"
+            }
+          }
+        }
+      ],
+      "missing_inputs": [
+        "Clinic-by-period-by-exposure integer live-birth counts and patient clustering keys."
+      ]
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "reason": "两组同单位、同观察窗的原文整数 n/y 可构造已报告结局基准的合成失败标签掩蔽实验；这不是对该研究真实失联频率的估计。",
+      "execution_status": "ready",
+      "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]",
+      "verbatim_anchor": "Table 3.Clinical outcome data for stimulated IVF/ICSI cycles with fresh embryo transfer in the two luteal support groups. Cyclogest ©",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]"
+      },
+      "unit": "treatment_cycle",
+      "submode": "D1_masking",
+      "D1_arms": [
+        {
+          "unit": "treatment_cycle",
+          "endpoint": "live birth event after 24 weeks per fresh IVF/ICSI cycle",
+          "cohort": "Fresh IVF/ICSI cycles with available live-birth outcome in Utrogestan group",
+          "n_total": 11753,
+          "y_success": 4026,
+          "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[3] ; denominator /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[2]",
+          "verbatim_anchor": "4026 (34.3%)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[3]"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[2]",
+              "verbatim_anchor": "(n = 11753)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[2]"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/caption[1]",
+              "verbatim_anchor": "Clinical outcome data for stimulated IVF/ICSI cycles with fresh embryo transfer in the two luteal support groups.",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/caption[1]"
+              }
+            }
+          ],
+          "group_id": "1",
+          "group_label": "Utrogestan vaginal oil capsules",
+          "group_role": "intervention",
+          "group_role_note": "Exposure group in a retrospective observational comparison; intervention is a schema role only, not randomized assignment or causal identification.",
+          "derived_from_pct": false
+        },
+        {
+          "unit": "treatment_cycle",
+          "endpoint": "live birth event after 24 weeks per fresh IVF/ICSI cycle",
+          "cohort": "Fresh IVF/ICSI cycles with available live-birth outcome in Cyclogest group",
+          "n_total": 6170,
+          "y_success": 1715,
+          "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[2] ; denominator /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[1]",
+          "verbatim_anchor": "1715 (27.8%)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[2]"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[1]",
+              "verbatim_anchor": "(n = 6170)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[1]"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/caption[1]",
+              "verbatim_anchor": "Clinical outcome data for stimulated IVF/ICSI cycles with fresh embryo transfer in the two luteal support groups.",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/caption[1]"
+              }
+            }
+          ],
+          "group_id": "0",
+          "group_label": "Cyclogest pessaries",
+          "group_role": "control",
+          "group_role_note": "Reference exposure group selected by the authors; cycles may be clustered within women and centres.",
+          "derived_from_pct": false
+        }
+      ],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "positive",
+      "benchmark_claim_direction": "positive",
+      "selection_reason": "按原文事先分开的周期类型与表顺序，选择 Table 3 的鲜胚 IVF/ICSI primary live-birth 终点，不混入 Table 4 HRT-FET，不按效应大小选择。",
+      "D2_status": "not_applied_to_selected_exposure_contrast",
+      "D2_note": "No outcome-by-phenotype missingness table is asserted for the selected treatment/exposure contrast. Unmeasured phenotypes are not equated with negative outcomes.",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": true,
+        "reason": "The selected observed-cycle crude contrast and author primary live-birth association have positive direction; any masking result is conditional on this selected observed cohort and does not establish causality."
+      },
+      "complete_benchmark_note": "Benchmark restricted to fresh cycles with available live-birth outcome as stated in Results. Unknown outcomes outside this observed subset are not inserted as failures; repeated cycles remain finite-cohort units without an independent sampling assumption.",
+      "complete_benchmark_evidence": {
+        "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[3]/p[1]",
+        "verbatim_anchor": "Live birth outcome data were available in 17 923 IVF/ICSI cycles and 18 209 HRT-FET cycles.",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/p[1]"
+        }
+      },
+      "masking_threshold_recheck": {
+        "kappa_id": null,
+        "value_kind": "audit_computation",
+        "status": "not_computed_in_count_extraction",
+        "note": "No observed count is inferred from a masking computation. A strictly positive full-benchmark contrast and known-outcome benchmark are prerequisites."
+      }
+    }
+  },
+  "human_verification_flags": [
+    "总体合格周期、已观测鲜胚周期和 HRT-FET 必须分开；未知结局不能插入已知失败压力测试。",
+    "一名女性可多周期，且暴露由医师或患者选择；D1 仅作有限队列标签压力测试，不能解释为因果效应。",
+    "临床妊娠定义在正文与表脚注之间存在差异；本次不改数，活产基准保持独立。"
+  ],
+  "count_evidence": [
+    {
+      "field": "/metadata/body_table_admission/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[1]",
+      "pattern": "n\\s*=\\s*(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/metadata/body_table_admission/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[2]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[2]",
+      "pattern": "n\\s*=\\s*(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[3]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/thead[1]/tr[2]/th[1]",
+      "pattern": "n\\s*=\\s*(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]/table[1]/tbody[1]/tr[4]/td[2]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    }
+  ],
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "not_separately_enumerated",
+      "note": "已观测周期表有治疗标签；没有把标签缺失单列，不能推定为零。",
+      "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[3]/p[1]",
+      "verbatim_anchor": "A total of 42 291 cycles in 23 149 women were found to be eligible for inclusion during the study",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/p[1]"
+      }
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "reported_present_counts_not_stratified",
+      "note": "明确对缺失结局作多重插补，但组别×周期类型的直接未知结局数未提供；只用可观测子集。",
+      "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[2]/sec[7]/p[2]",
+      "verbatim_anchor": "Multivariable regression analyses, to test the interaction between the luteal support regimen and BMI, categorical age groups, and number of",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[7]/p[2]"
+      }
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "not_separately_enumerated",
+      "note": "明确存在没有胚胎移植的周期，但未直接给出按组数目；不由中位数/IQR恢复计数。",
+      "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[3]/sec[1]/p[2]",
+      "verbatim_anchor": "Despite the majority of patients having an elective single embryo transfer, we still found a significant difference between the groups,",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[1]/p[2]"
+      }
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "not_separately_enumerated",
+      "note": "没有移植可能包含不同流程原因，不能直接当作未达囊胚阶段。",
+      "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[3]/sec[1]/p[2]",
+      "verbatim_anchor": "Despite the majority of patients having an elective single embryo transfer, we still found a significant difference between the groups,",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[1]/p[2]"
+      }
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "not_separately_enumerated",
+      "note": "协变量缺失与结局缺失同时被讨论，必须分开；未有结局条件下的表型未知计数。",
+      "source_location": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml :: /article[1]/body[1]/sec[2]/sec[7]/p[2]",
+      "verbatim_anchor": "Multivariable regression analyses, to test the interaction between the luteal support regimen and BMI, categorical age groups, and number of",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/8ce5488c8d01e70ac1d15b6d7ab00bf46e8478a53315fe6164b1aeae1e1c8ad6.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[7]/p[2]"
+      }
+    }
+  }
+}

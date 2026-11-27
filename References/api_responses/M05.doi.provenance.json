@@ -1,0 +1,8 @@
+{
+  "source_response_path": "References/api_responses/M05.doi.json",
+  "source_sha256": "ed54ecd090d96e1403f44018e417f5c04c65e069c1e77f163e4689efe8adefba",
+  "source_url": "https://api.crossref.org/works/10.3982%2FECTA7347",
+  "http_status": 200,
+  "retrieved_at_utc": "2026-11-26T03:17:35.249708+00:00",
+  "retrieval_mode": "live_official_api"
+}

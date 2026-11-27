@@ -1,0 +1,538 @@
+{
+  "mapping_count_by_value_origin": {
+    "source_literal_integer_token_or_cell": 1931,
+    "source_published_cached_integer_sum": 10
+  },
+  "mapping_count_not_independent_observations": true,
+  "percentage_inversion_performed": false,
+  "published_integer_sum_proofs": [
+    {
+      "pmcid": "PMC12913626",
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/17/table_value",
+      "value_origin": "source_published_cached_integer_sum",
+      "source_path": "downloads_full/objects/d0ecdada0e4c02291abca6db9304e96d4ff35dbd6328483b7f4971a388ea3d46.xlsx",
+      "sheet": "FIGURE 4",
+      "cell": "C24",
+      "formula": "=SUM(C6:C22)",
+      "cached_integer": 127,
+      "exact_sum_of_literal_integers": 127,
+      "source_terms": [
+        {
+          "cell": "C6",
+          "literal_integer": 10
+        },
+        {
+          "cell": "C7",
+          "literal_integer": 8
+        },
+        {
+          "cell": "C8",
+          "literal_integer": 8
+        },
+        {
+          "cell": "C9",
+          "literal_integer": 8
+        },
+        {
+          "cell": "C10",
+          "literal_integer": 9
+        },
+        {
+          "cell": "C11",
+          "literal_integer": 3
+        },
+        {
+          "cell": "C12",
+          "literal_integer": 9
+        },
+        {
+          "cell": "C13",
+          "literal_integer": 8
+        },
+        {
+          "cell": "C14",
+          "literal_integer": 8
+        },
+        {
+          "cell": "C15",
+          "literal_integer": 6
+        },
+        {
+          "cell": "C16",
+          "literal_integer": 8
+        },
+        {
+          "cell": "C17",
+          "literal_integer": 9
+        },
+        {
+          "cell": "C18",
+          "literal_integer": 3
+        },
+        {
+          "cell": "C19",
+          "literal_integer": 8
+        },
+        {
+          "cell": "C20",
+          "literal_integer": 10
+        },
+        {
+          "cell": "C21",
+          "literal_integer": 6
+        },
+        {
+          "cell": "C22",
+          "literal_integer": 6
+        }
+      ],
+      "blank_cells_ignored_by_sum": [],
+      "not_an_independent_biological_observation": true,
+      "derived_from_percentage": false
+    },
+    {
+      "pmcid": "PMC12913626",
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/25/table_value",
+      "value_origin": "source_published_cached_integer_sum",
+      "source_path": "downloads_full/objects/d0ecdada0e4c02291abca6db9304e96d4ff35dbd6328483b7f4971a388ea3d46.xlsx",
+      "sheet": "FIGURE 4",
+      "cell": "D24",
+      "formula": "=SUM(D6:D22)",
+      "cached_integer": 54,
+      "exact_sum_of_literal_integers": 54,
+      "source_terms": [
+        {
+          "cell": "D6",
+          "literal_integer": 7
+        },
+        {
+          "cell": "D7",
+          "literal_integer": 8
+        },
+        {
+          "cell": "D8",
+          "literal_integer": 9
+        },
+        {
+          "cell": "D9",
+          "literal_integer": 8
+        },
+        {
+          "cell": "D10",
+          "literal_integer": 8
+        },
+        {
+          "cell": "D11",
+          "literal_integer": 7
+        },
+        {
+          "cell": "D12",
+          "literal_integer": 7
+        }
+      ],
+      "blank_cells_ignored_by_sum": [
+        "D13",
+        "D14",
+        "D15",
+        "D16",
+        "D17",
+        "D18",
+        "D19",
+        "D20",
+        "D21",
+        "D22"
+      ],
+      "not_an_independent_biological_observation": true,
+      "derived_from_percentage": false
+    },
+    {
+      "pmcid": "PMC12913626",
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/32/table_value",
+      "value_origin": "source_published_cached_integer_sum",
+      "source_path": "downloads_full/objects/d0ecdada0e4c02291abca6db9304e96d4ff35dbd6328483b7f4971a388ea3d46.xlsx",
+      "sheet": "FIGURE 4",
+      "cell": "E24",
+      "formula": "=SUM(E6:E22)",
+      "cached_integer": 40,
+      "exact_sum_of_literal_integers": 40,
+      "source_terms": [
+        {
+          "cell": "E6",
+          "literal_integer": 6
+        },
+        {
+          "cell": "E7",
+          "literal_integer": 7
+        },
+        {
+          "cell": "E8",
+          "literal_integer": 4
+        },
+        {
+          "cell": "E9",
+          "literal_integer": 7
+        },
+        {
+          "cell": "E10",
+          "literal_integer": 7
+        },
+        {
+          "cell": "E11",
+          "literal_integer": 9
+        }
+      ],
+      "blank_cells_ignored_by_sum": [
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22"
+      ],
+      "not_an_independent_biological_observation": true,
+      "derived_from_percentage": false
+    },
+    {
+      "pmcid": "PMC12913626",
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/47/table_value",
+      "value_origin": "source_published_cached_integer_sum",
+      "source_path": "downloads_full/objects/d0ecdada0e4c02291abca6db9304e96d4ff35dbd6328483b7f4971a388ea3d46.xlsx",
+      "sheet": "FIGURE 4",
+      "cell": "F24",
+      "formula": "=SUM(F6:F22)",
+      "cached_integer": 115,
+      "exact_sum_of_literal_integers": 115,
+      "source_terms": [
+        {
+          "cell": "F6",
+          "literal_integer": 9
+        },
+        {
+          "cell": "F7",
+          "literal_integer": 7
+        },
+        {
+          "cell": "F8",
+          "literal_integer": 9
+        },
+        {
+          "cell": "F9",
+          "literal_integer": 9
+        },
+        {
+          "cell": "F10",
+          "literal_integer": 6
+        },
+        {
+          "cell": "F11",
+          "literal_integer": 8
+        },
+        {
+          "cell": "F12",
+          "literal_integer": 8
+        },
+        {
+          "cell": "F13",
+          "literal_integer": 9
+        },
+        {
+          "cell": "F14",
+          "literal_integer": 10
+        },
+        {
+          "cell": "F15",
+          "literal_integer": 8
+        },
+        {
+          "cell": "F16",
+          "literal_integer": 7
+        },
+        {
+          "cell": "F17",
+          "literal_integer": 8
+        },
+        {
+          "cell": "F18",
+          "literal_integer": 8
+        },
+        {
+          "cell": "F19",
+          "literal_integer": 9
+        }
+      ],
+      "blank_cells_ignored_by_sum": [
+        "F20",
+        "F21",
+        "F22"
+      ],
+      "not_an_independent_biological_observation": true,
+      "derived_from_percentage": false
+    },
+    {
+      "pmcid": "PMC12913626",
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/54/table_value",
+      "value_origin": "source_published_cached_integer_sum",
+      "source_path": "downloads_full/objects/d0ecdada0e4c02291abca6db9304e96d4ff35dbd6328483b7f4971a388ea3d46.xlsx",
+      "sheet": "FIGURE 4",
+      "cell": "G24",
+      "formula": "=SUM(G6:G22)",
+      "cached_integer": 33,
+      "exact_sum_of_literal_integers": 33,
+      "source_terms": [
+        {
+          "cell": "G6",
+          "literal_integer": 6
+        },
+        {
+          "cell": "G7",
+          "literal_integer": 7
+        },
+        {
+          "cell": "G8",
+          "literal_integer": 8
+        },
+        {
+          "cell": "G9",
+          "literal_integer": 8
+        },
+        {
+          "cell": "G10",
+          "literal_integer": 4
+        },
+        {
+          "cell": "G11",
+          "literal_integer": 0
+        }
+      ],
+      "blank_cells_ignored_by_sum": [
+        "G12",
+        "G13",
+        "G14",
+        "G15",
+        "G16",
+        "G17",
+        "G18",
+        "G19",
+        "G20",
+        "G21",
+        "G22"
+      ],
+      "not_an_independent_biological_observation": true,
+      "derived_from_percentage": false
+    },
+    {
+      "pmcid": "PMC12913626",
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/65/table_value",
+      "value_origin": "source_published_cached_integer_sum",
+      "source_path": "downloads_full/objects/d0ecdada0e4c02291abca6db9304e96d4ff35dbd6328483b7f4971a388ea3d46.xlsx",
+      "sheet": "FIGURE 4",
+      "cell": "H24",
+      "formula": "=SUM(H6:H22)",
+      "cached_integer": 43,
+      "exact_sum_of_literal_integers": 43,
+      "source_terms": [
+        {
+          "cell": "H6",
+          "literal_integer": 2
+        },
+        {
+          "cell": "H7",
+          "literal_integer": 5
+        },
+        {
+          "cell": "H8",
+          "literal_integer": 3
+        },
+        {
+          "cell": "H9",
+          "literal_integer": 2
+        },
+        {
+          "cell": "H10",
+          "literal_integer": 4
+        },
+        {
+          "cell": "H11",
+          "literal_integer": 6
+        },
+        {
+          "cell": "H12",
+          "literal_integer": 7
+        },
+        {
+          "cell": "H13",
+          "literal_integer": 4
+        },
+        {
+          "cell": "H14",
+          "literal_integer": 6
+        },
+        {
+          "cell": "H15",
+          "literal_integer": 4
+        }
+      ],
+      "blank_cells_ignored_by_sum": [
+        "H16",
+        "H17",
+        "H18",
+        "H19",
+        "H20",
+        "H21",
+        "H22"
+      ],
+      "not_an_independent_biological_observation": true,
+      "derived_from_percentage": false
+    },
+    {
+      "pmcid": "PMC9636173",
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/n_total",
+      "value_origin": "source_published_cached_integer_sum",
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "sheet": "Fig. 2d,f,g",
+      "cell": "C33",
+      "formula": "=SUM(C28:C32)",
+      "cached_integer": 184,
+      "exact_sum_of_literal_integers": 184,
+      "source_terms": [
+        {
+          "cell": "C28",
+          "literal_integer": 15
+        },
+        {
+          "cell": "C29",
+          "literal_integer": 41
+        },
+        {
+          "cell": "C30",
+          "literal_integer": 48
+        },
+        {
+          "cell": "C31",
+          "literal_integer": 32
+        },
+        {
+          "cell": "C32",
+          "literal_integer": 48
+        }
+      ],
+      "blank_cells_ignored_by_sum": [],
+      "not_an_independent_biological_observation": true,
+      "derived_from_percentage": false
+    },
+    {
+      "pmcid": "PMC9636173",
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/y_success",
+      "value_origin": "source_published_cached_integer_sum",
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "sheet": "Fig. 2d,f,g",
+      "cell": "G33",
+      "formula": "=SUM(G28:G32)",
+      "cached_integer": 42,
+      "exact_sum_of_literal_integers": 42,
+      "source_terms": [
+        {
+          "cell": "G28",
+          "literal_integer": 4
+        },
+        {
+          "cell": "G29",
+          "literal_integer": 3
+        },
+        {
+          "cell": "G30",
+          "literal_integer": 16
+        },
+        {
+          "cell": "G31",
+          "literal_integer": 6
+        },
+        {
+          "cell": "G32",
+          "literal_integer": 13
+        }
+      ],
+      "blank_cells_ignored_by_sum": [],
+      "not_an_independent_biological_observation": true,
+      "derived_from_percentage": false
+    },
+    {
+      "pmcid": "PMC9636173",
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/n_total",
+      "value_origin": "source_published_cached_integer_sum",
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "sheet": "Fig. 2d,f,g",
+      "cell": "C24",
+      "formula": "=SUM(C19:C23)",
+      "cached_integer": 250,
+      "exact_sum_of_literal_integers": 250,
+      "source_terms": [
+        {
+          "cell": "C19",
+          "literal_integer": 17
+        },
+        {
+          "cell": "C20",
+          "literal_integer": 83
+        },
+        {
+          "cell": "C21",
+          "literal_integer": 63
+        },
+        {
+          "cell": "C22",
+          "literal_integer": 24
+        },
+        {
+          "cell": "C23",
+          "literal_integer": 63
+        }
+      ],
+      "blank_cells_ignored_by_sum": [],
+      "not_an_independent_biological_observation": true,
+      "derived_from_percentage": false
+    },
+    {
+      "pmcid": "PMC9636173",
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/y_success",
+      "value_origin": "source_published_cached_integer_sum",
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "sheet": "Fig. 2d,f,g",
+      "cell": "G24",
+      "formula": "=SUM(G19:G23)",
+      "cached_integer": 168,
+      "exact_sum_of_literal_integers": 168,
+      "source_terms": [
+        {
+          "cell": "G19",
+          "literal_integer": 13
+        },
+        {
+          "cell": "G20",
+          "literal_integer": 48
+        },
+        {
+          "cell": "G21",
+          "literal_integer": 46
+        },
+        {
+          "cell": "G22",
+          "literal_integer": 15
+        },
+        {
+          "cell": "G23",
+          "literal_integer": 46
+        }
+      ],
+      "blank_cells_ignored_by_sum": [],
+      "not_an_independent_biological_observation": true,
+      "derived_from_percentage": false
+    }
+  ],
+  "contract": "Published integer SUM caches are retained only if every nonblank contributing cell is a literal nonnegative integer, no term is percentage-formatted, and the exact sum equals the published cache. Blank cells are skipped by SUM, not recoded as observed zeros. Arbitrary or nested formulas are rejected."
+}

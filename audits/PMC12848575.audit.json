@@ -1,0 +1,721 @@
+{
+  "paper_id": "10.1242/dev.205059",
+  "metadata": {
+    "pmcid": "PMC12848575",
+    "doi": "10.1242/dev.205059",
+    "title": "Feed-forward loops by NR5A2 ensure robust gene activation during pre-implantation development.",
+    "journal": "Development",
+    "year": 2026,
+    "species": "mouse",
+    "frozen_sampling_species": "mouse",
+    "journal_tier": "Tier 2",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "source_files": [
+      {
+        "path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+        "sha256": "242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee",
+        "original_filename": "PMC12848575.1.xml",
+        "role": "frozen_article_fulltext_jats",
+        "pmc_version": 1
+      },
+      {
+        "path": "downloads_full/objects/8e5271189f4cd7d0bc4796dca4fe2a920533b887c259487a7396de5d850db784.xlsx",
+        "sha256": "8e5271189f4cd7d0bc4796dca4fe2a920533b887c259487a7396de5d850db784",
+        "original_filename": "develop-153-205059-TableS1.xlsx",
+        "role": "frozen_source_data_workbook",
+        "pmc_version": 1
+      },
+      {
+        "path": "downloads_full/objects/8ec9849f3bb04dbbc0043c2cca96dcae1e88b114994e21f7389bb9e1321cbf07.xlsx",
+        "sha256": "8ec9849f3bb04dbbc0043c2cca96dcae1e88b114994e21f7389bb9e1321cbf07",
+        "original_filename": "develop-153-205059-TableS3.xlsx",
+        "role": "frozen_source_data_workbook",
+        "pmc_version": 1
+      },
+      {
+        "path": "supplemental_fetched_objects/46f4ec09a4b6e474149e7e51a20d6c7c47bd7225aa11163b365ba63098291ff8.pdf",
+        "sha256": "46f4ec09a4b6e474149e7e51a20d6c7c47bd7225aa11163b365ba63098291ff8",
+        "original_filename": "develop-153-205059-s1.pdf",
+        "role": "round2_supplemental_source_object",
+        "pmc_version": 1
+      },
+      {
+        "path": "supplemental_fetched_objects/3f15bb0283d7829d88e5d8a08090915035a0150b6900d0a74e6d45644577a109.xlsx",
+        "sha256": "3f15bb0283d7829d88e5d8a08090915035a0150b6900d0a74e6d45644577a109",
+        "original_filename": "develop-153-205059-TableS2.xlsx",
+        "role": "round2_supplemental_source_object",
+        "pmc_version": 1
+      }
+    ],
+    "coding_provenance": {
+      "method": "AI-assisted full-text and workbook coding followed by deterministic offline source replay",
+      "independent_human_review_completed": false,
+      "frozen_rules_changed": false
+    },
+    "primary_claim_direction": "negative",
+    "primary_claim_verbatim": "Nr5a2 Klf5 double KD caused a severe developmental failure, with >90% of embryos dying and fragmenting",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml :: /article/body/sec[2]/sec[3]/p[2]",
+      "verbatim_anchor": "Nr5a2 Klf5 double KD caused a severe developmental failure, with >90% of embryos dying and fragmenting",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+      }
+    },
+    "claim_direction_note": "Direction refers to the double-knockdown developmental outcome, not to the authors' positive molecular-mechanism interpretation. The percentage is quoted, never inverted to a count.",
+    "species_verification": {
+      "status": "target_species_confirmed",
+      "actual_species": "mouse",
+      "cohort_scope": "Mouse zygote microinjection, in vitro preimplantation development and separately sampled molecular assays.",
+      "source_location": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml :: /article/body/sec[4]/sec[2]/p",
+      "verbatim_anchor": "We used B6CBAF1 frozen zygotes (Janvier Labs)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[2]/p"
+      }
+    },
+    "audit_scope_note": "The core developmental cohort is Fig.3F. Direct per-replicate embryo Ns are extracted from its caption. The original >60% hatching and >90% dying/fragmenting statements remain percentages; no integer numerators are reverse-calculated. Tables S1-S3 and the supplementary PDF are reviewed only within their available archived scope; genomic peaks, gene counts, and sequencing reads are not embryo outcomes. No raw imaging reannotation was performed. Per-sheet coverage: develop-153-205059-TableS1.xlsx :: Nr5a2_2C!A1:C8 [header and structure inspection; genomic peak coordinates]; develop-153-205059-TableS1.xlsx :: Nr5a2_4C!A1:C8 [header and structure inspection; genomic peak coordinates]; develop-153-205059-TableS1.xlsx :: Nr5a2_8C!A1:C8 [header and structure inspection; genomic peak coordinates]; develop-153-205059-TableS1.xlsx :: Nr5a2_Morula!A1:C8 [header and structure inspection; genomic peak coordinates]; develop-153-205059-TableS1.xlsx :: Klf5_8C!A1:C8 [header and structure inspection; genomic peak coordinates]; develop-153-205059-TableS1.xlsx :: Klf5_Morula!A1:C8 [header and structure inspection; genomic peak coordinates]; develop-153-205059-TableS1.xlsx :: Gata6_8C!A1:C8 [header and structure inspection; genomic peak coordinates]; develop-153-205059-TableS1.xlsx :: Gata6_Morula!A1:C8 [header and structure inspection; genomic peak coordinates]; develop-153-205059-TableS3.xlsx :: DEG_genes!A1:E8 [header and structure inspection; gene-level differential expression and annotations]; develop-153-205059-TableS3.xlsx :: Nr5a2_KD_vs_NT!A1:K8 [header and structure inspection; gene-level differential expression and annotations]; develop-153-205059-TableS3.xlsx :: Klf5_KD_vs_NT!A1:K8 [header and structure inspection; gene-level differential expression and annotations]; develop-153-205059-TableS3.xlsx :: Nr5a2_Klf5_dKD_vs_NT!A1:K8 [header and structure inspection; gene-level differential expression and annotations]; develop-153-205059-TableS2.xlsx :: Sheet1!A1:D8 [header and structure inspection; public-accession and chromatin-state inputs]. Large molecular tables were reviewed by header and structure; selected embryo sample sheets were reviewed through their final row. Worksheet dimensions and label-row tallies are structural audit metadata, not directly reported biological counts."
+  },
+  "checklist_audit": [
+    {
+      "item_id": 1,
+      "item_name": "source_and_version",
+      "status": "reported",
+      "deficiency_note": "Versioned full-text XML and separately hashed supplementary files are registered. The source DOI is directly verified.",
+      "source_location": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml :: /article/front/article-meta/article-id[6]",
+      "verbatim_anchor": "10.1242/dev.205059",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+        "format": "jats_xml",
+        "xpath": "/article/front/article-meta/article-id[6]"
+      }
+    },
+    {
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage",
+      "status": "partly_reported",
+      "deficiency_note": "Embryos and independent experiments are distinguished; no embryo identifier links endpoint categories, molecular assays and the successive observations.",
+      "source_location": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml :: /article/body/sec[2]/sec[3]/fig/caption/p",
+      "verbatim_anchor": "control, n=10, 8, 24 and 20; Nr5a2 KD, n=10, 19 and 17;",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/fig/caption/p"
+      }
+    },
+    {
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow",
+      "status": "partly_reported",
+      "deficiency_note": "Direct replicate cohort denominators are retained. The flow from injected candidates through each developmental endpoint and assay selection is not provided as integer counts.",
+      "source_location": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml :: /article/body/sec[2]/sec[3]/fig/caption/p",
+      "verbatim_anchor": "control, n=10, 8, 24 and 20; Nr5a2 KD, n=10, 19 and 17;",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/fig/caption/p"
+      }
+    },
+    {
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule",
+      "status": "reported",
+      "deficiency_note": "Control, single-knockdown and double-knockdown assignments are described. These treatment groups are not a dichotomized spontaneous phenotype.",
+      "source_location": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml :: /article/body/sec[4]/sec[4]/p",
+      "verbatim_anchor": "isolated zygotes (8-9 hpf) were microinjected with siRNAs against targets Nr5a2 (5 µM), Klf5 (10 µM) or control (15 µM).",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[4]/p"
+      }
+    },
+    {
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window",
+      "status": "reported",
+      "deficiency_note": "Hatching is operationally defined and observation timing is stated. Direct integer hatching numerators are not supplied in the machine-readable source tables.",
+      "source_location": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml :: /article/body/sec[2]/sec[3]/p[2]",
+      "verbatim_anchor": "with a hatching rate (defined as breaking out of the zona pellucida) of >60% at 108 h post-fertilization (hpf)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+      }
+    },
+    {
+      "item_id": 6,
+      "item_name": "two_stage_margins",
+      "status": "partly_reported",
+      "deficiency_note": "Serial development is observed, but same-cohort integer morula and blastocyst margins are not tabulated by experimental replicate.",
+      "source_location": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml :: /article/body/sec[4]/sec[5]/p",
+      "verbatim_anchor": "Embryonic development was monitored once every 24 h using a stereomicroscope with a camera",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[5]/p"
+      }
+    },
+    {
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes",
+      "status": "unreported",
+      "deficiency_note": "No explicitly counted pool of known outcomes with lost group linkage is reported. Its absence from reporting is not coded as zero.",
+      "source_location": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml :: /article/body/sec[2]/sec[3]/fig/caption/p",
+      "verbatim_anchor": "control, n=10, 8, 24 and 20; Nr5a2 KD, n=10, 19 and 17;",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/fig/caption/p"
+      }
+    },
+    {
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals",
+      "status": "partly_reported",
+      "deficiency_note": "Per-replicate treatment-group Ns are direct. Capacities for hypothetical unlinked failures are not defined.",
+      "source_location": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml :: /article/body/sec[2]/sec[3]/fig/caption/p",
+      "verbatim_anchor": "control, n=10, 8, 24 and 20; Nr5a2 KD, n=10, 19 and 17;",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/fig/caption/p"
+      }
+    },
+    {
+      "item_id": 9,
+      "item_name": "batch_and_clustering",
+      "status": "partly_reported",
+      "deficiency_note": "Independent experiments and their Ns are stated, but common batch identifiers and batch-specific integer outcome numerators are unavailable.",
+      "source_location": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml :: /article/body/sec[2]/sec[3]/fig/caption/p",
+      "verbatim_anchor": "The number of embryos examined (n) from three or four independent experiments were as follows:",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/fig/caption/p"
+      }
+    },
+    {
+      "item_id": 10,
+      "item_name": "source_reconciliation",
+      "status": "partly_reported",
+      "deficiency_note": "The available workbooks contain chromatin and expression data; developmental denominators in Fig.3F have no counterpart integer outcome table for numerical reconciliation.",
+      "source_location": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml :: /article/back/fn-group/fn[3]/p[2]",
+      "verbatim_anchor": "All other relevant data and details of resources can be found within the article and its supplementary information.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+        "format": "jats_xml",
+        "xpath": "/article/back/fn-group/fn[3]/p[2]"
+      }
+    },
+    {
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness",
+      "status": "unreported",
+      "deficiency_note": "Molecular assays sample embryos at the 8-cell stage without a phenotype-observation table stratified by subsequent developmental success or failure.",
+      "source_location": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml :: /article/body/sec[2]/sec[3]/fig/caption/p",
+      "verbatim_anchor": "Immunostaining and genomics assays were performed with 8-cell embryos.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/fig/caption/p"
+      }
+    },
+    {
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification",
+      "status": "partly_reported",
+      "deficiency_note": "Sequencing accessions and analysis procedures are available; exact integer developmental margins, linkage and an outcome audit program are not supplied.",
+      "source_location": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml :: /article/back/fn-group/fn[3]/p[2]",
+      "verbatim_anchor": "All other relevant data and details of resources can be found within the article and its supplementary information.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+        "format": "jats_xml",
+        "xpath": "/article/back/fn-group/fn[3]/p[2]"
+      }
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": true,
+      "execution_status": "applicable_missing_inputs",
+      "reason": "Serial preimplantation observations exist, but no directly printed same-cohort N/M/B tuple can be assembled.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml :: /article/body/sec[4]/sec[5]/p",
+      "verbatim_anchor": "Embryonic development was monitored once every 24 h using a stereomicroscope with a camera",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[5]/p"
+      },
+      "strata": [],
+      "missing_inputs": [
+        "Same-replicate morula and blastocyst integer margins",
+        "Unambiguous common initial cohort for each pair of stage margins"
+      ]
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "execution_status": "not_applicable",
+      "reason": "The core experiment is in vitro development; no embryo-transfer outcome or documented pool of known failures lacking group linkage is reported.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml :: /article/body/sec[4]/sec[5]/p",
+      "verbatim_anchor": "Embryonic development was monitored once every 24 h using a stereomicroscope with a camera",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[5]/p"
+      },
+      "endpoint": "preimplantation development and hatching",
+      "H_unlinked_known_failures": null,
+      "groups": [],
+      "missing_inputs": []
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "execution_status": "applicable_missing_inputs",
+      "reason": "Development replicate Ns are extractable; endpoint counts and cross-arm shared batch identifiers are not available. Molecular source tables do not permit a developmental-count reconciliation.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml :: /article/body/sec[2]/sec[3]/fig/caption/p",
+      "verbatim_anchor": "The number of embryos examined (n) from three or four independent experiments were as follows:",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/fig/caption/p"
+      },
+      "batch_variable": "independent development experiment",
+      "batches_and_strata": [],
+      "source_discrepancies": [],
+      "reconciliation_records": [
+        {
+          "metric": "Fig.3F control: replicate-position 1, embryos examined",
+          "unit": "embryo",
+          "table_value": 10,
+          "result": "direct_source_count_extracted",
+          "note": "Direct per-experiment denominator. Replicate positions are not asserted to identify common batches across treatments. No pooled total or success count is inferred.",
+          "source_location": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml :: /article/body/sec[2]/sec[3]/fig/caption/p",
+          "verbatim_anchor": "control, n=10, 8, 24 and 20;",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[3]/fig/caption/p"
+          }
+        },
+        {
+          "metric": "Fig.3F control: replicate-position 2, embryos examined",
+          "unit": "embryo",
+          "table_value": 8,
+          "result": "direct_source_count_extracted",
+          "note": "Direct per-experiment denominator. Replicate positions are not asserted to identify common batches across treatments. No pooled total or success count is inferred.",
+          "source_location": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml :: /article/body/sec[2]/sec[3]/fig/caption/p",
+          "verbatim_anchor": "control, n=10, 8, 24 and 20;",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[3]/fig/caption/p"
+          }
+        },
+        {
+          "metric": "Fig.3F control: replicate-position 3, embryos examined",
+          "unit": "embryo",
+          "table_value": 24,
+          "result": "direct_source_count_extracted",
+          "note": "Direct per-experiment denominator. Replicate positions are not asserted to identify common batches across treatments. No pooled total or success count is inferred.",
+          "source_location": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml :: /article/body/sec[2]/sec[3]/fig/caption/p",
+          "verbatim_anchor": "control, n=10, 8, 24 and 20;",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[3]/fig/caption/p"
+          }
+        },
+        {
+          "metric": "Fig.3F control: replicate-position 4, embryos examined",
+          "unit": "embryo",
+          "table_value": 20,
+          "result": "direct_source_count_extracted",
+          "note": "Direct per-experiment denominator. Replicate positions are not asserted to identify common batches across treatments. No pooled total or success count is inferred.",
+          "source_location": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml :: /article/body/sec[2]/sec[3]/fig/caption/p",
+          "verbatim_anchor": "control, n=10, 8, 24 and 20;",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[3]/fig/caption/p"
+          }
+        },
+        {
+          "metric": "Fig.3F Nr5a2 KD: replicate-position 1, embryos examined",
+          "unit": "embryo",
+          "table_value": 10,
+          "result": "direct_source_count_extracted",
+          "note": "Direct per-experiment denominator. Replicate positions are not asserted to identify common batches across treatments. No pooled total or success count is inferred.",
+          "source_location": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml :: /article/body/sec[2]/sec[3]/fig/caption/p",
+          "verbatim_anchor": "Nr5a2 KD, n=10, 19 and 17;",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[3]/fig/caption/p"
+          }
+        },
+        {
+          "metric": "Fig.3F Nr5a2 KD: replicate-position 2, embryos examined",
+          "unit": "embryo",
+          "table_value": 19,
+          "result": "direct_source_count_extracted",
+          "note": "Direct per-experiment denominator. Replicate positions are not asserted to identify common batches across treatments. No pooled total or success count is inferred.",
+          "source_location": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml :: /article/body/sec[2]/sec[3]/fig/caption/p",
+          "verbatim_anchor": "Nr5a2 KD, n=10, 19 and 17;",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[3]/fig/caption/p"
+          }
+        },
+        {
+          "metric": "Fig.3F Nr5a2 KD: replicate-position 3, embryos examined",
+          "unit": "embryo",
+          "table_value": 17,
+          "result": "direct_source_count_extracted",
+          "note": "Direct per-experiment denominator. Replicate positions are not asserted to identify common batches across treatments. No pooled total or success count is inferred.",
+          "source_location": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml :: /article/body/sec[2]/sec[3]/fig/caption/p",
+          "verbatim_anchor": "Nr5a2 KD, n=10, 19 and 17;",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[3]/fig/caption/p"
+          }
+        },
+        {
+          "metric": "Fig.3F Klf5 KD: replicate-position 1, embryos examined",
+          "unit": "embryo",
+          "table_value": 10,
+          "result": "direct_source_count_extracted",
+          "note": "Direct per-experiment denominator. Replicate positions are not asserted to identify common batches across treatments. No pooled total or success count is inferred.",
+          "source_location": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml :: /article/body/sec[2]/sec[3]/fig/caption/p",
+          "verbatim_anchor": "Klf5 KD, n=10, 19 and 19;",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[3]/fig/caption/p"
+          }
+        },
+        {
+          "metric": "Fig.3F Klf5 KD: replicate-position 2, embryos examined",
+          "unit": "embryo",
+          "table_value": 19,
+          "result": "direct_source_count_extracted",
+          "note": "Direct per-experiment denominator. Replicate positions are not asserted to identify common batches across treatments. No pooled total or success count is inferred.",
+          "source_location": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml :: /article/body/sec[2]/sec[3]/fig/caption/p",
+          "verbatim_anchor": "Klf5 KD, n=10, 19 and 19;",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[3]/fig/caption/p"
+          }
+        },
+        {
+          "metric": "Fig.3F Klf5 KD: replicate-position 3, embryos examined",
+          "unit": "embryo",
+          "table_value": 19,
+          "result": "direct_source_count_extracted",
+          "note": "Direct per-experiment denominator. Replicate positions are not asserted to identify common batches across treatments. No pooled total or success count is inferred.",
+          "source_location": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml :: /article/body/sec[2]/sec[3]/fig/caption/p",
+          "verbatim_anchor": "Klf5 KD, n=10, 19 and 19;",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[3]/fig/caption/p"
+          }
+        },
+        {
+          "metric": "Fig.3F Nr5a2 Klf5 dKD: replicate-position 1, embryos examined",
+          "unit": "embryo",
+          "table_value": 14,
+          "result": "direct_source_count_extracted",
+          "note": "Direct per-experiment denominator. Replicate positions are not asserted to identify common batches across treatments. No pooled total or success count is inferred.",
+          "source_location": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml :: /article/body/sec[2]/sec[3]/fig/caption/p",
+          "verbatim_anchor": "Nr5a2 Klf5 dKD, n=14, 15 and 16.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[3]/fig/caption/p"
+          }
+        },
+        {
+          "metric": "Fig.3F Nr5a2 Klf5 dKD: replicate-position 2, embryos examined",
+          "unit": "embryo",
+          "table_value": 15,
+          "result": "direct_source_count_extracted",
+          "note": "Direct per-experiment denominator. Replicate positions are not asserted to identify common batches across treatments. No pooled total or success count is inferred.",
+          "source_location": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml :: /article/body/sec[2]/sec[3]/fig/caption/p",
+          "verbatim_anchor": "Nr5a2 Klf5 dKD, n=14, 15 and 16.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[3]/fig/caption/p"
+          }
+        },
+        {
+          "metric": "Fig.3F Nr5a2 Klf5 dKD: replicate-position 3, embryos examined",
+          "unit": "embryo",
+          "table_value": 16,
+          "result": "direct_source_count_extracted",
+          "note": "Direct per-experiment denominator. Replicate positions are not asserted to identify common batches across treatments. No pooled total or success count is inferred.",
+          "source_location": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml :: /article/body/sec[2]/sec[3]/fig/caption/p",
+          "verbatim_anchor": "Nr5a2 Klf5 dKD, n=14, 15 and 16.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[3]/fig/caption/p"
+          }
+        }
+      ],
+      "submode_status": {
+        "source_reconciliation": "applicable_missing_inputs",
+        "batch_decomposition": "applicable_missing_inputs"
+      },
+      "missing_inputs": [
+        "Developmental outcome numerators by replicate and treatment",
+        "Shared experimental batch identifiers"
+      ]
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "execution_status": "applicable_missing_inputs",
+      "reason": "D1 cannot be evaluated from percentage-only outcomes. D2 is not defined because the molecular phenotypes are not jointly tabulated by later success/failure in the same embryos.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml :: /article/body/sec[2]/sec[3]/p[2]",
+      "verbatim_anchor": "Nr5a2 Klf5 double KD caused a severe developmental failure, with >90% of embryos dying and fragmenting",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+      },
+      "submode": "D1_masking",
+      "D1_arms": [],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "negative",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "D1 cannot be evaluated from percentage-only outcomes. D2 is not defined because the molecular phenotypes are not jointly tabulated by later success/failure in the same embryos."
+      },
+      "missing_inputs": [
+        "Direct integer successes for treatment and comparator",
+        "A prespecified pair of binary developmental outcome groups"
+      ]
+    }
+  },
+  "count_evidence": [
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/0/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[3]/fig/caption/p",
+      "pattern": "control, n=(10), (8), (24) and (20);",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/1/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[3]/fig/caption/p",
+      "pattern": "control, n=(10), (8), (24) and (20);",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/2/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[3]/fig/caption/p",
+      "pattern": "control, n=(10), (8), (24) and (20);",
+      "group": 3,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/3/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[3]/fig/caption/p",
+      "pattern": "control, n=(10), (8), (24) and (20);",
+      "group": 4,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/4/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[3]/fig/caption/p",
+      "pattern": "Nr5a2 KD, n=(10), (19) and (17);",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/5/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[3]/fig/caption/p",
+      "pattern": "Nr5a2 KD, n=(10), (19) and (17);",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/6/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[3]/fig/caption/p",
+      "pattern": "Nr5a2 KD, n=(10), (19) and (17);",
+      "group": 3,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/7/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[3]/fig/caption/p",
+      "pattern": "Klf5 KD, n=(10), (19) and (19);",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/8/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[3]/fig/caption/p",
+      "pattern": "Klf5 KD, n=(10), (19) and (19);",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/9/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[3]/fig/caption/p",
+      "pattern": "Klf5 KD, n=(10), (19) and (19);",
+      "group": 3,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/10/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[3]/fig/caption/p",
+      "pattern": "Nr5a2 Klf5 dKD, n=(14), (15) and (16)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/11/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[3]/fig/caption/p",
+      "pattern": "Nr5a2 Klf5 dKD, n=(14), (15) and (16)",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/12/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[3]/fig/caption/p",
+      "pattern": "Nr5a2 Klf5 dKD, n=(14), (15) and (16)",
+      "group": 3,
+      "derived_from_pct": false
+    }
+  ],
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "unreported",
+      "note": "No lost-linkage event total is supplied; individual embryo IDs are unavailable.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml :: /article/body/sec[2]/sec[3]/fig/caption/p",
+      "verbatim_anchor": "control, n=10, 8, 24 and 20; Nr5a2 KD, n=10, 19 and 17;",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/fig/caption/p"
+      }
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "unreported",
+      "note": "Daily monitoring is stated without an integer accounting of unobserved endpoint outcomes.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml :: /article/body/sec[4]/sec[5]/p",
+      "verbatim_anchor": "Embryonic development was monitored once every 24 h using a stereomicroscope with a camera",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[5]/p"
+      }
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "not_applicable",
+      "note": "The audited developmental cohort is cultured in vitro and does not define a planned-transfer denominator.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml :: /article/body/sec[4]/sec[5]/p",
+      "verbatim_anchor": "Embryonic development was monitored once every 24 h using a stereomicroscope with a camera",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[5]/p"
+      }
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "partly_reported",
+      "note": "Failure and fragmentation are reported as a percentage, not direct integer event counts.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml :: /article/body/sec[2]/sec[3]/p[2]",
+      "verbatim_anchor": "Nr5a2 Klf5 double KD caused a severe developmental failure, with >90% of embryos dying and fragmenting",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+      }
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "unreported",
+      "note": "8-cell molecular-assay embryos are not linked to later outcome groups; unmeasured phenotypes cannot be distinguished from destructive sampling at this stage.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml :: /article/body/sec[2]/sec[3]/fig/caption/p",
+      "verbatim_anchor": "Immunostaining and genomics assays were performed with 8-cell embryos.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/242a5cd5b7c97fbb9a9ba55b125c375582319434efe0d519b318da7c67274bee.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/fig/caption/p"
+      }
+    }
+  },
+  "human_verification_flags": [
+    "Fig.3F provides per-experiment Ns but not integer endpoint numerators in the available spreadsheets; obtain the original development-count table before executing A or D1.",
+    "Cross-treatment experiment positions must not be treated as paired batch identifiers without laboratory metadata.",
+    "An independent human audit has not been completed; no inter-rater agreement statistic is asserted."
+  ]
+}

@@ -1,0 +1,772 @@
+{
+  "paper_id": "10.1242/dev.202832",
+  "metadata": {
+    "pmcid": "PMC11213519",
+    "doi": "10.1242/dev.202832",
+    "title": "Branching topology of the human embryo transcriptome revealed by Entropy Sort Feature Weighting",
+    "journal": "Development",
+    "year": 2024,
+    "species": "human",
+    "frozen_sampling_species": "human",
+    "journal_tier": "Tier 2",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "source_files": [
+      {
+        "path": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml",
+        "sha256": "cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98",
+        "original_filename": "PMC11213519.1.xml",
+        "role": "frozen_article_fulltext_jats",
+        "pmc_version": 1
+      },
+      {
+        "path": "downloads_full/objects/6ef47c702306cd6ff83827497184d6aaac57d9f9846060e95a6288d079dbf89f.xlsx",
+        "sha256": "6ef47c702306cd6ff83827497184d6aaac57d9f9846060e95a6288d079dbf89f",
+        "original_filename": "develop-151-202832-TableS1.xlsx",
+        "role": "frozen_source_data_workbook",
+        "pmc_version": 1
+      },
+      {
+        "path": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf",
+        "sha256": "7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd",
+        "original_filename": "develop-151-202832-s1.pdf",
+        "role": "round3_supplemental_source_object",
+        "pmc_version": 1
+      }
+    ],
+    "coding_provenance": {
+      "method": "AI-assisted complete JATS, worksheet inventory and supplementary-PDF review; literal integers replayed offline; image-only labels excluded from solver inputs",
+      "independent_human_review_completed": false,
+      "frozen_rules_changed": false
+    },
+    "species_verification": {
+      "status": "target_species_confirmed",
+      "actual_species": "human",
+      "cohort_scope": "Reanalysis of human embryo scRNA-seq, with additional synthetic and stem-cell comparisons kept separate.",
+      "source_location": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml :: /article/body/sec[2]/sec[3]/p[2]",
+      "verbatim_anchor": "six merged independent scRNA-seq datasets of early human embryo development",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+      }
+    },
+    "primary_claim_direction": "positive",
+    "primary_claim_verbatim": "(cESFW) outperforms HVG selection in distinguishing cell-state-specific genes.",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml :: /article/front/article-meta/abstract[1]/p",
+      "verbatim_anchor": "(cESFW) outperforms HVG selection in distinguishing cell-state-specific genes.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml",
+        "format": "jats_xml",
+        "xpath": "/article/front/article-meta/abstract[1]/p"
+      }
+    },
+    "claim_direction_note": "The positive claim concerns a computational feature-selection method, not a binary embryo developmental outcome. D1 positive-claim collapse is inapplicable.",
+    "audit_scope_note": "Complete JATS, the TableS1 workbook and the full supplementary PDF were inspected. TableS1 contains ranked gene symbols; TableS2 and TableS3 are algorithms, not experimental count tables. Supplementary Fig.S3B contains directly printed sequenced embryonic-cell counts, which are retained with that unit only. No embryo N, stage-transition count or binary survival count is inferred. The primary study is a computational reanalysis. The attached sources do not provide an embryo-count outcome cohort; all four target operator estimands are inapplicable. External GEO/Mendeley matrices and GitHub workflows were identified but not reanalysed; no claim is made that embryo identifiers are absent from those external repositories. Peer-review history is excluded. Every worksheet was scanned through its final populated extent. Per-sheet inventory: develop-151-202832-TableS1.xlsx :: Sheet 1 - Supplemental Table S1!A1:P15760 (ranked gene symbols by embryonic cell state; no embryo denominator or binary outcome). Full PDF native text was reviewed; printed image-table labels are separately identified as non-replayable, and no embryo image was reannotated. Worksheet dimensions are structural metadata, not biological sample sizes. Supplementary PDF inventory: develop-151-202832-s1.pdf: 19 PDF pages; Figs S1-S15; Fig.S3B contains literal sequenced-cell counts; TableS1 description is gene ranking; TablesS2-S3 are algorithms; mathematical methods."
+  },
+  "checklist_audit": [
+    {
+      "item_id": 1,
+      "item_name": "source_and_version",
+      "status": "reported",
+      "deficiency_note": "The article and all inspected attached sources are versioned and hashed.",
+      "source_location": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml :: /article/front/article-meta/article-id[6]",
+      "verbatim_anchor": "10.1242/dev.202832",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml",
+        "format": "jats_xml",
+        "xpath": "/article/front/article-meta/article-id[6]"
+      }
+    },
+    {
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage",
+      "status": "partly_reported",
+      "deficiency_note": "Cells and embryos are explicitly distinguished; the published attached tables do not provide embryo totals or embryo identifiers.",
+      "source_location": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml :: /article/body/sec[4]/sec[12]/p",
+      "verbatim_anchor": "By treating each embryo as a sample and counting how many times each cell label appears for each embryo",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[12]/p"
+      }
+    },
+    {
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow",
+      "status": "partly_reported",
+      "deficiency_note": "Source datasets and sample exclusions are documented. Fig.S3B directly reports sequenced-cell counts, not embryo candidate flow.",
+      "source_location": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml :: /article/body/sec[2]/sec[3]/p[2]",
+      "verbatim_anchor": "six merged independent scRNA-seq datasets of early human embryo development",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+      }
+    },
+    {
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule",
+      "status": "reported",
+      "deficiency_note": "Cell-state annotations and clustering rules are described; gene-list columns label the annotated states.",
+      "source_location": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml :: /article/body/sec[4]/sec[7]/p",
+      "verbatim_anchor": "sklearn.cluster.AgglomerativeClustering, with k=30 clusters and the correlation distance metric.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[7]/p"
+      }
+    },
+    {
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window",
+      "status": "reported",
+      "deficiency_note": "The developmental stage span is explicit; the estimand is transcriptome topology, without a binary survival or transfer endpoint.",
+      "source_location": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml :: /article/front/article-meta/abstract[2]/p",
+      "verbatim_anchor": "day 3-14 human embryo development",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml",
+        "format": "jats_xml",
+        "xpath": "/article/front/article-meta/abstract[2]/p"
+      }
+    },
+    {
+      "item_id": 6,
+      "item_name": "two_stage_margins",
+      "status": "not_applicable",
+      "deficiency_note": "Merged cross-sectional transcriptomes are not a longitudinal cohort with two binary developmental assessments.",
+      "source_location": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml :: /article/body/sec[2]/sec[3]/p[2]",
+      "verbatim_anchor": "six merged independent scRNA-seq datasets of early human embryo development",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+      }
+    },
+    {
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes",
+      "status": "not_applicable",
+      "deficiency_note": "No uterine-transfer outcome cohort or pool of known failed transfers is studied.",
+      "source_location": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml :: /article/body/sec[2]/sec[3]/p[2]",
+      "verbatim_anchor": "six merged independent scRNA-seq datasets of early human embryo development",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+      }
+    },
+    {
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals",
+      "status": "not_applicable",
+      "deficiency_note": "Gene lists and sequenced-cell counts do not define embryo capacities or failure allocations.",
+      "source_location": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf :: PDF page 15",
+      "verbatim_anchor": "Human embryo scRNA-seq cell type ranked gene lists.",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf",
+        "format": "pdf",
+        "page": 15
+      }
+    },
+    {
+      "item_id": 9,
+      "item_name": "batch_and_clustering",
+      "status": "partly_reported",
+      "deficiency_note": "Dataset provenance and batch-mitigation exclusions are explicit; no binary embryo outcome-by-batch counts are supplied.",
+      "source_location": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml :: /article/body/sec[4]/sec[4]/p[2]",
+      "verbatim_anchor": "we removed the day 6 and 7 cultured embryo samples from Xiang et al.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[4]/p[2]"
+      }
+    },
+    {
+      "item_id": 10,
+      "item_name": "source_reconciliation",
+      "status": "partly_reported",
+      "deficiency_note": "Literal Fig.S3B cell counts are archived with cell units. No embryo count is fabricated from cell counts, gene rows or the embedding.",
+      "source_location": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf :: PDF page 3",
+      "verbatim_anchor": "Number of cells",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf",
+        "format": "pdf",
+        "page": 3
+      }
+    },
+    {
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness",
+      "status": "not_applicable",
+      "deficiency_note": "No outcome-positive versus outcome-negative embryo phenotype cohort is defined.",
+      "source_location": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml :: /article/body/sec[2]/sec[3]/p[2]",
+      "verbatim_anchor": "six merged independent scRNA-seq datasets of early human embryo development",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+      }
+    },
+    {
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification",
+      "status": "reported",
+      "deficiency_note": "The source publishes computational workflows and a permanent data repository; this audit retains its bounded attached-source scope.",
+      "source_location": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml :: /article/body/sec[4]/sec[4]/p[1]",
+      "verbatim_anchor": "Computational workflows and data used for the generation of results in this article can be found at:",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[4]/sec[4]/p[1]"
+      }
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": false,
+      "execution_status": "not_applicable",
+      "reason": "The study reanalyses cross-sectional embryonic-cell transcriptomes, not a binary embryo-development or uterine-transfer outcome cohort.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml :: /article/body/sec[2]/sec[3]/p[2]",
+      "verbatim_anchor": "six merged independent scRNA-seq datasets of early human embryo development",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+      },
+      "strata": [],
+      "missing_inputs": []
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "execution_status": "not_applicable",
+      "reason": "The study reanalyses cross-sectional embryonic-cell transcriptomes, not a binary embryo-development or uterine-transfer outcome cohort.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml :: /article/body/sec[2]/sec[3]/p[2]",
+      "verbatim_anchor": "six merged independent scRNA-seq datasets of early human embryo development",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+      },
+      "endpoint": null,
+      "H_unlinked_known_failures": null,
+      "groups": [],
+      "missing_inputs": []
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "execution_status": "applicable_missing_inputs",
+      "reason": "Literal sequenced-cell counts were source-reviewed, but there is no target embryo binary outcome table. Batch decomposition is inapplicable; the strict Round3 top-level label follows the frozen policy.",
+      "unit": "sequenced embryonic cell",
+      "source_location": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf :: PDF page 3",
+      "verbatim_anchor": "Number of cells",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf",
+        "format": "pdf",
+        "page": 3
+      },
+      "batch_variable": null,
+      "batches_and_strata": [],
+      "source_discrepancies": [],
+      "reconciliation_records": [
+        {
+          "metric": "Fig.S3B sequenced-cell count: 8-cell",
+          "unit": "sequenced embryonic cell",
+          "table_value": 119,
+          "result": "direct_source_count_extracted",
+          "note": "Direct printed integer from Fig.S3B; not an embryo denominator, not a developmental transition count, and not a gene-list dimension. No counts are summed across cell states.",
+          "source_location": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf :: PDF page 3 ; Fig.S3B, 8-cell row",
+          "verbatim_anchor": "8-cell 3 119",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf",
+            "format": "pdf",
+            "page": 3
+          }
+        },
+        {
+          "metric": "Fig.S3B sequenced-cell count: Morula",
+          "unit": "sequenced embryonic cell",
+          "table_value": 168,
+          "result": "direct_source_count_extracted",
+          "note": "Direct printed integer from Fig.S3B; not an embryo denominator, not a developmental transition count, and not a gene-list dimension. No counts are summed across cell states.",
+          "source_location": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf :: PDF page 3 ; Fig.S3B, Morula row",
+          "verbatim_anchor": "Morula 15, 25 168",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf",
+            "format": "pdf",
+            "page": 3
+          }
+        },
+        {
+          "metric": "Fig.S3B sequenced-cell count: ICM/TE branch",
+          "unit": "sequenced embryonic cell",
+          "table_value": 136,
+          "result": "direct_source_count_extracted",
+          "note": "Direct printed integer from Fig.S3B; not an embryo denominator, not a developmental transition count, and not a gene-list dimension. No counts are summed across cell states.",
+          "source_location": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf :: PDF page 3 ; Fig.S3B, ICM/TE branch row",
+          "verbatim_anchor": "ICM/TE branch 17, 18 136",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf",
+            "format": "pdf",
+            "page": 3
+          }
+        },
+        {
+          "metric": "Fig.S3B sequenced-cell count: ICM",
+          "unit": "sequenced embryonic cell",
+          "table_value": 116,
+          "result": "direct_source_count_extracted",
+          "note": "Direct printed integer from Fig.S3B; not an embryo denominator, not a developmental transition count, and not a gene-list dimension. No counts are summed across cell states.",
+          "source_location": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf :: PDF page 3 ; Fig.S3B, ICM row",
+          "verbatim_anchor": "ICM 7, 23 116",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf",
+            "format": "pdf",
+            "page": 3
+          }
+        },
+        {
+          "metric": "Fig.S3B sequenced-cell count: Epi/Hypo branch",
+          "unit": "sequenced embryonic cell",
+          "table_value": 74,
+          "result": "direct_source_count_extracted",
+          "note": "Direct printed integer from Fig.S3B; not an embryo denominator, not a developmental transition count, and not a gene-list dimension. No counts are summed across cell states.",
+          "source_location": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf :: PDF page 3 ; Fig.S3B, Epi/Hypo branch row",
+          "verbatim_anchor": "Epi/Hypo branch 10 74",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf",
+            "format": "pdf",
+            "page": 3
+          }
+        },
+        {
+          "metric": "Fig.S3B sequenced-cell count: preIm-Epi",
+          "unit": "sequenced embryonic cell",
+          "table_value": 94,
+          "result": "direct_source_count_extracted",
+          "note": "Direct printed integer from Fig.S3B; not an embryo denominator, not a developmental transition count, and not a gene-list dimension. No counts are summed across cell states.",
+          "source_location": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf :: PDF page 3 ; Fig.S3B, preIm-Epi row",
+          "verbatim_anchor": "preIm-Epi 16, 19 94",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf",
+            "format": "pdf",
+            "page": 3
+          }
+        },
+        {
+          "metric": "Fig.S3B sequenced-cell count: Embryonic disc",
+          "unit": "sequenced embryonic cell",
+          "table_value": 95,
+          "result": "direct_source_count_extracted",
+          "note": "Direct printed integer from Fig.S3B; not an embryo denominator, not a developmental transition count, and not a gene-list dimension. No counts are summed across cell states.",
+          "source_location": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf :: PDF page 3 ; Fig.S3B, Embryonic disc row",
+          "verbatim_anchor": "Embryonic disc 11 95",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf",
+            "format": "pdf",
+            "page": 3
+          }
+        },
+        {
+          "metric": "Fig.S3B sequenced-cell count: ExE-Mech (printed label)",
+          "unit": "sequenced embryonic cell",
+          "table_value": 37,
+          "result": "direct_source_count_extracted",
+          "note": "Direct printed integer from Fig.S3B; not an embryo denominator, not a developmental transition count, and not a gene-list dimension. No counts are summed across cell states.",
+          "source_location": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf :: PDF page 3 ; Fig.S3B, ExE-Mech (printed label) row",
+          "verbatim_anchor": "ExE-Mech 27 37",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf",
+            "format": "pdf",
+            "page": 3
+          }
+        },
+        {
+          "metric": "Fig.S3B sequenced-cell count: Hypo",
+          "unit": "sequenced embryonic cell",
+          "table_value": 111,
+          "result": "direct_source_count_extracted",
+          "note": "Direct printed integer from Fig.S3B; not an embryo denominator, not a developmental transition count, and not a gene-list dimension. No counts are summed across cell states.",
+          "source_location": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf :: PDF page 3 ; Fig.S3B, Hypo row",
+          "verbatim_anchor": "Hypo 6, 12, 24 111",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf",
+            "format": "pdf",
+            "page": 3
+          }
+        },
+        {
+          "metric": "Fig.S3B sequenced-cell count: Early TE",
+          "unit": "sequenced embryonic cell",
+          "table_value": 91,
+          "result": "direct_source_count_extracted",
+          "note": "Direct printed integer from Fig.S3B; not an embryo denominator, not a developmental transition count, and not a gene-list dimension. No counts are summed across cell states.",
+          "source_location": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf :: PDF page 3 ; Fig.S3B, Early TE row",
+          "verbatim_anchor": "Early TE 2 91",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf",
+            "format": "pdf",
+            "page": 3
+          }
+        },
+        {
+          "metric": "Fig.S3B sequenced-cell count: Mid TE",
+          "unit": "sequenced embryonic cell",
+          "table_value": 470,
+          "result": "direct_source_count_extracted",
+          "note": "Direct printed integer from Fig.S3B; not an embryo denominator, not a developmental transition count, and not a gene-list dimension. No counts are summed across cell states.",
+          "source_location": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf :: PDF page 3 ; Fig.S3B, Mid TE row",
+          "verbatim_anchor": "Mid TE 0, 5, 14, 20, 22 470",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf",
+            "format": "pdf",
+            "page": 3
+          }
+        },
+        {
+          "metric": "Fig.S3B sequenced-cell count: Mural TE",
+          "unit": "sequenced embryonic cell",
+          "table_value": 235,
+          "result": "direct_source_count_extracted",
+          "note": "Direct printed integer from Fig.S3B; not an embryo denominator, not a developmental transition count, and not a gene-list dimension. No counts are summed across cell states.",
+          "source_location": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf :: PDF page 3 ; Fig.S3B, Mural TE row",
+          "verbatim_anchor": "Mural TE 8, 21 235",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf",
+            "format": "pdf",
+            "page": 3
+          }
+        },
+        {
+          "metric": "Fig.S3B sequenced-cell count: cTB",
+          "unit": "sequenced embryonic cell",
+          "table_value": 128,
+          "result": "direct_source_count_extracted",
+          "note": "Direct printed integer from Fig.S3B; not an embryo denominator, not a developmental transition count, and not a gene-list dimension. No counts are summed across cell states.",
+          "source_location": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf :: PDF page 3 ; Fig.S3B, cTB row",
+          "verbatim_anchor": "cTB 26, 28 128",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf",
+            "format": "pdf",
+            "page": 3
+          }
+        },
+        {
+          "metric": "Fig.S3B sequenced-cell count: Polar TE",
+          "unit": "sequenced embryonic cell",
+          "table_value": 261,
+          "result": "direct_source_count_extracted",
+          "note": "Direct printed integer from Fig.S3B; not an embryo denominator, not a developmental transition count, and not a gene-list dimension. No counts are summed across cell states.",
+          "source_location": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf :: PDF page 3 ; Fig.S3B, Polar TE row",
+          "verbatim_anchor": "Polar TE 1, 29 261",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf",
+            "format": "pdf",
+            "page": 3
+          }
+        },
+        {
+          "metric": "Fig.S3B sequenced-cell count: sTB",
+          "unit": "sequenced embryonic cell",
+          "table_value": 96,
+          "result": "direct_source_count_extracted",
+          "note": "Direct printed integer from Fig.S3B; not an embryo denominator, not a developmental transition count, and not a gene-list dimension. No counts are summed across cell states.",
+          "source_location": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf :: PDF page 3 ; Fig.S3B, sTB row",
+          "verbatim_anchor": "sTB 9 96",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf",
+            "format": "pdf",
+            "page": 3
+          }
+        },
+        {
+          "metric": "Fig.S3B sequenced-cell count: Uknown (printed label)",
+          "unit": "sequenced embryonic cell",
+          "table_value": 169,
+          "result": "direct_source_count_extracted",
+          "note": "Direct printed integer from Fig.S3B; not an embryo denominator, not a developmental transition count, and not a gene-list dimension. No counts are summed across cell states.",
+          "source_location": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf :: PDF page 3 ; Fig.S3B, Uknown (printed label) row",
+          "verbatim_anchor": "Uknown 4, 13 169",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf",
+            "format": "pdf",
+            "page": 3
+          }
+        }
+      ],
+      "submode_status": {
+        "source_reconciliation": "not_applicable",
+        "batch_decomposition": "not_applicable"
+      },
+      "missing_inputs": [
+        "no target embryo binary outcome estimand"
+      ]
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": false,
+      "execution_status": "not_applicable",
+      "reason": "The study reanalyses cross-sectional embryonic-cell transcriptomes, not a binary embryo-development or uterine-transfer outcome cohort.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml :: /article/body/sec[2]/sec[3]/p[2]",
+      "verbatim_anchor": "six merged independent scRNA-seq datasets of early human embryo development",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+      },
+      "submode": null,
+      "D1_arms": [],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "positive",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "The study reanalyses cross-sectional embryonic-cell transcriptomes, not a binary embryo-development or uterine-transfer outcome cohort."
+      },
+      "missing_inputs": []
+    }
+  },
+  "count_evidence": [
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/0/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf",
+      "format": "pdf",
+      "page": 3,
+      "pattern": "8-cell\\s+3\\s+(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/1/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf",
+      "format": "pdf",
+      "page": 3,
+      "pattern": "Morula\\s+15,\\s*25\\s+(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/2/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf",
+      "format": "pdf",
+      "page": 3,
+      "pattern": "ICM/TE branch\\s+17,\\s*18\\s+(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/3/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf",
+      "format": "pdf",
+      "page": 3,
+      "pattern": "ICM\\s+7,\\s*23\\s+(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/4/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf",
+      "format": "pdf",
+      "page": 3,
+      "pattern": "Epi/Hypo branch\\s+10\\s+(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/5/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf",
+      "format": "pdf",
+      "page": 3,
+      "pattern": "preIm-Epi\\s+16,\\s*19\\s+(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/6/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf",
+      "format": "pdf",
+      "page": 3,
+      "pattern": "Embryonic disc\\s+11\\s+(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/7/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf",
+      "format": "pdf",
+      "page": 3,
+      "pattern": "ExE-Mech\\s+27\\s+(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/8/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf",
+      "format": "pdf",
+      "page": 3,
+      "pattern": "Hypo\\s+6,\\s*12,\\s*24\\s+(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/9/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf",
+      "format": "pdf",
+      "page": 3,
+      "pattern": "Early TE\\s+2\\s+(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/10/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf",
+      "format": "pdf",
+      "page": 3,
+      "pattern": "Mid TE\\s+0,\\s*5,\\s*14,\\s*20,\\s*22\\s+(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/11/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf",
+      "format": "pdf",
+      "page": 3,
+      "pattern": "Mural TE\\s+8,\\s*21\\s+(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/12/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf",
+      "format": "pdf",
+      "page": 3,
+      "pattern": "cTB\\s+26,\\s*28\\s+(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/13/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf",
+      "format": "pdf",
+      "page": 3,
+      "pattern": "Polar TE\\s+1,\\s*29\\s+(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/14/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf",
+      "format": "pdf",
+      "page": 3,
+      "pattern": "sTB\\s+9\\s+(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/15/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/7a09b1bf6b66dd3742c207a9c3f2aaf858608a082d2ae4ba2c3332b944abd1cd.pdf",
+      "format": "pdf",
+      "page": 3,
+      "pattern": "Uknown\\s+4,\\s*13\\s+(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    }
+  ],
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "not_applicable",
+      "note": "The reanalysis does not study a transferred or longitudinal outcome cohort.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml :: /article/body/sec[2]/sec[3]/p[2]",
+      "verbatim_anchor": "six merged independent scRNA-seq datasets of early human embryo development",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+      }
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "not_applicable",
+      "note": "No binary developmental outcome follow-up is defined for this transcriptome reanalysis.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml :: /article/body/sec[2]/sec[3]/p[2]",
+      "verbatim_anchor": "six merged independent scRNA-seq datasets of early human embryo development",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+      }
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "not_applicable",
+      "note": "No uterine transfer-outcome cohort is audited; nuclear transfer or computational label transfer is not embryo transfer.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml :: /article/body/sec[2]/sec[3]/p[2]",
+      "verbatim_anchor": "six merged independent scRNA-seq datasets of early human embryo development",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+      }
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "not_applicable",
+      "note": "Cross-sectional cell states are not failed developmental transitions.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml :: /article/body/sec[2]/sec[3]/p[2]",
+      "verbatim_anchor": "six merged independent scRNA-seq datasets of early human embryo development",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+      }
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "not_applicable",
+      "note": "Phenotype measurement conditional on a binary embryo outcome is not a study estimand.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml :: /article/body/sec[2]/sec[3]/p[2]",
+      "verbatim_anchor": "six merged independent scRNA-seq datasets of early human embryo development",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/cad13ef13e033daf611cfcd3642a0e90d4adcb8ec72de765c1ffc8e5c3c22c98.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+      }
+    }
+  },
+  "human_verification_flags": [
+    "Do not reinterpret the direct Fig.S3B cell counts or TableS1 gene-list rows as embryo sample sizes or binary developmental outcomes.",
+    "The source describes embryo-level co-occurrence analysis but does not tabulate an embryo denominator in the inspected attachments; external repository reanalysis is outside this audit.",
+    "Retain this frozen-pool transcriptomic reanalysis as audited with explicit operator inapplicability; do not silently reclassify the sampling stratum."
+  ]
+}

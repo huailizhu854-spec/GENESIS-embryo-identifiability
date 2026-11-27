@@ -1,0 +1,3901 @@
+{
+  "paper_id": "10.1038/s42003-026-10656-4",
+  "metadata": {
+    "pmcid": "PMC13737210",
+    "doi": "10.1038/s42003-026-10656-4",
+    "title": "Ex utero 3D culture system illuminates post-implantation development and functions of the mouse yolk sac",
+    "journal": "Communications Biology",
+    "year": 2026,
+    "species": "mouse",
+    "frozen_sampling_species": "mouse",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "source_files": [
+      {
+        "path": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml",
+        "sha256": "06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf",
+        "original_filename": "PMC13737210.1.xml",
+        "role": "frozen_article_fulltext_jats",
+        "pmc_version": 1
+      },
+      {
+        "path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+        "sha256": "4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8",
+        "original_filename": "42003_2026_10656_MOESM4_ESM.xlsx",
+        "role": "frozen_source_data_workbook",
+        "pmc_version": 1
+      },
+      {
+        "path": "downloads_full/objects/9fb135379463e03c980317e5813f8994193a4383adbf1a11ad736c9e707cb56a.xlsx",
+        "sha256": "9fb135379463e03c980317e5813f8994193a4383adbf1a11ad736c9e707cb56a",
+        "original_filename": "42003_2026_10656_MOESM5_ESM.xlsx",
+        "role": "frozen_source_data_workbook",
+        "pmc_version": 1
+      },
+      {
+        "path": "downloads_full/objects/017d44da7c5add3a1d5684b878d0a13e3a364d7f38891a66274748342745d601.xlsx",
+        "sha256": "017d44da7c5add3a1d5684b878d0a13e3a364d7f38891a66274748342745d601",
+        "original_filename": "42003_2026_10656_MOESM6_ESM.xlsx",
+        "role": "frozen_source_data_workbook",
+        "pmc_version": 1
+      },
+      {
+        "path": "downloads_full/objects/930429da88b16b48822e5396becda06ed890cd3e6801befe543ff3f932fffa3d.xlsx",
+        "sha256": "930429da88b16b48822e5396becda06ed890cd3e6801befe543ff3f932fffa3d",
+        "original_filename": "42003_2026_10656_MOESM7_ESM.xlsx",
+        "role": "frozen_source_data_workbook",
+        "pmc_version": 1
+      },
+      {
+        "path": "supplemental_fetched_objects/07949c2d33bc468c1e28bb2110477b9415a9646de708b452f920569619c35cc1.pdf",
+        "sha256": "07949c2d33bc468c1e28bb2110477b9415a9646de708b452f920569619c35cc1",
+        "original_filename": "42003_2026_10656_MOESM2_ESM.pdf",
+        "role": "round3_supplemental_source_object",
+        "pmc_version": 1
+      },
+      {
+        "path": "supplemental_fetched_objects/69f0e530c6dc3e57a8f9c3041d5b6c703f602b2d0a791712e4d1f00a73438c50.pdf",
+        "sha256": "69f0e530c6dc3e57a8f9c3041d5b6c703f602b2d0a791712e4d1f00a73438c50",
+        "original_filename": "42003_2026_10656_MOESM3_ESM.pdf",
+        "role": "round3_supplemental_source_object",
+        "pmc_version": 1
+      },
+      {
+        "path": "supplemental_fetched_objects/b2bd434213007dfab98df41c864db53a474aa74bf382f156ef0340c44a35ac6a.xlsx",
+        "sha256": "b2bd434213007dfab98df41c864db53a474aa74bf382f156ef0340c44a35ac6a",
+        "original_filename": "42003_2026_10656_MOESM8_ESM.xlsx",
+        "role": "round3_supplemental_source_object",
+        "pmc_version": 1
+      }
+    ],
+    "coding_provenance": {
+      "method": "AI-assisted complete JATS, worksheet inventory and supplementary-PDF review; literal integers replayed offline; image-only labels excluded from solver inputs",
+      "independent_human_review_completed": false,
+      "frozen_rules_changed": false
+    },
+    "species_verification": {
+      "status": "target_species_confirmed",
+      "actual_species": "mouse",
+      "cohort_scope": "Mouse blastocyst-derived ex-utero cultures; sequenced cells and dissected yolk sacs remain distinct units.",
+      "source_location": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml :: /article/body/sec[5]/sec[1]/p",
+      "verbatim_anchor": "This study utilized female ICR mice aged 5–8 weeks for embryo collection and male ICR mice of the same age",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[5]/sec[1]/p"
+      }
+    },
+    "primary_claim_direction": "positive",
+    "primary_claim_verbatim": "Further optimization of the culture medium, comprising 80% CMRL-1066, 10% FBS, and 10% HCS, consistently supported YS growth",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml :: /article/body/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "Further optimization of the culture medium, comprising 80% CMRL-1066, 10% FBS, and 10% HCS, consistently supported YS growth",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[1]/p[1]"
+      }
+    },
+    "claim_direction_note": "The culture-system claim is positive. The selected row3-versus-row26 descriptive benchmark was not identified as the primary binary comparison by the authors and is excluded from positive-claim collapse summaries.",
+    "audit_scope_note": "Whole JATS body, figures and Methods, Supplementary Data1-5, Supplementary Information and its description were reviewed. All formulation rows retain the directly printed integers; no percentage-derived count is used. Rows3 and26 form an audit-defined, post-hoc descriptive D1 pair because their supplementary components match exactly; no primary-positive-claim eligibility is assigned. A is not executed because the stage-assessment/nesting contract is unresolved. B has no transfer design. D2 has explicit selection context but lacks selected/unselected embryo-phenotype totals. Image-only Supplementary Tables1-3 were inspected but are excluded from literal source replay. Reporting Summary and peer review are not numerical sources. Every worksheet was scanned through its final populated extent. Per-sheet inventory: 42003_2026_10656_MOESM4_ESM.xlsx :: Sheet1!A1:F39 (direct printed egg-cylinder and eYS numerator/denominator pairs for culture formulations); 42003_2026_10656_MOESM5_ESM.xlsx :: Sheet1!A1:H1081 (gene-level expression or marker list; not embryo counts); 42003_2026_10656_MOESM6_ESM.xlsx :: Sheet1!A1:H452 (gene-level expression or marker list; not embryo counts); 42003_2026_10656_MOESM7_ESM.xlsx :: Sheet1!A1:E996 (gene-level expression or marker list; not embryo counts); 42003_2026_10656_MOESM8_ESM.xlsx :: Figure 2!A1:P27 (continuous fluorescence, protein or qPCR measurements; no embryo binary event table); 42003_2026_10656_MOESM8_ESM.xlsx :: Figure 4!A1:K15 (continuous fluorescence, protein or qPCR measurements; no embryo binary event table); 42003_2026_10656_MOESM8_ESM.xlsx :: Figure 5!A1:K45 (continuous fluorescence, protein or qPCR measurements; no embryo binary event table); 42003_2026_10656_MOESM8_ESM.xlsx :: Figure 6!A1:H20 (continuous fluorescence, protein or qPCR measurements; no embryo binary event table). Full PDF native text was reviewed; printed image-table labels are separately identified as non-replayable, and no embryo image was reannotated. Worksheet dimensions are structural metadata, not biological sample sizes. Supplementary PDF inventory: 42003_2026_10656_MOESM2_ESM.pdf: 10 PDF pages; Supplementary Figs 1-7 and Tables1-3; Tables1-3 are image-only, not literal count inputs; 42003_2026_10656_MOESM3_ESM.pdf: 1 PDF pages; description of supplementary files."
+  },
+  "checklist_audit": [
+    {
+      "item_id": 1,
+      "item_name": "source_and_version",
+      "status": "reported",
+      "deficiency_note": "Versioned JATS and all retrieved scientific supplements are hashed.",
+      "source_location": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml :: /article/front/article-meta/article-id[6]",
+      "verbatim_anchor": "10.1038/s42003-026-10656-4",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml",
+        "format": "jats_xml",
+        "xpath": "/article/front/article-meta/article-id[6]"
+      }
+    },
+    {
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage",
+      "status": "partly_reported",
+      "deficiency_note": "Embryo-origin cultures, yolk sacs, sequenced cells and pooled assays are distinguished; individual longitudinal IDs are absent.",
+      "source_location": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml :: /article/body/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "Blastocysts at E3.5 were isolated and embedded in a matrix comprising Matrigel and medium",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[1]/p[1]"
+      }
+    },
+    {
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow",
+      "status": "partly_reported",
+      "deficiency_note": "Literal numerator/denominator pairs are supplied by medium formulation; batch flow and links to selected sequencing pools are absent.",
+      "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E3:F3",
+      "verbatim_anchor": "98.7 (308/312) 47.4 (148/312)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+        "format": "xlsx",
+        "sheet": "Sheet1",
+        "cell_range": "E3:F3"
+      }
+    },
+    {
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule",
+      "status": "reported",
+      "deficiency_note": "Basal medium and supplementary components label each culture formulation; molecular cell classes are separately described.",
+      "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!A1:F2",
+      "verbatim_anchor": "Developmental rates of embryo and eYS under different media components.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+        "format": "xlsx",
+        "sheet": "Sheet1",
+        "cell_range": "A1:F2"
+      }
+    },
+    {
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window",
+      "status": "partly_reported",
+      "deficiency_note": "Body text states D4 egg-cylinder and D8 YS observations, but Supplementary Data1 does not explicitly define fixed-snapshot versus cumulative stage counts.",
+      "source_location": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml :: /article/body/sec[2]/sec[1]/p[2]",
+      "verbatim_anchor": "By day 4 (D4) of in vitro culture, E3.5 blastocysts developed into E6.5 egg cylinders",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[1]/p[2]"
+      }
+    },
+    {
+      "item_id": 6,
+      "item_name": "two_stage_margins",
+      "status": "partly_reported",
+      "deficiency_note": "Direct same-denominator stage pairs are present. The temporal nesting/overlap contract is insufficiently explicit for unrestricted Fréchet sharpness.",
+      "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E3:F3",
+      "verbatim_anchor": "98.7 (308/312) 47.4 (148/312)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+        "format": "xlsx",
+        "sheet": "Sheet1",
+        "cell_range": "E3:F3"
+      }
+    },
+    {
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes",
+      "status": "not_applicable",
+      "deficiency_note": "This is ex-utero culture, without uterine transfer or known failed transfers with lost group labels.",
+      "source_location": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml :: /article/body/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "Blastocysts at E3.5 were isolated and embedded in a matrix comprising Matrigel and medium",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[1]/p[1]"
+      }
+    },
+    {
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals",
+      "status": "partly_reported",
+      "deficiency_note": "Culture formulation denominators are literal; no unlinked-event capacity or selected-phenotyping pool denominator is given.",
+      "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E3:F3",
+      "verbatim_anchor": "98.7 (308/312) 47.4 (148/312)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+        "format": "xlsx",
+        "sheet": "Sheet1",
+        "cell_range": "E3:F3"
+      }
+    },
+    {
+      "item_id": 9,
+      "item_name": "batch_and_clustering",
+      "status": "partly_reported",
+      "deficiency_note": "Independent experiments are stated, but formulation-by-experiment integer tables are not supplied.",
+      "source_location": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml :: /article/body/sec[2]/sec[1]/p[2]",
+      "verbatim_anchor": "n = 8 independent experiments",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[1]/p[2]"
+      }
+    },
+    {
+      "item_id": 10,
+      "item_name": "source_reconciliation",
+      "status": "partly_reported",
+      "deficiency_note": "All literal formulation pairs are retained. An unresolved Results-versus-Methods post-QC cell-total scope difference is registered without correction.",
+      "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E3:F3",
+      "verbatim_anchor": "98.7 (308/312) 47.4 (148/312)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+        "format": "xlsx",
+        "sheet": "Sheet1",
+        "cell_range": "E3:F3"
+      }
+    },
+    {
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness",
+      "status": "partly_reported",
+      "deficiency_note": "Selection for robust expanded YS is explicit, but the unselected or failed culture phenotype counts required by D2 are absent.",
+      "source_location": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml :: /article/body/sec[5]/sec[6]/p",
+      "verbatim_anchor": "cultured samples exhibiting robust, well-expanded YS morphologies were selectively pooled for single-cell RNA-sequencing (scRNA-seq).",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[5]/sec[6]/p"
+      }
+    },
+    {
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification",
+      "status": "partly_reported",
+      "deficiency_note": "Workbook integer pairs support a descriptive D1 benchmark; other operator contracts remain incomplete and raw sequencing is outside this audit.",
+      "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!A1:F2",
+      "verbatim_anchor": "Developmental rates of embryo and eYS under different media components.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+        "format": "xlsx",
+        "sheet": "Sheet1",
+        "cell_range": "A1:F2"
+      }
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": true,
+      "execution_status": "applicable_missing_inputs",
+      "reason": "Literal egg-cylinder/eYS margins are available, but the table does not define whether these are fixed-time snapshots or cumulatively nested stages. Unrestricted Fréchet overlap sharpness is therefore not claimed.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E3:F3",
+      "verbatim_anchor": "98.7 (308/312) 47.4 (148/312)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+        "format": "xlsx",
+        "sheet": "Sheet1",
+        "cell_range": "E3:F3"
+      },
+      "strata": [],
+      "missing_inputs": [
+        "explicit temporal assessment and nesting/overlap definition"
+      ]
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "execution_status": "not_applicable",
+      "reason": "No uterine transfer, known unlinked-failure pool or group capacity problem is reported.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml :: /article/body/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "Blastocysts at E3.5 were isolated and embedded in a matrix comprising Matrigel and medium",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[1]/p[1]"
+      },
+      "endpoint": "ex-utero eYS formation",
+      "H_unlinked_known_failures": null,
+      "groups": [],
+      "missing_inputs": []
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "execution_status": "applicable_missing_inputs",
+      "reason": "Source reconciliation is independently recorded. Formulations are interventions rather than replicate batches, and no treatment-by-batch integer outcome table is available.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E3:F3",
+      "verbatim_anchor": "98.7 (308/312) 47.4 (148/312)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+        "format": "xlsx",
+        "sheet": "Sheet1",
+        "cell_range": "E3:F3"
+      },
+      "batch_variable": "independent culture experiment",
+      "batches_and_strata": [],
+      "source_discrepancies": [
+        {
+          "discrepancy_type": "internal_reporting",
+          "metric": "post-QC scRNA-seq cell population scope",
+          "unit": "sequenced cell",
+          "text_value": "Results: 6540; 7311; 12,593; 27,324 retained cells by sample",
+          "methods_value": "Methods: 33,162 retained cells",
+          "locations": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml :: /article/body/sec[2]/sec[3]/p ; downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml :: /article/body/sec[5]/sec[8]/p",
+          "status": "unresolved_pending_human_adjudication",
+          "resolution": "Pending human adjudication; neither source value changed.",
+          "note": "Both direct source statements are retained. The Results per-sample values and Methods pooled value may use different filtering or cohort scopes; no side is corrected and no error prevalence is computed. Supplementary Table2 p.9 graphically repeats the per-sample list but is not used as a literal replay input.",
+          "cohort_denominator_equivalence_confirmed": false,
+          "source_location": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml :: /article/body/sec[2]/sec[3]/p",
+          "verbatim_anchor": "After rigorous filtering, 6540, 7311, 12,593, and 27,324 cells were retained for downstream analysis",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[3]/p"
+          },
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml :: /article/body/sec[5]/sec[8]/p",
+            "verbatim_anchor": "After quality control, 33,162 cells and 33,408 genes were retained for further analysis.",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml",
+              "format": "jats_xml",
+              "xpath": "/article/body/sec[5]/sec[8]/p"
+            }
+          }
+        }
+      ],
+      "reconciliation_records": [
+        {
+          "metric": "formulation_1_egg_cylinder_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 308,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E3",
+          "verbatim_anchor": "98.7 (308/312)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E3"
+          }
+        },
+        {
+          "metric": "formulation_1_egg_cylinder_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 312,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E3",
+          "verbatim_anchor": "98.7 (308/312)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E3"
+          }
+        },
+        {
+          "metric": "formulation_1_eYS_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 148,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F3",
+          "verbatim_anchor": "47.4 (148/312)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F3"
+          }
+        },
+        {
+          "metric": "formulation_1_eYS_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 312,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F3",
+          "verbatim_anchor": "47.4 (148/312)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F3"
+          }
+        },
+        {
+          "metric": "formulation_2_egg_cylinder_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 26,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E4",
+          "verbatim_anchor": "96.3 (26/27)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E4"
+          }
+        },
+        {
+          "metric": "formulation_2_egg_cylinder_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 27,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E4",
+          "verbatim_anchor": "96.3 (26/27)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E4"
+          }
+        },
+        {
+          "metric": "formulation_2_eYS_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 5,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F4",
+          "verbatim_anchor": "18.5 (5/27)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F4"
+          }
+        },
+        {
+          "metric": "formulation_2_eYS_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 27,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F4",
+          "verbatim_anchor": "18.5 (5/27)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F4"
+          }
+        },
+        {
+          "metric": "formulation_3_egg_cylinder_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 18,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E5",
+          "verbatim_anchor": "100 (18/18)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E5"
+          }
+        },
+        {
+          "metric": "formulation_3_egg_cylinder_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 18,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E5",
+          "verbatim_anchor": "100 (18/18)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E5"
+          }
+        },
+        {
+          "metric": "formulation_3_eYS_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 5,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F5",
+          "verbatim_anchor": "27.8 (5/18)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F5"
+          }
+        },
+        {
+          "metric": "formulation_3_eYS_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 18,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F5",
+          "verbatim_anchor": "27.8 (5/18)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F5"
+          }
+        },
+        {
+          "metric": "formulation_4_egg_cylinder_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 23,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E6",
+          "verbatim_anchor": "100 (23/23)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E6"
+          }
+        },
+        {
+          "metric": "formulation_4_egg_cylinder_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 23,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E6",
+          "verbatim_anchor": "100 (23/23)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E6"
+          }
+        },
+        {
+          "metric": "formulation_4_eYS_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 9,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F6",
+          "verbatim_anchor": "39.1 (9/23)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F6"
+          }
+        },
+        {
+          "metric": "formulation_4_eYS_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 23,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F6",
+          "verbatim_anchor": "39.1 (9/23)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F6"
+          }
+        },
+        {
+          "metric": "formulation_5_egg_cylinder_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 13,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E7",
+          "verbatim_anchor": "86.7 (13/15)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E7"
+          }
+        },
+        {
+          "metric": "formulation_5_egg_cylinder_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 15,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E7",
+          "verbatim_anchor": "86.7 (13/15)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E7"
+          }
+        },
+        {
+          "metric": "formulation_5_eYS_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 4,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F7",
+          "verbatim_anchor": "26.7 (4/15)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F7"
+          }
+        },
+        {
+          "metric": "formulation_5_eYS_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 15,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F7",
+          "verbatim_anchor": "26.7 (4/15)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F7"
+          }
+        },
+        {
+          "metric": "formulation_6_egg_cylinder_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 22,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E8",
+          "verbatim_anchor": "100 （22/22）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E8"
+          }
+        },
+        {
+          "metric": "formulation_6_egg_cylinder_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 22,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E8",
+          "verbatim_anchor": "100 （22/22）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E8"
+          }
+        },
+        {
+          "metric": "formulation_6_eYS_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 7,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F8",
+          "verbatim_anchor": "31.8 （7/22）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F8"
+          }
+        },
+        {
+          "metric": "formulation_6_eYS_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 22,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F8",
+          "verbatim_anchor": "31.8 （7/22）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F8"
+          }
+        },
+        {
+          "metric": "formulation_7_egg_cylinder_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 14,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E10",
+          "verbatim_anchor": "93.3 （14/15）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E10"
+          }
+        },
+        {
+          "metric": "formulation_7_egg_cylinder_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 15,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E10",
+          "verbatim_anchor": "93.3 （14/15）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E10"
+          }
+        },
+        {
+          "metric": "formulation_7_eYS_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 3,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F10",
+          "verbatim_anchor": "20 （3/15）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F10"
+          }
+        },
+        {
+          "metric": "formulation_7_eYS_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 15,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F10",
+          "verbatim_anchor": "20 （3/15）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F10"
+          }
+        },
+        {
+          "metric": "formulation_8_egg_cylinder_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 12,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E12",
+          "verbatim_anchor": "100 （12/12）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E12"
+          }
+        },
+        {
+          "metric": "formulation_8_egg_cylinder_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 12,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E12",
+          "verbatim_anchor": "100 （12/12）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E12"
+          }
+        },
+        {
+          "metric": "formulation_8_eYS_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 3,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F12",
+          "verbatim_anchor": "25 （3/12）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F12"
+          }
+        },
+        {
+          "metric": "formulation_8_eYS_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 12,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F12",
+          "verbatim_anchor": "25 （3/12）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F12"
+          }
+        },
+        {
+          "metric": "formulation_9_egg_cylinder_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 11,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E13",
+          "verbatim_anchor": "91.7 （11/12）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E13"
+          }
+        },
+        {
+          "metric": "formulation_9_egg_cylinder_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 12,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E13",
+          "verbatim_anchor": "91.7 （11/12）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E13"
+          }
+        },
+        {
+          "metric": "formulation_9_eYS_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 3,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F13",
+          "verbatim_anchor": "25 （3/12）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F13"
+          }
+        },
+        {
+          "metric": "formulation_9_eYS_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 12,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F13",
+          "verbatim_anchor": "25 （3/12）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F13"
+          }
+        },
+        {
+          "metric": "formulation_10_egg_cylinder_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 10,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E14",
+          "verbatim_anchor": "83.3 （10/12）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E14"
+          }
+        },
+        {
+          "metric": "formulation_10_egg_cylinder_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 12,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E14",
+          "verbatim_anchor": "83.3 （10/12）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E14"
+          }
+        },
+        {
+          "metric": "formulation_10_eYS_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 2,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F14",
+          "verbatim_anchor": "16.7 （2/12）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F14"
+          }
+        },
+        {
+          "metric": "formulation_10_eYS_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 12,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F14",
+          "verbatim_anchor": "16.7 （2/12）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F14"
+          }
+        },
+        {
+          "metric": "formulation_11_egg_cylinder_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 10,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E15",
+          "verbatim_anchor": "83.3 （10/12）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E15"
+          }
+        },
+        {
+          "metric": "formulation_11_egg_cylinder_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 12,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E15",
+          "verbatim_anchor": "83.3 （10/12）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E15"
+          }
+        },
+        {
+          "metric": "formulation_11_eYS_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 3,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F15",
+          "verbatim_anchor": "25 （3/12）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F15"
+          }
+        },
+        {
+          "metric": "formulation_11_eYS_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 12,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F15",
+          "verbatim_anchor": "25 （3/12）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F15"
+          }
+        },
+        {
+          "metric": "formulation_12_egg_cylinder_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 9,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E16",
+          "verbatim_anchor": "81.8 （9/11）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E16"
+          }
+        },
+        {
+          "metric": "formulation_12_egg_cylinder_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 11,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E16",
+          "verbatim_anchor": "81.8 （9/11）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E16"
+          }
+        },
+        {
+          "metric": "formulation_12_eYS_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 2,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F16",
+          "verbatim_anchor": "18.2 （2/11）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F16"
+          }
+        },
+        {
+          "metric": "formulation_12_eYS_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 11,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F16",
+          "verbatim_anchor": "18.2 （2/11）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F16"
+          }
+        },
+        {
+          "metric": "formulation_13_egg_cylinder_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 11,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E18",
+          "verbatim_anchor": "100 （11/11）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E18"
+          }
+        },
+        {
+          "metric": "formulation_13_egg_cylinder_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 11,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E18",
+          "verbatim_anchor": "100 （11/11）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E18"
+          }
+        },
+        {
+          "metric": "formulation_13_eYS_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 0,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F18",
+          "verbatim_anchor": "0 （0/11）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F18"
+          }
+        },
+        {
+          "metric": "formulation_13_eYS_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 11,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F18",
+          "verbatim_anchor": "0 （0/11）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F18"
+          }
+        },
+        {
+          "metric": "formulation_14_egg_cylinder_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 15,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E20",
+          "verbatim_anchor": "93.8 （15/16）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E20"
+          }
+        },
+        {
+          "metric": "formulation_14_egg_cylinder_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 16,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E20",
+          "verbatim_anchor": "93.8 （15/16）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E20"
+          }
+        },
+        {
+          "metric": "formulation_14_eYS_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 1,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F20",
+          "verbatim_anchor": "6.3 （1/16）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F20"
+          }
+        },
+        {
+          "metric": "formulation_14_eYS_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 16,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F20",
+          "verbatim_anchor": "6.3 （1/16）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F20"
+          }
+        },
+        {
+          "metric": "formulation_15_egg_cylinder_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 4,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E21",
+          "verbatim_anchor": "33.3 （4/12）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E21"
+          }
+        },
+        {
+          "metric": "formulation_15_egg_cylinder_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 12,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E21",
+          "verbatim_anchor": "33.3 （4/12）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E21"
+          }
+        },
+        {
+          "metric": "formulation_15_eYS_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 0,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F21",
+          "verbatim_anchor": "0 （0/12）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F21"
+          }
+        },
+        {
+          "metric": "formulation_15_eYS_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 12,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F21",
+          "verbatim_anchor": "0 （0/12）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F21"
+          }
+        },
+        {
+          "metric": "formulation_16_egg_cylinder_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 3,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E22",
+          "verbatim_anchor": "33.3 （3/9）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E22"
+          }
+        },
+        {
+          "metric": "formulation_16_egg_cylinder_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 9,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E22",
+          "verbatim_anchor": "33.3 （3/9）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E22"
+          }
+        },
+        {
+          "metric": "formulation_16_eYS_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 2,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F22",
+          "verbatim_anchor": "22.2 （2/9）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F22"
+          }
+        },
+        {
+          "metric": "formulation_16_eYS_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 9,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F22",
+          "verbatim_anchor": "22.2 （2/9）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F22"
+          }
+        },
+        {
+          "metric": "formulation_17_egg_cylinder_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 8,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E23",
+          "verbatim_anchor": "100 （8/8）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E23"
+          }
+        },
+        {
+          "metric": "formulation_17_egg_cylinder_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 8,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E23",
+          "verbatim_anchor": "100 （8/8）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E23"
+          }
+        },
+        {
+          "metric": "formulation_17_eYS_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 1,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F23",
+          "verbatim_anchor": "12.5 （1/8）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F23"
+          }
+        },
+        {
+          "metric": "formulation_17_eYS_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 8,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F23",
+          "verbatim_anchor": "12.5 （1/8）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F23"
+          }
+        },
+        {
+          "metric": "formulation_18_egg_cylinder_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 12,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E24",
+          "verbatim_anchor": "92.3 （12/13）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E24"
+          }
+        },
+        {
+          "metric": "formulation_18_egg_cylinder_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 13,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E24",
+          "verbatim_anchor": "92.3 （12/13）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E24"
+          }
+        },
+        {
+          "metric": "formulation_18_eYS_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 0,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F24",
+          "verbatim_anchor": "0 （0/13）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F24"
+          }
+        },
+        {
+          "metric": "formulation_18_eYS_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 13,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F24",
+          "verbatim_anchor": "0 （0/13）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F24"
+          }
+        },
+        {
+          "metric": "formulation_19_egg_cylinder_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 16,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E26",
+          "verbatim_anchor": "100 （16/16）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E26"
+          }
+        },
+        {
+          "metric": "formulation_19_egg_cylinder_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 16,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E26",
+          "verbatim_anchor": "100 （16/16）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E26"
+          }
+        },
+        {
+          "metric": "formulation_19_eYS_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 4,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F26",
+          "verbatim_anchor": "25 （4/16）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F26"
+          }
+        },
+        {
+          "metric": "formulation_19_eYS_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 16,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F26",
+          "verbatim_anchor": "25 （4/16）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F26"
+          }
+        },
+        {
+          "metric": "formulation_20_egg_cylinder_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 14,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E27",
+          "verbatim_anchor": "93.3 （14/15）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E27"
+          }
+        },
+        {
+          "metric": "formulation_20_egg_cylinder_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 15,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E27",
+          "verbatim_anchor": "93.3 （14/15）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E27"
+          }
+        },
+        {
+          "metric": "formulation_20_eYS_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 2,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F27",
+          "verbatim_anchor": "13.3 （2/15）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F27"
+          }
+        },
+        {
+          "metric": "formulation_20_eYS_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 15,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F27",
+          "verbatim_anchor": "13.3 （2/15）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F27"
+          }
+        },
+        {
+          "metric": "formulation_21_egg_cylinder_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 2,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E28",
+          "verbatim_anchor": "18.2 （2/11）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E28"
+          }
+        },
+        {
+          "metric": "formulation_21_egg_cylinder_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 11,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E28",
+          "verbatim_anchor": "18.2 （2/11）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E28"
+          }
+        },
+        {
+          "metric": "formulation_21_eYS_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 0,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F28",
+          "verbatim_anchor": "0 （0/11）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F28"
+          }
+        },
+        {
+          "metric": "formulation_21_eYS_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 11,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F28",
+          "verbatim_anchor": "0 （0/11）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F28"
+          }
+        },
+        {
+          "metric": "formulation_22_egg_cylinder_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 0,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E29",
+          "verbatim_anchor": "0 （0/9）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E29"
+          }
+        },
+        {
+          "metric": "formulation_22_egg_cylinder_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 9,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E29",
+          "verbatim_anchor": "0 （0/9）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E29"
+          }
+        },
+        {
+          "metric": "formulation_22_eYS_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 0,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F29",
+          "verbatim_anchor": "0 （0/9）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F29"
+          }
+        },
+        {
+          "metric": "formulation_22_eYS_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 9,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F29",
+          "verbatim_anchor": "0 （0/9）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F29"
+          }
+        },
+        {
+          "metric": "formulation_23_egg_cylinder_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 1,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E30",
+          "verbatim_anchor": "12.5 （1/8）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E30"
+          }
+        },
+        {
+          "metric": "formulation_23_egg_cylinder_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 8,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E30",
+          "verbatim_anchor": "12.5 （1/8）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E30"
+          }
+        },
+        {
+          "metric": "formulation_23_eYS_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 0,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F30",
+          "verbatim_anchor": "0 （0/8）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F30"
+          }
+        },
+        {
+          "metric": "formulation_23_eYS_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 8,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F30",
+          "verbatim_anchor": "0 （0/8）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F30"
+          }
+        },
+        {
+          "metric": "formulation_24_egg_cylinder_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 0,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E31",
+          "verbatim_anchor": "0 （0/8）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E31"
+          }
+        },
+        {
+          "metric": "formulation_24_egg_cylinder_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 8,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E31",
+          "verbatim_anchor": "0 （0/8）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E31"
+          }
+        },
+        {
+          "metric": "formulation_24_eYS_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 0,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F31",
+          "verbatim_anchor": "0 （0/8）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F31"
+          }
+        },
+        {
+          "metric": "formulation_24_eYS_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 8,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F31",
+          "verbatim_anchor": "0 （0/8）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F31"
+          }
+        },
+        {
+          "metric": "formulation_25_egg_cylinder_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 1,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E32",
+          "verbatim_anchor": "10 （1/10）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E32"
+          }
+        },
+        {
+          "metric": "formulation_25_egg_cylinder_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 10,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E32",
+          "verbatim_anchor": "10 （1/10）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E32"
+          }
+        },
+        {
+          "metric": "formulation_25_eYS_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 0,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F32",
+          "verbatim_anchor": "0 （0/10）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F32"
+          }
+        },
+        {
+          "metric": "formulation_25_eYS_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 10,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F32",
+          "verbatim_anchor": "0 （0/10）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F32"
+          }
+        },
+        {
+          "metric": "formulation_26_egg_cylinder_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 3,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E33",
+          "verbatim_anchor": "25 （3/12）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E33"
+          }
+        },
+        {
+          "metric": "formulation_26_egg_cylinder_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 12,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E33",
+          "verbatim_anchor": "25 （3/12）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E33"
+          }
+        },
+        {
+          "metric": "formulation_26_eYS_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 1,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F33",
+          "verbatim_anchor": "8.3 （1/12）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F33"
+          }
+        },
+        {
+          "metric": "formulation_26_eYS_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 12,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F33",
+          "verbatim_anchor": "8.3 （1/12）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F33"
+          }
+        },
+        {
+          "metric": "formulation_27_egg_cylinder_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 14,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E34",
+          "verbatim_anchor": "100 （14/14）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E34"
+          }
+        },
+        {
+          "metric": "formulation_27_egg_cylinder_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 14,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E34",
+          "verbatim_anchor": "100 （14/14）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E34"
+          }
+        },
+        {
+          "metric": "formulation_27_eYS_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 1,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F34",
+          "verbatim_anchor": "7.1 （1/14）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F34"
+          }
+        },
+        {
+          "metric": "formulation_27_eYS_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 14,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F34",
+          "verbatim_anchor": "7.1 （1/14）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F34"
+          }
+        },
+        {
+          "metric": "formulation_28_egg_cylinder_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 2,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E36",
+          "verbatim_anchor": "15.4 （2/13）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E36"
+          }
+        },
+        {
+          "metric": "formulation_28_egg_cylinder_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 13,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E36",
+          "verbatim_anchor": "15.4 （2/13）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E36"
+          }
+        },
+        {
+          "metric": "formulation_28_eYS_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 0,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F36",
+          "verbatim_anchor": "0 （0/13）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F36"
+          }
+        },
+        {
+          "metric": "formulation_28_eYS_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 13,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F36",
+          "verbatim_anchor": "0 （0/13）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F36"
+          }
+        },
+        {
+          "metric": "formulation_29_egg_cylinder_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 2,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E37",
+          "verbatim_anchor": "18.2 （2/11）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E37"
+          }
+        },
+        {
+          "metric": "formulation_29_egg_cylinder_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 11,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E37",
+          "verbatim_anchor": "18.2 （2/11）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E37"
+          }
+        },
+        {
+          "metric": "formulation_29_eYS_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 0,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F37",
+          "verbatim_anchor": "0 （0/11）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F37"
+          }
+        },
+        {
+          "metric": "formulation_29_eYS_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 11,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F37",
+          "verbatim_anchor": "0 （0/11）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F37"
+          }
+        },
+        {
+          "metric": "formulation_30_egg_cylinder_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 0,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E38",
+          "verbatim_anchor": "0 （0/12）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E38"
+          }
+        },
+        {
+          "metric": "formulation_30_egg_cylinder_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 12,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E38",
+          "verbatim_anchor": "0 （0/12）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E38"
+          }
+        },
+        {
+          "metric": "formulation_30_eYS_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 0,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F38",
+          "verbatim_anchor": "0 （0/12）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F38"
+          }
+        },
+        {
+          "metric": "formulation_30_eYS_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 12,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F38",
+          "verbatim_anchor": "0 （0/12）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F38"
+          }
+        },
+        {
+          "metric": "formulation_31_egg_cylinder_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 3,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E39",
+          "verbatim_anchor": "25 （3/12）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E39"
+          }
+        },
+        {
+          "metric": "formulation_31_egg_cylinder_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 12,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E39",
+          "verbatim_anchor": "25 （3/12）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "E39"
+          }
+        },
+        {
+          "metric": "formulation_31_eYS_numerator",
+          "unit": "embryo-origin culture",
+          "table_value": 0,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer inside the author's printed numerator/denominator pair; the adjacent percentage is not inverted.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F39",
+          "verbatim_anchor": "0 （0/12）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F39"
+          }
+        },
+        {
+          "metric": "formulation_31_eYS_denominator",
+          "unit": "embryo-origin culture",
+          "table_value": 12,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer denominator as printed; no percentage conversion.",
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F39",
+          "verbatim_anchor": "0 （0/12）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F39"
+          }
+        },
+        {
+          "metric": "post_QC_sequenced_cells_D10_eYS",
+          "unit": "sequenced cell",
+          "table_value": 6540,
+          "result": "direct_source_count_extracted",
+          "note": "Direct Results cell count, not an embryo count. No summation is treated as a reported total.",
+          "source_location": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml :: /article/body/sec[2]/sec[3]/p",
+          "verbatim_anchor": "After rigorous filtering, 6540, 7311, 12,593, and 27,324 cells were retained for downstream analysis",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[3]/p"
+          }
+        },
+        {
+          "metric": "post_QC_sequenced_cells_E8.5",
+          "unit": "sequenced cell",
+          "table_value": 7311,
+          "result": "direct_source_count_extracted",
+          "note": "Direct Results cell count, not an embryo count. No summation is treated as a reported total.",
+          "source_location": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml :: /article/body/sec[2]/sec[3]/p",
+          "verbatim_anchor": "After rigorous filtering, 6540, 7311, 12,593, and 27,324 cells were retained for downstream analysis",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[3]/p"
+          }
+        },
+        {
+          "metric": "post_QC_sequenced_cells_E9.5",
+          "unit": "sequenced cell",
+          "table_value": 12593,
+          "result": "direct_source_count_extracted",
+          "note": "Direct Results cell count, not an embryo count. No summation is treated as a reported total.",
+          "source_location": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml :: /article/body/sec[2]/sec[3]/p",
+          "verbatim_anchor": "After rigorous filtering, 6540, 7311, 12,593, and 27,324 cells were retained for downstream analysis",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[3]/p"
+          }
+        },
+        {
+          "metric": "post_QC_sequenced_cells_E10.5",
+          "unit": "sequenced cell",
+          "table_value": 27324,
+          "result": "direct_source_count_extracted",
+          "note": "Direct Results cell count, not an embryo count. No summation is treated as a reported total.",
+          "source_location": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml :: /article/body/sec[2]/sec[3]/p",
+          "verbatim_anchor": "After rigorous filtering, 6540, 7311, 12,593, and 27,324 cells were retained for downstream analysis",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[2]/sec[3]/p"
+          }
+        },
+        {
+          "metric": "Methods_post_QC_total_cells",
+          "unit": "sequenced cell",
+          "table_value": 33162,
+          "result": "direct_source_count_extracted",
+          "note": "Direct source integer; no percentage inversion.",
+          "source_location": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml :: /article/body/sec[5]/sec[8]/p",
+          "verbatim_anchor": "After quality control, 33,162 cells and 33,408 genes were retained for further analysis.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml",
+            "format": "jats_xml",
+            "xpath": "/article/body/sec[5]/sec[8]/p"
+          }
+        }
+      ],
+      "submode_status": {
+        "source_reconciliation": "ready",
+        "batch_decomposition": "applicable_missing_inputs"
+      },
+      "missing_inputs": [
+        "replicate-by-formulation integer totals and outcomes"
+      ]
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "execution_status": "ready",
+      "reason": "D1 uses a post-hoc descriptive contrast between matched supplement formulations: CMRL1066 row3 versus DMEM/F12 row26. Both have identical supplementary components. D2 remains incomplete despite explicit morphology-based selection.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E3:F3",
+      "verbatim_anchor": "98.7 (308/312) 47.4 (148/312)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+        "format": "xlsx",
+        "sheet": "Sheet1",
+        "cell_range": "E3:F3"
+      },
+      "submode": "D1_masking",
+      "D1_arms": [
+        {
+          "group_id": "1",
+          "group_label": "CMRL1066 with 10% FBS and 10% HCS",
+          "group_role": "intervention",
+          "group_role_note": "Audit-defined descriptive benchmark role, not a randomized primary trial assignment.",
+          "unit": "embryo-origin culture",
+          "endpoint": "eYS formation",
+          "cohort": "Supplementary Data1 matched-supplement basal-medium formulations",
+          "n_total": 312,
+          "y_success": 148,
+          "derived_from_pct": false,
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F3",
+          "verbatim_anchor": "47.4 (148/312)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F3"
+          }
+        },
+        {
+          "group_id": "0",
+          "group_label": "DMEM/F12 with 10% FBS and 10% HCS",
+          "group_role": "control",
+          "group_role_note": "Audit-defined descriptive benchmark role, not a randomized primary trial assignment.",
+          "unit": "embryo-origin culture",
+          "endpoint": "eYS formation",
+          "cohort": "Supplementary Data1 matched-supplement basal-medium formulations",
+          "n_total": 16,
+          "y_success": 4,
+          "derived_from_pct": false,
+          "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!F26",
+          "verbatim_anchor": "25 （4/16）",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+            "format": "xlsx",
+            "sheet": "Sheet1",
+            "cell_range": "F26"
+          }
+        }
+      ],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "positive",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "This is an audit-defined matched-formulation benchmark, not an author-designated primary positive binary claim. Excluded from positive-claim collapse prevalence."
+      },
+      "missing_inputs": [
+        "D2: selected and failed embryo-phenotype counts"
+      ],
+      "D1_scope_note": "Post-hoc descriptive matched-supplement basal-medium benchmark; its grouping is not an author-designated primary clinical or developmental comparison.",
+      "D2_applicable": true,
+      "D2_reason": "Morphology-based selection for scRNA-seq is explicit, but direct successful/failed embryo totals for that selected sequencing cohort and measured/unmeasured phenotype counts are unavailable. Culture-optimization totals cannot silently supply a different sequencing cohort."
+    }
+  },
+  "count_evidence": [
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/0/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E3",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/1/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E3",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/2/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F3",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/3/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F3",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/4/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E4",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/5/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E4",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/6/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F4",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/7/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F4",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/8/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E5",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/9/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E5",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/10/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F5",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/11/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F5",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/12/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E6",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/13/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E6",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/14/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F6",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/15/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F6",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/16/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E7",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/17/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E7",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/18/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F7",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/19/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F7",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/20/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E8",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/21/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E8",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/22/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F8",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/23/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F8",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/24/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E10",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/25/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E10",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/26/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F10",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/27/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F10",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/28/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E12",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/29/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E12",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/30/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F12",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/31/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F12",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/32/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E13",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/33/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E13",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/34/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F13",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/35/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F13",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/36/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E14",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/37/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E14",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/38/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F14",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/39/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F14",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/40/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E15",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/41/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E15",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/42/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F15",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/43/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F15",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/44/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E16",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/45/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E16",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/46/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F16",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/47/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F16",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/48/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E18",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/49/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E18",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/50/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F18",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/51/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F18",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/52/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E20",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/53/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E20",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/54/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F20",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/55/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F20",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/56/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E21",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/57/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E21",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/58/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F21",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/59/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F21",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/60/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E22",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/61/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E22",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/62/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F22",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/63/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F22",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/64/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E23",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/65/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E23",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/66/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F23",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/67/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F23",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/68/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E24",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/69/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E24",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/70/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F24",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/71/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F24",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/72/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E26",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/73/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E26",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/74/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F26",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/75/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F26",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/76/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E27",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/77/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E27",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/78/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F27",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/79/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F27",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/80/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E28",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/81/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E28",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/82/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F28",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/83/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F28",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/84/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E29",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/85/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E29",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/86/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F29",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/87/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F29",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/88/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E30",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/89/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E30",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/90/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F30",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/91/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F30",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/92/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E31",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/93/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E31",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/94/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F31",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/95/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F31",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/96/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E32",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/97/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E32",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/98/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F32",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/99/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F32",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/100/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E33",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/101/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E33",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/102/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F33",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/103/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F33",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/104/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E34",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/105/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E34",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/106/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F34",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/107/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F34",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/108/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E36",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/109/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E36",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/110/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F36",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/111/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F36",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/112/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E37",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/113/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E37",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/114/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F37",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/115/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F37",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/116/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E38",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/117/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E38",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/118/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F38",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/119/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F38",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/120/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E39",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/121/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "E39",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/122/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F39",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/123/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F39",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F3",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F3",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F26",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+      "format": "xlsx",
+      "sheet": "Sheet1",
+      "cell_range": "F26",
+      "pattern": "[（(](\\d+)/(\\d+)[）)]",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/124/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[3]/p",
+      "pattern": "After rigorous filtering, (\\d+), (\\d+), ([\\d,]+), and ([\\d,]+) cells",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/125/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[3]/p",
+      "pattern": "After rigorous filtering, (\\d+), (\\d+), ([\\d,]+), and ([\\d,]+) cells",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/126/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[3]/p",
+      "pattern": "After rigorous filtering, (\\d+), (\\d+), ([\\d,]+), and ([\\d,]+) cells",
+      "group": 3,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/127/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[3]/p",
+      "pattern": "After rigorous filtering, (\\d+), (\\d+), ([\\d,]+), and ([\\d,]+) cells",
+      "group": 4,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/128/table_value",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[5]/sec[8]/p",
+      "pattern": "After quality control, ([\\d,]+) cells",
+      "group": 1,
+      "derived_from_pct": false
+    }
+  ],
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "unreported",
+      "note": "Embryo-level cross-assessment identifiers and lost-linkage totals are not supplied.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E3:F3",
+      "verbatim_anchor": "98.7 (308/312) 47.4 (148/312)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+        "format": "xlsx",
+        "sheet": "Sheet1",
+        "cell_range": "E3:F3"
+      }
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "unreported",
+      "note": "No explicit count of unknown outcomes; no zero is imputed.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E3:F3",
+      "verbatim_anchor": "98.7 (308/312) 47.4 (148/312)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+        "format": "xlsx",
+        "sheet": "Sheet1",
+        "cell_range": "E3:F3"
+      }
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "not_applicable",
+      "note": "No uterine transfer-outcome cohort is audited; nuclear transfer or computational label transfer is not embryo transfer.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E3:F3",
+      "verbatim_anchor": "98.7 (308/312) 47.4 (148/312)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+        "format": "xlsx",
+        "sheet": "Sheet1",
+        "cell_range": "E3:F3"
+      }
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "partly_reported",
+      "note": "Stage attainment is reported, but a direct total for all non-attaining and unobserved embryos is not supplied.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx :: Sheet1!E3:F3",
+      "verbatim_anchor": "98.7 (308/312) 47.4 (148/312)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4b1ee72ca2da9107e791eeb4ad42d3066bfc717601c37cef8c0c702303d51aa8.xlsx",
+        "format": "xlsx",
+        "sheet": "Sheet1",
+        "cell_range": "E3:F3"
+      }
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "partly_reported",
+      "note": "Selection for molecular phenotyping is explicit, but embryo-level measured/unmeasured phenotype counts by outcome are absent.",
+      "unit": "embryo",
+      "source_location": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml :: /article/body/sec[5]/sec[6]/p",
+      "verbatim_anchor": "cultured samples exhibiting robust, well-expanded YS morphologies were selectively pooled for single-cell RNA-sequencing (scRNA-seq).",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/06070a8d56a32aed87382121fc76ffe295a285c1148ebd0423c68b2a3991faaf.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[5]/sec[6]/p"
+      }
+    }
+  },
+  "human_verification_flags": [
+    "Confirm whether Supplementary Data1 stage counts are fixed-time snapshots or cumulatively nested attainment before admitting Operator A.",
+    "Adjudicate the Results-versus-Methods post-QC cell-population scope; retain both printed values until clarification.",
+    "The descriptive D1 row3/row26 comparison is not a primary positive-claim collapse case; D2 requires embryo-level phenotype measurement by successful versus failed culture."
+  ]
+}

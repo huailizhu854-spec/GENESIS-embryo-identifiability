@@ -1,0 +1,542 @@
+{
+  "paper_id": "10.1038/s42003-026-10665-3",
+  "metadata": {
+    "pmcid": "PMC13680382",
+    "doi": "10.1038/s42003-026-10665-3",
+    "title": "Contribution of cohesins STAG1 and STAG2 to preimplantation development in mice",
+    "journal": "Communications Biology",
+    "year": 2026,
+    "species": "mouse",
+    "frozen_sampling_species": "mouse",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "primary_claim_direction": "mixed",
+    "primary_claim_verbatim": "Both maternal and zygotic STAG1 and STAG2 are dispensable for embryo viability; however, elimination of STAG2 results in defects in DNA repair",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5.xml :: /article[1]/body[1]/sec[1]/p[4]",
+      "verbatim_anchor": "Both maternal and zygotic STAG1 and STAG2 are dispensable for embryo viability; however, elimination of STAG2 results in defects in DNA repair",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[1]/p[4]"
+      }
+    },
+    "claim_direction_note": "Single maternal/zygotic STAG1 or STAG2 depletion is compatible with preimplantation blastocyst viability (null single-paralog viability effect), whereas simultaneous STAG1+STAG2 KD arrests embryos at morula and STAG2 loss increases zygote DNA damage and alters blastocyst transcription.",
+    "species_verification": {
+      "status": "target_species_confirmed",
+      "actual_species": "mouse",
+      "cohort_scope": "Mouse preimplantation embryos from Stag1/Stag2 genetic crosses and C57BL/6 x CBA F1 zygotes microinjected with ASOs or siRNAs.",
+      "source_location": "downloads_full/objects/a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5.xml :: /article[1]/body[1]/sec[4]/sec[1]/p[1]",
+      "verbatim_anchor": "experiments were carried out using hybrid F1 offspring females from mated C57BL6/J females with CBA males.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[1]/p[1]"
+      }
+    },
+    "source_files": [
+      {
+        "path": "downloads_full/objects/a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5.xml",
+        "role": "frozen_article_fulltext_jats",
+        "sha256": "a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5",
+        "original_filename": "PMC13680382.1.xml",
+        "pmc_version": 1
+      },
+      {
+        "path": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx",
+        "role": "source_data_workbook_xlsx",
+        "sha256": "283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91",
+        "original_filename": "42003_2026_10665_MOESM6_ESM.xlsx",
+        "pmc_version": 1
+      }
+    ],
+    "coding_provenance": {
+      "method": "AI-assisted full-text and workbook coding followed by deterministic offline source replay",
+      "independent_human_review_completed": false,
+      "frozen_rules_changed": false
+    }
+  },
+  "checklist_audit": [
+    {
+      "item_id": 1,
+      "item_name": "source_and_version",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx :: Figure 3E!C4:G7",
+      "verbatim_anchor": "Not MI Hprt ASO Stag1 ASO 1 Stag1 ASO2 2-cell 0 1 1 0 Morula 1 4 3 3 Blastocyst 15 11 10 13",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx",
+        "format": "xlsx",
+        "sheet": "Figure 3E",
+        "cell_range": "C4:G7"
+      },
+      "deficiency_note": "DOI/PMCID and Supplementary Data 3 workbook MOESM6_ESM.xlsx are provided, without file hashes or extraction rules."
+    },
+    {
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx :: Sup. Fig 4B!B5:L16",
+      "verbatim_anchor": "DAY 1 2-cell to 4-cell 19 37 27 DAY 1 2-cell to 4-cell 100 100 100",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx",
+        "format": "xlsx",
+        "sheet": "Sup. Fig 4B",
+        "cell_range": "B5:L16"
+      },
+      "deficiency_note": "Stage distributions in 'Figure 3E' and 'Sup. Fig 4B'/'4D' are cross-sectional embryo counts per culture day without longitudinal embryo IDs."
+    },
+    {
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[2]",
+      "verbatim_anchor": "a few embryos were fixed, immunostained and imaged one day after microinjection, at the 2-cell stage.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[2]"
+      },
+      "deficiency_note": "Results explain that a subset of embryos was fixed on Day 1 (2-cell) for immunostaining, accounting for Day 1 -> Day 2 drops (e.g., 19,37,27 -> 16,34,24 in Sup. Fig 4B), but Day 2 -> Day 3 drops in Sup. Fig 4D (32,39,34 -> 27,37,32) and single-cell Day 2/3 totals are not explicitly printed."
+    },
+    {
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule",
+      "status": "reported",
+      "source_location": "downloads_full/objects/a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]",
+      "verbatim_anchor": "(not MI n = 16; Hprt n = 16; ASO1 n = 14; ASO2 n = 16).",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]"
+      },
+      "deficiency_note": "Genetic KO crosses (Stag1 Z-KO; Stag2 Z-KO/M-KO/MZ-KO) and zygote ASO/siRNA microinjection groups (Hprt control vs Stag1/Stag2 KD) are clearly defined."
+    },
+    {
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window",
+      "status": "reported",
+      "source_location": "downloads_full/objects/a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]",
+      "verbatim_anchor": "(not MI n = 16; Hprt n = 16; ASO1 n = 14; ASO2 n = 16).",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]"
+      },
+      "deficiency_note": "Daily ex vivo preimplantation progression (Day 1 to Day 3 blastocyst), E9.5 somite/Mendelian recovery, zygote gammaH2AX, and blastocyst RNA-seq endpoints are defined."
+    },
+    {
+      "item_id": 6,
+      "item_name": "two_stage_margins",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx :: Sup. Fig 4B!B5:L16",
+      "verbatim_anchor": "DAY 1 2-cell to 4-cell 19 37 27 DAY 1 2-cell to 4-cell 100 100 100",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx",
+        "format": "xlsx",
+        "sheet": "Sup. Fig 4B",
+        "cell_range": "B5:L16"
+      },
+      "deficiency_note": "Day 2 morula and Day 3 blastocyst stage counts are tabulated in 'Sup. Fig 4B' and 'Sup. Fig 4D', but post-Day-1-fixation cohort denominators (e.g., 34 and 24 in Sup. Fig 4B; unequal Day 2 vs Day 3 sums in Sup. Fig 4D) are not printed as single cells."
+    },
+    {
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes",
+      "status": "not_applicable",
+      "source_location": "downloads_full/objects/a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5.xml :: /article[1]/body[1]/sec[4]/sec[1]/p[1]",
+      "verbatim_anchor": "experiments were carried out using hybrid F1 offspring females from mated C57BL6/J females with CBA males.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[1]/p[1]"
+      },
+      "deficiency_note": "Ex vivo zygote microinjection culture and endogenous genetic crosses without surgical embryo transfer."
+    },
+    {
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]",
+      "verbatim_anchor": "(not MI n = 16; Hprt n = 16; ASO1 n = 14; ASO2 n = 16).",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]"
+      },
+      "deficiency_note": "Fig. 3E caption prints Day 3 denominators (16, 16, 14, 16), whereas supplementary stage sheets ('Sup. Fig 2F', 'Sup. Fig 2H', 'Sup. Fig 4B', 'Sup. Fig 4D', 'Sup. Fig 6D') omit single-cell Day 3 total rows."
+    },
+    {
+      "item_id": 9,
+      "item_name": "batch_and_clustering",
+      "status": "reported",
+      "source_location": "downloads_full/objects/a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5.xml :: /article[1]/body[1]/sec[4]/sec[9]/p[1]",
+      "verbatim_anchor": "three experiments are shown (#1, #2 and #3), but the variability in embryo progression among different replicates precludes plotting all experiments together.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[9]/p[1]"
+      },
+      "deficiency_note": "Methods explicitly separate microinjection experiments #1 (Fig. 3E), #2 (Sup. Fig 2F), #3 (Sup. Fig 6D), #4 (Sup. Fig 4B), #5–#6 (Sup. Fig 2H), and #7 (Sup. Fig 4D) and note substantial inter-experiment progression variability."
+    },
+    {
+      "item_id": 10,
+      "item_name": "source_reconciliation",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx :: Sup. Fig 4B!C13:L16",
+      "verbatim_anchor": "2-cell to 4-cell 1 5 DAY 3 2-cell to 4-cell 2.9411764705882355 20.833333333333332",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx",
+        "format": "xlsx",
+        "sheet": "Sup. Fig 4B",
+        "cell_range": "C13:L16"
+      },
+      "deficiency_note": "In MOESM6_ESM.xlsx 'Sup. Fig 4B', Hprt ASO Day 3 counts are 1 (2-4 cell), 9 (morula), and 24 (blastocyst) (sum=34), with K13=2.94% (1/34) and K15=26.47% (9/34), yet K16 prints 82.35% (=28/34 instead of 24/34=70.59%), summing Day 3 percentages to 111.76%."
+    },
+    {
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5.xml :: /article[1]/body[1]/sec[4]/sec[9]/p[1]",
+      "verbatim_anchor": "three experiments are shown (#1, #2 and #3), but the variability in embryo progression among different replicates precludes plotting all experiments together.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[9]/p[1]"
+      },
+      "deficiency_note": "RNA-seq selected visually stage-matched blastocysts despite progression differences in Sup. Fig 6D, without an outcome-by-phenotype missingness table."
+    },
+    {
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification",
+      "status": "unreported",
+      "source_location": "downloads_full/objects/a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5.xml :: /article[1]/body[1]/sec[4]/sec[9]/p[1]",
+      "verbatim_anchor": "three experiments are shown (#1, #2 and #3), but the variability in embryo progression among different replicates precludes plotting all experiments together.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[9]/p[1]"
+      },
+      "deficiency_note": "GraphPad Prism and DESeq2 pipelines are described without partial-identification specifications or scripts."
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": true,
+      "reason": "MOESM6_ESM.xlsx ('Sup. Fig 4B' and 'Sup. Fig 4D') tabulates cross-sectional Day 2 morula and Day 3 blastocyst stage counts without embryo-level pairing, but embryos were removed after Day 1 for 2-cell immunostaining (and Day 2 vs Day 3 sums further differ in 'Sup. Fig 4D': 32,39,34 vs 27,37,32), with post-fixation Day 2/3 cohort denominators not printed as single cells.",
+      "execution_status": "applicable_missing_inputs",
+      "unit": "microinjected_embryo",
+      "strata": [],
+      "missing_inputs": [
+        "Directly printed single-cell post-fixation cohort denominators (N) shared across Day 2 and Day 3 in 'Sup. Fig 4B' and accounting for Day 2 -> Day 3 attrition in 'Sup. Fig 4D'."
+      ],
+      "source_location": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx :: Sup. Fig 4B!B5:L16",
+      "verbatim_anchor": "DAY 1 2-cell to 4-cell 19 37 27 DAY 1 2-cell to 4-cell 100 100 100",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx",
+        "format": "xlsx",
+        "sheet": "Sup. Fig 4B",
+        "cell_range": "B5:L16"
+      }
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "reason": "Ex vivo preimplantation culture and endogenous natural-mating crosses without surgical embryo transfer.",
+      "execution_status": "not_applicable",
+      "unit": "embryo",
+      "endpoint": "Day 3 blastocyst formation",
+      "H_unlinked_known_failures": null,
+      "groups": [],
+      "source_location": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx :: Figure 3E!C4:G7",
+      "verbatim_anchor": "Not MI Hprt ASO Stag1 ASO 1 Stag1 ASO2 2-cell 0 1 1 0 Morula 1 4 3 3 Blastocyst 15 11 10 13",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx",
+        "format": "xlsx",
+        "sheet": "Figure 3E",
+        "cell_range": "C4:G7"
+      }
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "reason": "Experiments #1 (Fig. 3E: Hprt 11/16 vs ASO1 10/14), #2 (Sup. Fig 2F: 0/14 vs 0/14), and #3 (Sup. Fig 6D: 2/8 vs 11/14) show strong inter-batch variability, but supplementary sheets #2 and #3 omit single-cell denominator totals; source reconciliation identifies an arithmetic error in 'Sup. Fig 4B'!K16.",
+      "execution_status": "applicable_missing_inputs",
+      "unit": "microinjected_embryo",
+      "batch_variable": "microinjection_experiment (#1 Fig. 3E, #2 Sup. Fig 2F, #3 Sup. Fig 6D)",
+      "batches_and_strata": [],
+      "source_discrepancies": [
+        {
+          "discrepancy_type": "internal_reporting",
+          "metric": "Hprt ASO Day 3 blastocyst percentage in MOESM6_ESM.xlsx 'Sup. Fig 4B'!K16 vs count E16 and Day 3 stage sum",
+          "unit": "embryo_percentage",
+          "value_a": "K16 = 82.3529411764706% (with K13 = 2.941176% and K15 = 26.470588%, summing to 111.76%)",
+          "value_b": "E16 = 24 blastocysts out of 1 + 9 + 24 = 34 Day 3 embryos (70.588235%; 82.352941% corresponds to 28/34)",
+          "locations": "MOESM6_ESM.xlsx :: 'Sup. Fig 4B'!E13:E16 and K13:K16",
+          "status": "unresolved_pending_adjudication",
+          "note": "In 'Sup. Fig 4B', Hprt ASO Day 3 stage counts are E13=1, E15=9, E16=24 (total 34), and K13=1/34=2.94%, K15=9/34=26.47%, but K16 prints 82.35294% (=28/34) rather than 24/34=70.58824%, causing Day 3 percentages to sum to 111.76%.",
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx :: Sup. Fig 4B!B5:L16",
+            "verbatim_anchor": "DAY 1 2-cell to 4-cell 19 37 27 DAY 1 2-cell to 4-cell 100 100 100",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx",
+              "format": "xlsx",
+              "sheet": "Sup. Fig 4B",
+              "cell_range": "B5:L16"
+            }
+          },
+          "evidence_sides": [
+            {
+              "source_location": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx :: Sup. Fig 4B!C13:L16",
+              "verbatim_anchor": "2-cell to 4-cell 1 5 DAY 3 2-cell to 4-cell 2.9411764705882355 20.833333333333332",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx",
+                "format": "xlsx",
+                "sheet": "Sup. Fig 4B",
+                "cell_range": "C13:L16"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx :: Sup. Fig 4B!B5:L16",
+              "verbatim_anchor": "DAY 1 2-cell to 4-cell 19 37 27 DAY 1 2-cell to 4-cell 100 100 100",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx",
+                "format": "xlsx",
+                "sheet": "Sup. Fig 4B",
+                "cell_range": "B5:L16"
+              }
+            }
+          ],
+          "source_location": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx :: Sup. Fig 4B!C13:L16",
+          "verbatim_anchor": "2-cell to 4-cell 1 5 DAY 3 2-cell to 4-cell 2.9411764705882355 20.833333333333332",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx",
+            "format": "xlsx",
+            "sheet": "Sup. Fig 4B",
+            "cell_range": "C13:L16"
+          }
+        }
+      ],
+      "submode_status": {
+        "source_reconciliation": "performed_with_discrepancies",
+        "batch_decomposition": "applicable_missing_inputs"
+      },
+      "missing_inputs": [
+        "Single-cell printed Day 3 denominators for replicate experiments #2 ('Sup. Fig 2F') and #3 ('Sup. Fig 6D')."
+      ],
+      "source_location": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx :: Sup. Fig 4B!C13:L16",
+      "verbatim_anchor": "2-cell to 4-cell 1 5 DAY 3 2-cell to 4-cell 2.9411764705882355 20.833333333333332",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx",
+        "format": "xlsx",
+        "sheet": "Sup. Fig 4B",
+        "cell_range": "C13:L16"
+      }
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "reason": "Main-text Fig. 3E caption directly prints Day 3 cohort denominators (Hprt n = 16; ASO1 n = 14) and MOESM6_ESM.xlsx ('Figure 3E'!E7,F7) directly prints integer blastocyst counts (11 and 10), enabling D1 failure-label masking stress testing; excluded from positive-claim collapse summary because primary claim direction is mixed/null for single-STAG1 depletion.",
+      "execution_status": "ready",
+      "unit": "microinjected_embryo",
+      "submode": "D1_masking",
+      "D1_arms": [
+        {
+          "group_id": "1",
+          "group_label": "Stag1 ASO 1 microinjection",
+          "group_role": "intervention",
+          "group_role_note": "Maternal/zygotic Stag1 knockdown antisense oligonucleotide 1 in Experiment #1 (Fig. 3E).",
+          "unit": "microinjected_embryo",
+          "endpoint": "blastocyst stage three days after ASO microinjection",
+          "cohort": "Day 3 cultured embryos in microinjection experiment #1 (Fig. 3E)",
+          "n_total": 14,
+          "y_success": 10,
+          "derived_from_pct": false,
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]",
+              "verbatim_anchor": "(not MI n = 16; Hprt n = 16; ASO1 n = 14; ASO2 n = 16).",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]"
+              }
+            }
+          ],
+          "source_location": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx :: Figure 3E!C4:G7",
+          "verbatim_anchor": "Not MI Hprt ASO Stag1 ASO 1 Stag1 ASO2 2-cell 0 1 1 0 Morula 1 4 3 3 Blastocyst 15 11 10 13",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx",
+            "format": "xlsx",
+            "sheet": "Figure 3E",
+            "cell_range": "C4:G7"
+          }
+        },
+        {
+          "group_id": "0",
+          "group_label": "Hprt ASO control microinjection",
+          "group_role": "control",
+          "group_role_note": "Control Hprt-targeting antisense oligonucleotide in Experiment #1 (Fig. 3E).",
+          "unit": "microinjected_embryo",
+          "endpoint": "blastocyst stage three days after ASO microinjection",
+          "cohort": "Day 3 cultured embryos in microinjection experiment #1 (Fig. 3E)",
+          "n_total": 16,
+          "y_success": 11,
+          "derived_from_pct": false,
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]",
+              "verbatim_anchor": "(not MI n = 16; Hprt n = 16; ASO1 n = 14; ASO2 n = 16).",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]"
+              }
+            }
+          ],
+          "source_location": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx :: Figure 3E!C4:G7",
+          "verbatim_anchor": "Not MI Hprt ASO Stag1 ASO 1 Stag1 ASO2 2-cell 0 1 1 0 Morula 1 4 3 3 Blastocyst 15 11 10 13",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx",
+            "format": "xlsx",
+            "sheet": "Figure 3E",
+            "cell_range": "C4:G7"
+          }
+        }
+      ],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "mixed",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "Primary claim is mixed (single STAG1 or STAG2 depletion is dispensable for viability; Fig. 3E tests null viability difference between Stag1 ASO1 10/14 and Hprt ASO 11/16)."
+      },
+      "source_location": "downloads_full/objects/a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]",
+      "verbatim_anchor": "(not MI n = 16; Hprt n = 16; ASO1 n = 14; ASO2 n = 16).",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]"
+      }
+    }
+  },
+  "human_verification_flags": [
+    "Verify 'Sup. Fig 4B'!K16 (82.35294% = 28/34) against E16 (24 blastocysts out of 34 Day 3 Hprt ASO embryos = 70.58824%), where Day 3 percentages sum to 111.76%.",
+    "Note strong inter-experiment heterogeneity across single-ASO replicates: Experiment #1 ('Figure 3E': Hprt 11/16, ASO1 10/14, ASO2 13/16), Experiment #2 ('Sup. Fig 2F': 0/14, 0/14, 0/14 blastocysts at Day 3), and Experiment #3 ('Sup. Fig 6D': 2/8, 11/14, 3/15).",
+    "In 'Sup. Fig 4D', stage sums drop not only from Day 1 to Day 2 (36,44,38 -> 32,39,34 due to Day 1 immunostaining fixation) but also from Day 2 to Day 3 (32,39,34 -> 27,37,32)."
+  ],
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "unpaired_daily_stage_counts",
+      "note": "Daily stage counts in 'Sup. Fig 4B' and 'Sup. Fig 4D' are cross-sectional totals without per-embryo trajectory IDs.",
+      "source_location": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx :: Sup. Fig 4B!B5:L16",
+      "verbatim_anchor": "DAY 1 2-cell to 4-cell 19 37 27 DAY 1 2-cell to 4-cell 100 100 100",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx",
+        "format": "xlsx",
+        "sheet": "Sup. Fig 4B",
+        "cell_range": "B5:L16"
+      },
+      "unit": "microinjected_embryo"
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "unexplained_day2_to_day3_drop_in_s4d",
+      "note": "While Day 1 -> Day 2 reductions reflect 2-cell immunostaining fixation, 'Sup. Fig 4D' also drops by 5, 2, and 2 embryos between Day 2 and Day 3 without explicit lysis/removal rows.",
+      "source_location": "downloads_full/objects/a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[2]",
+      "verbatim_anchor": "a few embryos were fixed, immunostained and imaged one day after microinjection, at the 2-cell stage.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[2]"
+      },
+      "unit": "microinjected_embryo",
+      "endpoint": "Day 3 blastocyst stage"
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "not_applicable_no_embryo_transfer",
+      "note": "Microinjected embryos were cultured ex vivo up to 4 days without surgical transfer.",
+      "source_location": "downloads_full/objects/a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5.xml :: /article[1]/body[1]/sec[4]/sec[1]/p[1]",
+      "verbatim_anchor": "experiments were carried out using hybrid F1 offspring females from mated C57BL6/J females with CBA males.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[1]/p[1]"
+      },
+      "unit": "microinjected_embryo"
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "tabulated_in_arrested_stage_rows",
+      "note": "Embryos arresting at 2-cell/8-cell/morula on Day 3 are explicitly listed in rows 5–6 of 'Figure 3E' and rows 13–15 of 'Sup. Fig 4B'/'4D'.",
+      "source_location": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx :: Figure 3E!C4:G7",
+      "verbatim_anchor": "Not MI Hprt ASO Stag1 ASO 1 Stag1 ASO2 2-cell 0 1 1 0 Morula 1 4 3 3 Blastocyst 15 11 10 13",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx",
+        "format": "xlsx",
+        "sheet": "Figure 3E",
+        "cell_range": "C4:G7"
+      },
+      "unit": "microinjected_embryo"
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "stage_selected_blastocysts_for_rnaseq",
+      "note": "Blastocysts for low-input RNA-seq (Fig. 5) were visually selected to match developmental stage, excluding arrested morulae/2-cell embryos.",
+      "source_location": "downloads_full/objects/a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5.xml :: /article[1]/body[1]/sec[4]/sec[9]/p[1]",
+      "verbatim_anchor": "three experiments are shown (#1, #2 and #3), but the variability in embryo progression among different replicates precludes plotting all experiments together.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[9]/p[1]"
+      },
+      "unit": "blastocyst"
+    }
+  },
+  "count_evidence": [
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]",
+      "pattern": "ASO1\\s+n\\s*=\\s*(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/y_success",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx",
+      "format": "xlsx",
+      "sheet": "Figure 3E",
+      "cell": "F7",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/a782477f4d855a5da6c06e50bbb420afa59f9e5b7103a671b49ee322dbb751e5.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]",
+      "pattern": "Hprt\\s+n\\s*=\\s*(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/y_success",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/283872fa8e4e1f3d34d9259bc1255c3f12c07b206d95ced22a0fa3c62507ef91.xlsx",
+      "format": "xlsx",
+      "sheet": "Figure 3E",
+      "cell": "E7",
+      "group": null,
+      "derived_from_pct": false
+    }
+  ]
+}

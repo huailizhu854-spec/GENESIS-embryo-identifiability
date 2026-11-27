@@ -1,0 +1,8 @@
+{
+  "source_response_path": "References/api_responses/M10.search.json",
+  "source_sha256": "f728f68788bed121611b09f1d2fefa6c2aff27f5c48a03f5e52539c5ebf53d0a",
+  "source_url": "https://api.crossref.org/works?query.bibliographic=Horowitz+Manski+Identification+and+Robustness+with+Contaminated+and+Corrupted+Data+1995&rows=5",
+  "http_status": 200,
+  "retrieved_at_utc": "2026-11-26T03:15:53.188354+00:00",
+  "retrieval_mode": "live_official_api"
+}

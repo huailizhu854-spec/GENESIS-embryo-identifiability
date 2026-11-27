@@ -1,0 +1,1192 @@
+{
+  "status": "passed",
+  "verification_actor": "tool_inspected",
+  "human_adjudication_completed": false,
+  "scope": "Only the final-merge claims authorized by the user; no new formal audits or biological observations.",
+  "direct_values": {
+    "tyr_text_blastocysts": 530,
+    "tyr_text_electroporated": 1364,
+    "training_score3_pregnant": 22,
+    "training_score3_total": 24,
+    "training_score2_pregnant": 9,
+    "training_score2_total": 14,
+    "training_all_pregnant": 33,
+    "oocyte_N": 32,
+    "oocyte_M": 22,
+    "oocyte_B": 23,
+    "pooled_CTR_N": 26,
+    "pooled_mzKO_N": 39,
+    "ivf_transferred": 198,
+    "ivf_recipients": 11,
+    "ivf_pregnant_recipients": 10,
+    "ivf_births": 65,
+    "ivf_live_births": 63,
+    "cpi_transferred": 108,
+    "cpi_live_births": 55,
+    "nmn_transferred": 90,
+    "nmn_births": 46,
+    "cpi_live_birth_printed_p": "0.0014",
+    "nmn_birth_printed_p": "0.0040"
+  },
+  "arithmetic_values": {
+    "tyr_blastocysts_sum": 494,
+    "tyr_electroporated_sum": 1294,
+    "fgf10_blastocysts_sum": 36,
+    "fgf10_electroporated_sum": 70,
+    "training_high_score_pregnant": 31,
+    "training_high_score_total": 38,
+    "score3_among_pregnancies_pct": "66.67",
+    "high_score_among_pregnancies_pct": "93.94",
+    "score3_pregnancy_pct": "91.67",
+    "high_score_pregnancy_pct": "81.58",
+    "equal_allocation_embryos_per_recipient": 18,
+    "conditional_pregnant_recipient_embryos": 180
+  },
+  "direct_value_evidence": {
+    "tyr_text_blastocysts": {
+      "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[1]/p[2]",
+      "verbatim_anchor": "approximately 40% (530 out of 1364) in CRISPR-edited mouse embryos",
+      "basis": "direct_printed_source_literal"
+    },
+    "tyr_text_electroporated": {
+      "source_path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[1]/p[2]",
+      "verbatim_anchor": "approximately 40% (530 out of 1364) in CRISPR-edited mouse embryos",
+      "basis": "direct_printed_source_literal"
+    },
+    "training_score3_pregnant": {
+      "source_path": "downloads_full/objects/7e91ca19b44374261487ca54f1517dc2eca352d763f71aa8ee30f9bb8bdcabe4.xlsx",
+      "format": "xlsx",
+      "sheet": "Figure 6d",
+      "cell_range": "B2",
+      "verbatim_anchor": "22",
+      "basis": "direct_printed_source_integer"
+    },
+    "training_score3_total": {
+      "source_path": "downloads_full/objects/7e91ca19b44374261487ca54f1517dc2eca352d763f71aa8ee30f9bb8bdcabe4.xlsx",
+      "format": "xlsx",
+      "sheet": "Figure 6d",
+      "cell_range": "D2",
+      "verbatim_anchor": "24",
+      "basis": "direct_printed_source_integer"
+    },
+    "training_score2_pregnant": {
+      "source_path": "downloads_full/objects/7e91ca19b44374261487ca54f1517dc2eca352d763f71aa8ee30f9bb8bdcabe4.xlsx",
+      "format": "xlsx",
+      "sheet": "Figure 6d",
+      "cell_range": "B3",
+      "verbatim_anchor": "9",
+      "basis": "direct_printed_source_integer"
+    },
+    "training_score2_total": {
+      "source_path": "downloads_full/objects/7e91ca19b44374261487ca54f1517dc2eca352d763f71aa8ee30f9bb8bdcabe4.xlsx",
+      "format": "xlsx",
+      "sheet": "Figure 6d",
+      "cell_range": "D3",
+      "verbatim_anchor": "14",
+      "basis": "direct_printed_source_integer"
+    },
+    "training_all_pregnant": {
+      "source_path": "downloads_full/objects/920dff401746d8b55234ac4e35c70ecf61e2a338066abcd1367935e164580a49.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[1]/fig",
+      "verbatim_anchor": "The pregnancy and non-pregnancy groups comprised 33 and 28 embryos",
+      "basis": "direct_printed_source_literal"
+    },
+    "oocyte_N": {
+      "source_path": "downloads_full/objects/ef8eb77931163b524c75a2ce28c778adc872c560848c6e95711c77bd455b7555.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary Fig. 5c",
+      "cell_range": "C8",
+      "verbatim_anchor": "32",
+      "basis": "direct_printed_source_integer"
+    },
+    "oocyte_M": {
+      "source_path": "downloads_full/objects/ef8eb77931163b524c75a2ce28c778adc872c560848c6e95711c77bd455b7555.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary Fig. 5c",
+      "cell_range": "E8",
+      "verbatim_anchor": "22",
+      "basis": "direct_printed_source_integer"
+    },
+    "oocyte_B": {
+      "source_path": "downloads_full/objects/ef8eb77931163b524c75a2ce28c778adc872c560848c6e95711c77bd455b7555.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary Fig. 5c",
+      "cell_range": "G8",
+      "verbatim_anchor": "23",
+      "basis": "direct_printed_source_integer"
+    },
+    "pooled_CTR_N": {
+      "source_path": "downloads_full/objects/b0c3dd6decef1d5f810edff278587642f861f935fd0115638743b8be7a269116.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[6]/p[1]/fig/caption/p",
+      "verbatim_anchor": "26 (CTR), 55 (matKO), 28 (patKO), and 39 (mzKO) embryos were analyzed.",
+      "basis": "direct_printed_source_literal"
+    },
+    "pooled_mzKO_N": {
+      "source_path": "downloads_full/objects/b0c3dd6decef1d5f810edff278587642f861f935fd0115638743b8be7a269116.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[6]/p[1]/fig/caption/p",
+      "verbatim_anchor": "26 (CTR), 55 (matKO), 28 (patKO), and 39 (mzKO) embryos were analyzed.",
+      "basis": "direct_printed_source_literal"
+    },
+    "ivf_transferred": {
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]/td[2]",
+      "verbatim_anchor": "198",
+      "basis": "direct_printed_source_literal"
+    },
+    "ivf_recipients": {
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]/td[3]",
+      "verbatim_anchor": "11",
+      "basis": "direct_printed_source_literal"
+    },
+    "ivf_pregnant_recipients": {
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]/td[4]",
+      "verbatim_anchor": "10 (90.90%)",
+      "basis": "direct_printed_source_literal"
+    },
+    "ivf_births": {
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]/td[5]",
+      "verbatim_anchor": "65 (36.11%)",
+      "basis": "direct_printed_source_literal"
+    },
+    "ivf_live_births": {
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[1]/td[6]",
+      "verbatim_anchor": "63 (35.00%)",
+      "basis": "direct_printed_source_literal"
+    },
+    "cpi_transferred": {
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[3]/td[2]",
+      "verbatim_anchor": "108",
+      "basis": "direct_printed_source_literal"
+    },
+    "cpi_live_births": {
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[3]/td[6]",
+      "verbatim_anchor": "55e (50.93%)",
+      "basis": "direct_printed_source_literal"
+    },
+    "nmn_transferred": {
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[4]/td[2]",
+      "verbatim_anchor": "90",
+      "basis": "direct_printed_source_literal"
+    },
+    "nmn_births": {
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table/tbody/tr[4]/td[5]",
+      "verbatim_anchor": "46c (51.11%)",
+      "basis": "direct_printed_source_literal"
+    },
+    "cpi_live_birth_printed_p": {
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table-wrap-foot/p",
+      "verbatim_anchor": "ep = 0.0014",
+      "basis": "direct_printed_source_literal"
+    },
+    "nmn_birth_printed_p": {
+      "source_path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "format": "jats_xml",
+      "xpath": "/article/body/sec[2]/sec[5]/p[8]/table-wrap/table-wrap-foot/p",
+      "verbatim_anchor": "cp = 0.0040",
+      "basis": "direct_printed_source_literal"
+    }
+  },
+  "source_files": {
+    "tyr_xml": {
+      "path": "downloads_full/objects/38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464.xml",
+      "bytes": 170595,
+      "sha256": "38a10a5a9fe4ba15b92b61aa234adde9940b6b06d66d4899267c5719d8587464"
+    },
+    "tyr_pdf": {
+      "path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "bytes": 16278590,
+      "sha256": "5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38"
+    },
+    "score_xml": {
+      "path": "downloads_full/objects/920dff401746d8b55234ac4e35c70ecf61e2a338066abcd1367935e164580a49.xml",
+      "bytes": 133228,
+      "sha256": "920dff401746d8b55234ac4e35c70ecf61e2a338066abcd1367935e164580a49"
+    },
+    "score_xlsx": {
+      "path": "downloads_full/objects/7e91ca19b44374261487ca54f1517dc2eca352d763f71aa8ee30f9bb8bdcabe4.xlsx",
+      "bytes": 1056740,
+      "sha256": "7e91ca19b44374261487ca54f1517dc2eca352d763f71aa8ee30f9bb8bdcabe4"
+    },
+    "score_pdf": {
+      "path": "supplemental_fetched_objects/381f01b152377a1bd0e22ec9b6d09c64dc1b302eeb7fc2a8dc43a014b3998795.pdf",
+      "bytes": 1764001,
+      "sha256": "381f01b152377a1bd0e22ec9b6d09c64dc1b302eeb7fc2a8dc43a014b3998795"
+    },
+    "oocyte_xlsx": {
+      "path": "downloads_full/objects/ef8eb77931163b524c75a2ce28c778adc872c560848c6e95711c77bd455b7555.xlsx",
+      "bytes": 457401,
+      "sha256": "ef8eb77931163b524c75a2ce28c778adc872c560848c6e95711c77bd455b7555"
+    },
+    "oocyte_xml": {
+      "path": "downloads_full/objects/b0c3dd6decef1d5f810edff278587642f861f935fd0115638743b8be7a269116.xml",
+      "bytes": 253179,
+      "sha256": "b0c3dd6decef1d5f810edff278587642f861f935fd0115638743b8be7a269116"
+    },
+    "ivf_xml": {
+      "path": "downloads_full/objects/7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac.xml",
+      "bytes": 214522,
+      "sha256": "7d82da4aeb52a8bd3edd13f0c454e01445fa8c85293fdb967cc1d076cf0756ac"
+    }
+  },
+  "cross_gene_table_rows": [
+    {
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "page": 15,
+      "table": "Supplementary Table 1",
+      "data_row_index": 1,
+      "gene": "Tyr",
+      "electroporated": 63,
+      "blastocyst": 20,
+      "column_word_bboxes": {
+        "electroporated": [
+          240.1811981201172,
+          139.39804077148438,
+          249.0771942138672,
+          147.39804077148438
+        ],
+        "blastocyst": [
+          324.6601867675781,
+          139.39804077148438,
+          333.5561828613281,
+          147.39804077148438
+        ]
+      },
+      "independent_readers_agree": true,
+      "basis": "direct_table_row_integers"
+    },
+    {
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "page": 15,
+      "table": "Supplementary Table 1",
+      "data_row_index": 2,
+      "gene": "Tyr",
+      "electroporated": 65,
+      "blastocyst": 16,
+      "column_word_bboxes": {
+        "electroporated": [
+          240.1811981201172,
+          152.35299682617188,
+          249.0771942138672,
+          160.35299682617188
+        ],
+        "blastocyst": [
+          324.6601867675781,
+          152.35299682617188,
+          333.5561828613281,
+          160.35299682617188
+        ]
+      },
+      "independent_readers_agree": true,
+      "basis": "direct_table_row_integers"
+    },
+    {
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "page": 15,
+      "table": "Supplementary Table 1",
+      "data_row_index": 3,
+      "gene": "Tyr",
+      "electroporated": 69,
+      "blastocyst": 23,
+      "column_word_bboxes": {
+        "electroporated": [
+          240.1811981201172,
+          165.30911254882812,
+          249.0771942138672,
+          173.30911254882812
+        ],
+        "blastocyst": [
+          324.6601867675781,
+          165.30911254882812,
+          333.5561828613281,
+          173.30911254882812
+        ]
+      },
+      "independent_readers_agree": true,
+      "basis": "direct_table_row_integers"
+    },
+    {
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "page": 15,
+      "table": "Supplementary Table 1",
+      "data_row_index": 4,
+      "gene": "Tyr",
+      "electroporated": 36,
+      "blastocyst": 15,
+      "column_word_bboxes": {
+        "electroporated": [
+          240.1811981201172,
+          178.26522827148438,
+          249.0771942138672,
+          186.26522827148438
+        ],
+        "blastocyst": [
+          324.6601867675781,
+          178.26522827148438,
+          333.5561828613281,
+          186.26522827148438
+        ]
+      },
+      "independent_readers_agree": true,
+      "basis": "direct_table_row_integers"
+    },
+    {
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "page": 15,
+      "table": "Supplementary Table 1",
+      "data_row_index": 5,
+      "gene": "Tyr",
+      "electroporated": 60,
+      "blastocyst": 32,
+      "column_word_bboxes": {
+        "electroporated": [
+          240.1811981201172,
+          191.22122192382812,
+          249.0771942138672,
+          199.22122192382812
+        ],
+        "blastocyst": [
+          324.6601867675781,
+          191.22122192382812,
+          333.5561828613281,
+          199.22122192382812
+        ]
+      },
+      "independent_readers_agree": true,
+      "basis": "direct_table_row_integers"
+    },
+    {
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "page": 15,
+      "table": "Supplementary Table 1",
+      "data_row_index": 6,
+      "gene": "Tyr",
+      "electroporated": 54,
+      "blastocyst": 35,
+      "column_word_bboxes": {
+        "electroporated": [
+          240.1811981201172,
+          204.17733764648438,
+          249.0771942138672,
+          212.17733764648438
+        ],
+        "blastocyst": [
+          324.6601867675781,
+          204.17733764648438,
+          333.5561828613281,
+          212.17733764648438
+        ]
+      },
+      "independent_readers_agree": true,
+      "basis": "direct_table_row_integers"
+    },
+    {
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "page": 15,
+      "table": "Supplementary Table 1",
+      "data_row_index": 7,
+      "gene": "Tyr",
+      "electroporated": 54,
+      "blastocyst": 21,
+      "column_word_bboxes": {
+        "electroporated": [
+          240.1811981201172,
+          217.13229370117188,
+          249.0771942138672,
+          225.13229370117188
+        ],
+        "blastocyst": [
+          324.6601867675781,
+          217.13229370117188,
+          333.5561828613281,
+          225.13229370117188
+        ]
+      },
+      "independent_readers_agree": true,
+      "basis": "direct_table_row_integers"
+    },
+    {
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "page": 15,
+      "table": "Supplementary Table 1",
+      "data_row_index": 8,
+      "gene": "Tyr",
+      "electroporated": 54,
+      "blastocyst": 19,
+      "column_word_bboxes": {
+        "electroporated": [
+          240.1811981201172,
+          230.08840942382812,
+          249.0771942138672,
+          238.08840942382812
+        ],
+        "blastocyst": [
+          324.6601867675781,
+          230.08840942382812,
+          333.5561828613281,
+          238.08840942382812
+        ]
+      },
+      "independent_readers_agree": true,
+      "basis": "direct_table_row_integers"
+    },
+    {
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "page": 15,
+      "table": "Supplementary Table 1",
+      "data_row_index": 9,
+      "gene": "Tyr",
+      "electroporated": 57,
+      "blastocyst": 38,
+      "column_word_bboxes": {
+        "electroporated": [
+          240.1811981201172,
+          243.04452514648438,
+          249.0771942138672,
+          251.04452514648438
+        ],
+        "blastocyst": [
+          324.6601867675781,
+          243.04452514648438,
+          333.5561828613281,
+          251.04452514648438
+        ]
+      },
+      "independent_readers_agree": true,
+      "basis": "direct_table_row_integers"
+    },
+    {
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "page": 15,
+      "table": "Supplementary Table 1",
+      "data_row_index": 10,
+      "gene": "Tyr",
+      "electroporated": 57,
+      "blastocyst": 12,
+      "column_word_bboxes": {
+        "electroporated": [
+          240.1811981201172,
+          256.0005187988281,
+          249.0771942138672,
+          264.0005187988281
+        ],
+        "blastocyst": [
+          324.6601867675781,
+          256.0005187988281,
+          333.5561828613281,
+          264.0005187988281
+        ]
+      },
+      "independent_readers_agree": true,
+      "basis": "direct_table_row_integers"
+    },
+    {
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "page": 15,
+      "table": "Supplementary Table 1",
+      "data_row_index": 11,
+      "gene": "Tyr",
+      "electroporated": 58,
+      "blastocyst": 18,
+      "column_word_bboxes": {
+        "electroporated": [
+          240.1811981201172,
+          268.9555969238281,
+          249.0771942138672,
+          276.9555969238281
+        ],
+        "blastocyst": [
+          324.6601867675781,
+          268.9555969238281,
+          333.5561828613281,
+          276.9555969238281
+        ]
+      },
+      "independent_readers_agree": true,
+      "basis": "direct_table_row_integers"
+    },
+    {
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "page": 15,
+      "table": "Supplementary Table 1",
+      "data_row_index": 12,
+      "gene": "Tyr",
+      "electroporated": 49,
+      "blastocyst": 14,
+      "column_word_bboxes": {
+        "electroporated": [
+          240.1811981201172,
+          281.9115905761719,
+          249.0771942138672,
+          289.9115905761719
+        ],
+        "blastocyst": [
+          324.6601867675781,
+          281.9115905761719,
+          333.5561828613281,
+          289.9115905761719
+        ]
+      },
+      "independent_readers_agree": true,
+      "basis": "direct_table_row_integers"
+    },
+    {
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "page": 15,
+      "table": "Supplementary Table 1",
+      "data_row_index": 13,
+      "gene": "Tyr",
+      "electroporated": 50,
+      "blastocyst": 6,
+      "column_word_bboxes": {
+        "electroporated": [
+          240.1811981201172,
+          294.8677062988281,
+          249.0771942138672,
+          302.8677062988281
+        ],
+        "blastocyst": [
+          326.8847961425781,
+          294.8677062988281,
+          331.3327941894531,
+          302.8677062988281
+        ]
+      },
+      "independent_readers_agree": true,
+      "basis": "direct_table_row_integers"
+    },
+    {
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "page": 15,
+      "table": "Supplementary Table 1",
+      "data_row_index": 14,
+      "gene": "Tyr",
+      "electroporated": 57,
+      "blastocyst": 28,
+      "column_word_bboxes": {
+        "electroporated": [
+          240.1811981201172,
+          307.8238220214844,
+          249.0771942138672,
+          315.8238220214844
+        ],
+        "blastocyst": [
+          324.6601867675781,
+          307.8238220214844,
+          333.5561828613281,
+          315.8238220214844
+        ]
+      },
+      "independent_readers_agree": true,
+      "basis": "direct_table_row_integers"
+    },
+    {
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "page": 15,
+      "table": "Supplementary Table 1",
+      "data_row_index": 15,
+      "gene": "Tyr",
+      "electroporated": 58,
+      "blastocyst": 21,
+      "column_word_bboxes": {
+        "electroporated": [
+          240.1811981201172,
+          320.7788391113281,
+          249.0771942138672,
+          328.7788391113281
+        ],
+        "blastocyst": [
+          324.6601867675781,
+          320.7788391113281,
+          333.5561828613281,
+          328.7788391113281
+        ]
+      },
+      "independent_readers_agree": true,
+      "basis": "direct_table_row_integers"
+    },
+    {
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "page": 15,
+      "table": "Supplementary Table 1",
+      "data_row_index": 16,
+      "gene": "Tyr",
+      "electroporated": 59,
+      "blastocyst": 12,
+      "column_word_bboxes": {
+        "electroporated": [
+          240.1811981201172,
+          333.73492431640625,
+          249.0771942138672,
+          341.73492431640625
+        ],
+        "blastocyst": [
+          324.6601867675781,
+          333.73492431640625,
+          333.5561828613281,
+          341.73492431640625
+        ]
+      },
+      "independent_readers_agree": true,
+      "basis": "direct_table_row_integers"
+    },
+    {
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "page": 15,
+      "table": "Supplementary Table 1",
+      "data_row_index": 17,
+      "gene": "Tyr",
+      "electroporated": 50,
+      "blastocyst": 16,
+      "column_word_bboxes": {
+        "electroporated": [
+          240.1811981201172,
+          346.69091796875,
+          249.0771942138672,
+          354.69091796875
+        ],
+        "blastocyst": [
+          324.6601867675781,
+          346.69091796875,
+          333.5561828613281,
+          354.69091796875
+        ]
+      },
+      "independent_readers_agree": true,
+      "basis": "direct_table_row_integers"
+    },
+    {
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "page": 15,
+      "table": "Supplementary Table 1",
+      "data_row_index": 18,
+      "gene": "Tyr",
+      "electroporated": 49,
+      "blastocyst": 8,
+      "column_word_bboxes": {
+        "electroporated": [
+          240.1811981201172,
+          359.6470031738281,
+          249.0771942138672,
+          367.6470031738281
+        ],
+        "blastocyst": [
+          326.8847961425781,
+          359.6470031738281,
+          331.3327941894531,
+          367.6470031738281
+        ]
+      },
+      "independent_readers_agree": true,
+      "basis": "direct_table_row_integers"
+    },
+    {
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "page": 15,
+      "table": "Supplementary Table 1",
+      "data_row_index": 19,
+      "gene": "Tyr",
+      "electroporated": 30,
+      "blastocyst": 17,
+      "column_word_bboxes": {
+        "electroporated": [
+          240.1811981201172,
+          372.6029968261719,
+          249.0771942138672,
+          380.6029968261719
+        ],
+        "blastocyst": [
+          324.6601867675781,
+          372.6029968261719,
+          333.5561828613281,
+          380.6029968261719
+        ]
+      },
+      "independent_readers_agree": true,
+      "basis": "direct_table_row_integers"
+    },
+    {
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "page": 15,
+      "table": "Supplementary Table 1",
+      "data_row_index": 20,
+      "gene": "Tyr",
+      "electroporated": 50,
+      "blastocyst": 32,
+      "column_word_bboxes": {
+        "electroporated": [
+          240.1811981201172,
+          385.55810546875,
+          249.0771942138672,
+          393.55810546875
+        ],
+        "blastocyst": [
+          324.6601867675781,
+          385.55810546875,
+          333.5561828613281,
+          393.55810546875
+        ]
+      },
+      "independent_readers_agree": true,
+      "basis": "direct_table_row_integers"
+    },
+    {
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "page": 15,
+      "table": "Supplementary Table 1",
+      "data_row_index": 21,
+      "gene": "Tyr",
+      "electroporated": 54,
+      "blastocyst": 31,
+      "column_word_bboxes": {
+        "electroporated": [
+          240.1811981201172,
+          398.51422119140625,
+          249.0771942138672,
+          406.51422119140625
+        ],
+        "blastocyst": [
+          324.6601867675781,
+          398.51422119140625,
+          333.5561828613281,
+          406.51422119140625
+        ]
+      },
+      "independent_readers_agree": true,
+      "basis": "direct_table_row_integers"
+    },
+    {
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "page": 15,
+      "table": "Supplementary Table 1",
+      "data_row_index": 22,
+      "gene": "Tyr",
+      "electroporated": 55,
+      "blastocyst": 19,
+      "column_word_bboxes": {
+        "electroporated": [
+          240.1811981201172,
+          411.47021484375,
+          249.0771942138672,
+          419.47021484375
+        ],
+        "blastocyst": [
+          324.6601867675781,
+          411.47021484375,
+          333.5561828613281,
+          419.47021484375
+        ]
+      },
+      "independent_readers_agree": true,
+      "basis": "direct_table_row_integers"
+    },
+    {
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "page": 15,
+      "table": "Supplementary Table 1",
+      "data_row_index": 23,
+      "gene": "Tyr",
+      "electroporated": 56,
+      "blastocyst": 11,
+      "column_word_bboxes": {
+        "electroporated": [
+          240.1811981201172,
+          424.4263000488281,
+          249.0771942138672,
+          432.4263000488281
+        ],
+        "blastocyst": [
+          324.9551086425781,
+          424.4263000488281,
+          333.26708984375,
+          432.4263000488281
+        ]
+      },
+      "independent_readers_agree": true,
+      "basis": "direct_table_row_integers"
+    },
+    {
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "page": 15,
+      "table": "Supplementary Table 1",
+      "data_row_index": 24,
+      "gene": "Tyr",
+      "electroporated": 50,
+      "blastocyst": 30,
+      "column_word_bboxes": {
+        "electroporated": [
+          240.1811981201172,
+          437.38140869140625,
+          249.0771942138672,
+          445.38140869140625
+        ],
+        "blastocyst": [
+          324.6601867675781,
+          437.38140869140625,
+          333.5561828613281,
+          445.38140869140625
+        ]
+      },
+      "independent_readers_agree": true,
+      "basis": "direct_table_row_integers"
+    },
+    {
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "page": 15,
+      "table": "Supplementary Table 1",
+      "data_row_index": 25,
+      "gene": "Fgf10",
+      "electroporated": 35,
+      "blastocyst": 16,
+      "column_word_bboxes": {
+        "electroporated": [
+          240.1811981201172,
+          450.33740234375,
+          249.0771942138672,
+          458.33740234375
+        ],
+        "blastocyst": [
+          324.6601867675781,
+          450.33740234375,
+          333.5561828613281,
+          458.33740234375
+        ]
+      },
+      "independent_readers_agree": true,
+      "basis": "direct_table_row_integers"
+    },
+    {
+      "source_path": "supplemental_fetched_objects/5613ffa349f385022502c2d0ff24754db0fe87d5fd9d39b35b4defa1a2128f38.pdf",
+      "page": 15,
+      "table": "Supplementary Table 1",
+      "data_row_index": 26,
+      "gene": "Fgf10",
+      "electroporated": 35,
+      "blastocyst": 20,
+      "column_word_bboxes": {
+        "electroporated": [
+          240.1811981201172,
+          463.29351806640625,
+          249.0771942138672,
+          471.29351806640625
+        ],
+        "blastocyst": [
+          324.6601867675781,
+          463.29351806640625,
+          333.5561828613281,
+          471.29351806640625
+        ]
+      },
+      "independent_readers_agree": true,
+      "basis": "direct_table_row_integers"
+    }
+  ],
+  "cross_gene_aggregation_basis": "Forward sums of directly printed row integers; the gene-specific subtotals are audit calculations, not printed subtotals.",
+  "conditioning_checks": {
+    "score3_among_pregnancies_pct": {
+      "rational": "2/3",
+      "percent": "66.67"
+    },
+    "high_score_among_pregnancies_pct": {
+      "rational": "31/33",
+      "percent": "93.94"
+    },
+    "score3_pregnancy_pct": {
+      "rational": "11/12",
+      "percent": "91.67"
+    },
+    "high_score_pregnancy_pct": {
+      "rational": "31/38",
+      "percent": "81.58"
+    }
+  },
+  "conditioning_scope_note": "The specified training examples match exactly after rounding. Table S10 prints 8.69 for 6/69, which rounds to 8.70; no claim is made that every printed percentage is exact.",
+  "fisher_checks": [
+    {
+      "comparison": "CPI_live_birth",
+      "control_denominator": 198,
+      "table": [
+        [
+          55,
+          53
+        ],
+        [
+          63,
+          135
+        ]
+      ],
+      "p_rational": "13506306650426304799727778905238131254809246635200453813/9931660259168678162288690823590546487987144385849063390300",
+      "p_decimal": 0.001359924352824856,
+      "p_rounded_4dp": "0.0014",
+      "printed_p": "0.0014",
+      "matches_printed_4dp": true,
+      "control_denominator_basis": "direct_printed"
+    },
+    {
+      "comparison": "CPI_live_birth",
+      "control_denominator": 180,
+      "table": [
+        [
+          55,
+          53
+        ],
+        [
+          63,
+          117
+        ]
+      ],
+      "p_rational": "925452310524807397971483978355278036054798297970425661/98897953086281405644894128870655588818283897321312543837",
+      "p_decimal": 0.009357648784878452,
+      "p_rounded_4dp": "0.0094",
+      "printed_p": "0.0014",
+      "matches_printed_4dp": false,
+      "control_denominator_basis": "explicit_conditional_arithmetic_candidate"
+    },
+    {
+      "comparison": "NMN_birth",
+      "control_denominator": 198,
+      "table": [
+        [
+          46,
+          44
+        ],
+        [
+          65,
+          133
+        ]
+      ],
+      "p_rational": "1496766109771770249075062812617366945397483040671/374206192692438741778948761704425254023509783347440",
+      "p_decimal": 0.003999843238836956,
+      "p_rounded_4dp": "0.0040",
+      "printed_p": "0.0040",
+      "matches_printed_4dp": true,
+      "control_denominator_basis": "direct_printed"
+    },
+    {
+      "comparison": "NMN_birth",
+      "control_denominator": 180,
+      "table": [
+        [
+          46,
+          44
+        ],
+        [
+          65,
+          115
+        ]
+      ],
+      "p_rational": "54035389035502398037805098445402377168825817/2124639101981987175451676607267229861483700394",
+      "p_decimal": 0.02543273772241838,
+      "p_rounded_4dp": "0.0254",
+      "printed_p": "0.0040",
+      "matches_printed_4dp": false,
+      "control_denominator_basis": "explicit_conditional_arithmetic_candidate"
+    }
+  ],
+  "conditional_percentage_checks": [
+    {
+      "endpoint": "birth",
+      "source_integer_numerator": 65,
+      "source_printed_percent": "36.11",
+      "given_candidate_denominator": 180,
+      "forward_percent": "36.11",
+      "matches_printed_percent": true,
+      "candidate_denominator_is_observed": false
+    },
+    {
+      "endpoint": "live_birth",
+      "source_integer_numerator": 63,
+      "source_printed_percent": "35.00",
+      "given_candidate_denominator": 180,
+      "forward_percent": "35.00",
+      "matches_printed_percent": true,
+      "candidate_denominator_is_observed": false
+    },
+    {
+      "endpoint": "stillbirth",
+      "source_integer_numerator": 2,
+      "source_printed_percent": "1.11",
+      "given_candidate_denominator": 180,
+      "forward_percent": "1.11",
+      "matches_printed_percent": true,
+      "candidate_denominator_is_observed": false
+    }
+  ],
+  "denominator_180_scope_note": "180 = 10 * (198/11) is an explicitly conditional equal-allocation explanation of the supplied clue. No direct statement of equal 18-embryo allocation per recipient was found in the reviewed JATS or supplementary information. 180 is not a replacement observed risk set and was not inferred by reversing a percentage.",
+  "fisher_endpoint_note": "0.0014 is the CPI live-birth comparison; 0.0040 is the NMN birth comparison. They are not both live-birth tests.",
+  "oocyte_scope_note": "CKO Rep3 directly prints non-nested margins 32,22,23 for oocytes. This establishes non-nesting in the published numbers, not a longitudinal embryo transition or proof of the authors intended measurement design.",
+  "pooled_embryo_timecourse": {
+    "CTR": [
+      {
+        "cell_range": "A2:I2",
+        "values": [
+          "CTR",
+          "24hpi",
+          2,
+          24,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "cell_range": "A3:I3",
+        "values": [
+          "CTR",
+          "48hpi",
+          2,
+          0,
+          24,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "cell_range": "A4:I4",
+        "values": [
+          "CTR",
+          "72hpi",
+          2,
+          0,
+          0,
+          24,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "cell_range": "A5:I5",
+        "values": [
+          "CTR",
+          "96hpi",
+          0,
+          0,
+          0,
+          1,
+          23,
+          0,
+          2
+        ]
+      },
+      {
+        "cell_range": "A6:I6",
+        "values": [
+          "CTR",
+          "120hpi",
+          0,
+          0,
+          0,
+          1,
+          9,
+          14,
+          2
+        ]
+      }
+    ],
+    "mzKO": [
+      {
+        "cell_range": "A27:I27",
+        "values": [
+          "mzKO",
+          "24hpi",
+          2,
+          34,
+          0,
+          0,
+          0,
+          0,
+          3
+        ]
+      },
+      {
+        "cell_range": "A28:I28",
+        "values": [
+          "mzKO",
+          "48hpi",
+          1,
+          31,
+          3,
+          0,
+          0,
+          0,
+          4
+        ]
+      },
+      {
+        "cell_range": "A29:I29",
+        "values": [
+          "mzKO",
+          "72hpi",
+          3,
+          18,
+          12,
+          1,
+          0,
+          0,
+          5
+        ]
+      },
+      {
+        "cell_range": "A30:I30",
+        "values": [
+          "mzKO",
+          "96hpi",
+          0,
+          9,
+          12,
+          4,
+          0,
+          0,
+          14
+        ]
+      },
+      {
+        "cell_range": "A31:I31",
+        "values": [
+          "mzKO",
+          "120hpi",
+          0,
+          0,
+          0,
+          2,
+          2,
+          0,
+          35
+        ]
+      }
+    ]
+  },
+  "loeo_scope_note": "The CTR and mzKO contrast each has one pooled five-timepoint block and no separate replicate-experiment rows. LOEO for this contrast is undefined; other genotypes do not create replicate rows for CTR or mzKO.",
+  "audit_input_replacement_performed": false,
+  "percentage_inversion_performed": false
+}

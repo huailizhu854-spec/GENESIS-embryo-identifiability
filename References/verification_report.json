@@ -1,0 +1,300 @@
+{
+  "query_date": "2026-11-26",
+  "official_api": "https://api.crossref.org/works",
+  "seed_count": 34,
+  "verified_unique_doi_count": 32,
+  "category_counts": {
+    "missingness_and_sensitivity": 8,
+    "partial_identification": 9,
+    "rate_decomposition": 1,
+    "reporting_and_reproducibility": 14
+  },
+  "minimum_25_verified_met": true,
+  "identity_checks": "Each record passed an expected-title-fragment and author-surname guard followed by DOI identity equality.",
+  "raw_response_hashes_verified": true,
+  "failed_or_unresolved": [
+    {
+      "reference_id": "M02",
+      "retrieval_seed": {
+        "id": "M02",
+        "category": "partial_identification",
+        "query": "Hoeffding Masstabinvariante Korrelationstheorie 1940",
+        "title_terms": [
+          "korrelationstheorie"
+        ],
+        "author": "hoeffding",
+        "context": "Classical dependence bounds under fixed marginal distributions."
+      },
+      "status": "not_verified",
+      "reason": "Search returned 0 title/author-guarded records; manual identity adjudication needed"
+    },
+    {
+      "reference_id": "M05",
+      "retrieval_seed": {
+        "id": "M05",
+        "category": "partial_identification",
+        "doi": "10.3982/ecta7347",
+        "title_terms": [
+          "confidence",
+          "partially identified"
+        ],
+        "author": "stoye",
+        "context": "Inference for partially identified parameters; bounds are not automatically confidence statements."
+      },
+      "status": "not_verified",
+      "reason": "DOI response title/author identity guard failed"
+    }
+  ],
+  "network_requests": [],
+  "archived_live_retrieval_provenance": [
+    {
+      "reference_id": "M01",
+      "provenance_path": "References/api_responses/M01.doi.provenance.json",
+      "retrieved_at_utc": "2026-11-26T03:18:56.709657+00:00",
+      "original_retrieval_mode": "live_official_api",
+      "source_url": "https://api.crossref.org/works/10.1007%2Fbf03009203"
+    },
+    {
+      "reference_id": "M03",
+      "provenance_path": "References/api_responses/M03.doi.provenance.json",
+      "retrieved_at_utc": "2026-11-26T03:15:46.573591+00:00",
+      "original_retrieval_mode": "live_official_api",
+      "source_url": "https://api.crossref.org/works/10.2307%2F145818"
+    },
+    {
+      "reference_id": "M04",
+      "provenance_path": "References/api_responses/M04.doi.provenance.json",
+      "retrieved_at_utc": "2026-11-26T03:15:47.390406+00:00",
+      "original_retrieval_mode": "live_official_api",
+      "source_url": "https://api.crossref.org/works/10.1111%2Fj.1468-0262.2004.00555.x"
+    },
+    {
+      "reference_id": "M06",
+      "provenance_path": "References/api_responses/M06.doi.provenance.json",
+      "retrieved_at_utc": "2026-11-26T03:15:49.005097+00:00",
+      "original_retrieval_mode": "live_official_api",
+      "source_url": "https://api.crossref.org/works/10.1146%2Fannurev.economics.050708.143401"
+    },
+    {
+      "reference_id": "M07",
+      "provenance_path": "References/api_responses/M07.doi.provenance.json",
+      "retrieved_at_utc": "2026-11-26T03:15:50.603322+00:00",
+      "original_retrieval_mode": "live_official_api",
+      "source_url": "https://api.crossref.org/works/10.1920%2Fwp.cem.2020.1520"
+    },
+    {
+      "reference_id": "M08",
+      "provenance_path": "References/api_responses/M08.doi.provenance.json",
+      "retrieved_at_utc": "2026-11-26T03:15:51.413699+00:00",
+      "original_retrieval_mode": "live_official_api",
+      "source_url": "https://api.crossref.org/works/10.1111%2Fj.1467-937X.2009.00536.x"
+    },
+    {
+      "reference_id": "M09",
+      "provenance_path": "References/api_responses/M09.doi.provenance.json",
+      "retrieved_at_utc": "2026-11-26T03:15:52.202584+00:00",
+      "original_retrieval_mode": "live_official_api",
+      "source_url": "https://api.crossref.org/works/10.1080%2F01621459.1997.10474074"
+    },
+    {
+      "reference_id": "M10",
+      "provenance_path": "References/api_responses/M10.doi.provenance.json",
+      "retrieved_at_utc": "2026-11-26T03:15:53.801954+00:00",
+      "original_retrieval_mode": "live_official_api",
+      "source_url": "https://api.crossref.org/works/10.2307%2F2951627"
+    },
+    {
+      "reference_id": "M11",
+      "provenance_path": "References/api_responses/M11.doi.provenance.json",
+      "retrieved_at_utc": "2026-11-26T03:15:54.608675+00:00",
+      "original_retrieval_mode": "live_official_api",
+      "source_url": "https://api.crossref.org/works/10.1111%2F1468-0262.00144"
+    },
+    {
+      "reference_id": "M12",
+      "provenance_path": "References/api_responses/M12.doi.provenance.json",
+      "retrieved_at_utc": "2026-11-26T03:15:55.401568+00:00",
+      "original_retrieval_mode": "live_official_api",
+      "source_url": "https://api.crossref.org/works/10.1093%2Fbiomet%2F63.3.581"
+    },
+    {
+      "reference_id": "M13",
+      "provenance_path": "References/api_responses/M13.doi.provenance.json",
+      "retrieved_at_utc": "2026-11-26T03:15:56.214227+00:00",
+      "original_retrieval_mode": "live_official_api",
+      "source_url": "https://api.crossref.org/works/10.1093%2Fbiomet%2F74.1.13"
+    },
+    {
+      "reference_id": "M14",
+      "provenance_path": "References/api_responses/M14.doi.provenance.json",
+      "retrieved_at_utc": "2026-11-26T03:15:57.019664+00:00",
+      "original_retrieval_mode": "live_official_api",
+      "source_url": "https://api.crossref.org/works/10.1080%2F01621459.1999.10473862"
+    },
+    {
+      "reference_id": "M15",
+      "provenance_path": "References/api_responses/M15.doi.provenance.json",
+      "retrieved_at_utc": "2026-11-26T03:15:57.818576+00:00",
+      "original_retrieval_mode": "live_official_api",
+      "source_url": "https://api.crossref.org/works/10.1097%2FEDE.0000000000000457"
+    },
+    {
+      "reference_id": "M16",
+      "provenance_path": "References/api_responses/M16.doi.provenance.json",
+      "retrieved_at_utc": "2026-11-26T03:15:58.604490+00:00",
+      "original_retrieval_mode": "live_official_api",
+      "source_url": "https://api.crossref.org/works/10.7326%2FM16-2607"
+    },
+    {
+      "reference_id": "M17",
+      "provenance_path": "References/api_responses/M17.doi.provenance.json",
+      "retrieved_at_utc": "2026-11-26T03:15:59.418900+00:00",
+      "original_retrieval_mode": "live_official_api",
+      "source_url": "https://api.crossref.org/works/10.1214%2F13-STS415"
+    },
+    {
+      "reference_id": "M18",
+      "provenance_path": "References/api_responses/M18.doi.provenance.json",
+      "retrieved_at_utc": "2026-11-26T03:16:00.237261+00:00",
+      "original_retrieval_mode": "live_official_api",
+      "source_url": "https://api.crossref.org/works/10.1056%2FNEJMsr1203730"
+    },
+    {
+      "reference_id": "M19",
+      "provenance_path": "References/api_responses/M19.doi.provenance.json",
+      "retrieved_at_utc": "2026-11-26T03:16:01.036748+00:00",
+      "original_retrieval_mode": "live_official_api",
+      "source_url": "https://api.crossref.org/works/10.1111%2Fj.1467-9868.2007.00640.x"
+    },
+    {
+      "reference_id": "M20",
+      "provenance_path": "References/api_responses/M20.doi.provenance.json",
+      "retrieved_at_utc": "2026-11-26T03:17:49.999222+00:00",
+      "original_retrieval_mode": "live_official_api",
+      "source_url": "https://api.crossref.org/works/10.1136%2Fbmj-2024-081123"
+    },
+    {
+      "reference_id": "M21",
+      "provenance_path": "References/api_responses/M21.doi.provenance.json",
+      "retrieved_at_utc": "2026-11-26T03:16:02.609216+00:00",
+      "original_retrieval_mode": "live_official_api",
+      "source_url": "https://api.crossref.org/works/10.1371%2Fjournal.pmed.0040296"
+    },
+    {
+      "reference_id": "M22",
+      "provenance_path": "References/api_responses/M22.doi.provenance.json",
+      "retrieved_at_utc": "2026-11-26T03:16:03.406375+00:00",
+      "original_retrieval_mode": "live_official_api",
+      "source_url": "https://api.crossref.org/works/10.1136%2Fbmj.n71"
+    },
+    {
+      "reference_id": "M23",
+      "provenance_path": "References/api_responses/M23.doi.provenance.json",
+      "retrieved_at_utc": "2026-11-26T03:16:04.212992+00:00",
+      "original_retrieval_mode": "live_official_api",
+      "source_url": "https://api.crossref.org/works/10.1186%2Fs13643-020-01542-z"
+    },
+    {
+      "reference_id": "M24",
+      "provenance_path": "References/api_responses/M24.doi.provenance.json",
+      "retrieved_at_utc": "2026-11-26T03:16:05.016832+00:00",
+      "original_retrieval_mode": "live_official_api",
+      "source_url": "https://api.crossref.org/works/10.1371%2Fjournal.pmed.1001885"
+    },
+    {
+      "reference_id": "M25",
+      "provenance_path": "References/api_responses/M25.doi.provenance.json",
+      "retrieved_at_utc": "2026-11-26T03:16:05.824928+00:00",
+      "original_retrieval_mode": "live_official_api",
+      "source_url": "https://api.crossref.org/works/10.1371%2Fjournal.pbio.3000410"
+    },
+    {
+      "reference_id": "M26",
+      "provenance_path": "References/api_responses/M26.doi.provenance.json",
+      "retrieved_at_utc": "2026-11-26T03:16:06.611681+00:00",
+      "original_retrieval_mode": "live_official_api",
+      "source_url": "https://api.crossref.org/works/10.1038%2Fsdata.2016.18"
+    },
+    {
+      "reference_id": "M27",
+      "provenance_path": "References/api_responses/M27.doi.provenance.json",
+      "retrieved_at_utc": "2026-11-26T03:16:07.432900+00:00",
+      "original_retrieval_mode": "live_official_api",
+      "source_url": "https://api.crossref.org/works/10.1126%2Fscience.aab2374"
+    },
+    {
+      "reference_id": "M28",
+      "provenance_path": "References/api_responses/M28.doi.provenance.json",
+      "retrieved_at_utc": "2026-11-26T03:16:08.223975+00:00",
+      "original_retrieval_mode": "live_official_api",
+      "source_url": "https://api.crossref.org/works/10.1073%2Fpnas.1708274114"
+    },
+    {
+      "reference_id": "M29",
+      "provenance_path": "References/api_responses/M29.doi.provenance.json",
+      "retrieved_at_utc": "2026-11-26T03:16:09.015340+00:00",
+      "original_retrieval_mode": "live_official_api",
+      "source_url": "https://api.crossref.org/works/10.1126%2Fscitranslmed.aaf5027"
+    },
+    {
+      "reference_id": "M30",
+      "provenance_path": "References/api_responses/M30.doi.provenance.json",
+      "retrieved_at_utc": "2026-11-26T03:16:09.819294+00:00",
+      "original_retrieval_mode": "live_official_api",
+      "source_url": "https://api.crossref.org/works/10.1177%2F1745691616658637"
+    },
+    {
+      "reference_id": "M31",
+      "provenance_path": "References/api_responses/M31.doi.provenance.json",
+      "retrieved_at_utc": "2026-11-26T03:16:10.617438+00:00",
+      "original_retrieval_mode": "live_official_api",
+      "source_url": "https://api.crossref.org/works/10.1038%2Fs41562-020-0912-z"
+    },
+    {
+      "reference_id": "M32",
+      "provenance_path": "References/api_responses/M32.doi.provenance.json",
+      "retrieved_at_utc": "2026-11-26T03:18:56.936500+00:00",
+      "original_retrieval_mode": "live_official_api",
+      "source_url": "https://api.crossref.org/works/10.1177%2F001316446002000104"
+    },
+    {
+      "reference_id": "M33",
+      "provenance_path": "References/api_responses/M33.doi.provenance.json",
+      "retrieved_at_utc": "2026-11-26T03:18:57.737518+00:00",
+      "original_retrieval_mode": "live_official_api",
+      "source_url": "https://api.crossref.org/works/10.1348%2F000711006X126600"
+    },
+    {
+      "reference_id": "M34",
+      "provenance_path": "References/api_responses/M34.doi.provenance.json",
+      "retrieved_at_utc": "2026-11-26T03:18:58.538994+00:00",
+      "original_retrieval_mode": "live_official_api",
+      "source_url": "https://api.crossref.org/works/10.1080%2F01621459.1955.10501299"
+    }
+  ],
+  "rejected_alternative_metadata": [
+    {
+      "source_response_path": "References/api_responses/M02.doi.json",
+      "sha256": "752b8e461fdfaf0b761a379bc17ffac36ff566fd69da626ff17e6d96cfe0c3a9",
+      "reason": "Rejected candidate DOI resolves to an unrelated physics-society item, not the sought Hoeffding article; it is never included in verified references."
+    },
+    {
+      "source_response_path": "References/api_responses/M05.doi.json",
+      "sha256": "ed54ecd090d96e1403f44018e417f5c04c65e069c1e77f163e4689efe8adefba",
+      "reason": "Journal DOI/title are retrieved, but this API response has no author metadata. The complete-citation identity guard fails; not counted or cited."
+    },
+    {
+      "source_response_path": "References/api_responses/M07.published.doi.json",
+      "sha256": "bb0c2aea66a1f7a4cc3b73c0a170916b2c8918a4ac9855b5ac0555af2e73cb25",
+      "reason": "Published chapter metadata omit authors. The verified M07 inventory entry is the separately identified cemmap working paper, not this chapter."
+    }
+  ],
+  "bibliographic_cautions": [
+    "M01 is a verified 1960 Frechet paper and must not be relabelled as the unverified 1951 source.",
+    "M07 is a 2020 cemmap working paper (type=report), not a verified Handbook of Econometrics chapter citation.",
+    "M02 and M05 are excluded; no missing author is supplied from memory.",
+    "M32/M33 provide coefficient definitions only; they do not assert that human dual coding or an agreement calculation has occurred."
+  ],
+  "limitations": "This is bibliographic metadata verification, not a replacement for reading a source before making a specific mathematical or empirical claim. Optional historical works without a unique verified DOI are not counted.",
+  "main_text_numbering": "Reference IDs are stable inventory IDs, not manuscript citation numbers. The manuscript builder must number only references actually cited in the main text; supplementary-only sources must remain separate."
+}

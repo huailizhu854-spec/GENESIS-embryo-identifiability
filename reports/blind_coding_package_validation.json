@@ -1,0 +1,55 @@
+{
+  "passed": true,
+  "checks": {
+    "exact_external_population_51": true,
+    "exact_sample_12_unique": true,
+    "every_nonempty_stratum_represented": true,
+    "deterministic_selection_repeated_equal": true,
+    "manifest_only_allowed_fields": true,
+    "no_internal_AI_codes_or_outcomes_in_manifest": true,
+    "all_blank_form_statuses": true,
+    "all_evidence_notes_reviewer_and_signoff_fields_blank": true,
+    "templates_same_unfilled_content": true,
+    "templates_228_rows_each": true,
+    "real_blank_data_have_no_coefficients": true,
+    "actual_human_codes_not_received": true,
+    "no_audit_or_analysis_outputs_in_blind_folder": true
+  },
+  "sample_n": 12,
+  "external_population_n": 51,
+  "checklist_items": 12,
+  "operator_applicability_items": 4,
+  "D1_eligibility_items": 1,
+  "additional_C_submode_items": 2,
+  "template_rows_per_coder": 228,
+  "human_coding_completed": false,
+  "no_actual_kappa_or_AC1_reported": true,
+  "scope": "Only input/package structure and blank-data behavior validated; genuine human independence and completed-code reliability remain pending.",
+  "files": [
+    {
+      "path": "human_blind_coding/CODING_GUIDE_ZH.md",
+      "sha256": "466fdbcaab0c5dba1bbe602f4909c86bcfa0e00b324160e86890fd01db33d6d0",
+      "bytes": 5552
+    },
+    {
+      "path": "human_blind_coding/README_ZH.md",
+      "sha256": "30d2bae2564eb8fa07c1418012b519ad2f9006e5f393764c41542d2daf4178ba",
+      "bytes": 2441
+    },
+    {
+      "path": "human_blind_coding/blind_sample_manifest.csv",
+      "sha256": "5f1b4a04f6bd72675cf3d6d55c8540d06b925bd90967079bcfa41eec5773247e",
+      "bytes": 3007
+    },
+    {
+      "path": "human_blind_coding/coder_A_blank_template.csv",
+      "sha256": "659726db5c578a11d22e0ea4110f86b4670a0d7d0a8439bb8668eb9b7922dd51",
+      "bytes": 23402
+    },
+    {
+      "path": "human_blind_coding/coder_B_blank_template.csv",
+      "sha256": "659726db5c578a11d22e0ea4110f86b4670a0d7d0a8439bb8668eb9b7922dd51",
+      "bytes": 23402
+    }
+  ]
+}

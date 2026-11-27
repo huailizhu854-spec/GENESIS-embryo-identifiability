@@ -1,0 +1,511 @@
+{
+  "paper_id": "10.1038/s41467-022-34294-6",
+  "metadata": {
+    "pmcid": "PMC9643329",
+    "doi": "10.1038/s41467-022-34294-6",
+    "title": "The first mitotic division of human embryos is highly error prone",
+    "journal": "Nature Communications",
+    "year": 2022,
+    "species": "human",
+    "frozen_sampling_species": "human",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": true,
+    "primary_claim_direction": "mixed",
+    "primary_claim_verbatim": "There was no difference in miscarriage between mononucleated or nuclear variant embryos (8.8 vs. 3.5% respectively, P = 0.64)",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[1]",
+      "verbatim_anchor": "There was no difference in miscarriage between mononucleated or nuclear variant embryos (8.8 vs. 3.5% respectively, P = 0.64)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[1]"
+      }
+    },
+    "claim_direction_note": "Primary biological claim combines high error prevalence in first mitosis with compatibility of 2-cell nuclear variants with clinical live birth (no miscarriage difference: 8.8% vs 3.5%, P = 0.64).",
+    "species_verification": {
+      "status": "target_species_confirmed",
+      "actual_species": "human",
+      "cohort_scope": "Human research embryos and clinical EmbryoScope single embryo transfers (80 heartbeat-positive and 76 heartbeat-negative transfers).",
+      "source_location": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml :: /article[1]/body[1]/sec[4]/sec[5]/p[1]",
+      "verbatim_anchor": "80 singly transferred embryos which gave rise to clinical pregnancy, 76 singly transferred embryos which did not give rise to clinical pregnancy",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[5]/p[1]"
+      }
+    },
+    "source_files": [
+      {
+        "path": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml",
+        "role": "frozen_article_fulltext_jats",
+        "sha256": "d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1",
+        "original_filename": "PMC9643329.1.xml",
+        "pmc_version": 1
+      },
+      {
+        "path": "downloads_full/objects/2f4d9fc82da94a5b37b950d30f6f748bded67f80b1377f552f525a184cc6f827.xlsx",
+        "role": "source_data_workbook_xlsx",
+        "sha256": "2f4d9fc82da94a5b37b950d30f6f748bded67f80b1377f552f525a184cc6f827",
+        "original_filename": "41467_2022_34294_MOESM17_ESM.xlsx",
+        "pmc_version": 1
+      }
+    ],
+    "coding_provenance": {
+      "method": "AI-assisted full-text and workbook coding followed by deterministic offline source replay",
+      "independent_human_review_completed": false,
+      "frozen_rules_changed": false
+    }
+  },
+  "checklist_audit": [
+    {
+      "item_id": 1,
+      "item_name": "source_and_version",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/2f4d9fc82da94a5b37b950d30f6f748bded67f80b1377f552f525a184cc6f827.xlsx :: Figure 6E!A3:D8",
+      "verbatim_anchor": "Outcome embryo number Nuclear variant present? Live birth 1 cell 1 NO Twin Live Birth 2 cell 1 NO",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/2f4d9fc82da94a5b37b950d30f6f748bded67f80b1377f552f525a184cc6f827.xlsx",
+        "format": "xlsx",
+        "sheet": "Figure 6E",
+        "cell_range": "A3:D8"
+      },
+      "deficiency_note": "DOI/PMCID, Source Data workbook MOESM17_ESM.xlsx, and OMERO accession note are provided, without file hashes or extraction rules."
+    },
+    {
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage",
+      "status": "reported",
+      "source_location": "downloads_full/objects/2f4d9fc82da94a5b37b950d30f6f748bded67f80b1377f552f525a184cc6f827.xlsx :: Figure 6E!A3:D8",
+      "verbatim_anchor": "Outcome embryo number Nuclear variant present? Live birth 1 cell 1 NO Twin Live Birth 2 cell 1 NO",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/2f4d9fc82da94a5b37b950d30f6f748bded67f80b1377f552f525a184cc6f827.xlsx",
+        "format": "xlsx",
+        "sheet": "Figure 6E",
+        "cell_range": "A3:D8"
+      },
+      "deficiency_note": "Singly transferred clinical embryos (1..80) link 2-cell blastomere nuclear measurements across Figure 6B, Figure 6C+6D, and Figure 6E pregnancy outcomes."
+    },
+    {
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow",
+      "status": "reported",
+      "source_location": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml :: /article[1]/body[1]/sec[4]/sec[5]/p[1]",
+      "verbatim_anchor": "80 singly transferred embryos which gave rise to clinical pregnancy, 76 singly transferred embryos which did not give rise to clinical pregnancy",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[5]/p[1]"
+      },
+      "deficiency_note": "Methods specify 80 clinical-pregnancy SET embryos, 76 non-pregnant SET embryos, and 148 non-transferred/non-cryopreserved sibling embryos (80 normal + 68 abnormal first cytokinesis)."
+    },
+    {
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[1]",
+      "verbatim_anchor": "cohort of clinical embryos where nuclei were visible in both blastomeres (n = 72), finding that five pregnancies resulted in miscarriage",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[1]"
+      },
+      "deficiency_note": "Mononucleated versus nuclear variant and <10 um micronucleus rules are described, but Embryo 19 has blank nuclei in Figure 6B while coded 'NO' in Figure 6E."
+    },
+    {
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window",
+      "status": "reported",
+      "source_location": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml :: /article[1]/body[1]/sec[4]/sec[5]/p[1]",
+      "verbatim_anchor": "80 singly transferred embryos which gave rise to clinical pregnancy, 76 singly transferred embryos which did not give rise to clinical pregnancy",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[5]/p[1]"
+      },
+      "deficiency_note": "Clinical pregnancy (7-week fetal heartbeat) and subsequent live birth versus miscarriage after 7-week heartbeat are explicitly defined."
+    },
+    {
+      "item_id": 6,
+      "item_name": "two_stage_margins",
+      "status": "not_applicable",
+      "source_location": "downloads_full/objects/2f4d9fc82da94a5b37b950d30f6f748bded67f80b1377f552f525a184cc6f827.xlsx :: Figure 6B!J4:K7",
+      "verbatim_anchor": "2-cell stage N Mononucleated blastomere 110 Variant blastomere 35 Total 145",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/2f4d9fc82da94a5b37b950d30f6f748bded67f80b1377f552f525a184cc6f827.xlsx",
+        "format": "xlsx",
+        "sheet": "Figure 6B",
+        "cell_range": "J4:K7"
+      },
+      "deficiency_note": "Clinical transfer analyses follow individual singly transferred embryos rather than unpaired two-stage cohort margins."
+    },
+    {
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes",
+      "status": "not_applicable",
+      "source_location": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml :: /article[1]/body[1]/sec[4]/sec[5]/p[1]",
+      "verbatim_anchor": "80 singly transferred embryos which gave rise to clinical pregnancy, 76 singly transferred embryos which did not give rise to clinical pregnancy",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[5]/p[1]"
+      },
+      "deficiency_note": "All clinical transfers are single embryo transfers with known 7-week heartbeat status; there are no unlinked multi-embryo transfer failures."
+    },
+    {
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals",
+      "status": "reported",
+      "source_location": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml :: /article[1]/body[1]/sec[4]/sec[5]/p[1]",
+      "verbatim_anchor": "80 singly transferred embryos which gave rise to clinical pregnancy, 76 singly transferred embryos which did not give rise to clinical pregnancy",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[5]/p[1]"
+      },
+      "deficiency_note": "Outcome-positive (S = 80) and outcome-negative (F = 76) SET cohort totals are directly reported in Methods and Figure 4B."
+    },
+    {
+      "item_id": 9,
+      "item_name": "batch_and_clustering",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml :: /article[1]/body[1]/sec[4]/sec[5]/p[1]",
+      "verbatim_anchor": "80 singly transferred embryos which gave rise to clinical pregnancy, 76 singly transferred embryos which did not give rise to clinical pregnancy",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[5]/p[1]"
+      },
+      "deficiency_note": "The 80 pregnant transfers correspond to 80 patients, whereas patient overlap among the 76 non-pregnant SETs and clinic imaging periods are not tabulated."
+    },
+    {
+      "item_id": 10,
+      "item_name": "source_reconciliation",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/2f4d9fc82da94a5b37b950d30f6f748bded67f80b1377f552f525a184cc6f827.xlsx :: Figure 6E!A22:D22",
+      "verbatim_anchor": "Live birth 19 cell 1 NO",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/2f4d9fc82da94a5b37b950d30f6f748bded67f80b1377f552f525a184cc6f827.xlsx",
+        "format": "xlsx",
+        "sheet": "Figure 6E",
+        "cell_range": "A22:D22"
+      },
+      "deficiency_note": "Figure 6E contains 73 non-'N/A' rows (28 YES + 45 NO, with Embryo 19 coded 'NO' despite blank blastomere nuclei in Figure 6B), whereas Results text states n = 72 visible in both blastomeres."
+    },
+    {
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml :: /article[1]/body[1]/sec[4]/sec[5]/p[1]",
+      "verbatim_anchor": "Nuclear phenotype was further assessed in blastomeres of 80 embryos as they progressed",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[5]/p[1]"
+      },
+      "deficiency_note": "2-cell nuclear phenotype was assessed only in the 80 heartbeat-positive embryos (Figure 6) and left completely unassessed in the 76 heartbeat-negative SET embryos."
+    },
+    {
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification",
+      "status": "unreported",
+      "source_location": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[1]",
+      "verbatim_anchor": "Further example movies are provided on OMERO, see methods for details.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[1]"
+      },
+      "deficiency_note": "Workbook source rows are shared, without partial-identification D2 bounds or embryo-level summary count cells in Figure 6E."
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": false,
+      "reason": "Clinical EmbryoScope transfer cohort tracks individual singly transferred embryos rather than unpaired two-stage developmental margins.",
+      "execution_status": "not_applicable",
+      "unit": "singly_transferred_embryo",
+      "strata": [],
+      "source_location": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml :: /article[1]/body[1]/sec[4]/sec[5]/p[1]",
+      "verbatim_anchor": "80 singly transferred embryos which gave rise to clinical pregnancy, 76 singly transferred embryos which did not give rise to clinical pregnancy",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[5]/p[1]"
+      }
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "reason": "Single embryo transfers preserve 1-to-1 embryo-to-pregnancy linkage without unlinked failure pools.",
+      "execution_status": "not_applicable",
+      "unit": "singly_transferred_embryo",
+      "endpoint": "7-week fetal heartbeat",
+      "H_unlinked_known_failures": null,
+      "groups": [],
+      "source_location": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml :: /article[1]/body[1]/sec[4]/sec[5]/p[1]",
+      "verbatim_anchor": "80 singly transferred embryos which gave rise to clinical pregnancy, 76 singly transferred embryos which did not give rise to clinical pregnancy",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[5]/p[1]"
+      }
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "reason": "Cross-sheet and text-to-workbook reconciliation is performed on MOESM17_ESM.xlsx, identifying an Embryo 19 coding discrepancy between Figure 6B/6C+6D and Figure 6E (73 non-N/A rows vs text n = 72), whereas clinic/period batch identifiers are absent.",
+      "execution_status": "applicable_missing_inputs",
+      "unit": "singly_transferred_embryo",
+      "batch_variable": null,
+      "batches_and_strata": [],
+      "source_discrepancies": [
+        {
+          "discrepancy_type": "source_vs_text",
+          "metric": "Number of heartbeat-positive embryos with scored 2-cell nuclear phenotype (Figure 6E non-N/A rows vs Results text n = 72 and Figure 6B Embryo 19 blank nuclei)",
+          "unit": "singly_transferred_embryo",
+          "table_value": 73,
+          "text_value": 72,
+          "locations": "MOESM17_ESM.xlsx :: Figure 6E!A4:D83 & Figure 6B!B40:F41 vs JATS Results sec[2]/sec[5]/p[1]",
+          "status": "unresolved_pending_adjudication",
+          "note": "In Figure 6B (B40:F41) and Figure 6C+6D (A40:E41), Embryo 19 has blank nuclear diameters in both blastomeres like the 7 N/A embryos, yet Figure 6E (D22) codes Embryo 19 as 'NO', yielding 28 YES + 45 NO = 73 scored rows (4/45 = 8.89% miscarriage) vs text n = 72.",
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[1]",
+            "verbatim_anchor": "cohort of clinical embryos where nuclei were visible in both blastomeres (n = 72), finding that five pregnancies resulted in miscarriage",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[1]"
+            }
+          },
+          "evidence_sides": [
+            {
+              "source_location": "downloads_full/objects/2f4d9fc82da94a5b37b950d30f6f748bded67f80b1377f552f525a184cc6f827.xlsx :: Figure 6E!A22:D22",
+              "verbatim_anchor": "Live birth 19 cell 1 NO",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/2f4d9fc82da94a5b37b950d30f6f748bded67f80b1377f552f525a184cc6f827.xlsx",
+                "format": "xlsx",
+                "sheet": "Figure 6E",
+                "cell_range": "A22:D22"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/2f4d9fc82da94a5b37b950d30f6f748bded67f80b1377f552f525a184cc6f827.xlsx :: Figure 6B!B40:C41",
+              "verbatim_anchor": "19 cell 1 19 cell 2",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/2f4d9fc82da94a5b37b950d30f6f748bded67f80b1377f552f525a184cc6f827.xlsx",
+                "format": "xlsx",
+                "sheet": "Figure 6B",
+                "cell_range": "B40:C41"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[1]",
+              "verbatim_anchor": "cohort of clinical embryos where nuclei were visible in both blastomeres (n = 72), finding that five pregnancies resulted in miscarriage",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[1]"
+              }
+            }
+          ],
+          "source_location": "downloads_full/objects/2f4d9fc82da94a5b37b950d30f6f748bded67f80b1377f552f525a184cc6f827.xlsx :: Figure 6E!A22:D22",
+          "verbatim_anchor": "Live birth 19 cell 1 NO",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/2f4d9fc82da94a5b37b950d30f6f748bded67f80b1377f552f525a184cc6f827.xlsx",
+            "format": "xlsx",
+            "sheet": "Figure 6E",
+            "cell_range": "A22:D22"
+          }
+        }
+      ],
+      "submode_status": {
+        "source_reconciliation": "performed_with_discrepancies",
+        "batch_decomposition": "applicable_missing_inputs"
+      },
+      "missing_inputs": [
+        "Imaging period or patient-batch stratification variables across the 80 heartbeat-positive and 76 heartbeat-negative single embryo transfers."
+      ],
+      "source_location": "downloads_full/objects/2f4d9fc82da94a5b37b950d30f6f748bded67f80b1377f552f525a184cc6f827.xlsx :: Figure 6E!A3:D8",
+      "verbatim_anchor": "Outcome embryo number Nuclear variant present? Live birth 1 cell 1 NO Twin Live Birth 2 cell 1 NO",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/2f4d9fc82da94a5b37b950d30f6f748bded67f80b1377f552f525a184cc6f827.xlsx",
+        "format": "xlsx",
+        "sheet": "Figure 6E",
+        "cell_range": "A3:D8"
+      }
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "reason": "Canonical D2 missing-phenotype study: S_pos = 80 and F_neg = 76 are directly printed in Methods, while 2-cell nuclear phenotypes were left completely unmeasured in the 76 heartbeat-negative transfers. Under frozen audit_schema.json v2.0.0, count_evidence restricts direct count extraction to single-cell integers or literal regexes; because Figure 6E!D4:D83 stores 80 categorical strings ('YES'/'NO'/'N/A') without a pre-summed COUNTIF integer cell, a_known_pheno_pos_in_S and u_unknown_in_S remain null under strict single-cell schema extraction while embryo_piaudit deterministically tallies all three rules directly from MOESM17_ESM.xlsx (28/45/7 -> -73.08 to +62.81 pp; 28/44/8 -> -73.08 to +63.33 pp; 9/63/8 -> -89.41 to +54.68 pp).",
+      "execution_status": "applicable_missing_inputs",
+      "unit": "singly_transferred_embryo",
+      "submode": "D2_missing_phenotype",
+      "D1_arms": [],
+      "D2_counts": {
+        "S_pos": 80,
+        "F_neg": 76,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null,
+        "row_level_workbook_tally": {
+          "published_broad_variant_Figure_6E": {
+            "a_pos": 28,
+            "b_neg": 45,
+            "u_unknown": 7,
+            "bounds_pp": [
+              -73.08,
+              62.81
+            ]
+          },
+          "both_cells_measured_Figure_6B": {
+            "a_pos": 28,
+            "b_neg": 44,
+            "u_unknown": 8,
+            "bounds_pp": [
+              -73.08,
+              63.33
+            ]
+          },
+          "any_nucleus_lt_10um_Figure_6CD": {
+            "a_pos": 9,
+            "b_neg": 63,
+            "u_unknown": 8,
+            "bounds_pp": [
+              -89.41,
+              54.68
+            ]
+          },
+          "schema_contract_note": "Exact row tallies computed from MOESM17_ESM.xlsx by embryo_piaudit.historical_recalc.recalculate_currie_d2(); omitted from count_evidence because v2.0.0 allows only cell_integer and literal_regex."
+        },
+        "source_location": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml :: /article[1]/body[1]/sec[4]/sec[5]/p[1]",
+        "verbatim_anchor": "80 singly transferred embryos which gave rise to clinical pregnancy, 76 singly transferred embryos which did not give rise to clinical pregnancy",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[4]/sec[5]/p[1]"
+        }
+      },
+      "primary_claim_direction": "mixed",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "Original methodology D2 example with mixed/null clinical miscarriage claim and unselected 2-cell nuclear phenotype missingness in F_neg = 76."
+      },
+      "missing_inputs": [
+        "2-cell nuclear phenotype scoring for the 76 heartbeat-negative single embryo transfers (unassessed in Figure 6)",
+        "Single-cell summary integer counts for YES/NO/N/A rows in MOESM17_ESM.xlsx Figure 6E!D4:D83 under strict cell_integer count_evidence rules"
+      ],
+      "source_location": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml :: /article[1]/body[1]/sec[4]/sec[5]/p[1]",
+      "verbatim_anchor": "Nuclear phenotype was further assessed in blastomeres of 80 embryos as they progressed",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[5]/p[1]"
+      }
+    }
+  },
+  "human_verification_flags": [
+    "Embryo 19 has blank nuclear diameters in both blastomeres in MOESM17_ESM.xlsx ('Figure 6B'!B40:F41 and ' Figure 6C + 6D'!A40:E41) but is coded 'NO' in 'Figure 6E'!D22, producing 73 scored rows vs Results text n = 72.",
+    "Original methodology D2 example (in_original_methodology_paper = true): keep excluded from external-only prevalence denominators; row-level workbook D2 bounds are computed directly by embryo_piaudit."
+  ],
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "not_applicable_single_embryo_transfer",
+      "note": "All 80 heartbeat-positive and 76 heartbeat-negative clinical transfers are single embryo transfers.",
+      "source_location": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml :: /article[1]/body[1]/sec[4]/sec[5]/p[1]",
+      "verbatim_anchor": "80 singly transferred embryos which gave rise to clinical pregnancy, 76 singly transferred embryos which did not give rise to clinical pregnancy",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[5]/p[1]"
+      },
+      "unit": "singly_transferred_embryo"
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "none_reported_in_selected_transfers",
+      "note": "All 80 heartbeat-positive transfers have live birth (75) or post-heartbeat miscarriage (5) recorded in Figure 6E!A4:A83.",
+      "source_location": "downloads_full/objects/2f4d9fc82da94a5b37b950d30f6f748bded67f80b1377f552f525a184cc6f827.xlsx :: Figure 6E!A3:D8",
+      "verbatim_anchor": "Outcome embryo number Nuclear variant present? Live birth 1 cell 1 NO Twin Live Birth 2 cell 1 NO",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/2f4d9fc82da94a5b37b950d30f6f748bded67f80b1377f552f525a184cc6f827.xlsx",
+        "format": "xlsx",
+        "sheet": "Figure 6E",
+        "cell_range": "A3:D8"
+      },
+      "unit": "singly_transferred_embryo",
+      "endpoint": "live birth vs miscarriage after 7-week heartbeat"
+    },
+    "not_transferred": {
+      "count": 148,
+      "status": "directly_reported_integer",
+      "note": "Methods report 148 sibling embryos from the 80 pregnant SET patients that were not transferred or cryopreserved due to abnormal morphology (80 normal + 68 abnormal first cytokinesis).",
+      "source_location": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml :: /article[1]/body[1]/sec[4]/sec[5]/p[1]",
+      "verbatim_anchor": "80 singly transferred embryos which gave rise to clinical pregnancy, 76 singly transferred embryos which did not give rise to clinical pregnancy",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[5]/p[1]"
+      },
+      "unit": "embryo"
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "outside_selected_transfer_cohort",
+      "note": "Clinical transfers in Figure 4B and Figure 6 all reached blastocyst transfer; arrested sibling embryos fall within the 148 non-transferred research cohort.",
+      "source_location": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml :: /article[1]/body[1]/sec[4]/sec[5]/p[1]",
+      "verbatim_anchor": "80 singly transferred embryos which gave rise to clinical pregnancy, 76 singly transferred embryos which did not give rise to clinical pregnancy",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[5]/p[1]"
+      },
+      "unit": "embryo"
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "unmeasured_in_all_76_negative_transfers_and_row_coded_in_S",
+      "note": "2-cell nuclear phenotype was not scored in the 76 heartbeat-negative transfers, and 7 (or 8 including Embryo 19) of 80 heartbeat-positive transfers lacked visible nuclei in both blastomeres.",
+      "source_location": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml :: /article[1]/body[1]/sec[4]/sec[5]/p[1]",
+      "verbatim_anchor": "Nuclear phenotype was further assessed in blastomeres of 80 embryos as they progressed",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[5]/p[1]"
+      },
+      "unit": "singly_transferred_embryo"
+    }
+  },
+  "count_evidence": [
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D2_counts/S_pos",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[4]/sec[5]/p[1]",
+      "pattern": "(\\d+)\\s+singly transferred embryos which gave rise to clinical pregnancy",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D2_counts/F_neg",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[4]/sec[5]/p[1]",
+      "pattern": "(\\d+)\\s+singly transferred embryos which did not give rise to clinical pregnancy",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/missingness_states/not_transferred/count",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/d1b494781ba1dc22c106c3d654003a72c7eeeef994653a89bc724a632d55f4f1.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[4]/sec[5]/p[1]",
+      "pattern": "and\\s+(\\d+)\\s+embryos\\s+\\(from the 80 patients",
+      "group": 1,
+      "derived_from_pct": false
+    }
+  ]
+}

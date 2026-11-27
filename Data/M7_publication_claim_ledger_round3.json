@@ -1,0 +1,80 @@
+[
+  {
+    "claim_id": "evidence_availability_candidates",
+    "value": 53,
+    "source": "reports/corpus_summary_round3.json#/corpus/candidate_n",
+    "interpretation": "Evidence-availability candidates; all have formal audit records in Round 3."
+  },
+  {
+    "claim_id": "formal_audits_completed",
+    "value": 53,
+    "source": "reports/corpus_summary_round3.json#/corpus/formal_completed_n",
+    "interpretation": "Unique completed audit JSONs."
+  },
+  {
+    "claim_id": "attachment_candidates_pending",
+    "value": 0,
+    "source": "reports/corpus_summary_round3.json#/corpus/pending_n",
+    "interpretation": "No pending audit in the frozen candidate pool."
+  },
+  {
+    "claim_id": "external_completed_audits",
+    "value": 51,
+    "source": "reports/corpus_summary_round3.json#/corpus/external_completed_n",
+    "interpretation": "Exclude both methodology-overlap examples."
+  },
+  {
+    "claim_id": "checklist_status_records",
+    "value": 636,
+    "source": "reports/corpus_summary_round3.json#/checklist/item_status_rows",
+    "interpretation": "Twelve items per completed audit."
+  },
+  {
+    "claim_id": "source_linked_integer_mappings",
+    "value": 1941,
+    "source": "reports/corpus_summary_round3.json#/source_linked_integer_evidence/mapping_count",
+    "interpretation": "Mappings, not independent observations."
+  },
+  {
+    "claim_id": "source_reconciliation_available_or_performed",
+    "value": 48,
+    "source": "reports/corpus_summary_round3.json#/operators/C_source_comparable_available_or_performed_n",
+    "interpretation": "Limited definition-only reviews excluded; distinct from batch decomposition."
+  },
+  {
+    "claim_id": "executed_batch_decomposition",
+    "value": 2,
+    "source": "reports/corpus_summary_round3.json#/operators/C_batch_executed_n",
+    "interpretation": "Numerical result present in recomputed solver output."
+  },
+  {
+    "claim_id": "confirmed_complete_table_batch_decomposition",
+    "value": 1,
+    "source": "reports/corpus_summary_round3.json#/operators/C_batch_confirmed_complete_table_n",
+    "interpretation": "Executed decomposition with a confirmed complete printed input table; not a claim of human adjudication."
+  },
+  {
+    "claim_id": "conditional_batch_decomposition_quality_hold",
+    "value": 1,
+    "source": "reports/corpus_summary_round3.json#/operators/C_batch_conditional_quality_hold_n",
+    "interpretation": "Numerical descriptive decomposition retained with unresolved training-split reporting; excluded from confirmed-input interpretation."
+  },
+  {
+    "claim_id": "executed_D1_benchmarks",
+    "value": 27,
+    "source": "reports/corpus_summary_round3.json#/operators/D1_executed_benchmark_n",
+    "interpretation": "Includes nonpositive descriptive contrasts; does not imply positive-claim collapse."
+  },
+  {
+    "claim_id": "eligible_positive_claim_D1",
+    "value": 2,
+    "source": "reports/corpus_summary_round3.json#/operators/D1_eligible_positive_primary_claim_n",
+    "interpretation": "Confirmed-in-summary aligned positive claims; a protocol-eligible conditional comparison is held pending denominator adjudication."
+  },
+  {
+    "claim_id": "unresolved_registered_records",
+    "value": 33,
+    "source": "reports/corpus_summary_round3.json#/unresolved_records/registered_record_n",
+    "interpretation": "No confirmed-error prevalence follows from this count."
+  }
+]

@@ -1,0 +1,691 @@
+{
+  "paper_id": "10.1038/s41467-025-67714-4",
+  "metadata": {
+    "pmcid": "PMC12848059",
+    "doi": "10.1038/s41467-025-67714-4",
+    "title": "Zishen Yutai Pill increased live births in advanced maternal age women: a randomized clinical trial",
+    "journal": "Nature Communications",
+    "year": 2025,
+    "publication_year_basis": "Electronic publication year in the frozen JATS front matter; issue/collection year may differ.",
+    "species": "human",
+    "primary_claim_direction": "positive",
+    "primary_claim_verbatim": "This study showed that Zishen Yutai Pill increased live birth rates in women aged 35–42 undergoing IVF.",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/front[1]/article-meta[1]/abstract[2]/p[1]",
+      "verbatim_anchor": "This study showed that Zishen Yutai Pill increased live birth rates in women aged 35–42 undergoing IVF.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/front[1]/article-meta[1]/abstract[2]/p[1]"
+      }
+    },
+    "claim_direction_note": "作者声称 ZYP 提高活产；准入采用 PP 表直接整数，主 ITT 表分母脚注和缺失结局计为无事件的规则单独保留。不能称已获得完整真实失败基准。",
+    "source_files": [
+      {
+        "path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+        "role": "frozen_article_fulltext_jats",
+        "sha256": "ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d"
+      }
+    ],
+    "in_original_methodology_paper": false,
+    "evidence_channel": "body_jats_table_wrap",
+    "frozen_sampling_species": "human",
+    "journal_tier": "Tier 1",
+    "frozen_failure_category": "no_verified_numeric_supplement",
+    "frozen_failure_detail": "no_discoverable_numeric_attachment",
+    "species_verification": {
+      "status": "target_species_confirmed",
+      "actual_species": "human",
+      "cohort_scope": "人类高龄女性 IVF 随机试验；PP 单位是参与者，胎数和移植胚胎数另列。",
+      "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[5]/sec[2]/p[2]",
+      "verbatim_anchor": "The trial included infertile women planning to undergo IVF/ICSI-ET, aged 35–42 years, with a body mass index (BMI) below 28",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[5]/sec[2]/p[2]"
+      }
+    },
+    "selection_reason": "按 Step2 已确认的 PP Table 4 活产见证保留直接 n/y，不采用有排除脚注疑义的 ITT 列头重建分母。D1 因 PP 中未知结局成员未明确而暂停执行。",
+    "audit_scope_note": "Checklist coding covers the frozen article text and body-table reporting. Operator inputs cover the explicitly selected same-cohort benchmark only; other endpoints and subgroups are not claimed to have been exhaustively extracted. No original images were reannotated.",
+    "original_failure_preserved": true,
+    "recovery_origin": "attachment_gate",
+    "coding_provenance": {
+      "method": "AI-assisted full-text coding followed by deterministic source replay",
+      "independent_human_review_completed": false,
+      "frozen_rules_changed": false
+    },
+    "body_table_admission": {
+      "unit": "participant",
+      "endpoint": "live birth after 28 weeks in a fresh embryo-transfer cycle",
+      "cohort": "As-reported per-protocol ZYP participants",
+      "n_total": 376,
+      "y_success": 154,
+      "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table[1]/tbody[1]/tr[2]/td[2] ; denominator /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table[1]/thead[1]/tr[1]/th[2]",
+      "verbatim_anchor": "154 (41.0)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table[1]/tbody[1]/tr[2]/td[2]"
+      },
+      "additional_evidence": [
+        {
+          "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table[1]/thead[1]/tr[1]/th[2]",
+          "verbatim_anchor": "ZYP group (n = 376)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table[1]/thead[1]/tr[1]/th[2]"
+          }
+        },
+        {
+          "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/caption[1]",
+          "verbatim_anchor": "Treatment outcomes in per protocol analyses",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/caption[1]"
+          }
+        }
+      ],
+      "four_conditions": {
+        "target_endpoint": true,
+        "analysis_unit": true,
+        "same_cohort_integer_numerator": true,
+        "direct_integer_denominator": true
+      },
+      "numerator_evidence": {
+        "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table[1]/tbody[1]/tr[2]/td[2]",
+        "verbatim_anchor": "154 (41.0)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table[1]/tbody[1]/tr[2]/td[2]"
+        },
+        "pattern": "^(\\d+)",
+        "group": 1
+      },
+      "denominator_evidence": {
+        "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table[1]/thead[1]/tr[1]/th[2]",
+        "verbatim_anchor": "ZYP group (n = 376)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table[1]/thead[1]/tr[1]/th[2]"
+        },
+        "pattern": "n\\s*=\\s*(\\d+)",
+        "group": 1
+      },
+      "note": "As-reported PP analytic numerator/denominator only. The article imputes missing clinical endpoints as non-events in all analyses; PP membership of post-transfer losses is not explicit. Table admission therefore does not establish the complete known-failure benchmark required by Operator D1."
+    },
+    "trial_unknown_outcome_zyp": {
+      "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "3 participants in the ZYP group, 3 participants in the placebo group",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]"
+      },
+      "unit": "participant",
+      "scope": "Trial post-transfer loss to follow-up, not asserted to be PP membership.",
+      "count": 3
+    },
+    "trial_unknown_outcome_placebo": {
+      "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "3 participants in the ZYP group, 3 participants in the placebo group",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]"
+      },
+      "unit": "participant",
+      "scope": "Trial post-transfer loss to follow-up, not asserted to be PP membership.",
+      "count": 3
+    }
+  },
+  "checklist_audit": [
+    {
+      "item_id": 1,
+      "item_name": "source_and_version",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/back[1]/sec[1]",
+      "verbatim_anchor": "Supplementary informationThe online version contains supplementary material available at 10.1038/s41467-025-67714-4.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/back[1]/sec[1]"
+      },
+      "deficiency_note": "论文与补充材料链接、临床注册标识公开；本次冻结 JATS 有独立哈希，未将未审阅补充材料记为已核验。"
+    },
+    {
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "Recruitment was conducted from March 4, 2019 to October 14, 2023. Follow-up was completed in September 14, 2024. We screened",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]"
+      },
+      "deficiency_note": "区分参与者、胚胎和妊娠；PP 中失访者成员关系未明确，不能把分析分母等同于全已知结局分母。"
+    },
+    {
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "Recruitment was conducted from March 4, 2019 to October 14, 2023. Follow-up was completed in September 14, 2024. We screened",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]"
+      },
+      "deficiency_note": "招募、未移植/退出及移植后失访有报告；联合原因类别不拆成未给出的单一未移植数。"
+    },
+    {
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule",
+      "status": "reported",
+      "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[5]/sec[3]/p[1]",
+      "verbatim_anchor": "Randomization was performed prior to the start of the ovarian stimulation cycle (see Supplementary Note 1). Participants were randomly assigned",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[5]/sec[3]/p[1]"
+      },
+      "deficiency_note": "中心化随机化和按年龄分层明确；ZYP/Placebo 处理身份不因原始率大小而交换。"
+    },
+    {
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window",
+      "status": "reported",
+      "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[5]/sec[5]/p[1]",
+      "verbatim_anchor": "Following our previous report, live birth rate was the primary outcome20. Live birth was defined as the delivery of any",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[5]/sec[5]/p[1]"
+      },
+      "deficiency_note": "活产和孕周定义明确；参与者活产事件数与新生儿人数分别处理。"
+    },
+    {
+      "item_id": 6,
+      "item_name": "two_stage_margins",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[2]",
+      "verbatim_anchor": "Table 2Outcomes of ovarian stimulation and characteristics of embryo transferCharacteristicsZYP group (n = 734)Placebo group (n = 733)Protocol Long protocol518",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[2]"
+      },
+      "deficiency_note": "胚胎阶段多为患者内中位数，并非共同胚胎队列总边缘；临床结局则为已知嵌套路径。"
+    },
+    {
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[5]/sec[6]/p[2]",
+      "verbatim_anchor": "missing value in the biochemical pregnancy, clinical pregnancy and live birth in all analyses were taken as not having an event.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[5]/sec[6]/p[2]"
+      },
+      "deficiency_note": "明确把未知结局作无事件的分析策略，但未恢复未知者的真实结果；不能据此构造已知失联失败池。"
+    },
+    {
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]",
+      "verbatim_anchor": "Table 4Treatment outcomes in per protocol analysesOutcomeZYP group (n = 376)Placebo group (n = 374)Relative Ratio (95% CI)Absolute Difference between",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]"
+      },
+      "deficiency_note": "PP 组总数及活产整数直接报告；失访者在 PP 的归属和失联候选容量未给。"
+    },
+    {
+      "item_id": 9,
+      "item_name": "batch_and_clustering",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[5]/sec[1]/p[1]",
+      "verbatim_anchor": "This multicenter, prospective, double-blind, placebo-controlled, randomized clinical trial (RCT) was done at 12 tertiary-level hospitals in China. The trial protocol",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[5]/sec[1]/p[1]"
+      },
+      "deficiency_note": "多中心设计与年龄分层明确，正文未给中心×年龄×处理的全部整数终点表。"
+    },
+    {
+      "item_id": 10,
+      "item_name": "source_reconciliation",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table-wrap-foot[1]",
+      "verbatim_anchor": "Note: As shown in Fig. 1, six pregnancies occurred after randomization but before embryo transfer (ET) in each arm (n",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table-wrap-foot[1]"
+      },
+      "deficiency_note": "保留 ITT 表脚注与列头分母的定义疑义，未用排除数相减或百分比逆推生成校正分母。"
+    },
+    {
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[5]/sec[5]/p[3]",
+      "verbatim_anchor": "A high-quality embryo was defined according to the day of embryo transfer, following the Istanbul consensus and Gardner criteria, Day",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[5]/sec[5]/p[3]"
+      },
+      "deficiency_note": "高质量胚胎规则明确，但没有结局组内缺测形态表型完整整数表。"
+    },
+    {
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification",
+      "status": "unreported",
+      "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[5]/sec[6]/p[3]",
+      "verbatim_anchor": "Categorical variables were summarized with frequencies, percentages, relative ratio (RR) and absolute difference of proportion with 95% confidence interval (CI).",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[5]/sec[6]/p[3]"
+      },
+      "deficiency_note": "公开常规估计和缺失处理策略，未提供本框架识别可行域、联合分配或代码入口。"
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": false,
+      "reason": "胚胎发育数量为参与者中位数而不是同队列胚胎整数边缘；妊娠和活产已知嵌套，不能以无结构的 A 替代。",
+      "execution_status": "not_applicable",
+      "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[2]",
+      "verbatim_anchor": "Table 2Outcomes of ovarian stimulation and characteristics of embryo transferCharacteristicsZYP group (n = 734)Placebo group (n = 733)Protocol Long protocol518",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[2]"
+      },
+      "unit": "participant",
+      "strata": []
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "reason": "失访者处理标签仍已知，但结局未知；这是 unknown_outcome，不符合 B 的已知失败且组归属缺失。",
+      "execution_status": "not_applicable",
+      "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "Recruitment was conducted from March 4, 2019 to October 14, 2023. Follow-up was completed in September 14, 2024. We screened",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]"
+      },
+      "endpoint": "live birth after 28 weeks in a fresh embryo-transfer cycle",
+      "H_unlinked_known_failures": null,
+      "groups": []
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "reason": "保留 ITT 分母的双边原文和 PP 独立队列；缺失结局插补不能静默变成真实失败。",
+      "execution_status": "ready",
+      "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]",
+      "verbatim_anchor": "Table 4Treatment outcomes in per protocol analysesOutcomeZYP group (n = 376)Placebo group (n = 374)Relative Ratio (95% CI)Absolute Difference between",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]"
+      },
+      "batch_variable": "trial centre / age stratum",
+      "batches_and_strata": [],
+      "source_discrepancies": [
+        {
+          "discrepancy_type": "internal_reporting",
+          "metric": "ITT table header/primary-result denominator versus exclusion footnote",
+          "value_a": "Tab3 headers and primary Results retain ZYP n = 734 and placebo n = 733.",
+          "value_b": "Tab3 footnote states six pre-ET pregnancies per arm were excluded from denominators of fresh-cycle live-birth and other pregnancy-related outcomes.",
+          "status": "unresolved_denominator_scope",
+          "note": "Both statements are retained. No corrected denominator is calculated, and the PP table supplies admission instead.",
+          "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]",
+          "verbatim_anchor": "ZYP group (n = 734)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]"
+          },
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table-wrap-foot[1]",
+            "verbatim_anchor": "six pregnancies occurred after randomization but before embryo transfer (ET) in each arm",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table-wrap-foot[1]"
+            }
+          },
+          "locations": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2] ; downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table-wrap-foot[1]"
+        }
+      ],
+      "submode_status": {
+        "source_reconciliation": "internal_reporting_review_performed",
+        "batch_decomposition": "applicable_missing_inputs"
+      },
+      "source_reconciliation_status": "limited_internal_comparison_only",
+      "reconciliation_scope": {
+        "evidence_channel": "body_jats_table_wrap",
+        "scope": "Only the specifically listed JATS table/text/caption comparisons were checked. No external workbook or image transcription was used.",
+        "external_source_workbook_checked": false
+      },
+      "reconciliation_records": [
+        {
+          "metric": "PP table and PP analysis definition",
+          "result": "cohort_definition_retained",
+          "comparison": "The PP group totals and success counts are preserved with the stated exclusion rule; outcome-observation completeness is not asserted.",
+          "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table-wrap-foot[1]",
+          "verbatim_anchor": "Per-protocol (PP) analysis was performed, excluding those who had major protocol deviation(s), canceled cycle or did not complete the pre-set",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table-wrap-foot[1]"
+          },
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[5]/sec[6]/p[4]",
+            "verbatim_anchor": "Per-protocol (PP) analysis was performed, excluding those who had major protocol deviation(s), canceled cycle or did not complete the pre-set",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[5]/sec[6]/p[4]"
+            }
+          }
+        }
+      ],
+      "missing_inputs": [
+        "PP membership of post-transfer unknown outcomes; centre-by-treatment endpoint counts."
+      ]
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "reason": "所选 PP 表提供可作为基准候选的 n/y，但 Methods 将各分析中的未知结局编码为无事件，且未明确失访者在 PP 队列中的归属。母版 D1 要求真实已知失败，不能将 imputed non-events 当作已知失败。",
+      "execution_status": "applicable_missing_inputs",
+      "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]",
+      "verbatim_anchor": "Table 4Treatment outcomes in per protocol analysesOutcomeZYP group (n = 376)Placebo group (n = 374)Relative Ratio (95% CI)Absolute Difference between",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]"
+      },
+      "unit": "participant",
+      "submode": "D1_masking",
+      "D1_arms": [
+        {
+          "unit": "participant",
+          "endpoint": "live birth after 28 weeks in a fresh embryo-transfer cycle",
+          "cohort": "As-reported per-protocol ZYP participants",
+          "n_total": 376,
+          "y_success": 154,
+          "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table[1]/tbody[1]/tr[2]/td[2] ; denominator /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table[1]/thead[1]/tr[1]/th[2]",
+          "verbatim_anchor": "154 (41.0)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table[1]/tbody[1]/tr[2]/td[2]"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table[1]/thead[1]/tr[1]/th[2]",
+              "verbatim_anchor": "ZYP group (n = 376)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table[1]/thead[1]/tr[1]/th[2]"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/caption[1]",
+              "verbatim_anchor": "Treatment outcomes in per protocol analyses",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/caption[1]"
+              }
+            }
+          ],
+          "group_id": "1",
+          "group_label": "ZYP",
+          "group_role": "intervention",
+          "group_role_note": "The group role records the reported comparison; it does not establish a causal estimand.",
+          "derived_from_pct": false
+        },
+        {
+          "unit": "participant",
+          "endpoint": "live birth after 28 weeks in a fresh embryo-transfer cycle",
+          "cohort": "As-reported per-protocol placebo participants",
+          "n_total": 374,
+          "y_success": 126,
+          "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table[1]/tbody[1]/tr[2]/td[3] ; denominator /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table[1]/thead[1]/tr[1]/th[3]",
+          "verbatim_anchor": "126 (33.7)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table[1]/tbody[1]/tr[2]/td[3]"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table[1]/thead[1]/tr[1]/th[3]",
+              "verbatim_anchor": "Placebo group (n = 374)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table[1]/thead[1]/tr[1]/th[3]"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/caption[1]",
+              "verbatim_anchor": "Treatment outcomes in per protocol analyses",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/caption[1]"
+              }
+            }
+          ],
+          "group_id": "0",
+          "group_label": "Placebo",
+          "group_role": "control",
+          "group_role_note": "The group role records the reported comparison; it does not establish a causal estimand.",
+          "derived_from_pct": false
+        }
+      ],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "positive",
+      "benchmark_claim_direction": "positive",
+      "selection_reason": "按 Step2 已确认的 PP Table 4 活产见证保留直接 n/y，不采用有排除脚注疑义的 ITT 列头重建分母。D1 因 PP 中未知结局成员未明确而暂停执行。",
+      "D2_status": "not_applied_to_selected_exposure_contrast",
+      "D2_note": "No outcome-by-phenotype missingness table is asserted for the selected treatment/exposure contrast. Unmeasured phenotypes are not equated with negative outcomes.",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "Positive author claim is present, but known-outcome completeness of the selected PP benchmark is unresolved; a positive-claim-collapse estimate cannot yet be computed."
+      },
+      "missing_inputs": [
+        "Whether the participants with unknown outcomes after transfer were retained in the PP denominators; directly reported known failures or a complete-case PP endpoint crosswalk."
+      ],
+      "complete_benchmark_note": "Not established: reported PP success totals and analytic denominators are retained without treating imputed non-events as known failures. No D1 threshold is computed.",
+      "complete_benchmark_evidence": {
+        "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[5]/sec[6]/p[2]",
+        "verbatim_anchor": "missing value in the biochemical pregnancy, clinical pregnancy and live birth in all analyses were taken as not having an event.",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[5]/sec[6]/p[2]"
+        }
+      },
+      "masking_threshold_recheck": {
+        "kappa_id": null,
+        "value_kind": "audit_computation",
+        "status": "not_computed_in_count_extraction",
+        "note": "No observed count is inferred from a masking computation. A strictly positive full-benchmark contrast and known-outcome benchmark are prerequisites."
+      }
+    }
+  },
+  "human_verification_flags": [
+    "PP 的所有非活产事件是否均为真实已知失败尚未明确；D1 只保留输入候选，不能计算阈值。",
+    "ITT 列头与排除妊娠脚注口径未解；原数双边保留，禁止通过百分比或减法“修正”。",
+    "试验两组各有移植后失访，属于未知结局而非失联身份；PP 内缺失量仍无法判定。"
+  ],
+  "count_evidence": [
+    {
+      "field": "/metadata/body_table_admission/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table[1]/thead[1]/tr[1]/th[2]",
+      "pattern": "n\\s*=\\s*(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/metadata/body_table_admission/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table[1]/tbody[1]/tr[2]/td[2]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table[1]/thead[1]/tr[1]/th[2]",
+      "pattern": "n\\s*=\\s*(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table[1]/tbody[1]/tr[2]/td[2]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table[1]/thead[1]/tr[1]/th[3]",
+      "pattern": "n\\s*=\\s*(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[2]/table[1]/tbody[1]/tr[2]/td[3]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/metadata/trial_unknown_outcome_zyp/count",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]",
+      "pattern": "\\((3) participants in the ZYP group, (3) participants in the placebo group\\)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/metadata/trial_unknown_outcome_placebo/count",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]",
+      "pattern": "\\((3) participants in the ZYP group, (3) participants in the placebo group\\)",
+      "group": 2,
+      "derived_from_pct": false
+    }
+  ],
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "not_separately_enumerated",
+      "note": "失访者治疗分组已知，属于 unknown_outcome，而非 unknown_linkage；身份失联数未单列。",
+      "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "Recruitment was conducted from March 4, 2019 to October 14, 2023. Follow-up was completed in September 14, 2024. We screened",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]"
+      }
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "reported_trial_losses_pp_membership_undetermined",
+      "note": "原文明确移植后两组各有失访；PP 成员关系未报告，故该 PP 审计 count 留 null。全试验分组直接整数另存 metadata，不能冒充 PP 分组数。",
+      "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "Recruitment was conducted from March 4, 2019 to October 14, 2023. Follow-up was completed in September 14, 2024. We screened",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]"
+      },
+      "unit": "participant"
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "combined_with_pretransfer_dropout",
+      "note": "原文合并未移植与移植前退出，不能拆分为纯未移植数。",
+      "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "Recruitment was conducted from March 4, 2019 to October 14, 2023. Follow-up was completed in September 14, 2024. We screened",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]"
+      }
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "not_separately_enumerated",
+      "note": "阶段汇总为中位数，不从差额推导阶段未达者整数。",
+      "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[2]",
+      "verbatim_anchor": "Table 2Outcomes of ovarian stimulation and characteristics of embryo transferCharacteristicsZYP group (n = 734)Placebo group (n = 733)Protocol Long protocol518",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]/table-wrap[2]"
+      }
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "not_separately_enumerated",
+      "note": "胚胎质量规则存在，但结局组内缺测表型整数未单列。",
+      "source_location": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml :: /article[1]/body[1]/sec[5]/sec[5]/p[3]",
+      "verbatim_anchor": "A high-quality embryo was defined according to the day of embryo transfer, following the Istanbul consensus and Gardner criteria, Day",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ff482fe489d270ba5e357ac82f6c6399e4d1331462e915e1cf72ab57d19ec75d.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[5]/sec[5]/p[3]"
+      }
+    }
+  }
+}

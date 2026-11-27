@@ -1,0 +1,608 @@
+{
+  "paper_id": "10.1093/humrep/deaf196",
+  "metadata": {
+    "pmcid": "PMC12835920",
+    "doi": "10.1093/humrep/deaf196",
+    "title": "Investigating metabolic activity during oocyte and early embryo development through label-free metabolic imaging: a systematic approach for timelapse applications",
+    "journal": "Human Reproduction",
+    "year": 2025,
+    "publication_year_basis": "Electronic publication year in the frozen JATS front matter; issue/collection year may differ.",
+    "species": "mouse",
+    "primary_claim_direction": "null",
+    "primary_claim_verbatim": "Live birth safety studies showed no differences for live birth rates between control and illuminated groups (P > 0.05; Fig. 5).",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[3]/sec[5]/p[2]",
+      "verbatim_anchor": "Live birth safety studies showed no differences for live birth rates between control and illuminated groups",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[5]/p[2]"
+      }
+    },
+    "claim_direction_note": "针对报告的发育安全性量化结论编码为 null；不把未达到显著差异改写为已证明等效或绝对无害。代谢信号关联是另一终点。",
+    "source_files": [
+      {
+        "path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+        "role": "frozen_article_fulltext_jats",
+        "sha256": "d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4"
+      }
+    ],
+    "in_original_methodology_paper": false,
+    "evidence_channel": "body_jats_table_wrap",
+    "frozen_sampling_species": "mouse",
+    "journal_tier": "Tier 2",
+    "frozen_failure_category": "no_verified_numeric_supplement",
+    "frozen_failure_detail": "no_discoverable_numeric_attachment",
+    "species_verification": {
+      "status": "target_species_confirmed",
+      "actual_species": "mouse",
+      "cohort_scope": "F1 MARP 小鼠胚胎移植后的获仔数/移植胚胎数；受体和窝数不是这个分母。",
+      "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "This study utilized female and male F1 Monash Animal Research Platform (MARP) mice (C57BL6/CBA) sourced from the MARP facility in",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+      }
+    },
+    "selection_reason": "唯一直接报告获仔整数配对的 Table 4，按原表 Control/Illuminated 的两组读取；将 Illuminated 保持为干预，不按数值方向交换标签。",
+    "audit_scope_note": "Checklist coding covers the frozen article text and body-table reporting. Operator inputs cover the explicitly selected same-cohort benchmark only; other endpoints and subgroups are not claimed to have been exhaustively extracted. No original images were reannotated.",
+    "original_failure_preserved": true,
+    "recovery_origin": "attachment_gate",
+    "coding_provenance": {
+      "method": "AI-assisted full-text coding followed by deterministic source replay",
+      "independent_human_review_completed": false,
+      "frozen_rules_changed": false
+    },
+    "body_table_admission": {
+      "unit": "embryo",
+      "endpoint": "pups obtained at birth per embryos transferred",
+      "cohort": "Non-illuminated control blastocysts transferred to pseudopregnant F1 mice",
+      "n_total": 42,
+      "y_success": 14,
+      "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2] ; denominator /article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+      "verbatim_anchor": "33.3 (14/42)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]"
+      },
+      "additional_evidence": [
+        {
+          "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+          "verbatim_anchor": "33.3 (14/42)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]"
+          }
+        },
+        {
+          "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/caption[1]",
+          "verbatim_anchor": "Live birth and health monitoring in pups after illumination.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/caption[1]"
+          }
+        }
+      ],
+      "four_conditions": {
+        "target_endpoint": true,
+        "analysis_unit": true,
+        "same_cohort_integer_numerator": true,
+        "direct_integer_denominator": true
+      },
+      "numerator_evidence": {
+        "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+        "verbatim_anchor": "33.3 (14/42)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]"
+        },
+        "pattern": "(\\d+)/(\\d+)",
+        "group": 1
+      },
+      "denominator_evidence": {
+        "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+        "verbatim_anchor": "33.3 (14/42)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]"
+        },
+        "pattern": "(\\d+)/(\\d+)",
+        "group": 2
+      },
+      "note": "Directly printed integer numerator and denominator with same-cohort table context; values are not reconstructed from percentages."
+    }
+  },
+  "checklist_audit": [
+    {
+      "item_id": 1,
+      "item_name": "source_and_version",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/back[1]/sec[1]",
+      "verbatim_anchor": "Data availabilityThe data behind this manuscript could be provided under reasonable request.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/back[1]/sec[1]"
+      },
+      "deficiency_note": "作者称数据可按合理请求提供；本文正文表可读，但未给冻结数据版本及逐个体文件清单。"
+    },
+    {
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[2]/sec[15]/p[1]",
+      "verbatim_anchor": "For live birth safety experiments, non-illuminated blastocyst embryos (control group) and illuminated embryos at the blastocyst (illuminated group) were vitrified",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[15]/p[1]"
+      },
+      "deficiency_note": "正文明确移植胚胎、伪孕受体与出生后仔鼠；每受体移植量仅给平均，不能据此恢复受体/窝级分母。"
+    },
+    {
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[2]/sec[10]/p[1]",
+      "verbatim_anchor": "Collection of one-cell embryos was achieved by puncturing the ampullary region of the mouse oviducts to release the cumulus–oocyte complexes.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[10]/p[1]"
+      },
+      "deficiency_note": "培养分配与 Table 4 移植队列属于不同实验分支，未提供所有候选到移植的逐个体流程交叉表。"
+    },
+    {
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule",
+      "status": "reported",
+      "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "A control group was established to assess the standard culture conditions for either oocytes or embryos. In addition, a sham",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]"
+      },
+      "deficiency_note": "control、sham 与 illuminated 处理说明明确；移植安全性表只比较 control 与 illuminated，不混入 sham。"
+    },
+    {
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window",
+      "status": "reported",
+      "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[2]/sec[15]/p[1]",
+      "verbatim_anchor": "For live birth safety experiments, non-illuminated blastocyst embryos (control group) and illuminated embryos at the blastocyst (illuminated group) were vitrified",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[15]/p[1]"
+      },
+      "deficiency_note": "出生时获仔及后续健康观察时间清楚；本次终点限于出生时获仔，不将健康随访均值当成功计数。"
+    },
+    {
+      "item_id": 6,
+      "item_name": "two_stage_margins",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[3]/sec[5]/p[1]",
+      "verbatim_anchor": "In terms of the safety of the measurements during live cell imaging, oocyte IVM studies did not show differences in",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[5]/p[1]"
+      },
+      "deficiency_note": "有囊胚形成率但非共同入组 N/M/B 整数表；不以培养百分比反推或拼接移植队列。"
+    },
+    {
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]",
+      "verbatim_anchor": "Table 4.Live birth and health monitoring in pups after illumination.Live birth rate % (Live births/N embryos transferred)Females % (n)Males %",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]"
+      },
+      "deficiency_note": "获仔和移植胚胎的直接配对可读，个体或受体级失联状态没有单列。"
+    },
+    {
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]",
+      "verbatim_anchor": "Table 4.Live birth and health monitoring in pups after illumination.Live birth rate % (Live births/N embryos transferred)Females % (n)Males %",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]"
+      },
+      "deficiency_note": "给出移植胚胎总数；没有未知组归属失败候选的容量表。"
+    },
+    {
+      "item_id": 9,
+      "item_name": "batch_and_clustering",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[2]/sec[15]/p[1]",
+      "verbatim_anchor": "For live birth safety experiments, non-illuminated blastocyst embryos (control group) and illuminated embryos at the blastocyst (illuminated group) were vitrified",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[15]/p[1]"
+      },
+      "deficiency_note": "移植发生在受体内并报告平均每受体胚胎数，未提供批次/受体键和逐窝计数，不能伪造独立胚胎抽样。"
+    },
+    {
+      "item_id": 10,
+      "item_name": "source_reconciliation",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[3]/sec[5]/fig[2]/caption[1]",
+      "verbatim_anchor": "Live birth rates and health monitoring after illumination in blastocysts. (a) Live birth rate per number of embryos transferred. (b)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[5]/fig[2]/caption[1]"
+      },
+      "deficiency_note": "Table 4 与 Fig.5 文字图注的获仔分母定义一致；图注未重复整数，不能声称完成独立数值交叉验证。"
+    },
+    {
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[3]/sec[4]/p[1]",
+      "verbatim_anchor": "Early embryos were cultured from the two-cell stage (T1) until the blastocyst stage (T23) to perform live cell metabolic imaging",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[4]/p[1]"
+      },
+      "deficiency_note": "代谢信号按后续成囊与否分析，但未给所选移植结局组内的未知代谢表型整数表。"
+    },
+    {
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification",
+      "status": "unreported",
+      "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[2]/sec[16]/p[1]",
+      "verbatim_anchor": "Statistical analyses were performed using GraphPad Prism 10 (GraphPad, San Diego, CA, USA). Data distribution was evaluated using the D’Agostino",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[16]/p[1]"
+      },
+      "deficiency_note": "常规统计软件和检验有说明，未给部分识别审计的输入版本、可行域及执行入口。"
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": false,
+      "reason": "移植安全性队列与体外培养表不是可确认同一入组胚胎的未配对阶段边缘；不得拼接样本量。",
+      "execution_status": "not_applicable",
+      "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[2]/sec[15]/p[1]",
+      "verbatim_anchor": "For live birth safety experiments, non-illuminated blastocyst embryos (control group) and illuminated embryos at the blastocyst (illuminated group) were vitrified",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[15]/p[1]"
+      },
+      "unit": "embryo",
+      "strata": []
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "reason": "没有报告已知失败但分组身份未知的移植事件池；不能将未获仔视为身份失联。",
+      "execution_status": "not_applicable",
+      "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]",
+      "verbatim_anchor": "Table 4.Live birth and health monitoring in pups after illumination.Live birth rate % (Live births/N embryos transferred)Females % (n)Males %",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]"
+      },
+      "endpoint": "pups obtained at birth per embryos transferred",
+      "H_unlinked_known_failures": null,
+      "groups": []
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "reason": "完成 Table 4 与 Fig.5 图注的单位/终点核对，但图注没有重复整数；独立计数核对与批次分解均缺输入。",
+      "execution_status": "applicable_missing_inputs",
+      "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]",
+      "verbatim_anchor": "Table 4.Live birth and health monitoring in pups after illumination.Live birth rate % (Live births/N embryos transferred)Females % (n)Males %",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]"
+      },
+      "batch_variable": "recipient / experimental replicate",
+      "batches_and_strata": [],
+      "source_discrepancies": [],
+      "submode_status": {
+        "source_reconciliation": "internal_reporting_review_performed",
+        "batch_decomposition": "applicable_missing_inputs"
+      },
+      "source_reconciliation_status": "limited_internal_comparison_only",
+      "reconciliation_scope": {
+        "evidence_channel": "body_jats_table_wrap",
+        "scope": "Only the specifically listed JATS table/text/caption comparisons were checked. No external workbook or image transcription was used.",
+        "external_source_workbook_checked": false
+      },
+      "reconciliation_records": [
+        {
+          "metric": "Live-birth denominator label: Table 4 versus Fig.5 caption",
+          "result": "definition_matched_integer_crosscheck_unavailable",
+          "comparison": "Both identify number of transferred embryos as the denominator; the caption supplies no separate integer pair.",
+          "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/thead[1]",
+          "verbatim_anchor": "Live birth rate % (Live births/N embryos transferred)Females % (n)Males % (n)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/thead[1]"
+          },
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[3]/sec[5]/fig[2]/caption[1]",
+            "verbatim_anchor": "Live birth rates and health monitoring after illumination in blastocysts. (a) Live birth rate per number of embryos transferred. (b)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[5]/fig[2]/caption[1]"
+            }
+          }
+        }
+      ],
+      "missing_inputs": [
+        "Recipient-by-treatment transfer and pup counts; a second directly printed count pair or external source table for integer reconciliation."
+      ]
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "reason": "两组同单位、同观察窗的原文整数 n/y 可构造已报告结局基准的合成失败标签掩蔽实验；这不是对该研究真实失联频率的估计。",
+      "execution_status": "ready",
+      "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]",
+      "verbatim_anchor": "Table 4.Live birth and health monitoring in pups after illumination.Live birth rate % (Live births/N embryos transferred)Females % (n)Males %",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]"
+      },
+      "unit": "embryo",
+      "submode": "D1_masking",
+      "D1_arms": [
+        {
+          "unit": "embryo",
+          "endpoint": "pups obtained at birth per embryos transferred",
+          "cohort": "Illuminated blastocysts transferred to pseudopregnant F1 mice",
+          "n_total": 39,
+          "y_success": 13,
+          "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2] ; denominator /article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]",
+          "verbatim_anchor": "33.3 (13/39)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]",
+              "verbatim_anchor": "33.3 (13/39)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/caption[1]",
+              "verbatim_anchor": "Live birth and health monitoring in pups after illumination.",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/caption[1]"
+              }
+            }
+          ],
+          "group_id": "1",
+          "group_label": "Illuminated",
+          "group_role": "intervention",
+          "group_role_note": "The group role records the reported comparison; it does not establish a causal estimand.",
+          "derived_from_pct": false
+        },
+        {
+          "unit": "embryo",
+          "endpoint": "pups obtained at birth per embryos transferred",
+          "cohort": "Non-illuminated control blastocysts transferred to pseudopregnant F1 mice",
+          "n_total": 42,
+          "y_success": 14,
+          "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2] ; denominator /article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+          "verbatim_anchor": "33.3 (14/42)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+              "verbatim_anchor": "33.3 (14/42)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/caption[1]",
+              "verbatim_anchor": "Live birth and health monitoring in pups after illumination.",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/caption[1]"
+              }
+            }
+          ],
+          "group_id": "0",
+          "group_label": "Control",
+          "group_role": "control",
+          "group_role_note": "The group role records the reported comparison; it does not establish a causal estimand.",
+          "derived_from_pct": false
+        }
+      ],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "null",
+      "benchmark_claim_direction": "null",
+      "selection_reason": "唯一直接报告获仔整数配对的 Table 4，按原表 Control/Illuminated 的两组读取；将 Illuminated 保持为干预，不按数值方向交换标签。",
+      "D2_status": "not_applied_to_selected_exposure_contrast",
+      "D2_note": "No outcome-by-phenotype missingness table is asserted for the selected treatment/exposure contrast. Unmeasured phenotypes are not equated with negative outcomes.",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "The selected developmental-safety claim is null; the complete-benchmark raw proportions are equal, so a strictly positive direction is absent."
+      },
+      "complete_benchmark_note": "The reported aggregate endpoint defines the benchmark. Hypothetical masking concerns group labels of known benchmark failures, not an estimate of actual missing outcomes.",
+      "masking_threshold_recheck": {
+        "kappa_id": null,
+        "value_kind": "audit_computation",
+        "status": "not_computed_in_count_extraction",
+        "note": "No observed count is inferred from a masking computation. A strictly positive full-benchmark contrast and known-outcome benchmark are prerequisites."
+      }
+    }
+  },
+  "human_verification_flags": [
+    "不得把均值每受体移植胚胎数用来反推受体数，获仔率按移植胚胎口径保留。",
+    "原文 null 安全性结果不等于等效结论；本基准两臂原始率相等，不存在正向方向丧失阈值。",
+    "Fig.5 图注仅核对定义；未复核图像数值或未提供的外部附表。"
+  ],
+  "count_evidence": [
+    {
+      "field": "/metadata/body_table_admission/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+      "pattern": "(\\d+)/(\\d+)",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/metadata/body_table_admission/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+      "pattern": "(\\d+)/(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]",
+      "pattern": "(\\d+)/(\\d+)",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]",
+      "pattern": "(\\d+)/(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+      "pattern": "(\\d+)/(\\d+)",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[5]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+      "pattern": "(\\d+)/(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    }
+  ],
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "not_separately_enumerated",
+      "note": "仅公开移植汇总和平均每受体胚胎量，未知链接数没有单独说明。",
+      "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[2]/sec[15]/p[1]",
+      "verbatim_anchor": "For live birth safety experiments, non-illuminated blastocyst embryos (control group) and illuminated embryos at the blastocyst (illuminated group) were vitrified",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[15]/p[1]"
+      }
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "not_separately_enumerated",
+      "note": "有每日妊娠监测与出生计数流程，未单列结局失访数；不能推定为零。",
+      "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[2]/sec[15]/p[1]",
+      "verbatim_anchor": "For live birth safety experiments, non-illuminated blastocyst embryos (control group) and illuminated embryos at the blastocyst (illuminated group) were vitrified",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[15]/p[1]"
+      }
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "not_separately_enumerated",
+      "note": "进入移植安全性实验的候选筛选总数未报告，不能由其他培养分支相减。",
+      "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[2]/sec[15]/p[1]",
+      "verbatim_anchor": "For live birth safety experiments, non-illuminated blastocyst embryos (control group) and illuminated embryos at the blastocyst (illuminated group) were vitrified",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[15]/p[1]"
+      }
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "not_separately_enumerated",
+      "note": "成囊数据为百分比，不能由比例和别处样本数反推失败胚胎数。",
+      "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[3]/sec[5]/p[1]",
+      "verbatim_anchor": "In terms of the safety of the measurements during live cell imaging, oocyte IVM studies did not show differences in",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[5]/p[1]"
+      }
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "not_separately_enumerated",
+      "note": "代谢成像与获仔实验未给逐胚胎交叉键，无法确定移植结局内缺失表型计数。",
+      "source_location": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml :: /article[1]/body[1]/sec[3]/sec[4]/p[1]",
+      "verbatim_anchor": "Early embryos were cultured from the two-cell stage (T1) until the blastocyst stage (T23) to perform live cell metabolic imaging",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d04d1b3845e0563e4d4dc928ee6488c595d23f5b8be3f16fd58bbc9d822f7df4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[4]/p[1]"
+      }
+    }
+  }
+}

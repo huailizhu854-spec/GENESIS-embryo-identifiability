@@ -1,0 +1,8 @@
+{
+  "source_response_path": "References/api_responses/M32.doi.json",
+  "source_sha256": "1fa52d8b1468f158d8cdfbabecc13c878f46ad0e83cd162f8aaccdaa2024e1c1",
+  "source_url": "https://api.crossref.org/works/10.1177%2F001316446002000104",
+  "http_status": 200,
+  "retrieved_at_utc": "2026-11-26T03:18:56.936500+00:00",
+  "retrieval_mode": "live_official_api"
+}

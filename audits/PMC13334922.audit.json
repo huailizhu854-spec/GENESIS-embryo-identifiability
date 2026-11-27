@@ -1,0 +1,617 @@
+{
+  "paper_id": "10.1093/humrep/deag065",
+  "metadata": {
+    "pmcid": "PMC13334922",
+    "doi": "10.1093/humrep/deag065",
+    "title": "Once, twice, three times frozen: viability and post-transfer outcomes of fresh and vitrified-warmed mouse embryos",
+    "journal": "Human Reproduction",
+    "year": 2026,
+    "publication_year_basis": "Electronic publication year in the frozen JATS front matter; issue/collection year may differ.",
+    "species": "mouse",
+    "primary_claim_direction": "negative",
+    "primary_claim_verbatim": "Repeated vitrification–warming cycles progressively impaired embryo cryosurvival, blastocyst quality, and foetal growth after two or more cycles.",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/front[1]/article-meta[1]/abstract[1]/sec[2]/p[1]",
+      "verbatim_anchor": "Repeated vitrification–warming cycles progressively impaired embryo cryosurvival, blastocyst quality, and foetal growth after two or more cycles.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/front[1]/article-meta[1]/abstract[1]/sec[2]/p[1]"
+      }
+    },
+    "claim_direction_note": "论文总体主张重复冻融对胚胎及胎儿发育有不利影响；所选受体妊娠比较在原文未达到统计学显著差异。负向总体主张与该终点的 null 结论均不编码为正向获益坍塌。",
+    "source_files": [
+      {
+        "path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+        "role": "frozen_article_fulltext_jats",
+        "sha256": "12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be"
+      }
+    ],
+    "in_original_methodology_paper": false,
+    "evidence_channel": "body_jats_table_wrap",
+    "frozen_sampling_species": "mouse",
+    "journal_tier": "Tier 2",
+    "frozen_failure_category": "no_verified_numeric_supplement",
+    "frozen_failure_detail": "no_discoverable_numeric_attachment",
+    "species_verification": {
+      "status": "target_species_confirmed",
+      "actual_species": "mouse",
+      "cohort_scope": "受体妊娠计数来自小鼠移植实验；受体而非移植胚胎为分析单位。",
+      "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "Female mice (CBA × C57BL/6 first filial (F1) generation; CBAF1, 21–23 days old), male mice (CBA × C57BL/6 F1, 6–8",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]"
+      }
+    },
+    "selection_reason": "Table 1 为首个合格正文表；选择其首个处理臂 1 Freeze 与 Fresh 对照的妊娠终点，不按差异大小选择。其余冻融处理臂和胎儿重量未并入二臂基准。",
+    "audit_scope_note": "Checklist coding covers the frozen article text and body-table reporting. Operator inputs cover the explicitly selected same-cohort benchmark only; other endpoints and subgroups are not claimed to have been exhaustively extracted. No original images were reannotated.",
+    "original_failure_preserved": true,
+    "recovery_origin": "attachment_gate",
+    "coding_provenance": {
+      "method": "AI-assisted full-text coding followed by deterministic source replay",
+      "independent_human_review_completed": false,
+      "frozen_rules_changed": false
+    },
+    "body_table_admission": {
+      "unit": "recipient",
+      "endpoint": "recipient pregnancy assessed on Day 18.5",
+      "cohort": "Fresh recipients in the post-transfer cohort",
+      "n_total": 22,
+      "y_success": 12,
+      "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[3] ; denominator /article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+      "verbatim_anchor": "12 (54.5%)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[3]"
+      },
+      "additional_evidence": [
+        {
+          "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+          "verbatim_anchor": "22",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]"
+          }
+        },
+        {
+          "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/caption[1]",
+          "verbatim_anchor": "Pregnancy endpoints–Risk Ratios (RR) with 95% CI (vs Fresh).",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/caption[1]"
+          }
+        }
+      ],
+      "four_conditions": {
+        "target_endpoint": true,
+        "analysis_unit": true,
+        "same_cohort_integer_numerator": true,
+        "direct_integer_denominator": true
+      },
+      "numerator_evidence": {
+        "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[3]",
+        "verbatim_anchor": "12 (54.5%)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[3]"
+        },
+        "pattern": "^(\\d+)",
+        "group": 1
+      },
+      "denominator_evidence": {
+        "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+        "verbatim_anchor": "22",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]"
+        },
+        "pattern": "^(\\d+)$",
+        "group": 1
+      },
+      "note": "Directly printed integer numerator and denominator with same-cohort table context; values are not reconstructed from percentages."
+    }
+  },
+  "checklist_audit": [
+    {
+      "item_id": 1,
+      "item_name": "source_and_version",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/back[1]/sec[1]",
+      "verbatim_anchor": "Data availabilityThe data underlying this article will be shared on reasonable request to the corresponding author.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/back[1]/sec[1]"
+      },
+      "deficiency_note": "论文标明对应作者按请求提供数据；未提供本次所用冻结 JATS 的作者侧版本与逐计数出处清单。"
+    },
+    {
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[1]",
+      "verbatim_anchor": "The transfer of embryos to pseudo-recipient mice was performed as previously described (Tan et al., 2021). Briefly, female Swiss mice",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[1]"
+      },
+      "deficiency_note": "移植胚胎与受体明确区分，但正文表未给出逐胚胎—受体交叉键；只在受体口径使用妊娠计数。"
+    },
+    {
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]",
+      "verbatim_anchor": "Embryo vitrification and warming were carried out using the Cryologic vitrification method as described previously (Yagoub et al., 2022). Briefly,",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]"
+      },
+      "deficiency_note": "描述存活胚胎在不同后续实验之间随机分配；未提供可核闭的候选、未移植和逐实验分配全流程整数表。"
+    },
+    {
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule",
+      "status": "reported",
+      "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]",
+      "verbatim_anchor": "Embryo vitrification and warming were carried out using the Cryologic vitrification method as described previously (Yagoub et al., 2022). Briefly,",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]"
+      },
+      "deficiency_note": "冻融处理及形态学存活标准明确；该编码不把未存活、未进入移植或未测量免疫表型并为同一状态。"
+    },
+    {
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window",
+      "status": "reported",
+      "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[1]",
+      "verbatim_anchor": "The transfer of embryos to pseudo-recipient mice was performed as previously described (Tan et al., 2021). Briefly, female Swiss mice",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[1]"
+      },
+      "deficiency_note": "妊娠、着床及胎儿评估窗明确；妊娠受体率不改称胚胎获仔率。"
+    },
+    {
+      "item_id": 6,
+      "item_name": "two_stage_margins",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]",
+      "verbatim_anchor": "Embryo vitrification and warming were carried out using the Cryologic vitrification method as described previously (Yagoub et al., 2022). Briefly,",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]"
+      },
+      "deficiency_note": "培养、免疫染色和移植分支并列，缺少逐实验共同胚胎队列的两阶段整数边缘；不能将受体表与培养胚胎分母拼接。"
+    },
+    {
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]",
+      "verbatim_anchor": "Table 1.Pregnancy endpoints–Risk Ratios (RR) with 95% CI (vs Fresh).TreatmentRecipientsPregnancy Rate, n (%)Pregnancy RateImplantation RateViable Implantation RateResorption RateTreatment effects: RR",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]"
+      },
+      "deficiency_note": "表中有按处理组归属的受体总数和妊娠数；未独立列出失联身份或未知结局数，不能以其未列出推定为零。"
+    },
+    {
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]",
+      "verbatim_anchor": "Table 1.Pregnancy endpoints–Risk Ratios (RR) with 95% CI (vs Fresh).TreatmentRecipientsPregnancy Rate, n (%)Pregnancy RateImplantation RateViable Implantation RateResorption RateTreatment effects: RR",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]"
+      },
+      "deficiency_note": "处理组受体总数可直接读取；未报告未知归属失败事件的候选容量。"
+    },
+    {
+      "item_id": 9,
+      "item_name": "batch_and_clustering",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[6]/p[1]",
+      "verbatim_anchor": "Statistical analyses were performed using GraphPad Prism (GraphPad Holdings LLC, Version 9 for Windows, CA, USA) (Figs 1 and 2)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[6]/p[1]"
+      },
+      "deficiency_note": "统计分析说明受体随机截距与窝内聚类；正文表未公开逐受体/实验批次的结果交叉表，无法执行留一批次或 Kitagawa 分解。"
+    },
+    {
+      "item_id": 10,
+      "item_name": "source_reconciliation",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]",
+      "verbatim_anchor": "Table 1.Pregnancy endpoints–Risk Ratios (RR) with 95% CI (vs Fresh).TreatmentRecipientsPregnancy Rate, n (%)Pregnancy RateImplantation RateViable Implantation RateResorption RateTreatment effects: RR",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]"
+      },
+      "deficiency_note": "受体数与摘要的对应处理臂样本量核对；本次只核对该内部重复报告，不冒充外部 Source Data 核对。"
+    },
+    {
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]",
+      "verbatim_anchor": "Embryo vitrification and warming were carried out using the Cryologic vitrification method as described previously (Yagoub et al., 2022). Briefly,",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]"
+      },
+      "deficiency_note": "免疫染色和移植是不同分支，未公开结局阳性/阴性组中的已测及未测细胞谱系表型计数。"
+    },
+    {
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification",
+      "status": "unreported",
+      "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[6]/p[1]",
+      "verbatim_anchor": "Statistical analyses were performed using GraphPad Prism (GraphPad Holdings LLC, Version 9 for Windows, CA, USA) (Figs 1 and 2)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[6]/p[1]"
+      },
+      "deficiency_note": "原文报告统计模型，但未给出本框架的可行域、共享失败分配或审计执行入口；本次程序不计作原文已报告。"
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": false,
+      "reason": "所选表为受体妊娠终点；培养、染色与移植不是同一胚胎两阶段未配对边缘，不能套用 A。",
+      "execution_status": "not_applicable",
+      "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]",
+      "verbatim_anchor": "Embryo vitrification and warming were carried out using the Cryologic vitrification method as described previously (Yagoub et al., 2022). Briefly,",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]"
+      },
+      "unit": "recipient",
+      "strata": []
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "reason": "没有报告结局已知失败但处理身份丢失的事件池；受体非妊娠不等于身份失联。",
+      "execution_status": "not_applicable",
+      "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]",
+      "verbatim_anchor": "Table 1.Pregnancy endpoints–Risk Ratios (RR) with 95% CI (vs Fresh).TreatmentRecipientsPregnancy Rate, n (%)Pregnancy RateImplantation RateViable Implantation RateResorption RateTreatment effects: RR",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]"
+      },
+      "endpoint": "recipient pregnancy assessed on Day 18.5",
+      "H_unlinked_known_failures": null,
+      "groups": []
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "reason": "可核对受体分母的内部重复报告；批次分解所需逐批次结果不可得。",
+      "execution_status": "ready",
+      "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]",
+      "verbatim_anchor": "Table 1.Pregnancy endpoints–Risk Ratios (RR) with 95% CI (vs Fresh).TreatmentRecipientsPregnancy Rate, n (%)Pregnancy RateImplantation RateViable Implantation RateResorption RateTreatment effects: RR",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]"
+      },
+      "batch_variable": "experimental replicate / recipient",
+      "batches_and_strata": [],
+      "source_discrepancies": [],
+      "submode_status": {
+        "source_reconciliation": "internal_reporting_review_performed",
+        "batch_decomposition": "applicable_missing_inputs"
+      },
+      "source_reconciliation_status": "limited_internal_comparison_only",
+      "reconciliation_scope": {
+        "evidence_channel": "body_jats_table_wrap",
+        "scope": "Only the specifically listed JATS table/text/caption comparisons were checked. No external workbook or image transcription was used.",
+        "external_source_workbook_checked": false
+      },
+      "reconciliation_records": [
+        {
+          "metric": "Recipient denominators for fresh and one-freeze groups",
+          "result": "matched_for_selected_groups",
+          "comparison": "Table 1 and the abstract identify the same recipient groups; embryo cryosurvival counts belong to a separate unit.",
+          "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+          "verbatim_anchor": "22",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]"
+          },
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/front[1]/article-meta[1]/abstract[1]/sec[4]/p[1]",
+            "verbatim_anchor": "To overcome the constraints of clinical studies, this study used the mouse as a controlled preclinical model. This allowed precise",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/front[1]/article-meta[1]/abstract[1]/sec[4]/p[1]"
+            }
+          }
+        }
+      ],
+      "missing_inputs": [
+        "Recipient-by-treatment-by-experimental-replicate integer outcomes; no allocation of known unlinked failures supplied."
+      ]
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "reason": "两组同单位、同观察窗的原文整数 n/y 可构造已报告结局基准的合成失败标签掩蔽实验；这不是对该研究真实失联频率的估计。",
+      "execution_status": "ready",
+      "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]",
+      "verbatim_anchor": "Table 1.Pregnancy endpoints–Risk Ratios (RR) with 95% CI (vs Fresh).TreatmentRecipientsPregnancy Rate, n (%)Pregnancy RateImplantation RateViable Implantation RateResorption RateTreatment effects: RR",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]"
+      },
+      "unit": "recipient",
+      "submode": "D1_masking",
+      "D1_arms": [
+        {
+          "unit": "recipient",
+          "endpoint": "recipient pregnancy assessed on Day 18.5",
+          "cohort": "1 Freeze recipients",
+          "n_total": 30,
+          "y_success": 13,
+          "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[3] ; denominator /article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]",
+          "verbatim_anchor": "13 (43.3%)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[3]"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]",
+              "verbatim_anchor": "30",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/caption[1]",
+              "verbatim_anchor": "Pregnancy endpoints–Risk Ratios (RR) with 95% CI (vs Fresh).",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/caption[1]"
+              }
+            }
+          ],
+          "group_id": "1",
+          "group_label": "1 Freeze",
+          "group_role": "intervention",
+          "group_role_note": "The group role records the reported comparison; it does not establish a causal estimand.",
+          "derived_from_pct": false
+        },
+        {
+          "unit": "recipient",
+          "endpoint": "recipient pregnancy assessed on Day 18.5",
+          "cohort": "Fresh recipients in the post-transfer cohort",
+          "n_total": 22,
+          "y_success": 12,
+          "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[3] ; denominator /article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+          "verbatim_anchor": "12 (54.5%)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[3]"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+              "verbatim_anchor": "22",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/caption[1]",
+              "verbatim_anchor": "Pregnancy endpoints–Risk Ratios (RR) with 95% CI (vs Fresh).",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/caption[1]"
+              }
+            }
+          ],
+          "group_id": "0",
+          "group_label": "Fresh",
+          "group_role": "control",
+          "group_role_note": "The group role records the reported comparison; it does not establish a causal estimand.",
+          "derived_from_pct": false
+        }
+      ],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "negative",
+      "benchmark_claim_direction": "null",
+      "selection_reason": "Table 1 为首个合格正文表；选择其首个处理臂 1 Freeze 与 Fresh 对照的妊娠终点，不按差异大小选择。其余冻融处理臂和胎儿重量未并入二臂基准。",
+      "D2_status": "not_applied_to_selected_exposure_contrast",
+      "D2_note": "No outcome-by-phenotype missingness table is asserted for the selected treatment/exposure contrast. Unmeasured phenotypes are not equated with negative outcomes.",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "Primary claim is adverse/negative, and the selected pregnancy comparison is reported as nonsignificant."
+      },
+      "complete_benchmark_note": "The reported aggregate endpoint defines the benchmark. Hypothetical masking concerns group labels of known benchmark failures, not an estimate of actual missing outcomes.",
+      "complete_benchmark_evidence": {
+        "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[6]/p[1]",
+        "verbatim_anchor": "pregnancy was defined by the presence of at least one viable implantation site.",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[6]/p[1]"
+        }
+      },
+      "masking_threshold_recheck": {
+        "kappa_id": null,
+        "value_kind": "audit_computation",
+        "status": "not_computed_in_count_extraction",
+        "note": "No observed count is inferred from a masking computation. A strictly positive full-benchmark contrast and known-outcome benchmark are prerequisites."
+      }
+    }
+  },
+  "human_verification_flags": [
+    "受体妊娠与胚胎着床/获仔必须分账；不能用每次移植胚胎数乘受体数补出未报告分母。",
+    "所选二臂妊娠基准为原文 null 比较；全文不利发育主张不能误写为正向获益坍塌。",
+    "未检查外部补充图像或逐个体数据；批次及表型缺失分布仍不可判定。"
+  ],
+  "count_evidence": [
+    {
+      "field": "/metadata/body_table_admission/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+      "pattern": "^(\\d+)$",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/metadata/body_table_admission/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[3]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]",
+      "pattern": "^(\\d+)$",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[3]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[2]",
+      "pattern": "^(\\d+)$",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[3]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    }
+  ],
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "not_separately_enumerated",
+      "note": "受体总数及妊娠按组报告，未另报身份失联数；不填写零。",
+      "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]",
+      "verbatim_anchor": "Table 1.Pregnancy endpoints–Risk Ratios (RR) with 95% CI (vs Fresh).TreatmentRecipientsPregnancy Rate, n (%)Pregnancy RateImplantation RateViable Implantation RateResorption RateTreatment effects: RR",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[6]/table-wrap[1]"
+      }
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "not_separately_enumerated",
+      "note": "给出计划评估窗，未独立列出未获结局受体数；不推定无失访。",
+      "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[1]",
+      "verbatim_anchor": "The transfer of embryos to pseudo-recipient mice was performed as previously described (Tan et al., 2021). Briefly, female Swiss mice",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[1]"
+      }
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "not_separately_enumerated",
+      "note": "存活胚胎分流染色/移植，未移植胚胎总数没有单列可移植整数。",
+      "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]",
+      "verbatim_anchor": "Embryo vitrification and warming were carried out using the Cryologic vitrification method as described previously (Yagoub et al., 2022). Briefly,",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]"
+      }
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "not_separately_enumerated",
+      "note": "复苏后非存活与未到达发育阶段不同；不能从平均存活率反推人数。",
+      "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[3]/sec[1]/p[1]",
+      "verbatim_anchor": "To determine the extent to which embryos remain viable following repeated cryopreservation, embryo viability post-warming was assessed. There was a",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[1]/p[1]"
+      }
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "not_separately_enumerated",
+      "note": "染色和移植分流，结局组内未测谱系表型数未单列。",
+      "source_location": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]",
+      "verbatim_anchor": "Embryo vitrification and warming were carried out using the Cryologic vitrification method as described previously (Yagoub et al., 2022). Briefly,",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/12aa6a93267bd2a4e8fa88790f615558246476843c8da78a75045a750bddb4be.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]"
+      }
+    }
+  }
+}

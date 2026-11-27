@@ -1,0 +1,2481 @@
+{
+  "paper_id": "10.1038/s41556-024-01367-1",
+  "metadata": {
+    "pmcid": "PMC10940163",
+    "doi": "10.1038/s41556-024-01367-1",
+    "title": "Distinct pathways drive anterior hypoblast specification in the implanting human embryo",
+    "journal": "Nature Cell Biology",
+    "year": 2024,
+    "species": "human",
+    "frozen_sampling_species": "human",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "primary_claim_direction": "mixed",
+    "primary_claim_verbatim": "We also find contrasting requirements for BMP in the naive pre-implantation epiblast of mouse and human embryos.",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml :: /article[1]/front[1]/article-meta[1]/abstract[1]",
+      "verbatim_anchor": "We also find contrasting requirements for BMP in the naive pre-implantation epiblast of mouse and human embryos.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/front[1]/article-meta[1]/abstract[1]"
+      }
+    },
+    "claim_direction_note": "The primary audit unit is the human embryo; comparative mouse experiments and stem-cell models are explicitly separate. The selected core functional cohort is human day7-to-day9 NOTCH inhibition, with literal cohort Ns and per-embryo lineage-cell counts retained. Cell counts are not binary embryo-success counts. Main-figure workbooks were additionally fetched and separately manifested; no new object is represented as frozen v2.",
+    "source_files": [
+      {
+        "path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+        "sha256": "d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a",
+        "original_filename": "PMC10940163.1.xml",
+        "role": "article_fulltext"
+      },
+      {
+        "path": "downloads_full/objects/b945bd3b241b67ead096dfc184f5570bcd49ea38536a46159324e4bbf35f8b89.xlsx",
+        "sha256": "b945bd3b241b67ead096dfc184f5570bcd49ea38536a46159324e4bbf35f8b89",
+        "original_filename": "41556_2024_1367_MOESM10_ESM.xlsx",
+        "role": "numeric_supplement"
+      },
+      {
+        "path": "downloads_full/objects/3819770d01bb3031a18b5650a949e1d50fba28f365c7d4a57400ac7f9cb6a695.xlsx",
+        "sha256": "3819770d01bb3031a18b5650a949e1d50fba28f365c7d4a57400ac7f9cb6a695",
+        "original_filename": "41556_2024_1367_MOESM11_ESM.xlsx",
+        "role": "numeric_supplement"
+      },
+      {
+        "path": "downloads_full/objects/3755de04e5055d288805bf39b96403c6a3085e8cabbfd3e3aa56ea19621ae371.xlsx",
+        "sha256": "3755de04e5055d288805bf39b96403c6a3085e8cabbfd3e3aa56ea19621ae371",
+        "original_filename": "41556_2024_1367_MOESM12_ESM.xlsx",
+        "role": "numeric_supplement"
+      },
+      {
+        "path": "downloads_full/objects/c327d5f1baae2fe50b8111a294668062bc94a1be3a7db531a61b9b5f8d060657.xlsx",
+        "sha256": "c327d5f1baae2fe50b8111a294668062bc94a1be3a7db531a61b9b5f8d060657",
+        "original_filename": "41556_2024_1367_MOESM13_ESM.xlsx",
+        "role": "numeric_supplement"
+      },
+      {
+        "path": "supplemental_fetched_objects/6cf336ffebf32229c430651ea022f4ba3d6ee3bb44ff748add6f6f47dfa1b83b.xlsx",
+        "sha256": "6cf336ffebf32229c430651ea022f4ba3d6ee3bb44ff748add6f6f47dfa1b83b",
+        "original_filename": "41556_2024_1367_MOESM4_ESM.xlsx",
+        "role": "supplemental_fetched_source"
+      },
+      {
+        "path": "supplemental_fetched_objects/6bc46e4310f4df4b078a0ddf445331bb19c1bb01cb1503fd057a7c4b16cd0e17.xlsx",
+        "sha256": "6bc46e4310f4df4b078a0ddf445331bb19c1bb01cb1503fd057a7c4b16cd0e17",
+        "original_filename": "41556_2024_1367_MOESM5_ESM.xlsx",
+        "role": "supplemental_fetched_source"
+      },
+      {
+        "path": "supplemental_fetched_objects/bec86db9d4c6aa0805788e330dba98845592cc5035c48a07d850b8dcd26bc121.xlsx",
+        "sha256": "bec86db9d4c6aa0805788e330dba98845592cc5035c48a07d850b8dcd26bc121",
+        "original_filename": "41556_2024_1367_MOESM6_ESM.xlsx",
+        "role": "supplemental_fetched_source"
+      },
+      {
+        "path": "supplemental_fetched_objects/5f7ee397160b8c8b91b0671d6c4398c273e94713157d796bc5a07aa4df441d89.xlsx",
+        "sha256": "5f7ee397160b8c8b91b0671d6c4398c273e94713157d796bc5a07aa4df441d89",
+        "original_filename": "41556_2024_1367_MOESM7_ESM.xlsx",
+        "role": "supplemental_fetched_source"
+      },
+      {
+        "path": "supplemental_fetched_objects/e057148c8a23eb156f8a055a04b5f51ce5d88fc6bb6aee819317bd051b38efa0.xlsx",
+        "sha256": "e057148c8a23eb156f8a055a04b5f51ce5d88fc6bb6aee819317bd051b38efa0",
+        "original_filename": "41556_2024_1367_MOESM8_ESM.xlsx",
+        "role": "supplemental_fetched_source"
+      },
+      {
+        "path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+        "sha256": "2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6",
+        "original_filename": "41556_2024_1367_MOESM9_ESM.xlsx",
+        "role": "supplemental_fetched_source"
+      },
+      {
+        "path": "supplemental_fetched_objects/0e9421840baedf17fba2485a09c3ee6ff29804020431d7cebbe84ad59e50ed55.xlsx",
+        "sha256": "0e9421840baedf17fba2485a09c3ee6ff29804020431d7cebbe84ad59e50ed55",
+        "original_filename": "41556_2024_1367_MOESM14_ESM.xlsx",
+        "role": "supplemental_fetched_source"
+      }
+    ],
+    "audit_scope_note": "The primary audit unit is the human embryo; comparative mouse experiments and stem-cell models are explicitly separate. The selected core functional cohort is human day7-to-day9 NOTCH inhibition, with literal cohort Ns and per-embryo lineage-cell counts retained. Cell counts are not binary embryo-success counts. Main-figure workbooks were additionally fetched and separately manifested; no new object is represented as frozen v2. Reviewed numeric sheets: 41556_2024_1367_MOESM10_ESM.xlsx :: Extended Data Fig. 5a; 41556_2024_1367_MOESM10_ESM.xlsx :: Extended Data Fig. 5c; 41556_2024_1367_MOESM10_ESM.xlsx :: Extended Data Fig. 5d; 41556_2024_1367_MOESM10_ESM.xlsx :: Extended Data Fig. 5e; 41556_2024_1367_MOESM10_ESM.xlsx :: Extended Data Fig. 5f; 41556_2024_1367_MOESM10_ESM.xlsx :: Extended Data Fig. 5g; 41556_2024_1367_MOESM10_ESM.xlsx :: Extended Data Fig. 5h; 41556_2024_1367_MOESM10_ESM.xlsx :: Extended Data Fig. 5i; 41556_2024_1367_MOESM11_ESM.xlsx :: Extended Data Fig. 6b; 41556_2024_1367_MOESM11_ESM.xlsx :: Extended Data Fig. 6c; 41556_2024_1367_MOESM11_ESM.xlsx :: Extended Data Fig. 6d; 41556_2024_1367_MOESM11_ESM.xlsx :: Extended Data Fig. 6f; 41556_2024_1367_MOESM11_ESM.xlsx :: Extended Data Fig. 6g; 41556_2024_1367_MOESM11_ESM.xlsx :: Extended Data Fig. 6i; 41556_2024_1367_MOESM11_ESM.xlsx :: Extended Data Fig. 6j; 41556_2024_1367_MOESM11_ESM.xlsx :: Extended Data Fig. 6k; 41556_2024_1367_MOESM11_ESM.xlsx :: Extended Data Fig. 6m; 41556_2024_1367_MOESM11_ESM.xlsx :: Extended Data Fig. 6n; 41556_2024_1367_MOESM11_ESM.xlsx :: Extended Data Fig. 6o; 41556_2024_1367_MOESM11_ESM.xlsx :: Extended Data Fig. 6p; 41556_2024_1367_MOESM11_ESM.xlsx :: Extended Data Fig. 6q; 41556_2024_1367_MOESM11_ESM.xlsx :: Extended Data Fig. 6s; 41556_2024_1367_MOESM12_ESM.xlsx :: Extended Data Fig. 7d; 41556_2024_1367_MOESM12_ESM.xlsx :: Extended Data Fig. 7f; 41556_2024_1367_MOESM12_ESM.xlsx :: Extended Data Fig. 7g; 41556_2024_1367_MOESM12_ESM.xlsx :: Extended Data Fig. 7h; 41556_2024_1367_MOESM12_ESM.xlsx :: Extended Data Fig. 7i; 41556_2024_1367_MOESM12_ESM.xlsx :: Extended Data Fig. 7j; 41556_2024_1367_MOESM12_ESM.xlsx :: Extended Data Fig. 7k; 41556_2024_1367_MOESM12_ESM.xlsx :: Extended Data Fig. 7l; 41556_2024_1367_MOESM13_ESM.xlsx :: Extended Data Fig. 8c; 41556_2024_1367_MOESM13_ESM.xlsx :: Extended Data Fig. 8d; 41556_2024_1367_MOESM13_ESM.xlsx :: Extended Data Fig. 8e; 41556_2024_1367_MOESM13_ESM.xlsx :: Extended Data Fig. 8g; 41556_2024_1367_MOESM13_ESM.xlsx :: Extended Data Fig. 8h; 41556_2024_1367_MOESM13_ESM.xlsx :: Extended Data Fig. 8j; 41556_2024_1367_MOESM13_ESM.xlsx :: Extended Data Fig. 8k; 41556_2024_1367_MOESM13_ESM.xlsx :: Extended Data Fig. 8l; 41556_2024_1367_MOESM13_ESM.xlsx :: Extended Data Fig. 8m; 41556_2024_1367_MOESM13_ESM.xlsx :: Extended Data Fig. 8q; 41556_2024_1367_MOESM13_ESM.xlsx :: Extended Data Fig. 8o; 41556_2024_1367_MOESM13_ESM.xlsx :: Extended Data Fig. 8p; 41556_2024_1367_MOESM4_ESM.xlsx :: Supplementary 1; 41556_2024_1367_MOESM4_ESM.xlsx :: Supplementary 2; 41556_2024_1367_MOESM4_ESM.xlsx :: Supplementary 3; 41556_2024_1367_MOESM4_ESM.xlsx :: Supplementary 4; 41556_2024_1367_MOESM4_ESM.xlsx :: Supplementary 5; 41556_2024_1367_MOESM4_ESM.xlsx :: Supplementary Table 6; 41556_2024_1367_MOESM4_ESM.xlsx :: Supplementary Table 7; 41556_2024_1367_MOESM4_ESM.xlsx :: Supplementary Table 8; 41556_2024_1367_MOESM5_ESM.xlsx :: Fig. 2b; 41556_2024_1367_MOESM5_ESM.xlsx :: Fig. 2c; 41556_2024_1367_MOESM5_ESM.xlsx :: Fig. 2e; 41556_2024_1367_MOESM5_ESM.xlsx :: Fig. 2f; 41556_2024_1367_MOESM5_ESM.xlsx :: Fig. 2g; 41556_2024_1367_MOESM5_ESM.xlsx :: Fig. 2h; 41556_2024_1367_MOESM5_ESM.xlsx :: Fig. 2i; 41556_2024_1367_MOESM6_ESM.xlsx :: Fig. 3c; 41556_2024_1367_MOESM6_ESM.xlsx :: Fig. 3d; 41556_2024_1367_MOESM6_ESM.xlsx :: Fig. 3e; 41556_2024_1367_MOESM6_ESM.xlsx :: Fig. 3h; 41556_2024_1367_MOESM6_ESM.xlsx :: Fig. 3i; 41556_2024_1367_MOESM6_ESM.xlsx :: Fig. 3j; 41556_2024_1367_MOESM6_ESM.xlsx :: Fig. 3l; 41556_2024_1367_MOESM6_ESM.xlsx :: Fig. 3m; 41556_2024_1367_MOESM6_ESM.xlsx :: Fig. 3o; 41556_2024_1367_MOESM7_ESM.xlsx :: Fig. 4b; 41556_2024_1367_MOESM7_ESM.xlsx :: Fig. 4c; 41556_2024_1367_MOESM7_ESM.xlsx :: Fig. 4d; 41556_2024_1367_MOESM7_ESM.xlsx :: Fig. 4e; 41556_2024_1367_MOESM7_ESM.xlsx :: Fig. 4g; 41556_2024_1367_MOESM7_ESM.xlsx :: Fig. 4h; 41556_2024_1367_MOESM7_ESM.xlsx :: Fig. 4i; 41556_2024_1367_MOESM8_ESM.xlsx :: Fig. 5b; 41556_2024_1367_MOESM8_ESM.xlsx :: Fig. 5c; 41556_2024_1367_MOESM8_ESM.xlsx :: Fig. 5d; 41556_2024_1367_MOESM8_ESM.xlsx :: Fig. 5f; 41556_2024_1367_MOESM8_ESM.xlsx :: Fig. 5g; 41556_2024_1367_MOESM8_ESM.xlsx :: Fig. 5h; 41556_2024_1367_MOESM8_ESM.xlsx :: Fig. 5k; 41556_2024_1367_MOESM8_ESM.xlsx :: Fig. 5m; 41556_2024_1367_MOESM8_ESM.xlsx :: Fig. 5n; 41556_2024_1367_MOESM8_ESM.xlsx :: Fig. 5p; 41556_2024_1367_MOESM9_ESM.xlsx :: Fig. 6b; 41556_2024_1367_MOESM9_ESM.xlsx :: Fig. 6c; 41556_2024_1367_MOESM9_ESM.xlsx :: Fig. 6d; 41556_2024_1367_MOESM9_ESM.xlsx :: Fig. 6f; 41556_2024_1367_MOESM9_ESM.xlsx :: Fig. 6g; 41556_2024_1367_MOESM9_ESM.xlsx :: Fig. 6h; 41556_2024_1367_MOESM9_ESM.xlsx :: Fig. 6j; 41556_2024_1367_MOESM9_ESM.xlsx :: Fig. 6k; 41556_2024_1367_MOESM9_ESM.xlsx :: Fig. 6m; 41556_2024_1367_MOESM9_ESM.xlsx :: Fig. 6o; 41556_2024_1367_MOESM14_ESM.xlsx :: Extended Data Fig. 9a; 41556_2024_1367_MOESM14_ESM.xlsx :: Extended Data Fig. 9b; 41556_2024_1367_MOESM14_ESM.xlsx :: Extended Data Fig. 9d; 41556_2024_1367_MOESM14_ESM.xlsx :: Extended Data Fig. 9e; 41556_2024_1367_MOESM14_ESM.xlsx :: Extended Data Fig. 9g; 41556_2024_1367_MOESM14_ESM.xlsx :: Extended Data Fig. 9h; 41556_2024_1367_MOESM14_ESM.xlsx :: Extended Data Fig. 9i.",
+    "coding_provenance": {
+      "method": "AI-assisted JATS and complete numeric-workbook inspection with deterministic offline source replay",
+      "independent_human_review_completed": false,
+      "frozen_rules_changed": false
+    },
+    "species_verification": {
+      "status": "target_species_confirmed",
+      "actual_species": "human",
+      "cohort_scope": "Human primary-embryo functional cohorts; mouse, cynomolgus sequencing and stem-cell-derived samples are separate contexts, not additional human embryos.",
+      "source_location": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml :: /article[1]/body[1]/sec[4]/sec[3]/p[1]",
+      "verbatim_anchor": "cryopreserved human blastocysts (day 5 or 6) were thawed",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[3]/p[1]"
+      }
+    }
+  },
+  "checklist_audit": [
+    {
+      "item_id": 1,
+      "item_name": "source_and_version",
+      "status": "reported",
+      "source_location": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml :: /article[1]/body[1]/sec[6]/sec[2]/p[1]/supplementary-material[2]",
+      "verbatim_anchor": "Source Data Fig. 3Statistical source data.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[6]/sec[2]/p[1]/supplementary-material[2]"
+      },
+      "deficiency_note": "Public JATS and all linked numeric workbooks MOESM4–14 are identified and hashed; newly fetched files have separate provenance."
+    },
+    {
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml :: /article[1]/body[1]/sec[4]/sec[10]/p[1]",
+      "verbatim_anchor": "All embryos were included in functional experiments and each cell type count is taken from individual embryos.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[10]/p[1]"
+      },
+      "deficiency_note": "Cells are counted within individual embryos. Persistent embryo IDs and a cross-sheet fate/phenotype mapping are not supplied."
+    },
+    {
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml :: /article[1]/body[1]/sec[4]/sec[10]/p[1]",
+      "verbatim_anchor": "For characterization of normal development, embryos lacking any of the three lineages were excluded.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[10]/p[1]"
+      },
+      "deficiency_note": "Per-treatment functional Ns are provided and all functional embryos included; the full donor/thaw/normal-characterization exclusion flow is not enumerated."
+    },
+    {
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule",
+      "status": "reported",
+      "source_location": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml :: /article[1]/body[1]/sec[4]/sec[10]/p[1]",
+      "verbatim_anchor": "Group allocation was not performed randomly;",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[10]/p[1]"
+      },
+      "deficiency_note": "Treatments, marker-based lineages, non-random allocation and investigator awareness are described; they are not masked trial labels."
+    },
+    {
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window",
+      "status": "reported",
+      "source_location": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[1]/fig[1]/caption[1]",
+      "verbatim_anchor": "embryos cultured from day 7 to day 9 in control conditions (N = 39 embryos)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[1]/fig[1]/caption[1]"
+      },
+      "deficiency_note": "Culture windows and lineage-cell endpoints are explicit. In-vitro attachment is not clinical implantation or live birth."
+    },
+    {
+      "item_id": 6,
+      "item_name": "two_stage_margins",
+      "status": "not_applicable",
+      "source_location": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml :: /article[1]/body[1]/sec[4]/sec[3]/p[1]",
+      "verbatim_anchor": "cryopreserved human blastocysts (day 5 or 6) were thawed",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[3]/p[1]"
+      },
+      "deficiency_note": "Fixed-embryo assays at different stages and marker-cell counts do not form two developmental margins on one initial embryo cohort."
+    },
+    {
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml :: /article[1]/body[1]/sec[4]/sec[10]/p[1]",
+      "verbatim_anchor": "All embryos were included in functional experiments and each cell type count is taken from individual embryos.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[10]/p[1]"
+      },
+      "deficiency_note": "Functional group assignments are retained. No numeric pool of known failures with unknown group linkage is reported."
+    },
+    {
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[1]/fig[1]/caption[1]",
+      "verbatim_anchor": "embryos cultured from day 7 to day 9 in control conditions (N = 39 embryos)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[1]/fig[1]/caption[1]"
+      },
+      "deficiency_note": "Literal group Ns are available; implantation success cells contain percentages and no unlinked-candidate capacities are supplied."
+    },
+    {
+      "item_id": 9,
+      "item_name": "batch_and_clustering",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml :: /article[1]/body[1]/sec[4]/sec[10]/p[1]",
+      "verbatim_anchor": "All embryos were included in functional experiments and each cell type count is taken from individual embryos.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[10]/p[1]"
+      },
+      "deficiency_note": "Embryo-cell hierarchy and experimental design are described, but no complete crossed batch-by-group binary endpoint matrix is available."
+    },
+    {
+      "item_id": 10,
+      "item_name": "source_reconciliation",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml :: /article[1]/body[1]/sec[6]/sec[2]/p[1]/supplementary-material[2]",
+      "verbatim_anchor": "Source Data Fig. 3Statistical source data.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[6]/sec[2]/p[1]/supplementary-material[2]"
+      },
+      "deficiency_note": "Source files map to figure panels. Panel-specific N differences need cohort crosswalks before classification as discrepancies."
+    },
+    {
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml :: /article[1]/body[1]/sec[4]/sec[10]/p[1]",
+      "verbatim_anchor": "For characterization of normal development, embryos lacking any of the three lineages were excluded.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[10]/p[1]"
+      },
+      "deficiency_note": "Exclusion of abnormal normal-development specimens is described; blank lineage measurements are not explained by an outcome-by-phenotype missingness table."
+    },
+    {
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml :: /article[1]/body[1]/sec[4]/sec[10]/p[1]",
+      "verbatim_anchor": "All embryos were included in functional experiments and each cell type count is taken from individual embryos.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[10]/p[1]"
+      },
+      "deficiency_note": "Image quantification, scripts and statistical methods are described; the linkage/capacity inputs required for a complete GENESIS numerical audit are not supplied."
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": false,
+      "execution_status": "not_applicable",
+      "reason": "Stage-specific fixed embryos and lineage-cell counts do not supply N,M,B for two embryo developmental margins in one cohort.",
+      "unit": "human_embryo; lineage_cell separate",
+      "strata": [],
+      "source_location": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml :: /article[1]/body[1]/sec[4]/sec[3]/p[1]",
+      "verbatim_anchor": "cryopreserved human blastocysts (day 5 or 6) were thawed",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[3]/p[1]"
+      }
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "execution_status": "not_applicable",
+      "reason": "No explicitly unlinked known-failure pool H with feasible group capacities is reported. Selection/exclusion and blank cell measurements are different missingness states.",
+      "unit": "human_embryo; lineage_cell separate",
+      "endpoint": "in-vitro attachment / day7-to-day9 lineage-cell counts",
+      "H_unlinked_known_failures": null,
+      "groups": [],
+      "source_location": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml :: /article[1]/body[1]/sec[4]/sec[10]/p[1]",
+      "verbatim_anchor": "All embryos were included in functional experiments and each cell type count is taken from individual embryos.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[10]/p[1]"
+      }
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "execution_status": "ready",
+      "reason": "Human cohort Ns and per-embryo lineage counts are replayed against source panels; candidate panel-N differences are retained only for manual clarification. Batch decomposition lacks a binary endpoint matrix.",
+      "unit": "human_embryo; lineage_cell separate",
+      "batch_variable": "reported experimental groups and clustered embryos; no complete batch-by-binary-outcome matrix",
+      "batches_and_strata": [],
+      "source_discrepancies": [],
+      "submode_status": {
+        "source_reconciliation": "ready",
+        "batch_decomposition": "applicable_missing_inputs"
+      },
+      "reconciliation_records": [
+        {
+          "metric": "Figure6e day7-to-day9 control embryo cohort N",
+          "unit": "human_embryo",
+          "table_value": 39,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Embryo cohort count; not the number of surviving epiblast cells or a binary embryo success numerator.",
+          "source_location": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[1]/fig[1]/caption[1]",
+          "verbatim_anchor": "embryos cultured from day 7 to day 9 in control conditions (N = 39 embryos)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[1]/fig[1]/caption[1]"
+          }
+        },
+        {
+          "metric": "Figure6e day7-to-day9 DAPT embryo cohort N",
+          "unit": "human_embryo",
+          "table_value": 9,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Embryo cohort count; not the number of surviving epiblast cells or a binary embryo success numerator.",
+          "source_location": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[1]/fig[1]/caption[1]",
+          "verbatim_anchor": "embryos cultured from day 7 to day 9 in control conditions (N = 39 embryos)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[1]/fig[1]/caption[1]"
+          }
+        },
+        {
+          "metric": "Figure6e day7-to-day9 Compound-E embryo cohort N",
+          "unit": "human_embryo",
+          "table_value": 12,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Embryo cohort count; not the number of surviving epiblast cells or a binary embryo success numerator.",
+          "source_location": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[1]/fig[1]/caption[1]",
+          "verbatim_anchor": "embryos cultured from day 7 to day 9 in control conditions (N = 39 embryos)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[1]/fig[1]/caption[1]"
+          }
+        },
+        {
+          "metric": "Figure6e day7-to-day9 MK-0752 embryo cohort N",
+          "unit": "human_embryo",
+          "table_value": 17,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Embryo cohort count; not the number of surviving epiblast cells or a binary embryo success numerator.",
+          "source_location": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[1]/fig[1]/caption[1]",
+          "verbatim_anchor": "embryos cultured from day 7 to day 9 in control conditions (N = 39 embryos)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[1]/fig[1]/caption[1]"
+          }
+        },
+        {
+          "metric": "ExtendedFigure6q human in-vitro implantation control cohort N",
+          "unit": "human_embryo",
+          "table_value": 16,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Only a direct denominator is extracted. Source percentages are not inverted to create implantation-success integers.",
+          "source_location": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml :: /article[1]/back[1]/app-group[1]/app[1]/sec[1]/p[6]/fig[1]/caption[1]",
+          "verbatim_anchor": "control conditions (N = 16), A83-01 (N = 12), or Activin-A (N = 13)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/back[1]/app-group[1]/app[1]/sec[1]/p[6]/fig[1]/caption[1]"
+          }
+        },
+        {
+          "metric": "ExtendedFigure6q human in-vitro implantation A83-01 cohort N",
+          "unit": "human_embryo",
+          "table_value": 12,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Only a direct denominator is extracted. Source percentages are not inverted to create implantation-success integers.",
+          "source_location": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml :: /article[1]/back[1]/app-group[1]/app[1]/sec[1]/p[6]/fig[1]/caption[1]",
+          "verbatim_anchor": "control conditions (N = 16), A83-01 (N = 12), or Activin-A (N = 13)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/back[1]/app-group[1]/app[1]/sec[1]/p[6]/fig[1]/caption[1]"
+          }
+        },
+        {
+          "metric": "ExtendedFigure6q human in-vitro implantation Activin-A cohort N",
+          "unit": "human_embryo",
+          "table_value": 13,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Only a direct denominator is extracted. Source percentages are not inverted to create implantation-success integers.",
+          "source_location": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml :: /article[1]/back[1]/app-group[1]/app[1]/sec[1]/p[6]/fig[1]/caption[1]",
+          "verbatim_anchor": "control conditions (N = 16), A83-01 (N = 12), or Activin-A (N = 13)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/back[1]/app-group[1]/app[1]/sec[1]/p[6]/fig[1]/caption[1]"
+          }
+        },
+        {
+          "metric": "Figure6f control source row 4 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 6,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A4",
+          "verbatim_anchor": "6",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "A4"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f control source row 5 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 15,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A5",
+          "verbatim_anchor": "15",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "A5"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f control source row 6 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 5,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A6",
+          "verbatim_anchor": "5",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "A6"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f control source row 7 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 3,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A7",
+          "verbatim_anchor": "3",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "A7"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f control source row 8 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 20,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A8",
+          "verbatim_anchor": "20",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "A8"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f control source row 9 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 9,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A9",
+          "verbatim_anchor": "9",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "A9"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f control source row 10 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 14,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A10",
+          "verbatim_anchor": "14",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "A10"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f control source row 11 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 0,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A11",
+          "verbatim_anchor": "0",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "A11"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f control source row 12 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 32,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A12",
+          "verbatim_anchor": "32",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "A12"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f control source row 13 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 8,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A13",
+          "verbatim_anchor": "8",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "A13"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f control source row 14 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 0,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A14",
+          "verbatim_anchor": "0",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "A14"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f control source row 15 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 1,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A15",
+          "verbatim_anchor": "1",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "A15"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f control source row 16 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 1,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A16",
+          "verbatim_anchor": "1",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "A16"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f control source row 17 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 11,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A17",
+          "verbatim_anchor": "11",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "A17"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f control source row 18 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 3,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A18",
+          "verbatim_anchor": "3",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "A18"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f control source row 19 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 12,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A19",
+          "verbatim_anchor": "12",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "A19"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f control source row 20 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 13,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A20",
+          "verbatim_anchor": "13",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "A20"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f control source row 21 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 0,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A21",
+          "verbatim_anchor": "0",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "A21"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f control source row 22 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 0,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A22",
+          "verbatim_anchor": "0",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "A22"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f control source row 23 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 8,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A23",
+          "verbatim_anchor": "8",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "A23"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f control source row 24 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 4,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A24",
+          "verbatim_anchor": "4",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "A24"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f control source row 25 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 7,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A25",
+          "verbatim_anchor": "7",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "A25"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f control source row 26 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 36,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A26",
+          "verbatim_anchor": "36",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "A26"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f control source row 27 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 28,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A27",
+          "verbatim_anchor": "28",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "A27"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f control source row 28 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 35,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A28",
+          "verbatim_anchor": "35",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "A28"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f control source row 29 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 39,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A29",
+          "verbatim_anchor": "39",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "A29"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f control source row 30 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 4,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A30",
+          "verbatim_anchor": "4",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "A30"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f control source row 31 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 89,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A31",
+          "verbatim_anchor": "89",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "A31"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f control source row 32 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 44,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A32",
+          "verbatim_anchor": "44",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "A32"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f control source row 33 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 10,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A33",
+          "verbatim_anchor": "10",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "A33"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f control source row 34 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 7,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A34",
+          "verbatim_anchor": "7",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "A34"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f control source row 35 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 27,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A35",
+          "verbatim_anchor": "27",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "A35"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f control source row 36 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 0,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A36",
+          "verbatim_anchor": "0",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "A36"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f control source row 37 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 47,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A37",
+          "verbatim_anchor": "47",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "A37"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f control source row 38 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 9,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A38",
+          "verbatim_anchor": "9",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "A38"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f control source row 39 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 32,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A39",
+          "verbatim_anchor": "32",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "A39"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f control source row 40 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 34,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A40",
+          "verbatim_anchor": "34",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "A40"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f control source row 41 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 4,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A41",
+          "verbatim_anchor": "4",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "A41"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f control source row 42 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 11,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A42",
+          "verbatim_anchor": "11",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "A42"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f DAPT source row 4 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 0,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!B4",
+          "verbatim_anchor": "0",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "B4"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f DAPT source row 5 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 1,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!B5",
+          "verbatim_anchor": "1",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "B5"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f DAPT source row 6 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 0,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!B6",
+          "verbatim_anchor": "0",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "B6"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f DAPT source row 7 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 3,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!B7",
+          "verbatim_anchor": "3",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "B7"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f DAPT source row 8 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 0,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!B8",
+          "verbatim_anchor": "0",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "B8"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f DAPT source row 9 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 0,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!B9",
+          "verbatim_anchor": "0",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "B9"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f DAPT source row 10 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 0,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!B10",
+          "verbatim_anchor": "0",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "B10"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f DAPT source row 11 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 2,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!B11",
+          "verbatim_anchor": "2",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "B11"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure6f DAPT source row 12 epiblast-cell count",
+          "unit": "epiblast_cell",
+          "table_value": 0,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Direct count within one fixed human embryo. Source row identifies a measurement, not a cross-panel embryo identifier; zero cells is not automatically embryo death.",
+          "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!B12",
+          "verbatim_anchor": "0",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 6f",
+            "cell_range": "B12"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6f!A1:D3",
+              "verbatim_anchor": "Fig. 6f Day 7-9 Epiblast Control DAPT CpdE MK0752",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig. 6f",
+                "cell_range": "A1:D3"
+              }
+            }
+          ]
+        },
+        {
+          "metric": "Figure2e/f day9 EPI cell N",
+          "unit": "epiblast_cell",
+          "table_value": 297,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Panel-specific literal N retained; an undisclosed subset could explain the differing Ns. Not an adjudicated discrepancy or corrected value.",
+          "source_location": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[2]/fig[1]/caption[1]",
+          "verbatim_anchor": "day 9 (EPI n = 297 cells, HYPO n = 214 cells)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[2]/fig[1]/caption[1]"
+          }
+        },
+        {
+          "metric": "Figure2g day9 EPI cell N",
+          "unit": "epiblast_cell",
+          "table_value": 197,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Panel-specific literal N retained; an undisclosed subset could explain the differing Ns. Not an adjudicated discrepancy or corrected value.",
+          "source_location": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[2]/fig[1]/caption[1]",
+          "verbatim_anchor": "299 day 7 and 197 day 9 cells",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[2]/fig[1]/caption[1]"
+          }
+        },
+        {
+          "metric": "ExtendedFigure6l Activin-A image-cohort N",
+          "unit": "human_embryo",
+          "table_value": 6,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Different caption contexts are retained without assuming identical image, counted-cell and model-analysis cohorts.",
+          "source_location": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml :: /article[1]/back[1]/app-group[1]/app[1]/sec[1]/p[6]/fig[1]/caption[1]",
+          "verbatim_anchor": "25 ng/ml Activin-A (N = 6 embryos) conditions.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/back[1]/app-group[1]/app[1]/sec[1]/p[6]/fig[1]/caption[1]"
+          }
+        },
+        {
+          "metric": "ExtendedFigure6p Activin-A model-cohort N",
+          "unit": "human_embryo",
+          "table_value": 8,
+          "result": "direct_integer_retained_without_unit_conversion",
+          "note": "Different caption contexts are retained without assuming identical image, counted-cell and model-analysis cohorts.",
+          "source_location": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml :: /article[1]/back[1]/app-group[1]/app[1]/sec[1]/p[6]/fig[1]/caption[1]",
+          "verbatim_anchor": "N = 8 control, 8 Activin-A, and 6 A83-01 treated embryos",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/back[1]/app-group[1]/app[1]/sec[1]/p[6]/fig[1]/caption[1]"
+          }
+        }
+      ],
+      "source_location": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml :: /article[1]/body[1]/sec[6]/sec[2]/p[1]/supplementary-material[2]",
+      "verbatim_anchor": "Source Data Fig. 3Statistical source data.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[6]/sec[2]/p[1]/supplementary-material[2]"
+      }
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "execution_status": "applicable_missing_inputs",
+      "reason": "In-vitro implantation and mouse egg-cylinder outcomes are reported as percentages. Main human endpoints are lineage-cell counts. No direct complete human binary success numerator or outcome-by-unmeasured-phenotype table supports D1 or D2; no percentage inversion or zero-imputation is used.",
+      "unit": "human_embryo; lineage_cell separate",
+      "submode": "both",
+      "missing_inputs": [
+        "direct embryo endpoint-success integers for each complete group",
+        "explicit binary embryo outcome definition distinct from cell count",
+        "outcome-specific measured and unmeasured phenotype counts with linkage"
+      ],
+      "D1_arms": [],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "mixed",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "No executable, complete binary-outcome benchmark; no positive-claim collapse is computed."
+      },
+      "source_location": "downloads_full/objects/3819770d01bb3031a18b5650a949e1d50fba28f365c7d4a57400ac7f9cb6a695.xlsx :: Extended Data Fig. 6q!A1:C6",
+      "verbatim_anchor": "Extended Data Fig. 6q % implanted at day 7",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/3819770d01bb3031a18b5650a949e1d50fba28f365c7d4a57400ac7f9cb6a695.xlsx",
+        "format": "xlsx",
+        "sheet": "Extended Data Fig. 6q",
+        "cell_range": "A1:C6"
+      }
+    }
+  },
+  "human_verification_flags": [
+    "Figure2caption reports day9 EPI n=297 for e/f and n=197 for g; both literal Ns are anchored in reconciliation_records. Confirm analysis subsets before classifying a discrepancy; cells and embryos are not interchangeable.",
+    "ExtendedFigure6caption reports Activin-A N=6 in l and N=8 in p (which refers to m-o). Preserve both contexts and request the image/count/model cohort crosswalk; no correction or prevalence contribution is made.",
+    "MOESM9 Fig6g/h contain blank lineage measurements. Do not infer missing phenotypes, embryo death or cross-sheet row linkage. MOESM11 Ext6q and mouse Ext6i/8j/9g contain percentages, not direct integer successes."
+  ],
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "cross_panel_individual_linkage_not_reported",
+      "note": "Per-embryo cell rows have no persistent ID proving cross-panel alignment or linkage to attachment outcomes.",
+      "unit": "human_embryo",
+      "source_location": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml :: /article[1]/body[1]/sec[4]/sec[10]/p[1]",
+      "verbatim_anchor": "All embryos were included in functional experiments and each cell type count is taken from individual embryos.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[10]/p[1]"
+      }
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "not_separately_enumerated",
+      "note": "All functional embryos are said to be included; this does not specify an unknown-outcome count or initial thaw-flow denominator.",
+      "unit": "human_embryo",
+      "source_location": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml :: /article[1]/body[1]/sec[4]/sec[10]/p[1]",
+      "verbatim_anchor": "All embryos were included in functional experiments and each cell type count is taken from individual embryos.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[10]/p[1]"
+      }
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "not_applicable_in_vitro_research_cohort",
+      "note": "Research embryos are cultured in vitro; no uterine recipient-transfer denominator is used.",
+      "unit": "human_embryo",
+      "source_location": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml :: /article[1]/body[1]/sec[4]/sec[3]/p[1]",
+      "verbatim_anchor": "cryopreserved human blastocysts (day 5 or 6) were thawed",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[3]/p[1]"
+      }
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "percentage_endpoint_without_direct_failure_count",
+      "note": "Floating/attached proportions are not converted into integer failure counts.",
+      "unit": "human_embryo",
+      "source_location": "downloads_full/objects/3819770d01bb3031a18b5650a949e1d50fba28f365c7d4a57400ac7f9cb6a695.xlsx :: Extended Data Fig. 6q!A1:C6",
+      "verbatim_anchor": "Extended Data Fig. 6q % implanted at day 7",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/3819770d01bb3031a18b5650a949e1d50fba28f365c7d4a57400ac7f9cb6a695.xlsx",
+        "format": "xlsx",
+        "sheet": "Extended Data Fig. 6q",
+        "cell_range": "A1:C6"
+      }
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "blank_measurement_meaning_unresolved",
+      "note": "Blank CER1/hypoblast source entries are not assigned zero, phenotype_unmeasured or embryo failure without a source-defined rule.",
+      "unit": "human_embryo",
+      "source_location": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx :: Fig. 6h!A1:D4",
+      "verbatim_anchor": "Fig. 6h Day 7-9 CER1 Control DAPT CpdE MK0752 0 0 2",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig. 6h",
+        "cell_range": "A1:D4"
+      }
+    }
+  },
+  "count_evidence": [
+    {
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[1]/fig[1]/caption[1]",
+      "pattern": "embryos cultured from day 7 to day 9 in control conditions \\(N\\s*=\\s*(\\d+) embryos\\), DAPT \\(N\\s*=\\s*(\\d+) embryos\\), Compound-E \\(N\\s*=\\s*(\\d+) embryos\\) or MK-0752 \\(N\\s*=\\s*(\\d+) embryos\\)",
+      "group": 1,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/0/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[1]/fig[1]/caption[1]",
+      "pattern": "embryos cultured from day 7 to day 9 in control conditions \\(N\\s*=\\s*(\\d+) embryos\\), DAPT \\(N\\s*=\\s*(\\d+) embryos\\), Compound-E \\(N\\s*=\\s*(\\d+) embryos\\) or MK-0752 \\(N\\s*=\\s*(\\d+) embryos\\)",
+      "group": 2,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/1/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[1]/fig[1]/caption[1]",
+      "pattern": "embryos cultured from day 7 to day 9 in control conditions \\(N\\s*=\\s*(\\d+) embryos\\), DAPT \\(N\\s*=\\s*(\\d+) embryos\\), Compound-E \\(N\\s*=\\s*(\\d+) embryos\\) or MK-0752 \\(N\\s*=\\s*(\\d+) embryos\\)",
+      "group": 3,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/2/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[1]/fig[1]/caption[1]",
+      "pattern": "embryos cultured from day 7 to day 9 in control conditions \\(N\\s*=\\s*(\\d+) embryos\\), DAPT \\(N\\s*=\\s*(\\d+) embryos\\), Compound-E \\(N\\s*=\\s*(\\d+) embryos\\) or MK-0752 \\(N\\s*=\\s*(\\d+) embryos\\)",
+      "group": 4,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/3/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/back[1]/app-group[1]/app[1]/sec[1]/p[6]/fig[1]/caption[1]",
+      "pattern": "control conditions \\(N\\s*=\\s*(\\d+)\\), A83-01 \\(N\\s*=\\s*(\\d+)\\), or Activin-A \\(N\\s*=\\s*(\\d+)\\) that underwent",
+      "group": 1,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/4/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/back[1]/app-group[1]/app[1]/sec[1]/p[6]/fig[1]/caption[1]",
+      "pattern": "control conditions \\(N\\s*=\\s*(\\d+)\\), A83-01 \\(N\\s*=\\s*(\\d+)\\), or Activin-A \\(N\\s*=\\s*(\\d+)\\) that underwent",
+      "group": 2,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/5/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/back[1]/app-group[1]/app[1]/sec[1]/p[6]/fig[1]/caption[1]",
+      "pattern": "control conditions \\(N\\s*=\\s*(\\d+)\\), A83-01 \\(N\\s*=\\s*(\\d+)\\), or Activin-A \\(N\\s*=\\s*(\\d+)\\) that underwent",
+      "group": 3,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/6/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "A4",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/7/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "A5",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/8/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "A6",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/9/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "A7",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/10/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "A8",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/11/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "A9",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/12/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "A10",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/13/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "A11",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/14/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "A12",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/15/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "A13",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/16/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "A14",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/17/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "A15",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/18/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "A16",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/19/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "A17",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/20/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "A18",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/21/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "A19",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/22/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "A20",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/23/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "A21",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/24/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "A22",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/25/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "A23",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/26/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "A24",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/27/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "A25",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/28/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "A26",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/29/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "A27",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/30/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "A28",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/31/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "A29",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/32/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "A30",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/33/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "A31",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/34/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "A32",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/35/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "A33",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/36/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "A34",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/37/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "A35",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/38/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "A36",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/39/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "A37",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/40/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "A38",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/41/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "A39",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/42/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "A40",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/43/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "A41",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/44/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "A42",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/45/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "B4",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/46/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "B5",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/47/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "B6",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/48/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "B7",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/49/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "B8",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/50/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "B9",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/51/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "B10",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/52/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "B11",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/53/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "cell_integer",
+      "source_path": "supplemental_fetched_objects/2b23659a57ad4559357be24ed4d6524e8c3bce763cf853d9a793a52ea15641a6.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 6f",
+      "cell": "B12",
+      "group": null,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/54/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[2]/fig[1]/caption[1]",
+      "pattern": "day 9 \\(EPI n\\s*=\\s*(\\d+) cells",
+      "group": 1,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/55/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[2]/fig[1]/caption[1]",
+      "pattern": "299 day 7 and (\\d+) day 9 cells",
+      "group": 1,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/56/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/back[1]/app-group[1]/app[1]/sec[1]/p[6]/fig[1]/caption[1]",
+      "pattern": "25\\s+ng/ml Activin-A \\(N\\s*=\\s*(\\d+) embryos\\) conditions\\. m-o",
+      "group": 1,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/57/table_value",
+      "derived_from_pct": false
+    },
+    {
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/d739a4b815cae95f76c58044f92d31b3c568fb792834dfcf856bc2fa63333a7a.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/back[1]/app-group[1]/app[1]/sec[1]/p[6]/fig[1]/caption[1]",
+      "pattern": "N\\s*=\\s*8 control, (\\d+) Activin-A",
+      "group": 1,
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/58/table_value",
+      "derived_from_pct": false
+    }
+  ]
+}

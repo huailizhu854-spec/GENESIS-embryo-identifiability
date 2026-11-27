@@ -1,0 +1,532 @@
+{
+  "paper_id": "10.1016/j.rbmo.2023.103654",
+  "metadata": {
+    "title": "Seeking arrangements: cell contact as a cleavage-stage biomarker",
+    "journal": "Reproductive Biomedicine Online",
+    "year": 2024,
+    "species": "human",
+    "primary_claim_direction": "positive",
+    "primary_claim_verbatim": "Increased cell contact is associated with greater developmental potential in embryos.",
+    "claim_direction_note": "The primary developmental association is positive, but D1/D2 inputs remain incomplete. This association is not a randomized intervention and not evidence that an audit recomputed the imaging phenotype.",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml :: /article[1]/front[1]/article-meta[1]/abstract[2]/p[1]/list[1]/list-item[1]/p[1]",
+      "verbatim_anchor": "Increased cell contact is associated with greater developmental potential in embryos.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/front[1]/article-meta[1]/abstract[2]/p[1]/list[1]/list-item[1]/p[1]"
+      }
+    },
+    "source_files": [
+      {
+        "path": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml",
+        "role": "full_text_jats_xml",
+        "sha256": "b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17"
+      }
+    ],
+    "in_original_methodology_paper": false,
+    "evidence_channel": "body_jats_table_wrap",
+    "doi": "10.1016/j.rbmo.2023.103654",
+    "pmcid": "PMC11139661",
+    "journal_tier": "Tier 2",
+    "frozen_sampling_species": "human",
+    "frozen_failure_category": "other",
+    "frozen_failure_detail": "fulltext_scope_rule_not_met",
+    "recovery_origin": "context_gate",
+    "species_verification": {
+      "status": "verified_target_species",
+      "verified_species": "human",
+      "reviewed_cohort": "Manually validated DS1 t4 dataset in Table 1",
+      "source_location": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml :: /article[1]/body[1]/sec[1]/p[4]",
+      "verbatim_anchor": "clinical cleavage-stage human embryos",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[1]/p[4]"
+      }
+    },
+    "body_table_admission": {
+      "endpoint": "blastulation",
+      "unit": "embryo",
+      "cohort": "Manually validated DS1 t4 dataset in Table 1",
+      "n_total": 238,
+      "y_success": 203,
+      "source_location": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml :: Table 1, DS1 t4, blastulation row and independently printed n :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[1]",
+      "verbatim_anchor": "Blastulation (blastulated/non-blastulated)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[1]"
+      },
+      "four_conditions": {
+        "target_endpoint": true,
+        "analysis_unit": true,
+        "same_cohort_integer_numerator": true,
+        "direct_integer_denominator": true
+      },
+      "numerator_evidence": {
+        "source_location": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]",
+        "verbatim_anchor": "203/35",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]"
+        }
+      },
+      "denominator_evidence": {
+        "source_location": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[4]",
+        "verbatim_anchor": "238",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[4]"
+        }
+      },
+      "cohort_alignment_note": "Table 1 prints blastulated/non-blastulated as 203/35 and separately prints n=238. The denominator is not obtained by adding the two outcome counts. This paper was originally context-gate failed, not attachment-gate failed.",
+      "derived_from_pct": false
+    },
+    "audit_scope": {
+      "reviewed_files": [
+        "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml"
+      ],
+      "reviewed_material": "Full cached JATS article, including body tables, text captions, methods, results and data-availability statements.",
+      "not_reviewed": "Linked supplementary attachments and image pixels not embedded as text in this JATS file; no new downloads, relabelling or probes.",
+      "admission_scope": "A directly printed compatible endpoint pair proves body-channel availability; it does not establish completeness of every operator input.",
+      "coding_process": "Single AI-assisted extraction with deterministic source replay; external human adjudication remains pending."
+    }
+  },
+  "checklist_audit": [
+    {
+      "item_id": 1,
+      "item_name": "source_and_version",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml :: /article[1]/back[1]/sec[1]/p[1]",
+      "verbatim_anchor": "The data that has been used is confidential.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/back[1]/sec[1]/p[1]"
+      },
+      "deficiency_note": "论文、软件版本与数据保密声明可定位；未提供可重放全部结局和图像特征的公开原始数据版本或哈希。此审计不做影像重标注。"
+    },
+    {
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "A total of 101 embryos had reconstructions for both the four- and eight-cell stages.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+      },
+      "deficiency_note": "单位是胚胎；DS2两阶段的有效重建集重叠而不相同。公开表未提供稳定胚胎/患者键，不得把t4和t8当互不重叠组或独立病例。"
+    },
+    {
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "After manual validation, DS1 was reduced to 238 four-cell embryos.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+      },
+      "deficiency_note": "初始与人工验证后样本量、排除原因有描述；排除胚胎的逐结局分账和全部受体/转移过程不全，不能把重建失败等同发育失败。"
+    },
+    {
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml :: /article[1]/body[1]/sec[2]/sec[4]/p[1]",
+      "verbatim_anchor": "A ‘good’ embryo was defined as having a Gardner grade with EXP>2, ICM>C and TE>C.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[4]/p[1]"
+      },
+      "deficiency_note": "囊胚质量二分类规则明确，接触数为连续特征；D1所需统一二值表型阈值在交叉验证中按折校准，不能把平均阈值当固定分组。"
+    },
+    {
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml :: /article[1]/body[1]/sec[2]/sec[4]/p[1]",
+      "verbatim_anchor": "Analyses of biochemical pregnancy, live birth and miscarriage rates only included transferred embryos",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[4]/p[1]"
+      },
+      "deficiency_note": "发育与移植后结局范围可定位，并给出流产观察窗；全文未对所有临床结局给出独立完整观察窗和未完成随访状态。"
+    },
+    {
+      "item_id": 6,
+      "item_name": "two_stage_margins",
+      "status": "not_applicable",
+      "source_location": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "DS2 was reduced to 115 eight-cell embryos and 201 four-cell embryos",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+      },
+      "deficiency_note": "这是重建可用样本数，不是同一胚胎队列自然发育的未配对阶段边缘；DS1与DS2来自不同诊所且选择不同，不能组成A输入。"
+    },
+    {
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml :: /article[1]/body[1]/sec[2]/sec[4]/p[1]",
+      "verbatim_anchor": "only included transferred embryos",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[4]/p[1]"
+      },
+      "deficiency_note": "表中移植和临床结局为所选已移植胚胎汇总；未报告已知失败但身份失联池，不把排除重建、未移植或未知质量并为失败。"
+    },
+    {
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[6]/td[1]",
+      "verbatim_anchor": "Blastocyst transfers",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[6]/td[1]"
+      },
+      "deficiency_note": "部分阶段/数据集总量与移植数直接报告；未给按接触表型分组的候选容量以及被排除胚胎的分组状态。"
+    },
+    {
+      "item_id": 9,
+      "item_name": "batch_and_clustering",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "two imaging datasets from two different clinics.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]"
+      },
+      "deficiency_note": "两诊所/数据集来源与时间有说明；DS2选择PGT-A并存活至囊胚，缺共同选择口径与患者聚类键，不能强做Kitagawa或留一诊所因果比较。"
+    },
+    {
+      "item_id": 10,
+      "item_name": "source_reconciliation",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "After manual validation, DS1 was reduced to 238 four-cell embryos.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+      },
+      "deficiency_note": "DS1验证后总量及DS2两个阶段的正文与Table1可内部对应；没有公开独立源数据，不能称逐行raw-data核对已完成。"
+    },
+    {
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml :: /article[1]/body[1]/sec[4]/sec[5]/p[1]",
+      "verbatim_anchor": "DS2 harbours several biases as it was collected with a view to maximizing data on transferred embryos and PGT-A.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[5]/p[1]"
+      },
+      "deficiency_note": "作者披露存活和选择偏倚；未按阳性/阴性结局交叉列出接触特征未评估数。Table1的unknown质量与接触特征不可重建不是相同表型缺失。"
+    },
+    {
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml :: /article[1]/body[1]/sec[2]/sec[4]/p[2]",
+      "verbatim_anchor": "Pandas (v1.4.1) and Correlation (v1.0.0) packages in Python (v3.10.3)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[4]/p[2]"
+      },
+      "deficiency_note": "分析环境、阈值搜索、交叉验证方法有说明；数据保密且无完整可执行输入输出版本，不能独立重建全部分类列。"
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": false,
+      "execution_status": "not_applicable",
+      "reason": "Counts of successful reconstructions at t4/t8 are measurement-availability sets, not biological stage margins. DS1 and DS2 have different clinic selection, and DS2 is already blastocyst-selected, so no artificial common cohort is formed.",
+      "source_location": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "A total of 101 embryos had reconstructions for both the four- and eight-cell stages.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+      },
+      "unit": "embryo",
+      "strata": []
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "execution_status": "not_applicable",
+      "reason": "The source describes reconstruction exclusions and selected transferred embryos, not a known-failure pool whose phenotype/group linkage is lost. Unknown measurement status is not recoded as a failed transfer.",
+      "source_location": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml :: /article[1]/body[1]/sec[2]/sec[4]/p[1]",
+      "verbatim_anchor": "Analyses of biochemical pregnancy, live birth and miscarriage rates only included transferred embryos",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[4]/p[1]"
+      },
+      "endpoint": "blastulation_or_post_transfer_outcome",
+      "unit": "embryo",
+      "H_unlinked_known_failures": null,
+      "groups": []
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "execution_status": "ready",
+      "reason": "Table 1 totals can be reconciled with the reconstruction-validation paragraph. Different clinic datasets and overlapping t4/t8 availability sets are not interchangeable batches with common support.",
+      "source_location": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "After manual validation, DS1 was reduced to 238 four-cell embryos.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+      },
+      "batch_variable": "clinic_dataset_with_noncomparable_selection",
+      "batches_and_strata": [],
+      "source_discrepancies": [],
+      "submode_status": {
+        "source_reconciliation": "ready_internal_text_table_only",
+        "batch_decomposition": "applicable_missing_inputs",
+        "leave_one_batch_out": "applicable_missing_inputs"
+      },
+      "reconciliation_records": [
+        {
+          "metric": "DS1 validated t4 cohort size",
+          "result": "matched_direct_integer",
+          "comparison": "The paragraph prints 238 and Table 1 independently prints 238 in its n column; blastulation outcomes are not summed to create this denominator.",
+          "source_location": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+          "verbatim_anchor": "DS1 was reduced to 238 four-cell embryos.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+          },
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[4]",
+            "verbatim_anchor": "238",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[4]"
+            }
+          }
+        },
+        {
+          "metric": "DS2 t4 versus t8 availability",
+          "result": "different_overlapping_measurement_sets_not_a_discrepancy",
+          "comparison": "The two stage totals refer to different reconstruction availability sets; the paragraph also explicitly states their overlap.",
+          "source_location": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+          "verbatim_anchor": "A total of 101 embryos had reconstructions for both the four- and eight-cell stages.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+          },
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[11]/td[3]",
+            "verbatim_anchor": "115",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[11]/td[3]"
+            }
+          }
+        }
+      ],
+      "source_reconciliation_status": "internal_reporting_checked_raw_supplement_not_verified",
+      "reconciliation_scope": {
+        "evidence_channel": "body_jats_table_wrap",
+        "scope": "Body table versus matching article text or explicit table header/footnote; no claim of verification against an unreviewed raw spreadsheet.",
+        "limitations": "Internal publication totals only. No reconstruction is rerun and no confidential source data is represented as reviewed."
+      }
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "execution_status": "applicable_missing_inputs",
+      "reason": "The paper explicitly reports selection of transferred/PGT-A blastocysts and reconstruction failures. D1 lacks fixed phenotype-group outcome counts; D2 lacks outcome-by-unmeasured-phenotype cross-classification. Direct selected-DS1 outcome margins are retained only as partial D2 inputs, without being extrapolated to excluded embryos.",
+      "source_location": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml :: /article[1]/body[1]/sec[4]/sec[5]/p[1]",
+      "verbatim_anchor": "DS2 harbours several biases as it was collected with a view to maximizing data on transferred embryos and PGT-A.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[5]/p[1]"
+      },
+      "submode": "both",
+      "D1_arms": [],
+      "D2_counts": {
+        "S_pos": 203,
+        "F_neg": 35,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null,
+        "source_location": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[1]",
+        "verbatim_anchor": "Blastulation (blastulated/non-blastulated)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[1]"
+        },
+        "cohort_scope": "Only selected, manually validated DS1 t4 embryos. These are not the outcome margins for all original DS1 candidates or for DS2. No bounds are executed without the missing phenotype cross-classification."
+      },
+      "primary_claim_direction": "positive",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "The paper claim is positive, but the required D1 binary benchmark is unavailable; positive direction alone does not make a paper eligible for a computed collapse result."
+      },
+      "benchmark_selection": "No complete two-arm benchmark selected.",
+      "submode_status": {
+        "D1_masking": "applicable_missing_fixed_binary_benchmark",
+        "D2_missing_phenotype": "applicable_missing_cross_classified_phenotype_counts"
+      },
+      "missing_inputs": [
+        "A fixed published binary contact-phenotype definition and two directly reported benchmark arm n/y counts.",
+        "Known phenotype-positive and unknown-phenotype counts within outcome-positive and outcome-negative strata.",
+        "Outcome distribution of excluded reconstruction failures in the original candidate sets; DS1 and DS2 cannot be merged."
+      ]
+    }
+  },
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "not_reported_as_known_failure_pool",
+      "note": "样本有跨阶段重叠，但无失败结局已知而组身份失联的集合；不将缺个体ID与B所需H等同。",
+      "unit": "embryo",
+      "endpoint": "stage_or_post_transfer_outcome",
+      "source_location": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "A total of 101 embryos had reconstructions for both the four- and eight-cell stages.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+      }
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "excluded_candidate_outcomes_not_cross_tabulated",
+      "note": "Table1仅覆盖验证后数据；被排除重建胚胎按结局分层未报告，不能以排除数量推作失败或未知结局总数。",
+      "unit": "embryo",
+      "endpoint": "outcome_in_original_candidate_set",
+      "source_location": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "manually validated with incorrect reconstructions being excluded.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+      }
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "selected_transfer_count_only",
+      "note": "Table1列出已移植囊胚数；未移植原因和按表型分配未给出，不能用阶段总数减移植数自行填数。",
+      "unit": "embryo",
+      "endpoint": "blastocyst_transfer",
+      "source_location": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[6]/td[1]",
+      "verbatim_anchor": "Blastocyst transfers",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[6]/td[1]"
+      }
+    },
+    "stage_not_reached": {
+      "count": 35,
+      "status": "direct_blastulation_failure_in_selected_DS1",
+      "note": "这里只记录验证后DS1 t4胚胎中原表直接打印的non-blastulated计数；与DS2选择存活囊胚、重建失败、未移植完全分开。",
+      "unit": "embryo",
+      "endpoint": "blastulation_selected_DS1",
+      "source_location": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]",
+      "verbatim_anchor": "203/35",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]"
+      }
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "measurement_failure_and_unknown_quality_not_equated",
+      "note": "重建不可用有原因，Table1另有unknown囊胚质量；这些不同表型不能合并，且未按结局交叉列出接触表型未评估数。",
+      "unit": "embryo",
+      "endpoint": "mean_cell_contact_measurement",
+      "source_location": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml :: /article[1]/body[1]/sec[4]/sec[5]/p[3]",
+      "verbatim_anchor": "the three-dimensional reconstruction system was not applicable to all cleavage-stage embryos",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[5]/p[3]"
+      }
+    }
+  },
+  "human_verification_flags": [
+    "这是原context-gate失败的独立恢复案例，不计入22篇附件失败挽回；Table1 denominator238取独立n格，不相加203/35生成。",
+    "DS1与DS2来自不同诊所且DS2有PGT-A存活选择；t4与t8有效重建集重叠，不能当独立批次或自然阶段通过数。",
+    "D2仅存验证后DS1的203/35已知结局边缘，缺接触特征二值定义及按结局的缺失表型，不能计算完整候选池选择边界。"
+  ],
+  "count_evidence": [
+    {
+      "field": "/metadata/body_table_admission/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[1]/td[4]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/metadata/body_table_admission/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]",
+      "pattern": "^(\\d+)/(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D2_counts/S_pos",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]",
+      "pattern": "^(\\d+)/(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D2_counts/F_neg",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]",
+      "pattern": "^(\\d+)/(\\d+)",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/missingness_states/stage_not_reached/count",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/b4c41a3c633e0d617459b12d002e73c5897e9f98c48c4752b7c0ccdfc56cdc17.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]/table-wrap[1]/table[1]/tbody[1]/tr[2]/td[2]",
+      "pattern": "^(\\d+)/(\\d+)",
+      "group": 2,
+      "derived_from_pct": false
+    }
+  ]
+}

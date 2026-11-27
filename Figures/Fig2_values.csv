@@ -1,0 +1,49 @@
+figure,panel,series,source_path,json_pointer,count,denominator,unit,scope,status
+2,a,A · Marginal bounds,reports/corpus_summary_round3.json,/operators/numerically_executed_counts/A,3,53,formal_audit,numerical_execution,
+2,a,B · Failure allocations,reports/corpus_summary_round3.json,/operators/numerically_executed_counts/B,0,53,formal_audit,numerical_execution,
+2,a,C · Source comparison,reports/corpus_summary_round3.json,/operators/C_source_comparable_available_or_performed_n,48,53,formal_audit,scope_qualified_available_or_performed,
+2,a,C · Batch decomposition,reports/corpus_summary_round3.json,/operators/C_batch_executed_n,2,53,formal_audit,numerical_execution,
+2,a,D1 · Masking benchmark,reports/corpus_summary_round3.json,/operators/D1_executed_benchmark_n,27,53,formal_audit,numerical_execution,
+2,a,D2 · Phenotype bounds,reports/corpus_summary_round3.json,/operators/numerically_executed_counts/D2,0,53,formal_audit,numerical_execution,
+2,b,source_and_version,reports/corpus_summary_round3.json,/checklist/status_counts/1,12,53,formal_audit,,reported
+2,b,source_and_version,reports/corpus_summary_round3.json,/checklist/status_counts/0,41,53,formal_audit,,partly_reported
+2,b,analysis_unit_and_linkage,reports/corpus_summary_round3.json,/checklist/status_counts/3,10,53,formal_audit,,reported
+2,b,analysis_unit_and_linkage,reports/corpus_summary_round3.json,/checklist/status_counts/2,43,53,formal_audit,,partly_reported
+2,b,cohort_and_candidate_flow,reports/corpus_summary_round3.json,/checklist/status_counts/5,2,53,formal_audit,,reported
+2,b,cohort_and_candidate_flow,reports/corpus_summary_round3.json,/checklist/status_counts/4,51,53,formal_audit,,partly_reported
+2,b,group_and_phenotype_rule,reports/corpus_summary_round3.json,/checklist/status_counts/7,45,53,formal_audit,,reported
+2,b,group_and_phenotype_rule,reports/corpus_summary_round3.json,/checklist/status_counts/6,8,53,formal_audit,,partly_reported
+2,b,endpoint_and_observation_window,reports/corpus_summary_round3.json,/checklist/status_counts/9,41,53,formal_audit,,reported
+2,b,endpoint_and_observation_window,reports/corpus_summary_round3.json,/checklist/status_counts/8,12,53,formal_audit,,partly_reported
+2,b,two_stage_margins,reports/corpus_summary_round3.json,/checklist/status_counts/12,4,53,formal_audit,,reported
+2,b,two_stage_margins,reports/corpus_summary_round3.json,/checklist/status_counts/11,22,53,formal_audit,,partly_reported
+2,b,two_stage_margins,reports/corpus_summary_round3.json,/checklist/status_counts/10,27,53,formal_audit,,not_applicable
+2,b,linked_and_unlinked_outcomes,reports/corpus_summary_round3.json,/checklist/status_counts/14,33,53,formal_audit,,partly_reported
+2,b,linked_and_unlinked_outcomes,reports/corpus_summary_round3.json,/checklist/status_counts/15,4,53,formal_audit,,unreported
+2,b,linked_and_unlinked_outcomes,reports/corpus_summary_round3.json,/checklist/status_counts/13,16,53,formal_audit,,not_applicable
+2,b,capacities_and_group_totals,reports/corpus_summary_round3.json,/checklist/status_counts/18,3,53,formal_audit,,reported
+2,b,capacities_and_group_totals,reports/corpus_summary_round3.json,/checklist/status_counts/17,41,53,formal_audit,,partly_reported
+2,b,capacities_and_group_totals,reports/corpus_summary_round3.json,/checklist/status_counts/16,9,53,formal_audit,,not_applicable
+2,b,batch_and_clustering,reports/corpus_summary_round3.json,/checklist/status_counts/20,2,53,formal_audit,,reported
+2,b,batch_and_clustering,reports/corpus_summary_round3.json,/checklist/status_counts/19,51,53,formal_audit,,partly_reported
+2,b,source_reconciliation,reports/corpus_summary_round3.json,/checklist/status_counts/22,3,53,formal_audit,,reported
+2,b,source_reconciliation,reports/corpus_summary_round3.json,/checklist/status_counts/21,43,53,formal_audit,,partly_reported
+2,b,source_reconciliation,reports/corpus_summary_round3.json,/checklist/status_counts/23,7,53,formal_audit,,unreported
+2,b,outcome_by_phenotype_missingness,reports/corpus_summary_round3.json,/checklist/status_counts/26,1,53,formal_audit,,reported
+2,b,outcome_by_phenotype_missingness,reports/corpus_summary_round3.json,/checklist/status_counts/25,42,53,formal_audit,,partly_reported
+2,b,outcome_by_phenotype_missingness,reports/corpus_summary_round3.json,/checklist/status_counts/27,4,53,formal_audit,,unreported
+2,b,outcome_by_phenotype_missingness,reports/corpus_summary_round3.json,/checklist/status_counts/24,6,53,formal_audit,,not_applicable
+2,b,reproducible_audit_specification,reports/corpus_summary_round3.json,/checklist/status_counts/29,1,53,formal_audit,,reported
+2,b,reproducible_audit_specification,reports/corpus_summary_round3.json,/checklist/status_counts/28,22,53,formal_audit,,partly_reported
+2,b,reproducible_audit_specification,reports/corpus_summary_round3.json,/checklist/status_counts/30,30,53,formal_audit,,unreported
+2,a_annotation,C_batch_confirmed_complete_table_n,reports/corpus_summary_round3.json,/operators/C_batch_confirmed_complete_table_n,1,,formal_audit,eligibility_and_quality_hold_not_prevalence,
+2,a_annotation,C_batch_conditional_quality_hold_n,reports/corpus_summary_round3.json,/operators/C_batch_conditional_quality_hold_n,1,,formal_audit,eligibility_and_quality_hold_not_prevalence,
+2,a_annotation,D1_two_integer_pairs_available_n,reports/corpus_summary_round3.json,/operators/D1_two_integer_pairs_available_n,31,,formal_audit,eligibility_and_quality_hold_not_prevalence,
+2,a_annotation,D1_integer_pairs_withheld_for_incomplete_benchmark_n,reports/corpus_summary_round3.json,/operators/D1_integer_pairs_withheld_for_incomplete_benchmark_n,4,,formal_audit,eligibility_and_quality_hold_not_prevalence,
+2,a_annotation,D1_protocol_positive_claim_n,reports/corpus_summary_round3.json,/operators/D1_protocol_positive_claim_n,3,,formal_audit,eligibility_and_quality_hold_not_prevalence,
+2,a_annotation,D1_quality_hold_n,reports/corpus_summary_round3.json,/operators/D1_quality_hold_n,1,,formal_audit,eligibility_and_quality_hold_not_prevalence,
+2,a_annotation,D1_eligible_positive_primary_claim_n,reports/corpus_summary_round3.json,/operators/D1_eligible_positive_primary_claim_n,2,,formal_audit,eligibility_and_quality_hold_not_prevalence,
+2,b_annotation,human,reports/corpus_summary_round3.json,/corpus/completed_species/human,27,,formal_audit,,
+2,b_annotation,mouse,reports/corpus_summary_round3.json,/corpus/completed_species/mouse,26,,formal_audit,,
+2,b_annotation,Tier 1,reports/corpus_summary_round3.json,/corpus/completed_tiers/Tier 1,32,,formal_audit,,
+2,b_annotation,Tier 2,reports/corpus_summary_round3.json,/corpus/completed_tiers/Tier 2,21,,formal_audit,,

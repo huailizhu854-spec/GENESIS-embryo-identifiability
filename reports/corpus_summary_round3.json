@@ -1,0 +1,1076 @@
+{
+  "status": "generated_from_signed_candidate_registry_and_current_audit_JSON",
+  "denominator_definitions": {
+    "candidate": "Evidence-availability candidate; not a completed audit.",
+    "completed": "One formal audit JSON per unique PMCID; completion does not imply that an operator is executable.",
+    "count_evidence": "Source-linked integer mappings; repeated mappings, formula totals and component counts are not independent biological observations.",
+    "C": "Raw top-level and raw submode states are retained. Comparable source reconciliation is scope-qualified, distinct from numerical batch decomposition.",
+    "discrepancy": "Registered unresolved case; never a confirmed error or an error-prevalence numerator.",
+    "independence": "AI-assisted coding with machine/source replay; no independent human double coding and no kappa/AC1 claimed."
+  },
+  "corpus": {
+    "candidate_n": 53,
+    "formal_completed_n": 53,
+    "pending_n": 0,
+    "original_methodology_overlap_n": 2,
+    "original_methodology_overlap_pmcids": [
+      "PMC11718296",
+      "PMC9643329"
+    ],
+    "external_completed_n": 51,
+    "candidate_species": {
+      "human": 27,
+      "mouse": 26
+    },
+    "completed_species": {
+      "human": 27,
+      "mouse": 26
+    },
+    "external_completed_species": {
+      "human": 26,
+      "mouse": 25
+    },
+    "candidate_tiers": {
+      "Tier 1": 32,
+      "Tier 2": 21
+    },
+    "completed_tiers": {
+      "Tier 1": 32,
+      "Tier 2": 21
+    },
+    "candidate_channels": {
+      "body_jats_table_wrap": 23,
+      "supplement_xlsx_csv": 30
+    },
+    "completed_channels": {
+      "body_jats_table_wrap": 23,
+      "supplement_xlsx_csv": 30
+    },
+    "pending_channels": {},
+    "pending_pmcids": [],
+    "nonoverlapping_phase_sets_verified": true,
+    "phase_counts": {
+      "v3_original_26": 26,
+      "round1_supplement_9": 9,
+      "round2_supplement_9": 9,
+      "round3_supplement_9": 9
+    }
+  },
+  "phase_details": [
+    {
+      "phase": "v3_original_26",
+      "n_completed": 26,
+      "species": {
+        "human": 19,
+        "mouse": 7
+      },
+      "journal_tier": {
+        "Tier 1": 7,
+        "Tier 2": 19
+      },
+      "evidence_channel": {
+        "body_jats_table_wrap": 23,
+        "supplement_xlsx_csv": 3
+      },
+      "source_linked_integer_mappings": 528,
+      "registered_unresolved_records": 11,
+      "C_source_reconciliation_available_or_performed": 24,
+      "numerically_executed": {
+        "A": 1,
+        "B": 0,
+        "C_batch": 0,
+        "D1": 18,
+        "D2": 0
+      }
+    },
+    {
+      "phase": "round1_supplement_9",
+      "n_completed": 9,
+      "species": {
+        "human": 4,
+        "mouse": 5
+      },
+      "journal_tier": {
+        "Tier 1": 9
+      },
+      "evidence_channel": {
+        "supplement_xlsx_csv": 9
+      },
+      "source_linked_integer_mappings": 219,
+      "registered_unresolved_records": 11,
+      "C_source_reconciliation_available_or_performed": 9,
+      "numerically_executed": {
+        "A": 1,
+        "B": 0,
+        "C_batch": 1,
+        "D1": 3,
+        "D2": 0
+      }
+    },
+    {
+      "phase": "round2_supplement_9",
+      "n_completed": 9,
+      "species": {
+        "human": 2,
+        "mouse": 7
+      },
+      "journal_tier": {
+        "Tier 1": 8,
+        "Tier 2": 1
+      },
+      "evidence_channel": {
+        "supplement_xlsx_csv": 9
+      },
+      "source_linked_integer_mappings": 415,
+      "registered_unresolved_records": 3,
+      "C_source_reconciliation_available_or_performed": 7,
+      "numerically_executed": {
+        "A": 0,
+        "B": 0,
+        "C_batch": 0,
+        "D1": 1,
+        "D2": 0
+      }
+    },
+    {
+      "phase": "round3_supplement_9",
+      "n_completed": 9,
+      "species": {
+        "human": 2,
+        "mouse": 7
+      },
+      "journal_tier": {
+        "Tier 1": 8,
+        "Tier 2": 1
+      },
+      "evidence_channel": {
+        "supplement_xlsx_csv": 9
+      },
+      "source_linked_integer_mappings": 779,
+      "registered_unresolved_records": 8,
+      "C_source_reconciliation_available_or_performed": 8,
+      "numerically_executed": {
+        "A": 1,
+        "B": 0,
+        "C_batch": 1,
+        "D1": 5,
+        "D2": 0
+      }
+    }
+  ],
+  "joint_distributions": {
+    "candidate": [
+      {
+        "journal_tier": "Tier 1",
+        "sampling_species": "human",
+        "evidence_channel": "body_jats_table_wrap",
+        "n_papers": 4
+      },
+      {
+        "journal_tier": "Tier 1",
+        "sampling_species": "human",
+        "evidence_channel": "supplement_xlsx_csv",
+        "n_papers": 8
+      },
+      {
+        "journal_tier": "Tier 1",
+        "sampling_species": "mouse",
+        "evidence_channel": "supplement_xlsx_csv",
+        "n_papers": 20
+      },
+      {
+        "journal_tier": "Tier 2",
+        "sampling_species": "human",
+        "evidence_channel": "body_jats_table_wrap",
+        "n_papers": 14
+      },
+      {
+        "journal_tier": "Tier 2",
+        "sampling_species": "human",
+        "evidence_channel": "supplement_xlsx_csv",
+        "n_papers": 1
+      },
+      {
+        "journal_tier": "Tier 2",
+        "sampling_species": "mouse",
+        "evidence_channel": "body_jats_table_wrap",
+        "n_papers": 5
+      },
+      {
+        "journal_tier": "Tier 2",
+        "sampling_species": "mouse",
+        "evidence_channel": "supplement_xlsx_csv",
+        "n_papers": 1
+      }
+    ],
+    "completed": [
+      {
+        "journal_tier": "Tier 1",
+        "verified_audit_species": "human",
+        "evidence_channel": "body_jats_table_wrap",
+        "n_papers": 4
+      },
+      {
+        "journal_tier": "Tier 1",
+        "verified_audit_species": "human",
+        "evidence_channel": "supplement_xlsx_csv",
+        "n_papers": 8
+      },
+      {
+        "journal_tier": "Tier 1",
+        "verified_audit_species": "mouse",
+        "evidence_channel": "supplement_xlsx_csv",
+        "n_papers": 20
+      },
+      {
+        "journal_tier": "Tier 2",
+        "verified_audit_species": "human",
+        "evidence_channel": "body_jats_table_wrap",
+        "n_papers": 14
+      },
+      {
+        "journal_tier": "Tier 2",
+        "verified_audit_species": "human",
+        "evidence_channel": "supplement_xlsx_csv",
+        "n_papers": 1
+      },
+      {
+        "journal_tier": "Tier 2",
+        "verified_audit_species": "mouse",
+        "evidence_channel": "body_jats_table_wrap",
+        "n_papers": 5
+      },
+      {
+        "journal_tier": "Tier 2",
+        "verified_audit_species": "mouse",
+        "evidence_channel": "supplement_xlsx_csv",
+        "n_papers": 1
+      }
+    ],
+    "external_completed": [
+      {
+        "journal_tier": "Tier 1",
+        "verified_audit_species": "human",
+        "evidence_channel": "body_jats_table_wrap",
+        "n_papers": 4
+      },
+      {
+        "journal_tier": "Tier 1",
+        "verified_audit_species": "human",
+        "evidence_channel": "supplement_xlsx_csv",
+        "n_papers": 7
+      },
+      {
+        "journal_tier": "Tier 1",
+        "verified_audit_species": "mouse",
+        "evidence_channel": "supplement_xlsx_csv",
+        "n_papers": 19
+      },
+      {
+        "journal_tier": "Tier 2",
+        "verified_audit_species": "human",
+        "evidence_channel": "body_jats_table_wrap",
+        "n_papers": 14
+      },
+      {
+        "journal_tier": "Tier 2",
+        "verified_audit_species": "human",
+        "evidence_channel": "supplement_xlsx_csv",
+        "n_papers": 1
+      },
+      {
+        "journal_tier": "Tier 2",
+        "verified_audit_species": "mouse",
+        "evidence_channel": "body_jats_table_wrap",
+        "n_papers": 5
+      },
+      {
+        "journal_tier": "Tier 2",
+        "verified_audit_species": "mouse",
+        "evidence_channel": "supplement_xlsx_csv",
+        "n_papers": 1
+      }
+    ]
+  },
+  "checklist": {
+    "items_per_audit": 12,
+    "completed_audit_denominator": 53,
+    "item_status_rows": 636,
+    "status_counts": [
+      {
+        "item_id": 1,
+        "item_name": "source_and_version",
+        "status": "partly_reported",
+        "n_audits": 41,
+        "denominator": 53
+      },
+      {
+        "item_id": 1,
+        "item_name": "source_and_version",
+        "status": "reported",
+        "n_audits": 12,
+        "denominator": 53
+      },
+      {
+        "item_id": 2,
+        "item_name": "analysis_unit_and_linkage",
+        "status": "partly_reported",
+        "n_audits": 43,
+        "denominator": 53
+      },
+      {
+        "item_id": 2,
+        "item_name": "analysis_unit_and_linkage",
+        "status": "reported",
+        "n_audits": 10,
+        "denominator": 53
+      },
+      {
+        "item_id": 3,
+        "item_name": "cohort_and_candidate_flow",
+        "status": "partly_reported",
+        "n_audits": 51,
+        "denominator": 53
+      },
+      {
+        "item_id": 3,
+        "item_name": "cohort_and_candidate_flow",
+        "status": "reported",
+        "n_audits": 2,
+        "denominator": 53
+      },
+      {
+        "item_id": 4,
+        "item_name": "group_and_phenotype_rule",
+        "status": "partly_reported",
+        "n_audits": 8,
+        "denominator": 53
+      },
+      {
+        "item_id": 4,
+        "item_name": "group_and_phenotype_rule",
+        "status": "reported",
+        "n_audits": 45,
+        "denominator": 53
+      },
+      {
+        "item_id": 5,
+        "item_name": "endpoint_and_observation_window",
+        "status": "partly_reported",
+        "n_audits": 12,
+        "denominator": 53
+      },
+      {
+        "item_id": 5,
+        "item_name": "endpoint_and_observation_window",
+        "status": "reported",
+        "n_audits": 41,
+        "denominator": 53
+      },
+      {
+        "item_id": 6,
+        "item_name": "two_stage_margins",
+        "status": "not_applicable",
+        "n_audits": 27,
+        "denominator": 53
+      },
+      {
+        "item_id": 6,
+        "item_name": "two_stage_margins",
+        "status": "partly_reported",
+        "n_audits": 22,
+        "denominator": 53
+      },
+      {
+        "item_id": 6,
+        "item_name": "two_stage_margins",
+        "status": "reported",
+        "n_audits": 4,
+        "denominator": 53
+      },
+      {
+        "item_id": 7,
+        "item_name": "linked_and_unlinked_outcomes",
+        "status": "not_applicable",
+        "n_audits": 16,
+        "denominator": 53
+      },
+      {
+        "item_id": 7,
+        "item_name": "linked_and_unlinked_outcomes",
+        "status": "partly_reported",
+        "n_audits": 33,
+        "denominator": 53
+      },
+      {
+        "item_id": 7,
+        "item_name": "linked_and_unlinked_outcomes",
+        "status": "unreported",
+        "n_audits": 4,
+        "denominator": 53
+      },
+      {
+        "item_id": 8,
+        "item_name": "capacities_and_group_totals",
+        "status": "not_applicable",
+        "n_audits": 9,
+        "denominator": 53
+      },
+      {
+        "item_id": 8,
+        "item_name": "capacities_and_group_totals",
+        "status": "partly_reported",
+        "n_audits": 41,
+        "denominator": 53
+      },
+      {
+        "item_id": 8,
+        "item_name": "capacities_and_group_totals",
+        "status": "reported",
+        "n_audits": 3,
+        "denominator": 53
+      },
+      {
+        "item_id": 9,
+        "item_name": "batch_and_clustering",
+        "status": "partly_reported",
+        "n_audits": 51,
+        "denominator": 53
+      },
+      {
+        "item_id": 9,
+        "item_name": "batch_and_clustering",
+        "status": "reported",
+        "n_audits": 2,
+        "denominator": 53
+      },
+      {
+        "item_id": 10,
+        "item_name": "source_reconciliation",
+        "status": "partly_reported",
+        "n_audits": 43,
+        "denominator": 53
+      },
+      {
+        "item_id": 10,
+        "item_name": "source_reconciliation",
+        "status": "reported",
+        "n_audits": 3,
+        "denominator": 53
+      },
+      {
+        "item_id": 10,
+        "item_name": "source_reconciliation",
+        "status": "unreported",
+        "n_audits": 7,
+        "denominator": 53
+      },
+      {
+        "item_id": 11,
+        "item_name": "outcome_by_phenotype_missingness",
+        "status": "not_applicable",
+        "n_audits": 6,
+        "denominator": 53
+      },
+      {
+        "item_id": 11,
+        "item_name": "outcome_by_phenotype_missingness",
+        "status": "partly_reported",
+        "n_audits": 42,
+        "denominator": 53
+      },
+      {
+        "item_id": 11,
+        "item_name": "outcome_by_phenotype_missingness",
+        "status": "reported",
+        "n_audits": 1,
+        "denominator": 53
+      },
+      {
+        "item_id": 11,
+        "item_name": "outcome_by_phenotype_missingness",
+        "status": "unreported",
+        "n_audits": 4,
+        "denominator": 53
+      },
+      {
+        "item_id": 12,
+        "item_name": "reproducible_audit_specification",
+        "status": "partly_reported",
+        "n_audits": 22,
+        "denominator": 53
+      },
+      {
+        "item_id": 12,
+        "item_name": "reproducible_audit_specification",
+        "status": "reported",
+        "n_audits": 1,
+        "denominator": 53
+      },
+      {
+        "item_id": 12,
+        "item_name": "reproducible_audit_specification",
+        "status": "unreported",
+        "n_audits": 30,
+        "denominator": 53
+      }
+    ]
+  },
+  "source_linked_integer_evidence": {
+    "mapping_count": 1941,
+    "mapping_not_observation": true,
+    "source_value_kind_counts": {
+      "source_XLSX_integer_or_text_count": 1440,
+      "literal_JATS_integer": 418,
+      "published_formula_aggregate": 10,
+      "literal_PDF_integer": 73
+    },
+    "published_formula_aggregate_mapping_count": 10,
+    "unique_published_formula_aggregate_cells": 10,
+    "formula_sum_constant_verifications_passed": 10,
+    "by_phase": {
+      "v3_original_26": 528,
+      "round1_supplement_9": 219,
+      "round2_supplement_9": 415,
+      "round3_supplement_9": 779
+    }
+  },
+  "operators": {
+    "numerically_executed_counts": {
+      "A": 3,
+      "B": 0,
+      "C_batch": 2,
+      "D1": 27,
+      "D2": 0
+    },
+    "numerically_executed_pmcids": {
+      "A": [
+        "PMC11718296",
+        "PMC9636173",
+        "PMC13153255"
+      ],
+      "B": [],
+      "C_batch": [
+        "PMC13168238",
+        "PMC13065755"
+      ],
+      "D1": [
+        "PMC11718296",
+        "PMC13650144",
+        "PMC13334922",
+        "PMC9527461",
+        "PMC11881891",
+        "PMC10978378",
+        "PMC13550666",
+        "PMC12835920",
+        "PMC11700900",
+        "PMC9636173",
+        "PMC13168238",
+        "PMC12769442",
+        "PMC9433850",
+        "PMC11532605",
+        "PMC13680382",
+        "PMC11759129",
+        "PMC10694400",
+        "PMC9627811",
+        "PMC8217501",
+        "PMC12137813",
+        "PMC9831660",
+        "PMC8872833",
+        "PMC13009206",
+        "PMC13153255",
+        "PMC13065755",
+        "PMC13737210",
+        "PMC12828018"
+      ],
+      "D2": []
+    },
+    "external_numerically_executed_counts": {
+      "A": 2,
+      "B": 0,
+      "C_batch": 2,
+      "D1": 26,
+      "D2": 0
+    },
+    "raw_top_level_status_counts": {
+      "A": {
+        "ready": 3,
+        "not_applicable": 41,
+        "applicable_missing_inputs": 9
+      },
+      "B": {
+        "not_applicable": 51,
+        "applicable_missing_inputs": 2
+      },
+      "C": {
+        "applicable_missing_inputs": 26,
+        "ready": 27
+      },
+      "D": {
+        "ready": 27,
+        "applicable_missing_inputs": 22,
+        "not_applicable": 4
+      }
+    },
+    "C_source_raw_status_counts": {
+      "ready": 14,
+      "internal_reporting_review_performed": 8,
+      "None": 1,
+      "performed_with_discrepancies": 12,
+      "performed_within_cached_jats": 7,
+      "definition_review_only_count_crosswalk_unavailable": 1,
+      "ready_internal_text_table_only": 7,
+      "applicable_missing_inputs": 2,
+      "not_applicable": 1
+    },
+    "C_source_comparable_available_or_performed_n": 48,
+    "C_source_not_available_or_limited_n": 5,
+    "C_batch_explicit_raw_status_counts": {
+      "None": 3,
+      "applicable_missing_inputs": 45,
+      "ready": 2,
+      "not_applicable": 3
+    },
+    "C_batch_executed_n": 2,
+    "C_batch_confirmed_complete_table_n": 1,
+    "C_batch_conditional_quality_hold_n": 1,
+    "C_batch_quality_classification": [
+      {
+        "pmcid": "PMC13168238",
+        "status": "confirmed_complete_table",
+        "quality_hold_pending_adjudication": false,
+        "included_in_confirmed_complete_table_summary": true,
+        "basis": "The complete printed table supports this numerical decomposition; this is an input-completeness classification, not a human adjudication of the paper.",
+        "source_pointer": "audits/PMC13168238.audit.json#/operator_inputs/operator_C_batch_and_reconciliation"
+      },
+      {
+        "pmcid": "PMC13065755",
+        "status": "conditional_training_split_pending_adjudication",
+        "quality_hold_pending_adjudication": true,
+        "included_in_confirmed_complete_table_summary": false,
+        "basis": "The directly printed Source Data support a descriptive calculation, but Methods 34/27 versus Source Data 33/28 training outcomes remain unresolved. Numerical execution is retained; confirmed-input interpretation is withheld.",
+        "source_pointer": "audits/PMC13065755.audit.json#/operator_inputs/operator_C_batch_and_reconciliation"
+      }
+    ],
+    "D1_two_integer_pairs_available_n": 31,
+    "D1_integer_pairs_withheld_for_incomplete_benchmark_n": 4,
+    "D1_integer_pairs_withheld_pmcids": [
+      "PMC11377718",
+      "PMC12848059",
+      "PMC13013832",
+      "PMC11564097"
+    ],
+    "D1_executed_benchmark_n": 27,
+    "D1_strictly_positive_descriptive_contrast_n": 10,
+    "D1_protocol_positive_claim_n": 3,
+    "D1_quality_hold_n": 1,
+    "D1_quality_hold_pmcids": [
+      "PMC12828018"
+    ],
+    "D1_eligible_positive_primary_claim_n": 2,
+    "D1_eligible_positive_primary_claim_pmcids": [
+      "PMC9527461",
+      "PMC12769442"
+    ],
+    "B_main_corpus_ready_absence": true,
+    "D2_external_ready_absence": true
+  },
+  "unresolved_records": {
+    "registered_record_n": 33,
+    "papers_with_registered_records_n": 24,
+    "by_discrepancy_type": {
+      "internal_reporting": 26,
+      "source_vs_text": 7
+    },
+    "by_phase": {
+      "v3_original_26": 11,
+      "round1_supplement_9": 11,
+      "round2_supplement_9": 3,
+      "round3_supplement_9": 8
+    },
+    "by_aggregation_class": {
+      "unresolved_internal_reporting": 24,
+      "unresolved_source_vs_text": 4,
+      "unresolved_cohort_coverage": 5
+    },
+    "baseline_v3_body_internal_reporting_records_preserved": 8,
+    "Shibasaki_PMC11718296_registered_record_n": 0,
+    "PMC12807875_unconfirmed_cohort_coverage_records": 2,
+    "eligible_for_error_prevalence_n": 0,
+    "error_prevalence": "not_estimated"
+  },
+  "source_pointers": {
+    "M1": "Data/M1_candidate_registry_53.json",
+    "M4": "Data/M4_completed_audits_53.json",
+    "M6_checklist": "Data/M6_checklist_all_formal_audits.json",
+    "M6_C": "Data/M6_operator_C_submodes_53.json",
+    "M6_D1": "Data/M6_D1_benchmarks_all.json",
+    "M6_unresolved": "Data/M6_unresolved_registered_records.json",
+    "M6_counts": "Data/M6_direct_count_evidence.json",
+    "solver": "reports/all_audits_solver_results.json"
+  },
+  "unchanged_baseline_copies": [
+    {
+      "filename": "M2_body_table_screening_33.csv",
+      "baseline_sha256": "60bab62b0fde2d6c4e8b7ead69318d30bfe3ead91809609f8afb4fcc93e7cf10",
+      "delivered_sha256": "60bab62b0fde2d6c4e8b7ead69318d30bfe3ead91809609f8afb4fcc93e7cf10",
+      "unchanged": true
+    },
+    {
+      "filename": "M2_body_table_screening_33.json",
+      "baseline_sha256": "35fec7a24ac17f1d8c4621a772ed261182b24efbc117838a9b7dc44da29694eb",
+      "delivered_sha256": "35fec7a24ac17f1d8c4621a772ed261182b24efbc117838a9b7dc44da29694eb",
+      "unchanged": true
+    },
+    {
+      "filename": "M3_attachment_review_5.csv",
+      "baseline_sha256": "ad078c2c415ad627936a368c74bb1ee166d5a69c3d2adb7507a710684411ec05",
+      "delivered_sha256": "ad078c2c415ad627936a368c74bb1ee166d5a69c3d2adb7507a710684411ec05",
+      "unchanged": true
+    },
+    {
+      "filename": "M4_body_admission_witnesses_23.csv",
+      "baseline_sha256": "3dd62534b130f94e632ade7a16fb2bd433400bceb4feb64721374e7ff0484dfd",
+      "delivered_sha256": "3dd62534b130f94e632ade7a16fb2bd433400bceb4feb64721374e7ff0484dfd",
+      "unchanged": true
+    },
+    {
+      "filename": "M4_body_admission_witnesses_23.json",
+      "baseline_sha256": "cfdc8a03c6fe886d41f4be9cff6e25a67b200b64d9a5fba727722e77a53d9550",
+      "delivered_sha256": "cfdc8a03c6fe886d41f4be9cff6e25a67b200b64d9a5fba727722e77a53d9550",
+      "unchanged": true
+    },
+    {
+      "filename": "M5_historical_inputs.csv",
+      "baseline_sha256": "a0bc1df2393e42f5d919935b87cdeb2f061c8df45387021331bd4369b4314531",
+      "delivered_sha256": "a0bc1df2393e42f5d919935b87cdeb2f061c8df45387021331bd4369b4314531",
+      "unchanged": true
+    },
+    {
+      "filename": "M5_historical_inputs.json",
+      "baseline_sha256": "d4472600586fa07a7d93d3ee5a9530b7a7504393e5b422951708f9402d984ebe",
+      "delivered_sha256": "d4472600586fa07a7d93d3ee5a9530b7a7504393e5b422951708f9402d984ebe",
+      "unchanged": true
+    }
+  ],
+  "input_fingerprints": {
+    "schema_sha256": "19134a04c7f20f371a280ddf32b82a321701a0775ecc6860d0449d3bac313280",
+    "candidate_registry_baseline_sha256": "0c3e4ee547a3bf0024289751055079dc961fd2d9e17e9e3e37bc671282de1f0c",
+    "solver_results_sha256": "f56230934d11ffa1969a934accada0539a92b607c0b191a05d7dbce1f43f71c0",
+    "audits": [
+      {
+        "pmcid": "PMC10694400",
+        "path": "audits/PMC10694400.audit.json",
+        "sha256": "01f88c7c7f1c9809b8ce0861e2636630312996602ab2c9956f1833c85cde7482"
+      },
+      {
+        "pmcid": "PMC10866708",
+        "path": "audits/PMC10866708.audit.json",
+        "sha256": "238206c2f8ea02b8093d9f53ada52bbf27a3b42195f6ddd0af63d0b8065cfabb"
+      },
+      {
+        "pmcid": "PMC10940163",
+        "path": "audits/PMC10940163.audit.json",
+        "sha256": "0f7e651f949ce3f69632f1408a36e5af8e67b143299808f3883f964f62ca8807"
+      },
+      {
+        "pmcid": "PMC10978378",
+        "path": "audits/PMC10978378.audit.json",
+        "sha256": "330e697d153bdd7a92dca5a5085dce3d04b1b41c08bc8921a699171bb1cb032a"
+      },
+      {
+        "pmcid": "PMC11087473",
+        "path": "audits/PMC11087473.audit.json",
+        "sha256": "d2f8bfa4ae70033f7a1ce7f18955724ba0b5454f918a9b753de76f29ebcda5a6"
+      },
+      {
+        "pmcid": "PMC11139661",
+        "path": "audits/PMC11139661.audit.json",
+        "sha256": "466cf8b5276f8268bea44f7b49255dc5a5993c5e9942b9e02b8a305417d8c7f2"
+      },
+      {
+        "pmcid": "PMC11176042",
+        "path": "audits/PMC11176042.audit.json",
+        "sha256": "f20a9342aaaaba1e78e4142241458f240c37bc0c5ff4e70286750f87c862b9f2"
+      },
+      {
+        "pmcid": "PMC11213519",
+        "path": "audits/PMC11213519.audit.json",
+        "sha256": "c7280b01aaf653fbee028a0550c586dfdae4f6c5ab3199710dd4084b523066e7"
+      },
+      {
+        "pmcid": "PMC11377718",
+        "path": "audits/PMC11377718.audit.json",
+        "sha256": "ea15c9525093eaf3cbcfe470e5b44c3f101fd667c53adf4e7bff3d8e7212bfed"
+      },
+      {
+        "pmcid": "PMC11532605",
+        "path": "audits/PMC11532605.audit.json",
+        "sha256": "2fe12ba0de02e16819fe9ea4dcfc0bcd0c3073c63e9c5a773619115d421306b0"
+      },
+      {
+        "pmcid": "PMC11564097",
+        "path": "audits/PMC11564097.audit.json",
+        "sha256": "8182df7b662b7503f01de103241e52a841bc6c034c5f3d9292132a50d596fc60"
+      },
+      {
+        "pmcid": "PMC11629973",
+        "path": "audits/PMC11629973.audit.json",
+        "sha256": "a6fd9ad17f9b546f9a4a26fd6f66e7bec82534bc18b72fc12ede41b175734e50"
+      },
+      {
+        "pmcid": "PMC11700900",
+        "path": "audits/PMC11700900.audit.json",
+        "sha256": "6a64b710adbdb1231637a795fdcec936812f6b3f23ede9de8aba974525d70332"
+      },
+      {
+        "pmcid": "PMC11711444",
+        "path": "audits/PMC11711444.audit.json",
+        "sha256": "f90ed0d75a00c01b514fb16e757d8b037c766955f3621c94604d11cef9ce0a1d"
+      },
+      {
+        "pmcid": "PMC11718296",
+        "path": "audits/PMC11718296.audit.json",
+        "sha256": "cf1e3e6e6930568c188461fb9ce7ed2928c991018d19f6813b05b98a96eae362"
+      },
+      {
+        "pmcid": "PMC11759129",
+        "path": "audits/PMC11759129.audit.json",
+        "sha256": "b10d943530fc2ffa2cd7eb84fe806dcc7aa6e5c69d35dfdba3e12ab5dbd9b3ee"
+      },
+      {
+        "pmcid": "PMC11881891",
+        "path": "audits/PMC11881891.audit.json",
+        "sha256": "7b8e14c6606435af86d63f3ca08c80550e2e64add8e5c4cb4d9be38920968660"
+      },
+      {
+        "pmcid": "PMC11906357",
+        "path": "audits/PMC11906357.audit.json",
+        "sha256": "1b115720b9c7602137650892a2ed302234c8322a4a2ea7de2e56b8e2dec2e4d6"
+      },
+      {
+        "pmcid": "PMC12000469",
+        "path": "audits/PMC12000469.audit.json",
+        "sha256": "c2eafe40005e0f1493bcc3813975628b8daeae5bdb1204e58ba8842cddaac51a"
+      },
+      {
+        "pmcid": "PMC12137813",
+        "path": "audits/PMC12137813.audit.json",
+        "sha256": "45745690cce5eae6c0a70db290142bb2d76b1af177b48ab3bc08fdbb641ba936"
+      },
+      {
+        "pmcid": "PMC12357936",
+        "path": "audits/PMC12357936.audit.json",
+        "sha256": "7ae95ae2ae6e045a82a35537dd2979e02cadd64cadd61727ba9175d62c600df1"
+      },
+      {
+        "pmcid": "PMC12687725",
+        "path": "audits/PMC12687725.audit.json",
+        "sha256": "d42b6d9090dc6b55f9d10a3372c033cdf8c84ac5969bfe69bbeb20eb9b0ab503"
+      },
+      {
+        "pmcid": "PMC12769442",
+        "path": "audits/PMC12769442.audit.json",
+        "sha256": "7ffa6cfb82129eb4f29669cc5ceb86ccdec46f8d20552c38672e4cff407fd04c"
+      },
+      {
+        "pmcid": "PMC12787582",
+        "path": "audits/PMC12787582.audit.json",
+        "sha256": "35a2f10d407c883c727f18d8ad57783e84b84d285a3f1a76cedede883228ec91"
+      },
+      {
+        "pmcid": "PMC12807875",
+        "path": "audits/PMC12807875.audit.json",
+        "sha256": "7e8dbd47a79bfa81a4a551c370e82f6c0387e159d4a21b02f6003fa3892bb170"
+      },
+      {
+        "pmcid": "PMC12828018",
+        "path": "audits/PMC12828018.audit.json",
+        "sha256": "f78b289d23ed372d4dee4a4cfdf9734f357822b04422dd790dedb40cc13144f3"
+      },
+      {
+        "pmcid": "PMC12835920",
+        "path": "audits/PMC12835920.audit.json",
+        "sha256": "2853d1756610eed3215fb6c67f06390dcfacb8c656c8a79ebb904fdf2f6c6631"
+      },
+      {
+        "pmcid": "PMC12848059",
+        "path": "audits/PMC12848059.audit.json",
+        "sha256": "601ef493dce5a66623e8ed0c5854549fe617fd95d3433b2b07388a470e3bf113"
+      },
+      {
+        "pmcid": "PMC12848575",
+        "path": "audits/PMC12848575.audit.json",
+        "sha256": "1d252b26b3d2a3b5e8ca722c612ceb0ee5868e56b79e7fb5c07b7126081d9821"
+      },
+      {
+        "pmcid": "PMC12913626",
+        "path": "audits/PMC12913626.audit.json",
+        "sha256": "859d8cdeed8bb9ab24e9f917f17ee8e4f483186ac0b5a490f8006fb1ebbc1a16"
+      },
+      {
+        "pmcid": "PMC13009206",
+        "path": "audits/PMC13009206.audit.json",
+        "sha256": "a2623fe794f97abd8103a020f324a0c7219de33625ddc4f657dfd6f9c94fd558"
+      },
+      {
+        "pmcid": "PMC13013832",
+        "path": "audits/PMC13013832.audit.json",
+        "sha256": "c434e88d383ba9a537c196ae563e965557af35639a8a2f591e52c0794abefb6d"
+      },
+      {
+        "pmcid": "PMC13065755",
+        "path": "audits/PMC13065755.audit.json",
+        "sha256": "9b7cddfbd0f1873d7a7fb262563be49164b9b9107ce0bf4e6dbb81a85948db9a"
+      },
+      {
+        "pmcid": "PMC13153255",
+        "path": "audits/PMC13153255.audit.json",
+        "sha256": "9e54272f5a0e466215ef22636339a4fafdd189bfae31e66f68528187471a6d5d"
+      },
+      {
+        "pmcid": "PMC13168238",
+        "path": "audits/PMC13168238.audit.json",
+        "sha256": "ba8c7e12c8ee12458aa0d93cc666c86f983981f2ab9c7ae7f10aaf71b492f2bf"
+      },
+      {
+        "pmcid": "PMC13334922",
+        "path": "audits/PMC13334922.audit.json",
+        "sha256": "a4bcddf45fb48317c8e0276f5879752c9a5c80cc74b31761079e62074e36350d"
+      },
+      {
+        "pmcid": "PMC13550666",
+        "path": "audits/PMC13550666.audit.json",
+        "sha256": "5408ccde5962b1f43a68e44e1b5471567abc4d44c3522210ffb813d29d806b02"
+      },
+      {
+        "pmcid": "PMC13627692",
+        "path": "audits/PMC13627692.audit.json",
+        "sha256": "3b553230c0911da61ec1d3542809d734c20a2b15a800ec31eb07b8084c97a385"
+      },
+      {
+        "pmcid": "PMC13650144",
+        "path": "audits/PMC13650144.audit.json",
+        "sha256": "169ef7e402eb452dc7bec8dbb02b9cecaefcbe31dc6380759681a27946431682"
+      },
+      {
+        "pmcid": "PMC13680382",
+        "path": "audits/PMC13680382.audit.json",
+        "sha256": "dc5744d73959cc8ededb7d1b4acbde61e3ff85aede8db275174c2d6497e663cf"
+      },
+      {
+        "pmcid": "PMC13737210",
+        "path": "audits/PMC13737210.audit.json",
+        "sha256": "4d1f9bca512204d25105bed461a33bd043695df6d0174d7a26399c4a29fbf558"
+      },
+      {
+        "pmcid": "PMC8217501",
+        "path": "audits/PMC8217501.audit.json",
+        "sha256": "8615062f2eb702e4245fa6e257edd63a80b096da583e8c480b13c181ed223564"
+      },
+      {
+        "pmcid": "PMC8719925",
+        "path": "audits/PMC8719925.audit.json",
+        "sha256": "7948913cd3fc7874aa3f4a8c46ebb700ac847f54121abb5b64390babbf290fe3"
+      },
+      {
+        "pmcid": "PMC8872833",
+        "path": "audits/PMC8872833.audit.json",
+        "sha256": "b9bb2a752961f644e4ed04bb24157b2e0622610985e94aa8c12a6b0f9299dd04"
+      },
+      {
+        "pmcid": "PMC9340116",
+        "path": "audits/PMC9340116.audit.json",
+        "sha256": "3f97534df6e8e503f1001f3c89cad39cae13ccc76a80f42a7e8602c46cde708d"
+      },
+      {
+        "pmcid": "PMC9388523",
+        "path": "audits/PMC9388523.audit.json",
+        "sha256": "040d6f6f695d6e1f689b9f32dfeecfb0c64012f362dc279be02cc08806ead195"
+      },
+      {
+        "pmcid": "PMC9433850",
+        "path": "audits/PMC9433850.audit.json",
+        "sha256": "ad5d8ecb52f0ec32e02ab0eb98c3477a0154e4ff0558ba6be2b25c95b36d0039"
+      },
+      {
+        "pmcid": "PMC9527461",
+        "path": "audits/PMC9527461.audit.json",
+        "sha256": "e5040da9873fd578ffe216198d6fc1235e4c5376280f2d48c9108fa9edc63f47"
+      },
+      {
+        "pmcid": "PMC9627811",
+        "path": "audits/PMC9627811.audit.json",
+        "sha256": "3a60a8ce227e24c4e3fe36344a8d79f574feaf1a643409bbf0cc5470a6a475b1"
+      },
+      {
+        "pmcid": "PMC9636173",
+        "path": "audits/PMC9636173.audit.json",
+        "sha256": "be173cbb16547c1c608d4d91d2b392446c068cb4ae3d7f4eb72376f78aa5d6bf"
+      },
+      {
+        "pmcid": "PMC9643329",
+        "path": "audits/PMC9643329.audit.json",
+        "sha256": "66efc785a5f234593b8af9b76fed7a465c6de2d4c073d11f06e278303924c8c8"
+      },
+      {
+        "pmcid": "PMC9755531",
+        "path": "audits/PMC9755531.audit.json",
+        "sha256": "07f443945a59a07ade37fa83acb95cd84ddfa10af3dabb1ff3187966e3fbfc7c"
+      },
+      {
+        "pmcid": "PMC9831660",
+        "path": "audits/PMC9831660.audit.json",
+        "sha256": "52c50a880b0139ebc2862517b300d2fe6d5d2d1d909bb1d808c1e970f51de5d2"
+      }
+    ]
+  },
+  "effective_external_scope": {
+    "scope": "All53 formal audits; original examples excluded only from external denominators.",
+    "frozen_trigger_location": "GENESIS_v3_Frozen_Files_2026-11-25.zip :: v3_Route_Proposal.md, Section5, trigger bullet",
+    "frozen_trigger_verbatim": "若因物种不符、口径缺陷或四算子均不适用导致最终有效外部审计数跌破 50 篇，再启动二期补齐。",
+    "operational_definition": "External target-species audit with at least one applicable operator; applicable_missing_inputs remains applicable. C applicability is determined by explicit source_reconciliation and batch submodes; performed source reconciliation counts. Strict C top-level placeholders do not override two not_applicable submodes. Local unresolved discrepancies do not invalidate whole-paper reconciliation scope.",
+    "definition_limit": "The proposal does not define a minimum numerical-execution count. The alternative execution-supported count is reported separately, not substituted as a new trigger or an expansion authorization. No paper-wide scope exclusion beyond explicit target-scope nonapplicability is manufactured.",
+    "counts": {
+      "formal_audits": 53,
+      "external_formal_audits": 51,
+      "original_framework_examples": 2,
+      "external_non_target_species": 0,
+      "external_all_four_not_applicable": 1,
+      "effective_external_applicability_scope": 50,
+      "external_with_numerical_execution_or_performed_C_source_reconciliation": 48,
+      "effective_external_with_only_missing_input_statuses": 2
+    },
+    "excluded_external_ids": [
+      "PMC11213519"
+    ],
+    "effective_but_no_execution_ids": [
+      "PMC12787582",
+      "PMC12848575"
+    ],
+    "expansion_trigger_threshold_strict_less_than": 50,
+    "expansion_triggered_under_frozen_applicability_wording": false,
+    "expansion_performed": false,
+    "audits_rewritten": false
+  },
+  "B_D2_contract_availability": {
+    "external_audit_n": 51,
+    "B_status_counts": {
+      "not_applicable": 49,
+      "applicable_missing_inputs": 2
+    },
+    "B_potential_missing_input_ids": [
+      "PMC11629973",
+      "PMC12828018"
+    ],
+    "D2_complete_tuple_n": 0,
+    "D2_direct_field_availability": {
+      "S_pos": 2,
+      "F_neg": 1,
+      "a_known_pheno_pos_in_S": 1,
+      "u_unknown_in_S": 0
+    },
+    "denominator_caution": "These are contract/coding availability counts. Missing execution is not automatically deficient reporting: complete linkage, absent transfer design, destructive assays, continuous phenotypes, graphical tables and incompatible cohorts have distinct meanings. No reporting-defect prevalence is estimated.",
+    "human_confirmed": false
+  }
+}

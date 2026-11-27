@@ -1,0 +1,2025 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:genesis:pilot-audit:2.0.0",
+  "title": "GENESIS single-paper audit extraction contract v2",
+  "type": "object",
+  "required": [
+    "paper_id",
+    "metadata",
+    "checklist_audit",
+    "operator_inputs",
+    "human_verification_flags",
+    "missingness_states",
+    "count_evidence"
+  ],
+  "properties": {
+    "paper_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "metadata": {
+      "type": "object",
+      "required": [
+        "title",
+        "journal",
+        "year",
+        "species",
+        "primary_claim_direction",
+        "primary_claim_verbatim",
+        "source_files",
+        "in_original_methodology_paper"
+      ],
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "journal": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "year": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "species": {
+          "enum": [
+            "mouse",
+            "human",
+            "other"
+          ]
+        },
+        "primary_claim_direction": {
+          "enum": [
+            "positive",
+            "negative",
+            "null",
+            "mixed",
+            null
+          ]
+        },
+        "primary_claim_verbatim": {
+          "type": "string"
+        },
+        "in_original_methodology_paper": {
+          "type": "boolean"
+        },
+        "source_files": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "path",
+              "role",
+              "sha256"
+            ],
+            "properties": {
+              "path": {
+                "$ref": "#/$defs/relative_path"
+              },
+              "role": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "original_filename": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "pmc_version": {
+                "type": "integer",
+                "minimum": 1
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "identifier_conflict": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "uniqueItems": true
+        },
+        "identifier_conflict_resolution": {
+          "type": "object",
+          "required": [
+            "status",
+            "note",
+            "source_location",
+            "verbatim_anchor",
+            "source_evidence"
+          ],
+          "properties": {
+            "status": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "note": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "source_location": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "verbatim_anchor": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "source_evidence": {
+              "$ref": "#/$defs/source_evidence"
+            }
+          },
+          "additionalProperties": true
+        }
+      },
+      "additionalProperties": true
+    },
+    "checklist_audit": {
+      "type": "array",
+      "minItems": 12,
+      "maxItems": 12,
+      "prefixItems": [
+        {
+          "type": "object",
+          "required": [
+            "item_id",
+            "item_name",
+            "status",
+            "source_location",
+            "verbatim_anchor",
+            "deficiency_note",
+            "source_evidence"
+          ],
+          "properties": {
+            "item_id": {
+              "const": 1
+            },
+            "item_name": {
+              "const": "source_and_version"
+            },
+            "status": {
+              "enum": [
+                "reported",
+                "partly_reported",
+                "unreported",
+                "not_applicable"
+              ]
+            },
+            "deficiency_note": {
+              "type": "string"
+            },
+            "source_location": {
+              "type": "string",
+              "minLength": 1
+            },
+            "verbatim_anchor": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source_evidence": {
+              "$ref": "#/$defs/source_evidence"
+            }
+          },
+          "additionalProperties": true
+        },
+        {
+          "type": "object",
+          "required": [
+            "item_id",
+            "item_name",
+            "status",
+            "source_location",
+            "verbatim_anchor",
+            "deficiency_note",
+            "source_evidence"
+          ],
+          "properties": {
+            "item_id": {
+              "const": 2
+            },
+            "item_name": {
+              "const": "analysis_unit_and_linkage"
+            },
+            "status": {
+              "enum": [
+                "reported",
+                "partly_reported",
+                "unreported",
+                "not_applicable"
+              ]
+            },
+            "deficiency_note": {
+              "type": "string"
+            },
+            "source_location": {
+              "type": "string",
+              "minLength": 1
+            },
+            "verbatim_anchor": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source_evidence": {
+              "$ref": "#/$defs/source_evidence"
+            }
+          },
+          "additionalProperties": true
+        },
+        {
+          "type": "object",
+          "required": [
+            "item_id",
+            "item_name",
+            "status",
+            "source_location",
+            "verbatim_anchor",
+            "deficiency_note",
+            "source_evidence"
+          ],
+          "properties": {
+            "item_id": {
+              "const": 3
+            },
+            "item_name": {
+              "const": "cohort_and_candidate_flow"
+            },
+            "status": {
+              "enum": [
+                "reported",
+                "partly_reported",
+                "unreported",
+                "not_applicable"
+              ]
+            },
+            "deficiency_note": {
+              "type": "string"
+            },
+            "source_location": {
+              "type": "string",
+              "minLength": 1
+            },
+            "verbatim_anchor": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source_evidence": {
+              "$ref": "#/$defs/source_evidence"
+            }
+          },
+          "additionalProperties": true
+        },
+        {
+          "type": "object",
+          "required": [
+            "item_id",
+            "item_name",
+            "status",
+            "source_location",
+            "verbatim_anchor",
+            "deficiency_note",
+            "source_evidence"
+          ],
+          "properties": {
+            "item_id": {
+              "const": 4
+            },
+            "item_name": {
+              "const": "group_and_phenotype_rule"
+            },
+            "status": {
+              "enum": [
+                "reported",
+                "partly_reported",
+                "unreported",
+                "not_applicable"
+              ]
+            },
+            "deficiency_note": {
+              "type": "string"
+            },
+            "source_location": {
+              "type": "string",
+              "minLength": 1
+            },
+            "verbatim_anchor": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source_evidence": {
+              "$ref": "#/$defs/source_evidence"
+            }
+          },
+          "additionalProperties": true
+        },
+        {
+          "type": "object",
+          "required": [
+            "item_id",
+            "item_name",
+            "status",
+            "source_location",
+            "verbatim_anchor",
+            "deficiency_note",
+            "source_evidence"
+          ],
+          "properties": {
+            "item_id": {
+              "const": 5
+            },
+            "item_name": {
+              "const": "endpoint_and_observation_window"
+            },
+            "status": {
+              "enum": [
+                "reported",
+                "partly_reported",
+                "unreported",
+                "not_applicable"
+              ]
+            },
+            "deficiency_note": {
+              "type": "string"
+            },
+            "source_location": {
+              "type": "string",
+              "minLength": 1
+            },
+            "verbatim_anchor": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source_evidence": {
+              "$ref": "#/$defs/source_evidence"
+            }
+          },
+          "additionalProperties": true
+        },
+        {
+          "type": "object",
+          "required": [
+            "item_id",
+            "item_name",
+            "status",
+            "source_location",
+            "verbatim_anchor",
+            "deficiency_note",
+            "source_evidence"
+          ],
+          "properties": {
+            "item_id": {
+              "const": 6
+            },
+            "item_name": {
+              "const": "two_stage_margins"
+            },
+            "status": {
+              "enum": [
+                "reported",
+                "partly_reported",
+                "unreported",
+                "not_applicable"
+              ]
+            },
+            "deficiency_note": {
+              "type": "string"
+            },
+            "source_location": {
+              "type": "string",
+              "minLength": 1
+            },
+            "verbatim_anchor": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source_evidence": {
+              "$ref": "#/$defs/source_evidence"
+            }
+          },
+          "additionalProperties": true
+        },
+        {
+          "type": "object",
+          "required": [
+            "item_id",
+            "item_name",
+            "status",
+            "source_location",
+            "verbatim_anchor",
+            "deficiency_note",
+            "source_evidence"
+          ],
+          "properties": {
+            "item_id": {
+              "const": 7
+            },
+            "item_name": {
+              "const": "linked_and_unlinked_outcomes"
+            },
+            "status": {
+              "enum": [
+                "reported",
+                "partly_reported",
+                "unreported",
+                "not_applicable"
+              ]
+            },
+            "deficiency_note": {
+              "type": "string"
+            },
+            "source_location": {
+              "type": "string",
+              "minLength": 1
+            },
+            "verbatim_anchor": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source_evidence": {
+              "$ref": "#/$defs/source_evidence"
+            }
+          },
+          "additionalProperties": true
+        },
+        {
+          "type": "object",
+          "required": [
+            "item_id",
+            "item_name",
+            "status",
+            "source_location",
+            "verbatim_anchor",
+            "deficiency_note",
+            "source_evidence"
+          ],
+          "properties": {
+            "item_id": {
+              "const": 8
+            },
+            "item_name": {
+              "const": "capacities_and_group_totals"
+            },
+            "status": {
+              "enum": [
+                "reported",
+                "partly_reported",
+                "unreported",
+                "not_applicable"
+              ]
+            },
+            "deficiency_note": {
+              "type": "string"
+            },
+            "source_location": {
+              "type": "string",
+              "minLength": 1
+            },
+            "verbatim_anchor": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source_evidence": {
+              "$ref": "#/$defs/source_evidence"
+            }
+          },
+          "additionalProperties": true
+        },
+        {
+          "type": "object",
+          "required": [
+            "item_id",
+            "item_name",
+            "status",
+            "source_location",
+            "verbatim_anchor",
+            "deficiency_note",
+            "source_evidence"
+          ],
+          "properties": {
+            "item_id": {
+              "const": 9
+            },
+            "item_name": {
+              "const": "batch_and_clustering"
+            },
+            "status": {
+              "enum": [
+                "reported",
+                "partly_reported",
+                "unreported",
+                "not_applicable"
+              ]
+            },
+            "deficiency_note": {
+              "type": "string"
+            },
+            "source_location": {
+              "type": "string",
+              "minLength": 1
+            },
+            "verbatim_anchor": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source_evidence": {
+              "$ref": "#/$defs/source_evidence"
+            }
+          },
+          "additionalProperties": true
+        },
+        {
+          "type": "object",
+          "required": [
+            "item_id",
+            "item_name",
+            "status",
+            "source_location",
+            "verbatim_anchor",
+            "deficiency_note",
+            "source_evidence"
+          ],
+          "properties": {
+            "item_id": {
+              "const": 10
+            },
+            "item_name": {
+              "const": "source_reconciliation"
+            },
+            "status": {
+              "enum": [
+                "reported",
+                "partly_reported",
+                "unreported",
+                "not_applicable"
+              ]
+            },
+            "deficiency_note": {
+              "type": "string"
+            },
+            "source_location": {
+              "type": "string",
+              "minLength": 1
+            },
+            "verbatim_anchor": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source_evidence": {
+              "$ref": "#/$defs/source_evidence"
+            }
+          },
+          "additionalProperties": true
+        },
+        {
+          "type": "object",
+          "required": [
+            "item_id",
+            "item_name",
+            "status",
+            "source_location",
+            "verbatim_anchor",
+            "deficiency_note",
+            "source_evidence"
+          ],
+          "properties": {
+            "item_id": {
+              "const": 11
+            },
+            "item_name": {
+              "const": "outcome_by_phenotype_missingness"
+            },
+            "status": {
+              "enum": [
+                "reported",
+                "partly_reported",
+                "unreported",
+                "not_applicable"
+              ]
+            },
+            "deficiency_note": {
+              "type": "string"
+            },
+            "source_location": {
+              "type": "string",
+              "minLength": 1
+            },
+            "verbatim_anchor": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source_evidence": {
+              "$ref": "#/$defs/source_evidence"
+            }
+          },
+          "additionalProperties": true
+        },
+        {
+          "type": "object",
+          "required": [
+            "item_id",
+            "item_name",
+            "status",
+            "source_location",
+            "verbatim_anchor",
+            "deficiency_note",
+            "source_evidence"
+          ],
+          "properties": {
+            "item_id": {
+              "const": 12
+            },
+            "item_name": {
+              "const": "reproducible_audit_specification"
+            },
+            "status": {
+              "enum": [
+                "reported",
+                "partly_reported",
+                "unreported",
+                "not_applicable"
+              ]
+            },
+            "deficiency_note": {
+              "type": "string"
+            },
+            "source_location": {
+              "type": "string",
+              "minLength": 1
+            },
+            "verbatim_anchor": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source_evidence": {
+              "$ref": "#/$defs/source_evidence"
+            }
+          },
+          "additionalProperties": true
+        }
+      ],
+      "items": false
+    },
+    "operator_inputs": {
+      "type": "object",
+      "required": [
+        "operator_A_unpaired_margins",
+        "operator_B_unlinked_failures",
+        "operator_C_batch_and_reconciliation",
+        "operator_D_selection_and_missing_phenotype"
+      ],
+      "properties": {
+        "operator_A_unpaired_margins": {
+          "type": "object",
+          "properties": {
+            "applicable": {
+              "type": "boolean"
+            },
+            "reason": {
+              "type": "string",
+              "minLength": 1
+            },
+            "execution_status": {
+              "enum": [
+                "ready",
+                "applicable_missing_inputs",
+                "not_applicable"
+              ]
+            },
+            "missing_inputs": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "unit": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "source_location": {
+              "type": "string",
+              "minLength": 1
+            },
+            "verbatim_anchor": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source_evidence": {
+              "$ref": "#/$defs/source_evidence"
+            },
+            "strata": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "stratum_id": {
+                    "type": "string"
+                  },
+                  "group": {
+                    "enum": [
+                      "1",
+                      "0"
+                    ]
+                  },
+                  "N": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 0
+                  },
+                  "M": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 0
+                  },
+                  "B": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 0
+                  },
+                  "source_location": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "verbatim_anchor": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "source_evidence": {
+                    "$ref": "#/$defs/source_evidence"
+                  }
+                },
+                "required": [
+                  "stratum_id",
+                  "group",
+                  "N",
+                  "M",
+                  "B",
+                  "source_location",
+                  "verbatim_anchor",
+                  "source_evidence"
+                ],
+                "additionalProperties": true
+              }
+            }
+          },
+          "required": [
+            "applicable",
+            "reason",
+            "execution_status",
+            "source_location",
+            "verbatim_anchor",
+            "source_evidence",
+            "unit",
+            "strata"
+          ],
+          "additionalProperties": true
+        },
+        "operator_B_unlinked_failures": {
+          "type": "object",
+          "properties": {
+            "applicable": {
+              "type": "boolean"
+            },
+            "reason": {
+              "type": "string",
+              "minLength": 1
+            },
+            "execution_status": {
+              "enum": [
+                "ready",
+                "applicable_missing_inputs",
+                "not_applicable"
+              ]
+            },
+            "missing_inputs": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "unit": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "source_location": {
+              "type": "string",
+              "minLength": 1
+            },
+            "verbatim_anchor": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source_evidence": {
+              "$ref": "#/$defs/source_evidence"
+            },
+            "endpoint": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "H_unlinked_known_failures": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "groups": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "group_id": {
+                    "type": "string"
+                  },
+                  "l_linked": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 0
+                  },
+                  "y_success": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 0
+                  },
+                  "c_unlinked_capacity": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 0
+                  },
+                  "source_location": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "verbatim_anchor": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "source_evidence": {
+                    "$ref": "#/$defs/source_evidence"
+                  }
+                },
+                "required": [
+                  "group_id",
+                  "l_linked",
+                  "y_success",
+                  "c_unlinked_capacity",
+                  "source_location",
+                  "verbatim_anchor",
+                  "source_evidence"
+                ],
+                "additionalProperties": true
+              }
+            }
+          },
+          "required": [
+            "applicable",
+            "reason",
+            "execution_status",
+            "source_location",
+            "verbatim_anchor",
+            "source_evidence",
+            "endpoint",
+            "H_unlinked_known_failures",
+            "groups"
+          ],
+          "additionalProperties": true
+        },
+        "operator_C_batch_and_reconciliation": {
+          "type": "object",
+          "properties": {
+            "applicable": {
+              "type": "boolean"
+            },
+            "reason": {
+              "type": "string",
+              "minLength": 1
+            },
+            "execution_status": {
+              "enum": [
+                "ready",
+                "applicable_missing_inputs",
+                "not_applicable"
+              ]
+            },
+            "missing_inputs": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "unit": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "source_location": {
+              "type": "string",
+              "minLength": 1
+            },
+            "verbatim_anchor": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source_evidence": {
+              "$ref": "#/$defs/source_evidence"
+            },
+            "batch_variable": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "batches_and_strata": {
+              "type": "array",
+              "items": {
+                "type": "object"
+              }
+            },
+            "source_discrepancies": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/source_discrepancy"
+              }
+            },
+            "submode_status": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              }
+            },
+            "available_batch_inputs_pointer": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "reconciliation_records": {
+              "type": "array",
+              "items": {
+                "type": "object"
+              }
+            },
+            "source_reconciliation_status": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "reconciliation_scope": {
+              "type": "object",
+              "properties": {
+                "reconciliation_file": {
+                  "$ref": "#/$defs/relative_path"
+                }
+              },
+              "additionalProperties": true
+            }
+          },
+          "required": [
+            "applicable",
+            "reason",
+            "execution_status",
+            "source_location",
+            "verbatim_anchor",
+            "source_evidence",
+            "batch_variable",
+            "batches_and_strata",
+            "source_discrepancies"
+          ],
+          "additionalProperties": false
+        },
+        "operator_D_selection_and_missing_phenotype": {
+          "type": "object",
+          "properties": {
+            "applicable": {
+              "type": "boolean"
+            },
+            "reason": {
+              "type": "string",
+              "minLength": 1
+            },
+            "execution_status": {
+              "enum": [
+                "ready",
+                "applicable_missing_inputs",
+                "not_applicable"
+              ]
+            },
+            "missing_inputs": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "unit": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "source_location": {
+              "type": "string",
+              "minLength": 1
+            },
+            "verbatim_anchor": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source_evidence": {
+              "$ref": "#/$defs/source_evidence"
+            },
+            "submode": {
+              "enum": [
+                "D1_masking",
+                "D2_missing_phenotype",
+                "both",
+                null
+              ]
+            },
+            "D1_arms": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "group_id": {
+                    "enum": [
+                      "1",
+                      "0"
+                    ]
+                  },
+                  "n_total": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 0
+                  },
+                  "y_success": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 0
+                  },
+                  "source_location": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "verbatim_anchor": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "source_evidence": {
+                    "$ref": "#/$defs/source_evidence"
+                  },
+                  "group_label": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "group_role": {
+                    "enum": [
+                      "intervention",
+                      "control"
+                    ]
+                  },
+                  "group_role_note": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "unit": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "endpoint": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "cohort": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "derived_from_pct": {
+                    "const": false
+                  },
+                  "additional_evidence": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/anchored_evidence"
+                    }
+                  }
+                },
+                "required": [
+                  "group_id",
+                  "n_total",
+                  "y_success",
+                  "source_location",
+                  "verbatim_anchor",
+                  "source_evidence",
+                  "group_label",
+                  "group_role"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "D2_counts": {
+              "type": "object",
+              "required": [
+                "S_pos",
+                "F_neg",
+                "a_known_pheno_pos_in_S",
+                "u_unknown_in_S",
+                "known_in_F"
+              ],
+              "properties": {
+                "S_pos": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0
+                },
+                "F_neg": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0
+                },
+                "a_known_pheno_pos_in_S": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0
+                },
+                "u_unknown_in_S": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0
+                },
+                "known_in_F": {
+                  "type": [
+                    "object",
+                    "null"
+                  ]
+                },
+                "source_location": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "verbatim_anchor": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "source_evidence": {
+                  "$ref": "#/$defs/source_evidence"
+                }
+              },
+              "additionalProperties": true
+            },
+            "primary_claim_direction": {
+              "enum": [
+                "positive",
+                "negative",
+                "null",
+                "mixed",
+                null
+              ]
+            },
+            "meta_analysis_eligibility": {
+              "type": "object",
+              "required": [
+                "required_primary_claim_direction",
+                "eligible_for_positive_claim_collapse",
+                "reason"
+              ],
+              "properties": {
+                "required_primary_claim_direction": {
+                  "const": "positive"
+                },
+                "eligible_for_positive_claim_collapse": {
+                  "type": "boolean"
+                },
+                "reason": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                }
+              },
+              "additionalProperties": false
+            },
+            "masking_threshold_recheck": {
+              "type": "object",
+              "required": [
+                "kappa_id",
+                "value_kind"
+              ],
+              "properties": {
+                "kappa_id": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0
+                },
+                "value_kind": {
+                  "const": "audit_computation"
+                }
+              },
+              "additionalProperties": true
+            }
+          },
+          "required": [
+            "applicable",
+            "reason",
+            "execution_status",
+            "source_location",
+            "verbatim_anchor",
+            "source_evidence",
+            "submode",
+            "D1_arms",
+            "D2_counts",
+            "primary_claim_direction"
+          ],
+          "additionalProperties": true,
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "submode": {
+                    "enum": [
+                      "D1_masking",
+                      "both"
+                    ]
+                  },
+                  "execution_status": {
+                    "const": "ready"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "D1_arms": {
+                    "minItems": 2,
+                    "maxItems": 2,
+                    "allOf": [
+                      {
+                        "contains": {
+                          "properties": {
+                            "group_role": {
+                              "const": "control"
+                            }
+                          },
+                          "required": [
+                            "group_role"
+                          ]
+                        },
+                        "minContains": 1,
+                        "maxContains": 1
+                      },
+                      {
+                        "contains": {
+                          "properties": {
+                            "group_role": {
+                              "const": "intervention"
+                            }
+                          },
+                          "required": [
+                            "group_role"
+                          ]
+                        },
+                        "minContains": 1,
+                        "maxContains": 1
+                      }
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "required": [
+                  "primary_claim_direction",
+                  "meta_analysis_eligibility"
+                ],
+                "properties": {
+                  "primary_claim_direction": {
+                    "enum": [
+                      "negative",
+                      "null",
+                      "mixed",
+                      null
+                    ]
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "meta_analysis_eligibility": {
+                    "properties": {
+                      "eligible_for_positive_claim_collapse": {
+                        "const": false
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "human_verification_flags": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 3,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "count_evidence": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/count_evidence"
+      }
+    },
+    "missingness_states": {
+      "type": "object",
+      "required": [
+        "unknown_linkage",
+        "unknown_outcome",
+        "not_transferred",
+        "stage_not_reached",
+        "phenotype_unmeasured"
+      ],
+      "properties": {
+        "unknown_linkage": {
+          "$ref": "#/$defs/missingness_state"
+        },
+        "unknown_outcome": {
+          "$ref": "#/$defs/missingness_state"
+        },
+        "not_transferred": {
+          "$ref": "#/$defs/missingness_state"
+        },
+        "stage_not_reached": {
+          "$ref": "#/$defs/missingness_state"
+        },
+        "phenotype_unmeasured": {
+          "$ref": "#/$defs/missingness_state"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false,
+  "description": "Strict canonical keys for the five v2 normalization targets; descriptive scientific extensions remain explicit and evidence-preserving.",
+  "$defs": {
+    "relative_path": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^(?![/\\\\])(?![A-Za-z][A-Za-z0-9+.-]*:)(?!.*(?:^|[/\\\\])\\.\\.(?:[/\\\\]|$)).+$"
+    },
+    "source_evidence": {
+      "type": "object",
+      "required": [
+        "source_path",
+        "format"
+      ],
+      "properties": {
+        "source_path": {
+          "$ref": "#/$defs/relative_path"
+        },
+        "format": {
+          "enum": [
+            "jats_xml",
+            "xlsx",
+            "csv",
+            "pdf",
+            "text"
+          ]
+        },
+        "xpath": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "sheet": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "cell_range": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "page": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "row_start": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "row_end": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "format": {
+                "const": "jats_xml"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "xpath"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "format": {
+                "const": "xlsx"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "sheet",
+              "cell_range"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "format": {
+                "const": "pdf"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "page"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "format": {
+                "const": "csv"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "row_start",
+              "row_end"
+            ]
+          }
+        }
+      ]
+    },
+    "anchored_evidence": {
+      "type": "object",
+      "required": [
+        "source_location",
+        "verbatim_anchor",
+        "source_evidence"
+      ],
+      "properties": {
+        "source_location": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "verbatim_anchor": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "source_evidence": {
+          "$ref": "#/$defs/source_evidence"
+        }
+      },
+      "additionalProperties": true
+    },
+    "missingness_state": {
+      "type": "object",
+      "required": [
+        "count",
+        "status",
+        "note",
+        "source_location",
+        "verbatim_anchor",
+        "source_evidence"
+      ],
+      "properties": {
+        "count": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "status": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "unit": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "endpoint": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "source_location": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "verbatim_anchor": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "source_evidence": {
+          "$ref": "#/$defs/source_evidence"
+        },
+        "additional_evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/anchored_evidence"
+          }
+        }
+      },
+      "additionalProperties": false,
+      "description": "status is a nonempty descriptive code, not the four-item checklist status enum; original fine-grained meanings are preserved."
+    },
+    "source_discrepancy": {
+      "type": "object",
+      "required": [
+        "discrepancy_type",
+        "metric",
+        "locations",
+        "source_location",
+        "verbatim_anchor",
+        "source_evidence"
+      ],
+      "properties": {
+        "discrepancy_type": {
+          "enum": [
+            "source_vs_text",
+            "internal_reporting"
+          ]
+        },
+        "metric": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "unit": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "figure_value": {},
+        "table_value": {},
+        "text_value": {},
+        "methods_value": {},
+        "value_a": {},
+        "value_b": {},
+        "locations": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "status": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "resolution": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "header_ambiguity_note": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "figure_value_source_type": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "cohort_denominator_equivalence_confirmed": {
+          "type": "boolean"
+        },
+        "figure_success_count": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "figure_denominator": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "table_cell_value": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "table_denominator": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "figure_litter_count": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "text_litter_count": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "table_row_range": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "source_location": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "verbatim_anchor": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "source_evidence": {
+          "$ref": "#/$defs/source_evidence"
+        },
+        "comparison_evidence": {
+          "$ref": "#/$defs/anchored_evidence"
+        },
+        "evidence_sides": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/anchored_evidence"
+          }
+        }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "discrepancy_type": {
+                "const": "source_vs_text"
+              }
+            }
+          },
+          "then": {
+            "anyOf": [
+              {
+                "required": [
+                  "figure_value",
+                  "table_value"
+                ]
+              },
+              {
+                "required": [
+                  "text_value",
+                  "table_value"
+                ]
+              },
+              {
+                "required": [
+                  "value_a",
+                  "value_b"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "discrepancy_type": {
+                "const": "internal_reporting"
+              }
+            }
+          },
+          "then": {
+            "anyOf": [
+              {
+                "required": [
+                  "figure_value",
+                  "text_value"
+                ]
+              },
+              {
+                "required": [
+                  "text_value",
+                  "methods_value"
+                ]
+              },
+              {
+                "required": [
+                  "value_a",
+                  "value_b"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "count_evidence": {
+      "type": "object",
+      "required": [
+        "field",
+        "mode",
+        "source_path",
+        "format",
+        "group"
+      ],
+      "properties": {
+        "field": {
+          "type": "string",
+          "pattern": "^/"
+        },
+        "mode": {
+          "enum": [
+            "cell_integer",
+            "literal_regex"
+          ]
+        },
+        "source_path": {
+          "$ref": "#/$defs/relative_path"
+        },
+        "format": {
+          "enum": [
+            "jats_xml",
+            "xlsx",
+            "csv",
+            "pdf",
+            "text"
+          ]
+        },
+        "group": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "pattern": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "cell": {
+          "type": "string",
+          "pattern": "^[A-Z]+[1-9][0-9]*$"
+        },
+        "sheet": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "cell_range": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "xpath": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "derived_from_pct": {
+          "const": false
+        },
+        "page": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "row_start": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "row_end": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "mode": {
+                "const": "literal_regex"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "pattern"
+            ],
+            "properties": {
+              "group": {
+                "type": "integer",
+                "minimum": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "mode": {
+                "const": "cell_integer"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "cell",
+              "sheet"
+            ],
+            "properties": {
+              "group": {
+                "const": null
+              },
+              "format": {
+                "const": "xlsx"
+              }
+            },
+            "not": {
+              "required": [
+                "pattern"
+              ]
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "mode": {
+                "const": "literal_regex"
+              },
+              "format": {
+                "const": "jats_xml"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "xpath"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "mode": {
+                "const": "literal_regex"
+              },
+              "format": {
+                "const": "xlsx"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "sheet",
+              "cell_range"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "mode": {
+                "const": "literal_regex"
+              },
+              "format": {
+                "const": "pdf"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "page"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "mode": {
+                "const": "literal_regex"
+              },
+              "format": {
+                "const": "csv"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "row_start",
+              "row_end"
+            ]
+          }
+        }
+      ],
+      "description": "group is the one-based regex capture-group index for literal_regex, and explicit null for a direct cell_integer mapping; it is not an experimental group label."
+    }
+  }
+}

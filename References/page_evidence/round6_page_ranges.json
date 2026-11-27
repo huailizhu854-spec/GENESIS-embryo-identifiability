@@ -1,0 +1,25 @@
+{
+  "source_url": "https://faculty.wcas.northwestern.edu/cfm754/charles_manski_vita.pdf",
+  "source_pdf_sha256": "daf24ba69878816de257fd1d7afcc64bd45a5ac619e0de307da7e080bd47ed63",
+  "identity_basis": "Titles, years, venues and page ranges read from the author publication list. DOI identities are joined by title, year and venue to the frozen verified records. PDF pages are one-based.",
+  "records": {
+    "M03": {
+      "title": "Anatomy of the Selection Problem",
+      "year": 1989,
+      "journal": "The Journal of Human Resources",
+      "doi": "10.2307/145818",
+      "pages": "343-360",
+      "pdf_page": 7,
+      "corroborating_url": "https://www.jstor.org/stable/i301266"
+    },
+    "M10": {
+      "title": "Identification and Robustness with Contaminated and Corrupted Data",
+      "year": 1995,
+      "journal": "Econometrica",
+      "doi": "10.2307/2951627",
+      "pages": "281-302",
+      "pdf_page": 6,
+      "corroborating_url": "https://economics.northwestern.edu/people/directory/horowitz-cv-1-26.pdf"
+    }
+  }
+}

@@ -1,0 +1,614 @@
+{
+  "paper_id": "10.1093/humrep/deac201",
+  "metadata": {
+    "title": "Even high normal blood pressure affects live birth rate in women undergoing fresh embryo transfer",
+    "journal": "Human Reproduction (Oxford, England)",
+    "year": 2022,
+    "species": "human",
+    "primary_claim_direction": "negative",
+    "primary_claim_verbatim": "Even rather small differences in baseline blood pressure in women with normal blood pressure according to current guidelines undergoing fresh embryo transfer after IVF/ICSI affects substantially the live birth rate.",
+    "claim_direction_note": "The reported direction is higher baseline blood pressure associated with lower live-birth success. The table-order D1 contrast is low minus high SBP; this sign is a different convention, not a positive intervention claim.",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/front[1]/article-meta[1]/abstract[1]/sec[2]/p[1]",
+      "verbatim_anchor": "Even rather small differences in baseline blood pressure in women with normal blood pressure",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/front[1]/article-meta[1]/abstract[1]/sec[2]/p[1]"
+      }
+    },
+    "source_files": [
+      {
+        "path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+        "role": "full_text_jats_xml",
+        "sha256": "e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4"
+      }
+    ],
+    "in_original_methodology_paper": false,
+    "evidence_channel": "body_jats_table_wrap",
+    "doi": "10.1093/humrep/deac201",
+    "pmcid": "PMC9627811",
+    "journal_tier": "Tier 2",
+    "frozen_sampling_species": "human",
+    "frozen_failure_category": "no_verified_numeric_supplement",
+    "frozen_failure_detail": "no_discoverable_numeric_attachment",
+    "recovery_origin": "attachment_gate",
+    "species_verification": {
+      "status": "verified_target_species",
+      "verified_species": "human",
+      "reviewed_cohort": "Table VI, fresh-transfer participants with SBP <119.5 mmHg",
+      "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[1]",
+      "verbatim_anchor": "We performed a prospective observational study on women undergoing IVF/ICSI and receiving fresh embryo transfer.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[1]"
+      }
+    },
+    "body_table_admission": {
+      "endpoint": "live_birth_delivery",
+      "unit": "participant",
+      "cohort": "Table VI, fresh-transfer participants with SBP <119.5 mmHg",
+      "n_total": 1797,
+      "y_success": 1133,
+      "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: Table VI, Live birth rate, low-SBP column :: /article[1]/body[1]/sec[3]/table-wrap[6]/caption[1]/p[1]",
+      "verbatim_anchor": "Pregnancy outcomes and prenatal outcomes of participant according to systolic and diastolic blood pressure cut-off value.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/table-wrap[6]/caption[1]/p[1]"
+      },
+      "four_conditions": {
+        "target_endpoint": true,
+        "analysis_unit": true,
+        "same_cohort_integer_numerator": true,
+        "direct_integer_denominator": true
+      },
+      "numerator_evidence": {
+        "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/tbody[1]/tr[7]/td[2]",
+        "verbatim_anchor": "63.05 (1133/1797)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/tbody[1]/tr[7]/td[2]"
+        }
+      },
+      "denominator_evidence": {
+        "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/tbody[1]/tr[7]/td[2]",
+        "verbatim_anchor": "63.05 (1133/1797)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/tbody[1]/tr[7]/td[2]"
+        }
+      },
+      "cohort_alignment_note": "The printed 1133/1797 is an n/N pair in the same low-SBP live-birth cell. Implantation denominators count embryos and are not substituted for participant denominators.",
+      "derived_from_pct": false
+    },
+    "audit_scope": {
+      "reviewed_files": [
+        "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml"
+      ],
+      "reviewed_material": "Full cached JATS article, including body tables, text captions, methods, results and data-availability statements.",
+      "not_reviewed": "Linked supplementary attachments and image pixels not embedded as text in this JATS file; no new downloads, relabelling or probes.",
+      "admission_scope": "A directly printed compatible endpoint pair proves body-channel availability; it does not establish completeness of every operator input.",
+      "coding_process": "Single AI-assisted extraction with deterministic source replay; external human adjudication remains pending."
+    }
+  },
+  "checklist_audit": [
+    {
+      "item_id": 1,
+      "item_name": "source_and_version",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/back[1]/sec[1]/p[1]",
+      "verbatim_anchor": "The data underlying this article are available in the article and in its online supplementary material.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/back[1]/sec[1]/p[1]"
+      },
+      "deficiency_note": "论文识别信息和数据可得性声明可定位；未提供正文表的独立版本、哈希与逐整数提取清单。当前SHA-256是审计记录，不算原作者报告。"
+    },
+    {
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]",
+      "verbatim_anchor": "Delivery of multiple infants counted as one live-birth delivery",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]"
+      },
+      "deficiency_note": "活产按参加者的一次分娩计，植入率另以移植胚胎为分母；公开正文未提供稳定参加者-胚胎-移植链接键。不得将多胎婴儿数并入活产参加者计数。"
+    },
+    {
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[3]/p[1]",
+      "verbatim_anchor": "A total of 2418 women were included in our study.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/p[1]"
+      },
+      "deficiency_note": "正文给出最终首次IVF/ICSI鲜胚移植队列，并指向补充流程图；本通道未覆盖补充流程图与未进入鲜胚移植的全部候选，因此不能称候选流完全闭合。"
+    },
+    {
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule",
+      "status": "reported",
+      "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[3]/p[4]",
+      "verbatim_anchor": "SBP < 119.5 mmHg (n = 1797), SBP ≥119.5 mmHg (n = 621)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/p[4]"
+      },
+      "deficiency_note": "SBP/DBP划分阈值与组总数明确；阈值由本样本ROC分析确定，不能表述为外部预设阈值或治疗分配。"
+    },
+    {
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window",
+      "status": "reported",
+      "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]",
+      "verbatim_anchor": "Live birth was defined as the birth of one or more live-born infants (at any gestational age).",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]"
+      },
+      "deficiency_note": "活产、临床妊娠、早期流产和电话随访窗口均有定义。活产端点为分娩，不是独立婴儿数。"
+    },
+    {
+      "item_id": 6,
+      "item_name": "two_stage_margins",
+      "status": "not_applicable",
+      "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]",
+      "verbatim_anchor": "Implantation rate was defined as the total number of gestational sacs divided by the total number of embryos transferred.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]"
+      },
+      "deficiency_note": "本次主要比较是参加者活产；正文临床妊娠与活产属于已知嵌套结局，植入又以胚胎为分母。不存在可直接当作A的同胚胎队列未知阶段交集输入。"
+    },
+    {
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[2]/sec[4]/p[1]",
+      "verbatim_anchor": "We called every participant during their mid-term and late-term pregnancy and after delivery",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[4]/p[1]"
+      },
+      "deficiency_note": "随访流程和已分类的活产/非活产人数有报告；未把真实身份失联、结局失访与未移植分别列数，不能自动填H=0。"
+    },
+    {
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/thead[1]/tr[1]/th[2]",
+      "verbatim_anchor": "SBP < 119.5 mmHg (n = 1797)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/thead[1]/tr[1]/th[2]"
+      },
+      "deficiency_note": "Table VI各组人数与结局n/N直接可读；未报告上游候选池和已知失败但身份失联的容量约束。"
+    },
+    {
+      "item_id": 9,
+      "item_name": "batch_and_clustering",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/front[1]/article-meta[1]/abstract[1]/sec[4]/p[1]",
+      "verbatim_anchor": "a single IVF center between January 2017 and December 2018.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/front[1]/article-meta[1]/abstract[1]/sec[4]/p[1]"
+      },
+      "deficiency_note": "中心和入组期间明确，双胎按分娩口径处理；无年份×SBP层×结局的整数交叉表或稳定参加者链接，不能做留一年与Kitagawa分解。"
+    },
+    {
+      "item_id": 10,
+      "item_name": "source_reconciliation",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[3]/p[4]",
+      "verbatim_anchor": "live birth rate (63.1% versus 57.0%, P = 0.01)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/p[4]"
+      },
+      "deficiency_note": "正文、表格可交叉定位，但无作者逐项核对日志；Results的63.1与Table VI的63.05为正常位数处理，Discussion的63.5另列内部报告分歧，不替任何一边改数。"
+    },
+    {
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[2]",
+      "verbatim_anchor": "were evaluated for every participant at the same time of blood pressure measurement.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[2]"
+      },
+      "deficiency_note": "基线血压测量和按结局分组有说明；没有按活产/非活产交叉列出不可测血压、缺失表型与结局缺失的完整状态表。不能把未公开的状态认作未测或零。"
+    },
+    {
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[1]",
+      "verbatim_anchor": "Statistical Package for Social Sciences for Windows, version 25.0",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[1]"
+      },
+      "deficiency_note": "软件版本、模型和ROC阈值选择有报告；无逐行数据到本文表格的完整执行入口及版本锁定，不要求原作者使用后来的A–D框架。"
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": false,
+      "execution_status": "not_applicable",
+      "reason": "The selected analysis is participant-level live birth. Clinical pregnancy and subsequent delivery are nested clinical events; embryo implantation has a different denominator. These do not define the unpaired embryo-stage intersection targeted by Operator A.",
+      "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]",
+      "verbatim_anchor": "Delivery of multiple infants counted as one live-birth delivery",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]"
+      },
+      "unit": "participant",
+      "strata": []
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "execution_status": "not_applicable",
+      "reason": "Reported pregnancy follow-up does not establish a pool of known failed transfers with lost group identity. Unknown outcome, untransferred embryos and non-live-birth events cannot be relabelled as unlinked known failures.",
+      "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[2]/sec[4]/p[1]",
+      "verbatim_anchor": "We called every participant during their mid-term and late-term pregnancy and after delivery",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[4]/p[1]"
+      },
+      "endpoint": "live_birth_delivery",
+      "unit": "participant",
+      "H_unlinked_known_failures": null,
+      "groups": []
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "execution_status": "ready",
+      "reason": "Internal text/table reconciliation is possible for the named SBP cohort. No source spreadsheet was reviewed and no annual stratum-by-group endpoint matrix is available for batch decomposition.",
+      "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[3]/p[4]",
+      "verbatim_anchor": "SBP < 119.5 mmHg (n = 1797), SBP ≥119.5 mmHg (n = 621)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/p[4]"
+      },
+      "batch_variable": "calendar_period_not_cross_tabulated",
+      "batches_and_strata": [],
+      "source_discrepancies": [
+        {
+          "discrepancy_type": "internal_reporting",
+          "metric": "Low-SBP live-birth percentage: Discussion versus Table VI",
+          "value_a": "Discussion: 63.5%",
+          "value_b": "Table VI: 63.05 (1133/1797)",
+          "status": "unresolved",
+          "resolution": "No value changed. The source statements are retained verbatim for author adjudication.",
+          "locations": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[4]/p[2] ; downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/tbody[1]/tr[7]/td[2]",
+          "note": "Same SBP cutoff and live-birth endpoint are named. The Discussion value is retained unresolved; no percentage is used to reconstruct a count. Results 63.1% is compatible with ordinary rounding of the printed Table VI percentage and is not a separate discrepancy.",
+          "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[4]/p[2]",
+          "verbatim_anchor": "(63.5% versus 57.00%, p = 0.01)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[4]/p[2]"
+          },
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/tbody[1]/tr[7]/td[2]",
+            "verbatim_anchor": "63.05 (1133/1797)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/tbody[1]/tr[7]/td[2]"
+            }
+          }
+        }
+      ],
+      "submode_status": {
+        "source_reconciliation": "ready_internal_text_table_only",
+        "batch_decomposition": "applicable_missing_inputs",
+        "leave_one_batch_out": "applicable_missing_inputs"
+      },
+      "reconciliation_records": [
+        {
+          "metric": "Low-SBP participant denominator",
+          "result": "matched_direct_integer_labels",
+          "comparison": "Results and Table VI both label the low-SBP group n = 1797; no embryo denominator is substituted.",
+          "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[3]/p[4]",
+          "verbatim_anchor": "SBP < 119.5 mmHg (n = 1797)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/p[4]"
+          },
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/thead[1]/tr[1]/th[2]",
+            "verbatim_anchor": "SBP < 119.5 mmHg (n = 1797)",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/thead[1]/tr[1]/th[2]"
+            }
+          }
+        }
+      ],
+      "source_reconciliation_status": "internal_reporting_checked_raw_supplement_not_verified",
+      "reconciliation_scope": {
+        "evidence_channel": "body_jats_table_wrap",
+        "scope": "Body table versus matching article text or explicit table header/footnote; no claim of verification against an unreviewed raw spreadsheet.",
+        "limitations": "The unresolved Discussion percentage is kept. The low-SBP n/N cell and outcome definitions are authoritative evidence for transcription only, not a correction to the Discussion."
+      }
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "execution_status": "ready",
+      "reason": "The directly printed Table VI SBP live-birth n/N pairs provide a two-group finite-cohort benchmark for synthetic D1 masking. Its low-minus-high sign is distinct from the author claim that higher BP predicts poorer outcome. No outcome-by-missing-phenotype inputs support D2.",
+      "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/tbody[1]/tr[7]/td[2]",
+      "verbatim_anchor": "63.05 (1133/1797)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/tbody[1]/tr[7]/td[2]"
+      },
+      "submode": "D1_masking",
+      "D1_arms": [
+        {
+          "group_id": "1",
+          "group_label": "SBP <119.5 mmHg",
+          "group_role": "control",
+          "group_role_note": "Formal focal/reference role required by the v2 interface for an observational comparison; it is not a randomized treatment assignment or a causal effect.",
+          "n_total": 1797,
+          "y_success": 1133,
+          "unit": "participant",
+          "endpoint": "live_birth_delivery",
+          "cohort": "Fresh embryo transfer; low-SBP stratum",
+          "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/tbody[1]/tr[7]/td[2]",
+          "verbatim_anchor": "63.05 (1133/1797)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/tbody[1]/tr[7]/td[2]"
+          },
+          "derived_from_pct": false,
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/tbody[1]/tr[7]/td[2]",
+              "verbatim_anchor": "63.05 (1133/1797)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/tbody[1]/tr[7]/td[2]"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/thead[1]/tr[1]/th[2]",
+              "verbatim_anchor": "SBP < 119.5 mmHg (n = 1797)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/thead[1]/tr[1]/th[2]"
+              }
+            }
+          ]
+        },
+        {
+          "group_id": "0",
+          "group_label": "119.5 ≤ SBP <140 mmHg",
+          "group_role": "intervention",
+          "group_role_note": "Formal focal/reference role required by the v2 interface for an observational comparison; it is not a randomized treatment assignment or a causal effect.",
+          "n_total": 621,
+          "y_success": 354,
+          "unit": "participant",
+          "endpoint": "live_birth_delivery",
+          "cohort": "Fresh embryo transfer; high-normal-SBP stratum",
+          "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/tbody[1]/tr[7]/td[3]",
+          "verbatim_anchor": "57.00 (354/621)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/tbody[1]/tr[7]/td[3]"
+          },
+          "derived_from_pct": false,
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/tbody[1]/tr[7]/td[3]",
+              "verbatim_anchor": "57.00 (354/621)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/tbody[1]/tr[7]/td[3]"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/thead[1]/tr[1]/th[3]",
+              "verbatim_anchor": "119.5 ≤ SBP < 140 mmHg (n = 621)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/thead[1]/tr[1]/th[3]"
+              }
+            }
+          ]
+        }
+      ],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "negative",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "primary_claim_direction is negative (higher BP and lower success), not a positive treatment claim; a favorable low-minus-high numerical contrast does not override that semantic filter."
+      },
+      "benchmark_selection": "The first SBP contrast in Table VI is used, in the published column order, for the prespecified primary live-birth endpoint; the separate DBP partition is not pooled or selected by effect size.",
+      "submode_status": {
+        "D1_masking": "ready_conditional_on_reported_live_birth_cohort",
+        "D2_missing_phenotype": "not_applicable_to_recorded_BP_contrast"
+      }
+    }
+  },
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "not_reported_as_known_failure_pool",
+      "note": "没有报告结局已知失败但SBP组别身份失联的事件集合；不由非活产人数推出H。",
+      "unit": "participant",
+      "endpoint": "live_birth_delivery",
+      "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[2]/sec[4]/p[1]",
+      "verbatim_anchor": "We called every participant during their mid-term and late-term pregnancy and after delivery",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[4]/p[1]"
+      }
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "not_separately_tabulated",
+      "note": "正文按活产和非活产分组；未独立声明各组未知最终结局数。保留null，而非由总数守恒推成0。",
+      "unit": "participant",
+      "endpoint": "live_birth_delivery",
+      "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[3]/p[1]",
+      "verbatim_anchor": "live birth (n = 1487) and non-live birth group (n = 931)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/p[1]"
+      }
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "outside_selected_cohort",
+      "note": "研究纳入鲜胚移植女性；不能由所选参加者人数推断未移植胚胎或未移植候选女性总数。",
+      "unit": "participant",
+      "endpoint": "fresh_embryo_transfer",
+      "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "Inclusion criteria were: age between 18 and 40 years, first IVF/ICSI procedure and fresh embryo transfer.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+      }
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "not_reported_in_embryo_starting_cohort",
+      "note": "胚胎植入率另有胚胎分母，不能把参加者未活产当作体外阶段未达到。",
+      "unit": "embryo",
+      "endpoint": "preimplantation_development",
+      "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]",
+      "verbatim_anchor": "Implantation rate was defined as the total number of gestational sacs divided by the total number of embryos transferred.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]"
+      }
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "measurement_described_missingness_not_tabulated",
+      "note": "血压均值测量方法已说明；按结局的未测/不可用血压计数没有单列，不能把没有公开缺失表等同从未测量。",
+      "unit": "participant",
+      "endpoint": "baseline_blood_pressure",
+      "source_location": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml :: /article[1]/body[1]/sec[2]/sec[1]/p[3]",
+      "verbatim_anchor": "we used the calculated mean values.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[1]/p[3]"
+      }
+    }
+  },
+  "human_verification_flags": [
+    "核对Discussion 63.5%与Table VI直接1133/1797及63.05的内部报告差异；Results 63.1只作舍入记录，勿新增伪分歧。",
+    "D1使用SBP表的公开顺序，低压为reference/control、高压为形式focal/intervention；这是观察分组而非降压干预，原主张方向negative不能列正向坍塌。",
+    "逐项区分参加者活产、多个婴儿与移植胚胎分母；Supplementary Fig. S1及补充表不在本正文通道核查范围。"
+  ],
+  "count_evidence": [
+    {
+      "field": "/metadata/body_table_admission/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/tbody[1]/tr[7]/td[2]",
+      "pattern": "\\((\\d+)/(\\d+)\\)",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/metadata/body_table_admission/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/tbody[1]/tr[7]/td[2]",
+      "pattern": "\\((\\d+)/(\\d+)\\)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/tbody[1]/tr[7]/td[2]",
+      "pattern": "\\((\\d+)/(\\d+)\\)",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/tbody[1]/tr[7]/td[2]",
+      "pattern": "\\((\\d+)/(\\d+)\\)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/tbody[1]/tr[7]/td[3]",
+      "pattern": "\\((\\d+)/(\\d+)\\)",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/e8bef322145ddbdd96398ae2ede6742f7631e5c7416d100dd3674d90ea8ddda4.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/table-wrap[6]/table[1]/tbody[1]/tr[7]/td[3]",
+      "pattern": "\\((\\d+)/(\\d+)\\)",
+      "group": 1,
+      "derived_from_pct": false
+    }
+  ]
+}

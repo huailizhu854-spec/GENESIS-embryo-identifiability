@@ -1,0 +1,12 @@
+claim_id,value,source,interpretation
+evidence_availability_candidates,53,reports/corpus_summary_round2.json#/corpus/candidate_n,Candidates are not all formally audited.
+formal_audits_completed,44,reports/corpus_summary_round2.json#/corpus/formal_completed_n,Unique completed audit JSONs.
+attachment_candidates_pending,9,reports/corpus_summary_round2.json#/corpus/pending_n,"Pending Round 3, not audited."
+external_completed_audits,42,reports/corpus_summary_round2.json#/corpus/external_completed_n,Exclude both methodology-overlap examples.
+checklist_status_records,528,reports/corpus_summary_round2.json#/checklist/item_status_rows,Twelve items per completed audit.
+source_linked_integer_mappings,1162,reports/corpus_summary_round2.json#/source_linked_integer_evidence/mapping_count,"Mappings, not independent observations."
+source_reconciliation_available_or_performed,40,reports/corpus_summary_round2.json#/operators/C_source_comparable_available_or_performed_n,Limited definition-only reviews excluded; distinct from batch decomposition.
+executed_batch_decomposition,1,reports/corpus_summary_round2.json#/operators/C_batch_executed_n,Numerical result present in recomputed solver output.
+executed_D1_benchmarks,22,reports/corpus_summary_round2.json#/operators/D1_executed_benchmark_n,Includes nonpositive descriptive contrasts; does not imply positive-claim collapse.
+eligible_positive_claim_D1,2,reports/corpus_summary_round2.json#/operators/D1_eligible_positive_primary_claim_n,Only explicit aligned positive claims qualify.
+unresolved_registered_records,25,reports/corpus_summary_round2.json#/unresolved_records/registered_record_n,No confirmed-error prevalence follows from this count.

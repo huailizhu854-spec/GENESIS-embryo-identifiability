@@ -1,0 +1,629 @@
+{
+  "paper_id": "10.1093/humrep/deag115",
+  "metadata": {
+    "pmcid": "PMC13550666",
+    "doi": "10.1093/humrep/deag115",
+    "title": "Germinal vesicle oocytes’ rescue: a worthless treatment or a patient-centred approach? Eight years of clinical experience in poor prognosis patients",
+    "journal": "Human Reproduction",
+    "year": 2026,
+    "publication_year_basis": "Electronic publication year in the frozen JATS front matter; issue/collection year may differ.",
+    "species": "human",
+    "primary_claim_direction": "positive",
+    "primary_claim_verbatim": "The relative contribution of GV rescue to the cumulative live birth was +20% as the patients delivering at least one live birth increased from 15 to 18 (Fig. 4).",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[3]/sec[1]/p[5]",
+      "verbatim_anchor": "The relative contribution of GV rescue to the cumulative live birth was +20%",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[1]/p[5]"
+      }
+    },
+    "claim_direction_note": "主结论为 GV rescue 对累积活产的增量贡献；所选胚胎级 blastulation 比较方向相反且并非该患者级增量主张。",
+    "source_files": [
+      {
+        "path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+        "role": "frozen_article_fulltext_jats",
+        "sha256": "acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9"
+      }
+    ],
+    "in_original_methodology_paper": false,
+    "evidence_channel": "body_jats_table_wrap",
+    "frozen_sampling_species": "human",
+    "journal_tier": "Tier 2",
+    "frozen_failure_category": "no_verified_numeric_supplement",
+    "frozen_failure_detail": "no_discoverable_numeric_attachment",
+    "species_verification": {
+      "status": "target_species_confirmed",
+      "actual_species": "human",
+      "cohort_scope": "人类 ICSI/PGT-A 临床队列，同胞 MII 与 rescue-MII 来源的胚胎分别计数。",
+      "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[2]/p[2]",
+      "verbatim_anchor": "The study included infertile women younger than 39 years planned for an ICSI cycle with PGT-A, showing a yield of",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/p[2]"
+      }
+    },
+    "selection_reason": "Table 2 首个胚胎发育终点 blastocysts/2PN 被选为基准；干预身份保持 rMII，未把较高率的 sibling control 重标为干预，也不改用患者级累积贡献。",
+    "audit_scope_note": "Checklist coding covers the frozen article text and body-table reporting. Operator inputs cover the explicitly selected same-cohort benchmark only; other endpoints and subgroups are not claimed to have been exhaustively extracted. No original images were reannotated.",
+    "original_failure_preserved": true,
+    "recovery_origin": "attachment_gate",
+    "coding_provenance": {
+      "method": "AI-assisted full-text coding followed by deterministic source replay",
+      "independent_human_review_completed": false,
+      "frozen_rules_changed": false
+    },
+    "body_table_admission": {
+      "unit": "embryo",
+      "endpoint": "blastocyst formation per two-pronuclear embryo",
+      "cohort": "Sibling control MII-derived two-pronuclear embryos",
+      "n_total": 147,
+      "y_success": 72,
+      "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[2] ; denominator /article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[2]",
+      "verbatim_anchor": "72/147, 49.0%",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[2]"
+      },
+      "additional_evidence": [
+        {
+          "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[2]",
+          "verbatim_anchor": "72/147, 49.0%",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[2]"
+          }
+        },
+        {
+          "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/caption[1]",
+          "verbatim_anchor": "Main embryological and clinical outcomes in control metaphase II (MII) compared to rescue-MII (rMII) oocytes.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/caption[1]"
+          }
+        }
+      ],
+      "four_conditions": {
+        "target_endpoint": true,
+        "analysis_unit": true,
+        "same_cohort_integer_numerator": true,
+        "direct_integer_denominator": true
+      },
+      "numerator_evidence": {
+        "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[2]",
+        "verbatim_anchor": "72/147, 49.0%",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[2]"
+        },
+        "pattern": "(\\d+)/(\\d+)",
+        "group": 1
+      },
+      "denominator_evidence": {
+        "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[2]",
+        "verbatim_anchor": "72/147, 49.0%",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[2]"
+        },
+        "pattern": "(\\d+)/(\\d+)",
+        "group": 2
+      },
+      "note": "Directly printed integer numerator and denominator with same-cohort table context; values are not reconstructed from percentages."
+    }
+  },
+  "checklist_audit": [
+    {
+      "item_id": 1,
+      "item_name": "source_and_version",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/back[1]/sec[1]",
+      "verbatim_anchor": "Data availabilityThe data underlying this article are available in the article and in its online supplementary material.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/back[1]/sec[1]"
+      },
+      "deficiency_note": "作者称数据见正文及补充材料；本次仅用冻结正文 JATS，未将未检阅补充文件记为已核对版本。"
+    },
+    {
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage",
+      "status": "reported",
+      "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[1]",
+      "verbatim_anchor": "All embryological outcomes (fertilization rate, blastulation rate, euploidy rate, and euploid blastocyst rate per inseminated oocyte [main embryological outcome]) were",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[1]"
+      },
+      "deficiency_note": "原文明确按卵母细胞/胚胎、患者及同胞配对分析多个单位；本次只用胚胎级 2PN 分母。"
+    },
+    {
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[3]/sec[1]/p[1]",
+      "verbatim_anchor": "GV rescue was conducted over an 8-year period in 47 patients who met the established strict inclusion criteria. This cohort",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[1]/p[1]"
+      },
+      "deficiency_note": "给出临床选择标准、总患者及成熟流程，但未提供所有分析分支逐个体交叉键。"
+    },
+    {
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule",
+      "status": "reported",
+      "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "For GV rescue, we followed the protocol described in Escrich et al. (2018) and recently improved by Soler et al.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+      },
+      "deficiency_note": "救援成熟时限、MII 判据和未成熟丢弃明确；rMII 来源与患者是否获益分组分开。"
+    },
+    {
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window",
+      "status": "reported",
+      "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]",
+      "verbatim_anchor": "Microinjected oocytes of both origins (retrieved mature or rescued) were individually cultured for 5 or 6 days in continuous Gems",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]"
+      },
+      "deficiency_note": "受精评估与囊胚评级日龄明确；移植及累积活产为不同口径，不用于所选胚胎终点的分母。"
+    },
+    {
+      "item_id": 6,
+      "item_name": "two_stage_margins",
+      "status": "reported",
+      "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]",
+      "verbatim_anchor": "Table 2.Main embryological and clinical outcomes in control metaphase II (MII) compared to rescue-MII (rMII) oocytes.Control MII oocytesrMII oocytesStatisticsLABORATORY OUTCOMESFertilization",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]"
+      },
+      "deficiency_note": "直接报告受精及囊胚形成的阶段配对；这些是已知嵌套发育流程，不能无视结构套用无约束未配对 A。"
+    },
+    {
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[2]/sec[4]/p[3]",
+      "verbatim_anchor": "Only single euploid vitrified-warmed blastocyst transfers were performed. Priority was given to euploid blastocysts derived from sibling control MII oocytes,",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[4]/p[3]"
+      },
+      "deficiency_note": "单囊胚移植且优先控制来源，有选择规则；未报告已知失败但组归属失联事件。"
+    },
+    {
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]",
+      "verbatim_anchor": "Table 2.Main embryological and clinical outcomes in control metaphase II (MII) compared to rescue-MII (rMII) oocytes.Control MII oocytesrMII oocytesStatisticsLABORATORY OUTCOMESFertilization",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]"
+      },
+      "deficiency_note": "阶段分母与移植分母均有整数，但不同单位与被选中子群不能当作失联失败容量。"
+    },
+    {
+      "item_id": 9,
+      "item_name": "batch_and_clustering",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[2]/sec[8]/p[2]",
+      "verbatim_anchor": "Intracohort comparisons in patients obtaining both rMII and sibling control MII were conducted through paired t-tests. Regression analyses were performed",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[8]/p[2]"
+      },
+      "deficiency_note": "报告同胞配对与患者内分析；未提供年度×来源的完整整数交叉表供批次分解。"
+    },
+    {
+      "item_id": 10,
+      "item_name": "source_reconciliation",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]",
+      "verbatim_anchor": "Table 2.Main embryological and clinical outcomes in control metaphase II (MII) compared to rescue-MII (rMII) oocytes.Control MII oocytesrMII oocytesStatisticsLABORATORY OUTCOMESFertilization",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]"
+      },
+      "deficiency_note": "Table 1 与 Table 2 的两来源 blastulation 配对核对；不以均值比例替换总体计数。"
+    },
+    {
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[2]/sec[7]/p[1]",
+      "verbatim_anchor": "Morphometric and morphodynamic assessments were conducted on a selected subset of available time-lapse recordings extracted from EmbryoScope incubators to evaluate",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[7]/p[1]"
+      },
+      "deficiency_note": "可用视频选择及不可分析原因有说明，未给出目标发育结局内全部形态表型缺失整数。"
+    },
+    {
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification",
+      "status": "unreported",
+      "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[2]/sec[8]/p[2]",
+      "verbatim_anchor": "Intracohort comparisons in patients obtaining both rMII and sibling control MII were conducted through paired t-tests. Regression analyses were performed",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[8]/p[2]"
+      },
+      "deficiency_note": "公开常规分析方法而未公开本框架审计可行域、共享分配或可运行入口。"
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": false,
+      "reason": "受精后形成囊胚为已知嵌套路径，且原文保留同胞/患者单位；不存在需仅以未配对边缘放宽的所选队列。",
+      "execution_status": "not_applicable",
+      "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]",
+      "verbatim_anchor": "Table 2.Main embryological and clinical outcomes in control metaphase II (MII) compared to rescue-MII (rMII) oocytes.Control MII oocytesrMII oocytesStatisticsLABORATORY OUTCOMESFertilization",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]"
+      },
+      "unit": "embryo",
+      "strata": []
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "reason": "选择性移植不等于组身份失联，未报告已知失败的无标签事件池。",
+      "execution_status": "not_applicable",
+      "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[2]/sec[4]/p[3]",
+      "verbatim_anchor": "Only single euploid vitrified-warmed blastocyst transfers were performed. Priority was given to euploid blastocysts derived from sibling control MII oocytes,",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[4]/p[3]"
+      },
+      "endpoint": "blastocyst formation per two-pronuclear embryo",
+      "H_unlinked_known_failures": null,
+      "groups": []
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "reason": "Table 1 和 Table 2 重复报告的胚胎级 blastulation 整数可直接核对；年度/患者聚类原始表不可得。",
+      "execution_status": "ready",
+      "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]",
+      "verbatim_anchor": "Table 2.Main embryological and clinical outcomes in control metaphase II (MII) compared to rescue-MII (rMII) oocytes.Control MII oocytesrMII oocytesStatisticsLABORATORY OUTCOMESFertilization",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]"
+      },
+      "batch_variable": "calendar year / patient",
+      "batches_and_strata": [],
+      "source_discrepancies": [],
+      "submode_status": {
+        "source_reconciliation": "internal_reporting_review_performed",
+        "batch_decomposition": "applicable_missing_inputs"
+      },
+      "source_reconciliation_status": "limited_internal_comparison_only",
+      "reconciliation_scope": {
+        "evidence_channel": "body_jats_table_wrap",
+        "scope": "Only the specifically listed JATS table/text/caption comparisons were checked. No external workbook or image transcription was used.",
+        "external_source_workbook_checked": false
+      },
+      "reconciliation_records": [
+        {
+          "metric": "Control blastulation: Table 1 versus Table 2",
+          "result": "matched_exactly",
+          "comparison": "The overall control blastocyst/2PN pair is identical; patient means are separate summaries.",
+          "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[2]",
+          "verbatim_anchor": "72/147, 49.0%",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[2]"
+          },
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/tbody[1]/tr[76]/td[2]",
+            "verbatim_anchor": "72/147, 49%",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/tbody[1]/tr[76]/td[2]"
+            }
+          }
+        },
+        {
+          "metric": "rMII blastulation: Table 1 versus Table 2",
+          "result": "matched_exactly",
+          "comparison": "The overall rescued-oocyte blastocyst/2PN pair is identical; the two origins are not merged.",
+          "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[3]",
+          "verbatim_anchor": "17/84, 20.2%",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[3]"
+          },
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/tbody[1]/tr[79]/td[2]",
+            "verbatim_anchor": "17/84, 20.2%",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[1]/table[1]/tbody[1]/tr[79]/td[2]"
+            }
+          }
+        }
+      ],
+      "missing_inputs": [
+        "Year-by-oocyte-origin endpoint integers and per-patient crosswalks."
+      ]
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "reason": "两组同单位、同观察窗的原文整数 n/y 可构造已报告结局基准的合成失败标签掩蔽实验；这不是对该研究真实失联频率的估计。",
+      "execution_status": "ready",
+      "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]",
+      "verbatim_anchor": "Table 2.Main embryological and clinical outcomes in control metaphase II (MII) compared to rescue-MII (rMII) oocytes.Control MII oocytesrMII oocytesStatisticsLABORATORY OUTCOMESFertilization",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]"
+      },
+      "unit": "embryo",
+      "submode": "D1_masking",
+      "D1_arms": [
+        {
+          "unit": "embryo",
+          "endpoint": "blastocyst formation per two-pronuclear embryo",
+          "cohort": "rMII-derived two-pronuclear embryos",
+          "n_total": 84,
+          "y_success": 17,
+          "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[3] ; denominator /article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[3]",
+          "verbatim_anchor": "17/84, 20.2%",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[3]"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[3]",
+              "verbatim_anchor": "17/84, 20.2%",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[3]"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/caption[1]",
+              "verbatim_anchor": "Main embryological and clinical outcomes in control metaphase II (MII) compared to rescue-MII (rMII) oocytes.",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/caption[1]"
+              }
+            }
+          ],
+          "group_id": "1",
+          "group_label": "rMII oocytes / resulting 2PN embryos",
+          "group_role": "intervention",
+          "group_role_note": "Rescued-oocyte exposure; sibling cohorts are observational and clustered within patients.",
+          "derived_from_pct": false
+        },
+        {
+          "unit": "embryo",
+          "endpoint": "blastocyst formation per two-pronuclear embryo",
+          "cohort": "Sibling control MII-derived two-pronuclear embryos",
+          "n_total": 147,
+          "y_success": 72,
+          "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[2] ; denominator /article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[2]",
+          "verbatim_anchor": "72/147, 49.0%",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[2]"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[2]",
+              "verbatim_anchor": "72/147, 49.0%",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[2]"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/caption[1]",
+              "verbatim_anchor": "Main embryological and clinical outcomes in control metaphase II (MII) compared to rescue-MII (rMII) oocytes.",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/caption[1]"
+              }
+            }
+          ],
+          "group_id": "0",
+          "group_label": "Sibling control MII / resulting 2PN embryos",
+          "group_role": "control",
+          "group_role_note": "Sibling reference cohort; not an independent randomized patient arm.",
+          "derived_from_pct": false
+        }
+      ],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "positive",
+      "benchmark_claim_direction": "negative",
+      "selection_reason": "Table 2 首个胚胎发育终点 blastocysts/2PN 被选为基准；干预身份保持 rMII，未把较高率的 sibling control 重标为干预，也不改用患者级累积贡献。",
+      "D2_status": "not_applied_to_selected_exposure_contrast",
+      "D2_note": "No outcome-by-phenotype missingness table is asserted for the selected treatment/exposure contrast. Unmeasured phenotypes are not equated with negative outcomes.",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "The selected blastulation contrast is a different estimand from the positive cumulative-live-birth claim, with lower rMII blastulation; no positive-claim collapse interpretation is permitted."
+      },
+      "complete_benchmark_note": "The reported aggregate endpoint defines the benchmark. Hypothetical masking concerns group labels of known benchmark failures, not an estimate of actual missing outcomes.",
+      "masking_threshold_recheck": {
+        "kappa_id": null,
+        "value_kind": "audit_computation",
+        "status": "not_computed_in_count_extraction",
+        "note": "No observed count is inferred from a masking computation. A strictly positive full-benchmark contrast and known-outcome benchmark are prerequisites."
+      }
+    }
+  },
+  "human_verification_flags": [
+    "总体比例、每患者均值比例、同胞配对及移植/患者累积活产不可互换。",
+    "rMII 的所选 blastulation 对比并非全文正向累积获益主张；不计算“正向坍塌比例”的成功案例。",
+    "临床移植优先控制来源且形态分析仅限可用视频；不能把被排除或未测量者编码成失败。"
+  ],
+  "count_evidence": [
+    {
+      "field": "/metadata/body_table_admission/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[2]",
+      "pattern": "(\\d+)/(\\d+)",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/metadata/body_table_admission/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[2]",
+      "pattern": "(\\d+)/(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[3]",
+      "pattern": "(\\d+)/(\\d+)",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[3]",
+      "pattern": "(\\d+)/(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[2]",
+      "pattern": "(\\d+)/(\\d+)",
+      "group": 2,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[1]/table-wrap[2]/table[1]/tbody[1]/tr[7]/td[2]",
+      "pattern": "(\\d+)/(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    }
+  ],
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "not_separately_enumerated",
+      "note": "关系数据库存在，但公开正文未逐一给出胚胎/患者交叉键；不能推定身份丢失为零。",
+      "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[2]/p[2]",
+      "verbatim_anchor": "The study included infertile women younger than 39 years planned for an ICSI cycle with PGT-A, showing a yield of",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/p[2]"
+      }
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "not_separately_enumerated",
+      "note": "临床累积结果仅定义在已结束周期；不能把未结束周期都记为已知失败。",
+      "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[2]/sec[5]/p[1]",
+      "verbatim_anchor": "All embryological outcomes (fertilization rate, blastulation rate, euploidy rate, and euploid blastocyst rate per inseminated oocyte [main embryological outcome]) were",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[5]/p[1]"
+      }
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "not_separately_enumerated",
+      "note": "优先控制来源 euploid blastocysts；未移植者与失败移植分开，不从来源总数相减。",
+      "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[2]/sec[4]/p[3]",
+      "verbatim_anchor": "Only single euploid vitrified-warmed blastocyst transfers were performed. Priority was given to euploid blastocysts derived from sibling control MII oocytes,",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[4]/p[3]"
+      }
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "not_separately_enumerated",
+      "note": "未在时限内达到 MII 的 GV 被丢弃；不从汇总百分比反推阶段失败数。",
+      "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "For GV rescue, we followed the protocol described in Escrich et al. (2018) and recently improved by Soler et al.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+      }
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "not_separately_enumerated",
+      "note": "部分视频不可分析；未知表型数未在每个发育结局组直接报告。",
+      "source_location": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml :: /article[1]/body[1]/sec[2]/sec[7]/p[1]",
+      "verbatim_anchor": "Morphometric and morphodynamic assessments were conducted on a selected subset of available time-lapse recordings extracted from EmbryoScope incubators to evaluate",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/acc240caaf7f44c95d87a3decc8928a106d2e650f6049e00c9626fe8deef6ed9.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[7]/p[1]"
+      }
+    }
+  }
+}

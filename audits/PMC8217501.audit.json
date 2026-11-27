@@ -1,0 +1,3017 @@
+{
+  "paper_id": "10.1038/s41467-021-23510-4",
+  "metadata": {
+    "pmcid": "PMC8217501",
+    "doi": "10.1038/s41467-021-23510-4",
+    "title": "Genomic imprinting in mouse blastocysts is predominantly associated with H3K27me3",
+    "journal": "Nature Communications",
+    "year": 2021,
+    "species": "mouse",
+    "frozen_sampling_species": "mouse",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "primary_claim_direction": "mixed",
+    "primary_claim_verbatim": "These data suggest that early development undergoes a complex program of stage-specific imprinting involving different tiers of regulation.",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/4ef2e1da031dfdec7807779fa0f6b5cbdbfe56aa3316b2e530a417cfd075ddee.xml :: /article/front/article-meta/abstract[1]",
+      "verbatim_anchor": "These data suggest that early development undergoes a complex program of stage-specific imprinting involving different tiers of regulation.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4ef2e1da031dfdec7807779fa0f6b5cbdbfe56aa3316b2e530a417cfd075ddee.xml",
+        "format": "jats_xml",
+        "xpath": "/article/front/article-meta/abstract[1]"
+      }
+    },
+    "claim_direction_note": "The paper maps imprinting and reports failed semicloning. The audited ahES-to-ICSI pup-yield contrast is negative; roles and endpoint are retained, and the article is ineligible for positive-claim-collapse aggregation.",
+    "species_verification": {
+      "status": "target_species_confirmed",
+      "actual_species": "mouse",
+      "cohort_scope": "The frozen mouse attachment-channel article is audited using its full JATS text, every cached Source Data CSV, frozen Supplementary Datasets 1 and 3, and separately retrieved Supplementary Dataset 4 (MOESM7), Dataset 5 (MOESM8) and the dataset-description PDF. Dataset 4 is the core direct developmental-count source; all nonempty count cells in its three worksheets are mapped below. Dataset 4a has separate rows/cohort totals for E3.5 and E4.5, so its stage counts are not paired across rows. Dataset 4b has sequential nested counts and an explicit ICSI transfer-removal footnote. Dataset 4c distinguishes transferred embryos, pregnant recipients, implants and pups. D1 uses the first normal-Pb2/2pn ahES+ row versus ICSI, with the embryo-to-pups orientation preserved; it is a negative descriptive benchmark, not a positive developmental improvement claim. The source does not enumerate a known-failure pool with lost group linkage. Eight eGFP-positive offspring among the ICSI pups provide only partial D2 information: a directly reported failure total and successful-offspring phenotype-missingness total are absent. Gene/DMR rows and CpG/read counts in other files are not embryo sample counts. Per-sheet/file coverage is recorded in reports/round2_b_source_coverage.json.",
+      "source_location": "downloads_full/objects/4ef2e1da031dfdec7807779fa0f6b5cbdbfe56aa3316b2e530a417cfd075ddee.xml :: /article/front/article-meta/abstract[1]",
+      "verbatim_anchor": "Here, we address this by integrating transcriptomic and epigenomic approaches in mouse preimplantation embryos.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4ef2e1da031dfdec7807779fa0f6b5cbdbfe56aa3316b2e530a417cfd075ddee.xml",
+        "format": "jats_xml",
+        "xpath": "/article/front/article-meta/abstract[1]"
+      }
+    },
+    "source_files": [
+      {
+        "path": "downloads_full/objects/4ef2e1da031dfdec7807779fa0f6b5cbdbfe56aa3316b2e530a417cfd075ddee.xml",
+        "role": "article_fulltext",
+        "sha256": "4ef2e1da031dfdec7807779fa0f6b5cbdbfe56aa3316b2e530a417cfd075ddee",
+        "original_filename": "PMC8217501.1.xml"
+      },
+      {
+        "path": "downloads_full/objects/9a040d10678696b620fadb0d9349248c5494d7df5681862586624fc391d9ff88.csv",
+        "role": "numeric_supplement",
+        "sha256": "9a040d10678696b620fadb0d9349248c5494d7df5681862586624fc391d9ff88",
+        "original_filename": "source_data_figure_1a.csv"
+      },
+      {
+        "path": "downloads_full/objects/9dc0270dd9e067af9413b97e51fb26bdb1436bbb458b4f37705461b4e0b036fe.csv",
+        "role": "numeric_supplement",
+        "sha256": "9dc0270dd9e067af9413b97e51fb26bdb1436bbb458b4f37705461b4e0b036fe",
+        "original_filename": "source_data_figure_1b.csv"
+      },
+      {
+        "path": "downloads_full/objects/e263dd7361fda144d3d7615245149e8a029ee8fd85be8bc0adcd72a0dbf4fe6c.csv",
+        "role": "numeric_supplement",
+        "sha256": "e263dd7361fda144d3d7615245149e8a029ee8fd85be8bc0adcd72a0dbf4fe6c",
+        "original_filename": "source_data_figure_1g.csv"
+      },
+      {
+        "path": "downloads_full/objects/d5de9ee02f5be83ce05d1cd19ccfd3c148932a09b4b34b8f9164dd7f8cab5796.csv",
+        "role": "numeric_supplement",
+        "sha256": "d5de9ee02f5be83ce05d1cd19ccfd3c148932a09b4b34b8f9164dd7f8cab5796",
+        "original_filename": "source_data_figure_2a.csv"
+      },
+      {
+        "path": "downloads_full/objects/efbc1f2b850311f5acaf743aa22cfd9edd20274ab77e057cf0fba33688203979.csv",
+        "role": "numeric_supplement",
+        "sha256": "efbc1f2b850311f5acaf743aa22cfd9edd20274ab77e057cf0fba33688203979",
+        "original_filename": "source_data_figure_2b.csv"
+      },
+      {
+        "path": "downloads_full/objects/50a94dd09e20baa294fbb734d4ddd7202735acf3baa3e9e9a8c252a724e42907.csv",
+        "role": "numeric_supplement",
+        "sha256": "50a94dd09e20baa294fbb734d4ddd7202735acf3baa3e9e9a8c252a724e42907",
+        "original_filename": "source_data_figure_2c.csv"
+      },
+      {
+        "path": "downloads_full/objects/ffaabfd887c364614f7ff707999a0ae2ea49d7659f2f24f5b81e2352d6a16548.csv",
+        "role": "numeric_supplement",
+        "sha256": "ffaabfd887c364614f7ff707999a0ae2ea49d7659f2f24f5b81e2352d6a16548",
+        "original_filename": "source_data_figure_2d.csv"
+      },
+      {
+        "path": "downloads_full/objects/d3e82885c10bd12b20277a7fc0722c04eb91ba994863032bf98c8729fac93c4e.csv",
+        "role": "numeric_supplement",
+        "sha256": "d3e82885c10bd12b20277a7fc0722c04eb91ba994863032bf98c8729fac93c4e",
+        "original_filename": "source_data_figure_2e.csv"
+      },
+      {
+        "path": "downloads_full/objects/f3f6895f4b50cee0e6763ce2ddcda2486e371bfc13644bbb822f707306a32b27.csv",
+        "role": "numeric_supplement",
+        "sha256": "f3f6895f4b50cee0e6763ce2ddcda2486e371bfc13644bbb822f707306a32b27",
+        "original_filename": "source_data_figure_2f.csv"
+      },
+      {
+        "path": "downloads_full/objects/969ad41953837932dee4defd4e8c1b9cd2d2081b59bf85172dbae94a82a6c8eb.csv",
+        "role": "numeric_supplement",
+        "sha256": "969ad41953837932dee4defd4e8c1b9cd2d2081b59bf85172dbae94a82a6c8eb",
+        "original_filename": "source_data_figure_3a.csv"
+      },
+      {
+        "path": "downloads_full/objects/fd70146e02ff9c2a9d4362a388061b60aa9e3a6890f957f024d780989b44d240.csv",
+        "role": "numeric_supplement",
+        "sha256": "fd70146e02ff9c2a9d4362a388061b60aa9e3a6890f957f024d780989b44d240",
+        "original_filename": "source_data_figure_3b.csv"
+      },
+      {
+        "path": "downloads_full/objects/a922e10d063d5b4af4c9157ed98f54e8ff820ae294031349609866e61043f4f6.csv",
+        "role": "numeric_supplement",
+        "sha256": "a922e10d063d5b4af4c9157ed98f54e8ff820ae294031349609866e61043f4f6",
+        "original_filename": "source_data_figure_4a.csv"
+      },
+      {
+        "path": "downloads_full/objects/0c881f46881cae57aa79f1d08c385f7429e5decb1405afe64e67d6ea15ea9651.csv",
+        "role": "numeric_supplement",
+        "sha256": "0c881f46881cae57aa79f1d08c385f7429e5decb1405afe64e67d6ea15ea9651",
+        "original_filename": "source_data_figure_4b.csv"
+      },
+      {
+        "path": "downloads_full/objects/27d102ae9d0b3c109adf94678e9704e468823cc98b4a464740ca9c19615ad9eb.csv",
+        "role": "numeric_supplement",
+        "sha256": "27d102ae9d0b3c109adf94678e9704e468823cc98b4a464740ca9c19615ad9eb",
+        "original_filename": "source_data_figure_4c.csv"
+      },
+      {
+        "path": "downloads_full/objects/288ae17596b30cce668b287afa84e04adc7dc4908941f8f28a01c6d32160b65a.csv",
+        "role": "numeric_supplement",
+        "sha256": "288ae17596b30cce668b287afa84e04adc7dc4908941f8f28a01c6d32160b65a",
+        "original_filename": "source_data_figure_4d.csv"
+      },
+      {
+        "path": "downloads_full/objects/26a4c195106ae96577a8555f055f75dd16d23336cbfd168a046fa81fa1011b6f.csv",
+        "role": "numeric_supplement",
+        "sha256": "26a4c195106ae96577a8555f055f75dd16d23336cbfd168a046fa81fa1011b6f",
+        "original_filename": "source_data_figure_5a.csv"
+      },
+      {
+        "path": "downloads_full/objects/43f93556b99c19c5a847345058eb315970f2261794a426cfd00a80460ddbae1d.csv",
+        "role": "numeric_supplement",
+        "sha256": "43f93556b99c19c5a847345058eb315970f2261794a426cfd00a80460ddbae1d",
+        "original_filename": "source_data_figure_5d.csv"
+      },
+      {
+        "path": "downloads_full/objects/a8938b9cf3597b7eb544dcabc11a50010db2db245abe8bc87e40618437cb5f37.csv",
+        "role": "numeric_supplement",
+        "sha256": "a8938b9cf3597b7eb544dcabc11a50010db2db245abe8bc87e40618437cb5f37",
+        "original_filename": "source_data_figure_5e.csv"
+      },
+      {
+        "path": "downloads_full/objects/564aa718d5010baf499d5a084e70d81b7d8c7cd132f7cec6cd6b048ddef1eccd.csv",
+        "role": "numeric_supplement",
+        "sha256": "564aa718d5010baf499d5a084e70d81b7d8c7cd132f7cec6cd6b048ddef1eccd",
+        "original_filename": "source_data_figure_5f.csv"
+      },
+      {
+        "path": "downloads_full/objects/dc18fdfaf1324ceb8c325081be0284f5f8513b10e33b8ba797f34357506e58e6.csv",
+        "role": "numeric_supplement",
+        "sha256": "dc18fdfaf1324ceb8c325081be0284f5f8513b10e33b8ba797f34357506e58e6",
+        "original_filename": "source_data_figure_5g.csv"
+      },
+      {
+        "path": "downloads_full/objects/ead63f6ea1f1e96b84235680953fe4249219b18bbcd232e3f0fa381f34afb94f.csv",
+        "role": "numeric_supplement",
+        "sha256": "ead63f6ea1f1e96b84235680953fe4249219b18bbcd232e3f0fa381f34afb94f",
+        "original_filename": "source_data_figure_6a.csv"
+      },
+      {
+        "path": "downloads_full/objects/677f694ade7ddbb831d31287f3462b53641102dd4c543e780252ae01f4f871ba.csv",
+        "role": "numeric_supplement",
+        "sha256": "677f694ade7ddbb831d31287f3462b53641102dd4c543e780252ae01f4f871ba",
+        "original_filename": "source_data_figure_6b.csv"
+      },
+      {
+        "path": "downloads_full/objects/381d52a94d7f0fbf541007064d2a72a9ffec7273ad0968ae5011079b6530a47d.csv",
+        "role": "numeric_supplement",
+        "sha256": "381d52a94d7f0fbf541007064d2a72a9ffec7273ad0968ae5011079b6530a47d",
+        "original_filename": "source_data_figure_6c.csv"
+      },
+      {
+        "path": "downloads_full/objects/52818637a261e6ac4204201269d3ae30762d08c1956b8d95e2b8e3883c44e42c.csv",
+        "role": "numeric_supplement",
+        "sha256": "52818637a261e6ac4204201269d3ae30762d08c1956b8d95e2b8e3883c44e42c",
+        "original_filename": "source_data_supplementary_figure_1b.csv"
+      },
+      {
+        "path": "downloads_full/objects/e96dd754f848482e21b81b98c1b4a0b594a1f60f373b6fde0f80b508a186482e.xlsx",
+        "role": "numeric_supplement",
+        "sha256": "e96dd754f848482e21b81b98c1b4a0b594a1f60f373b6fde0f80b508a186482e",
+        "original_filename": "41467_2021_23510_MOESM4_ESM.xlsx"
+      },
+      {
+        "path": "downloads_full/objects/0d2e2365369247073508fa63ffaa63cf09f6d5d17d0e7778be55fcde386610a2.xlsx",
+        "role": "numeric_supplement",
+        "sha256": "0d2e2365369247073508fa63ffaa63cf09f6d5d17d0e7778be55fcde386610a2",
+        "original_filename": "41467_2021_23510_MOESM6_ESM.xlsx"
+      },
+      {
+        "path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+        "role": "supplemental_retrieved_source",
+        "sha256": "8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499",
+        "original_filename": "41467_2021_23510_MOESM7_ESM.xlsx"
+      },
+      {
+        "path": "supplemental_fetched_objects/4971cbc112367c2e111eb64bcdf8f73f42cb663cffb145f6814409fe3f49fda9.pdf",
+        "role": "supplemental_retrieved_source",
+        "sha256": "4971cbc112367c2e111eb64bcdf8f73f42cb663cffb145f6814409fe3f49fda9",
+        "original_filename": "41467_2021_23510_MOESM3_ESM.pdf"
+      },
+      {
+        "path": "supplemental_fetched_objects/32c7f6f0aefb481debdd3e1d682a7b33b4dadff9bef92a340dee41c1182d0f71.xlsx",
+        "role": "supplemental_retrieved_source",
+        "sha256": "32c7f6f0aefb481debdd3e1d682a7b33b4dadff9bef92a340dee41c1182d0f71",
+        "original_filename": "41467_2021_23510_MOESM8_ESM.xlsx"
+      }
+    ],
+    "coding_provenance": {
+      "method": "AI-assisted full-text and source-table coding with deterministic source replay",
+      "independent_human_review_completed": false,
+      "frozen_rules_changed": false
+    },
+    "audit_scope_note": "The frozen mouse attachment-channel article is audited using its full JATS text, every cached Source Data CSV, frozen Supplementary Datasets 1 and 3, and separately retrieved Supplementary Dataset 4 (MOESM7), Dataset 5 (MOESM8) and the dataset-description PDF. Dataset 4 is the core direct developmental-count source; all nonempty count cells in its three worksheets are mapped below. Dataset 4a has separate rows/cohort totals for E3.5 and E4.5, so its stage counts are not paired across rows. Dataset 4b has sequential nested counts and an explicit ICSI transfer-removal footnote. Dataset 4c distinguishes transferred embryos, pregnant recipients, implants and pups. D1 uses the first normal-Pb2/2pn ahES+ row versus ICSI, with the embryo-to-pups orientation preserved; it is a negative descriptive benchmark, not a positive developmental improvement claim. The source does not enumerate a known-failure pool with lost group linkage. Eight eGFP-positive offspring among the ICSI pups provide only partial D2 information: a directly reported failure total and successful-offspring phenotype-missingness total are absent. Gene/DMR rows and CpG/read counts in other files are not embryo sample counts. Per-sheet/file coverage is recorded in reports/round2_b_source_coverage.json."
+  },
+  "checklist_audit": [
+    {
+      "item_id": 1,
+      "item_name": "source_and_version",
+      "status": "partly_reported",
+      "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!A2:H2",
+      "verbatim_anchor": "Donor No. Pb2, 2pn* abnormal* 2-cell ET§ pregnant implants pups",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+        "format": "xlsx",
+        "sheet": "Supplementary_Dataset_4c",
+        "cell_range": "A2:H2"
+      },
+      "deficiency_note": "Article identifiers and Supplementary Dataset 4 are supplied. Retrieved copies are independently hashed; the source does not supply the audit completion-set specification."
+    },
+    {
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage",
+      "status": "reported",
+      "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!A11",
+      "verbatim_anchor": "§oviductal embryo transfer (ET) was at the 2-cell stage",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+        "format": "xlsx",
+        "sheet": "Supplementary_Dataset_4c",
+        "cell_range": "A11"
+      },
+      "deficiency_note": "Transferred embryos, pregnant recipients, implants and pups occupy distinct columns. No one-to-one embryo-to-recipient or embryo-to-pup identifier crosswalk is supplied."
+    },
+    {
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow",
+      "status": "partly_reported",
+      "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4b!A11",
+      "verbatim_anchor": "§sperm from 129/SvJ-eGFP+/- transgenic mice; some embryos in this series were transferred to pseudopregnant females",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+        "format": "xlsx",
+        "sheet": "Supplementary_Dataset_4b",
+        "cell_range": "A11"
+      },
+      "deficiency_note": "Initial and subsequent counts are printed. The ICSI culture series explicitly removes some embryos for transfer; no direct count of removed embryos is supplied."
+    },
+    {
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule",
+      "status": "reported",
+      "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!A3:H3",
+      "verbatim_anchor": "129/Sv-J-eGFP+ ahES 171 132 0 132 5/6 24 0",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+        "format": "xlsx",
+        "sheet": "Supplementary_Dataset_4c",
+        "cell_range": "A3:H3"
+      },
+      "deficiency_note": "Donor types and normal-Pb2/2pn versus abnormal strata are printed. eGFP donor labels are not assumed to determine every offspring phenotype."
+    },
+    {
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window",
+      "status": "partly_reported",
+      "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!A2:H2",
+      "verbatim_anchor": "Donor No. Pb2, 2pn* abnormal* 2-cell ET§ pregnant implants pups",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+        "format": "xlsx",
+        "sheet": "Supplementary_Dataset_4c",
+        "cell_range": "A2:H2"
+      },
+      "deficiency_note": "Two-cell transfer, implants and pups are named. The final pup ascertainment age/window is not specified in the table; this is pup yield, not a clinical live-birth endpoint."
+    },
+    {
+      "item_id": 6,
+      "item_name": "two_stage_margins",
+      "status": "partly_reported",
+      "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4b!A2:H2",
+      "verbatim_anchor": "Donor No. Pb2, 2pn* abnormal* 2-cell >3-cell mb b [96h] (% 2-cell)",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+        "format": "xlsx",
+        "sheet": "Supplementary_Dataset_4b",
+        "cell_range": "A2:H2"
+      },
+      "deficiency_note": "Sequential nested counts are supplied, but these are not two free unpaired marginals. Dataset 4a stages come from different cohorts and Dataset 4b ICSI includes removed embryos."
+    },
+    {
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes",
+      "status": "partly_reported",
+      "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!A3:H3",
+      "verbatim_anchor": "129/Sv-J-eGFP+ ahES 171 132 0 132 5/6 24 0",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+        "format": "xlsx",
+        "sheet": "Supplementary_Dataset_4c",
+        "cell_range": "A3:H3"
+      },
+      "deficiency_note": "Aggregate outcomes are linked to donor/phenotype strata; a known-failure pool with missing stratum linkage is not reported. Recipient fractions are not embryo denominators."
+    },
+    {
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals",
+      "status": "partly_reported",
+      "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!A2:H2",
+      "verbatim_anchor": "Donor No. Pb2, 2pn* abnormal* 2-cell ET§ pregnant implants pups",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+        "format": "xlsx",
+        "sheet": "Supplementary_Dataset_4c",
+        "cell_range": "A2:H2"
+      },
+      "deficiency_note": "Direct embryo, recipient and pup totals are available. Capacities for reallocating known-unlinked failures are not reported."
+    },
+    {
+      "item_id": 9,
+      "item_name": "batch_and_clustering",
+      "status": "partly_reported",
+      "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!A14",
+      "verbatim_anchor": "Data were from 2 or 3 experimental days",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+        "format": "xlsx",
+        "sheet": "Supplementary_Dataset_4c",
+        "cell_range": "A14"
+      },
+      "deficiency_note": "Counts pool experimental days; day-specific paired group denominators and outcomes needed for leave-one-day or Kitagawa calculations are not available."
+    },
+    {
+      "item_id": 10,
+      "item_name": "source_reconciliation",
+      "status": "reported",
+      "source_location": "downloads_full/objects/4ef2e1da031dfdec7807779fa0f6b5cbdbfe56aa3316b2e530a417cfd075ddee.xml :: /article/body/sec[2]/sec[3]/p",
+      "verbatim_anchor": "imprint erosion in ahaESCs would explain why they failed to support ‘semicloning’",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4ef2e1da031dfdec7807779fa0f6b5cbdbfe56aa3316b2e530a417cfd075ddee.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/p"
+      },
+      "deficiency_note": "The failed-semicloning statement is consistent with printed zero pup counts in the ahES rows. Source and text are retained without inferring absent failures."
+    },
+    {
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness",
+      "status": "partly_reported",
+      "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!A12",
+      "verbatim_anchor": "¶sperm from 129/Sv-J-eGFP+/- transgenic mice; 8 of the offspring were eGFP+",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+        "format": "xlsx",
+        "sheet": "Supplementary_Dataset_4c",
+        "cell_range": "A12"
+      },
+      "deficiency_note": "The ICSI footnote reports eGFP-positive offspring, but phenotype completeness among other pups and phenotypes of unsuccessful transferred embryos are not enumerated."
+    },
+    {
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification",
+      "status": "unreported",
+      "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!A2:H2",
+      "verbatim_anchor": "Donor No. Pb2, 2pn* abnormal* 2-cell ET§ pregnant implants pups",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+        "format": "xlsx",
+        "sheet": "Supplementary_Dataset_4c",
+        "cell_range": "A2:H2"
+      },
+      "deficiency_note": "The source supplies direct counts but no finite-completion constraints, exact bounds or source-linked sensitivity computation specification."
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": false,
+      "reason": "Dataset 4a stages use different baseline cohorts. Dataset 4b reports nested stages with an explicit ICSI transfer-removal footnote, so a free Frechet overlap would ignore known selection/nesting. Dataset 4c is linked aggregate transfer follow-up.",
+      "execution_status": "not_applicable",
+      "unit": "embryo",
+      "strata": [],
+      "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4a!A3:F5",
+      "verbatim_anchor": "Donor gamete: oocyte Donor gamete: sperm type* No E3.5 mor (%) E4.5 mb (%) 129/SvJ - ph 152 92 (60.5) -",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+        "format": "xlsx",
+        "sheet": "Supplementary_Dataset_4a",
+        "cell_range": "A3:F5"
+      }
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "reason": "Dataset 4 stratifies observed development by donor and Pb2/2pn status, but it does not enumerate any known failed embryos whose group linkage was lost; H and group allocation capacities are unknown, not zero.",
+      "execution_status": "not_applicable",
+      "unit": "embryo",
+      "endpoint": null,
+      "H_unlinked_known_failures": null,
+      "groups": [],
+      "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!A2:H2",
+      "verbatim_anchor": "Donor No. Pb2, 2pn* abnormal* 2-cell ET§ pregnant implants pups",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+        "format": "xlsx",
+        "sheet": "Supplementary_Dataset_4c",
+        "cell_range": "A2:H2"
+      }
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "reason": "Source reconciliation and direct integer extraction are ready. Dataset 4 pools experimental days without day-by-group integer endpoint cross-tables; batch decomposition is not executable.",
+      "execution_status": "applicable_missing_inputs",
+      "unit": "embryo",
+      "batch_variable": null,
+      "batches_and_strata": [],
+      "source_discrepancies": [],
+      "submode_status": {
+        "source_reconciliation": "ready",
+        "batch_decomposition": "applicable_missing_inputs"
+      },
+      "reconciliation_records": [
+        {
+          "metric": "Dataset 4a row 4 initial cohort",
+          "unit": "embryo",
+          "table_value": 152,
+          "result": "direct_source_count_extracted",
+          "note": "Separate stage-specific baseline cohort; never linked to the adjacent row.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4a!D4",
+          "verbatim_anchor": "152",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4a",
+            "cell_range": "D4"
+          }
+        },
+        {
+          "metric": "Dataset 4a row 4 E3.5 morula",
+          "unit": "embryo",
+          "table_value": 92,
+          "result": "direct_source_count_extracted",
+          "note": "Printed count before parenthesized percentage; percentage is not used.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4a!E4",
+          "verbatim_anchor": "92 (60.5)",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4a",
+            "cell_range": "E4"
+          }
+        },
+        {
+          "metric": "Dataset 4a row 5 initial cohort",
+          "unit": "embryo",
+          "table_value": 100,
+          "result": "direct_source_count_extracted",
+          "note": "Separate stage-specific baseline cohort; never linked to the adjacent row.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4a!D5",
+          "verbatim_anchor": "100",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4a",
+            "cell_range": "D5"
+          }
+        },
+        {
+          "metric": "Dataset 4a row 5 E4.5 morula-blastocyst",
+          "unit": "embryo",
+          "table_value": 28,
+          "result": "direct_source_count_extracted",
+          "note": "Printed count before parenthesized percentage; percentage is not used.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4a!F5",
+          "verbatim_anchor": "28 (28.0)",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4a",
+            "cell_range": "F5"
+          }
+        },
+        {
+          "metric": "Dataset 4a row 6 initial cohort",
+          "unit": "embryo",
+          "table_value": 147,
+          "result": "direct_source_count_extracted",
+          "note": "Separate stage-specific baseline cohort; never linked to the adjacent row.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4a!D6",
+          "verbatim_anchor": "147",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4a",
+            "cell_range": "D6"
+          }
+        },
+        {
+          "metric": "Dataset 4a row 6 E3.5 morula",
+          "unit": "embryo",
+          "table_value": 85,
+          "result": "direct_source_count_extracted",
+          "note": "Printed count before parenthesized percentage; percentage is not used.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4a!E6",
+          "verbatim_anchor": "85 (57.8)",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4a",
+            "cell_range": "E6"
+          }
+        },
+        {
+          "metric": "Dataset 4a row 7 initial cohort",
+          "unit": "embryo",
+          "table_value": 61,
+          "result": "direct_source_count_extracted",
+          "note": "Separate stage-specific baseline cohort; never linked to the adjacent row.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4a!D7",
+          "verbatim_anchor": "61",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4a",
+            "cell_range": "D7"
+          }
+        },
+        {
+          "metric": "Dataset 4a row 7 E4.5 morula-blastocyst",
+          "unit": "embryo",
+          "table_value": 30,
+          "result": "direct_source_count_extracted",
+          "note": "Printed count before parenthesized percentage; percentage is not used.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4a!F7",
+          "verbatim_anchor": "30 (49.2)",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4a",
+            "cell_range": "F7"
+          }
+        },
+        {
+          "metric": "Dataset 4a row 8 initial cohort",
+          "unit": "embryo",
+          "table_value": 190,
+          "result": "direct_source_count_extracted",
+          "note": "Separate stage-specific baseline cohort; never linked to the adjacent row.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4a!D8",
+          "verbatim_anchor": "190",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4a",
+            "cell_range": "D8"
+          }
+        },
+        {
+          "metric": "Dataset 4a row 8 E3.5 morula",
+          "unit": "embryo",
+          "table_value": 89,
+          "result": "direct_source_count_extracted",
+          "note": "Printed count before parenthesized percentage; percentage is not used.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4a!E8",
+          "verbatim_anchor": "89 (46.8)",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4a",
+            "cell_range": "E8"
+          }
+        },
+        {
+          "metric": "Dataset 4a row 9 initial cohort",
+          "unit": "embryo",
+          "table_value": 231,
+          "result": "direct_source_count_extracted",
+          "note": "Separate stage-specific baseline cohort; never linked to the adjacent row.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4a!D9",
+          "verbatim_anchor": "231",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4a",
+            "cell_range": "D9"
+          }
+        },
+        {
+          "metric": "Dataset 4a row 9 E4.5 morula-blastocyst",
+          "unit": "embryo",
+          "table_value": 75,
+          "result": "direct_source_count_extracted",
+          "note": "Printed count before parenthesized percentage; percentage is not used.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4a!F9",
+          "verbatim_anchor": "75 (32.5)",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4a",
+            "cell_range": "F9"
+          }
+        },
+        {
+          "metric": "Dataset 4a row 10 initial cohort",
+          "unit": "embryo",
+          "table_value": 177,
+          "result": "direct_source_count_extracted",
+          "note": "Separate stage-specific baseline cohort; never linked to the adjacent row.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4a!D10",
+          "verbatim_anchor": "177",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4a",
+            "cell_range": "D10"
+          }
+        },
+        {
+          "metric": "Dataset 4a row 10 E3.5 morula",
+          "unit": "embryo",
+          "table_value": 108,
+          "result": "direct_source_count_extracted",
+          "note": "Printed count before parenthesized percentage; percentage is not used.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4a!E10",
+          "verbatim_anchor": "108 (61.0)",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4a",
+            "cell_range": "E10"
+          }
+        },
+        {
+          "metric": "Dataset 4a row 11 initial cohort",
+          "unit": "embryo",
+          "table_value": 202,
+          "result": "direct_source_count_extracted",
+          "note": "Separate stage-specific baseline cohort; never linked to the adjacent row.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4a!D11",
+          "verbatim_anchor": "202",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4a",
+            "cell_range": "D11"
+          }
+        },
+        {
+          "metric": "Dataset 4a row 11 E4.5 morula-blastocyst",
+          "unit": "embryo",
+          "table_value": 74,
+          "result": "direct_source_count_extracted",
+          "note": "Printed count before parenthesized percentage; percentage is not used.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4a!F11",
+          "verbatim_anchor": "74 (36.6)",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4a",
+            "cell_range": "F11"
+          }
+        },
+        {
+          "metric": "Dataset 4b row 3 initial injected oocytes",
+          "unit": "oocyte",
+          "table_value": 164,
+          "result": "direct_source_count_extracted",
+          "note": "Printed developmental count. Blank pooled-total cells are not filled; source zeros are preserved. ICSI culture removals remain unquantified.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4b!B3",
+          "verbatim_anchor": "164",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4b",
+            "cell_range": "B3"
+          }
+        },
+        {
+          "metric": "Dataset 4b row 3 normal Pb2/2pn",
+          "unit": "embryo",
+          "table_value": 93,
+          "result": "direct_source_count_extracted",
+          "note": "Printed developmental count. Blank pooled-total cells are not filled; source zeros are preserved. ICSI culture removals remain unquantified.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4b!C3",
+          "verbatim_anchor": "93",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4b",
+            "cell_range": "C3"
+          }
+        },
+        {
+          "metric": "Dataset 4b row 3 abnormal Pb2/2pn",
+          "unit": "embryo",
+          "table_value": 0,
+          "result": "direct_source_count_extracted",
+          "note": "Printed developmental count. Blank pooled-total cells are not filled; source zeros are preserved. ICSI culture removals remain unquantified.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4b!D3",
+          "verbatim_anchor": "0",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4b",
+            "cell_range": "D3"
+          }
+        },
+        {
+          "metric": "Dataset 4b row 3 two-cell",
+          "unit": "embryo",
+          "table_value": 87,
+          "result": "direct_source_count_extracted",
+          "note": "Printed developmental count. Blank pooled-total cells are not filled; source zeros are preserved. ICSI culture removals remain unquantified.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4b!E3",
+          "verbatim_anchor": "87",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4b",
+            "cell_range": "E3"
+          }
+        },
+        {
+          "metric": "Dataset 4b row 3 more than three-cell",
+          "unit": "embryo",
+          "table_value": 73,
+          "result": "direct_source_count_extracted",
+          "note": "Printed developmental count. Blank pooled-total cells are not filled; source zeros are preserved. ICSI culture removals remain unquantified.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4b!F3",
+          "verbatim_anchor": "73",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4b",
+            "cell_range": "F3"
+          }
+        },
+        {
+          "metric": "Dataset 4b row 3 morula-blastocyst",
+          "unit": "embryo",
+          "table_value": 62,
+          "result": "direct_source_count_extracted",
+          "note": "Printed developmental count. Blank pooled-total cells are not filled; source zeros are preserved. ICSI culture removals remain unquantified.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4b!G3",
+          "verbatim_anchor": "62",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4b",
+            "cell_range": "G3"
+          }
+        },
+        {
+          "metric": "Dataset 4b row 3 blastocyst at 96h",
+          "unit": "embryo",
+          "table_value": 39,
+          "result": "direct_source_count_extracted",
+          "note": "Printed developmental count. Blank pooled-total cells are not filled; source zeros are preserved. ICSI culture removals remain unquantified.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4b!H3",
+          "verbatim_anchor": "39 (45)",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4b",
+            "cell_range": "H3"
+          }
+        },
+        {
+          "metric": "Dataset 4b row 4 normal Pb2/2pn",
+          "unit": "embryo",
+          "table_value": 0,
+          "result": "direct_source_count_extracted",
+          "note": "Printed developmental count. Blank pooled-total cells are not filled; source zeros are preserved. ICSI culture removals remain unquantified.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4b!C4",
+          "verbatim_anchor": "0",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4b",
+            "cell_range": "C4"
+          }
+        },
+        {
+          "metric": "Dataset 4b row 4 abnormal Pb2/2pn",
+          "unit": "embryo",
+          "table_value": 71,
+          "result": "direct_source_count_extracted",
+          "note": "Printed developmental count. Blank pooled-total cells are not filled; source zeros are preserved. ICSI culture removals remain unquantified.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4b!D4",
+          "verbatim_anchor": "71",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4b",
+            "cell_range": "D4"
+          }
+        },
+        {
+          "metric": "Dataset 4b row 4 two-cell",
+          "unit": "embryo",
+          "table_value": 67,
+          "result": "direct_source_count_extracted",
+          "note": "Printed developmental count. Blank pooled-total cells are not filled; source zeros are preserved. ICSI culture removals remain unquantified.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4b!E4",
+          "verbatim_anchor": "67",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4b",
+            "cell_range": "E4"
+          }
+        },
+        {
+          "metric": "Dataset 4b row 4 more than three-cell",
+          "unit": "embryo",
+          "table_value": 60,
+          "result": "direct_source_count_extracted",
+          "note": "Printed developmental count. Blank pooled-total cells are not filled; source zeros are preserved. ICSI culture removals remain unquantified.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4b!F4",
+          "verbatim_anchor": "60",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4b",
+            "cell_range": "F4"
+          }
+        },
+        {
+          "metric": "Dataset 4b row 4 morula-blastocyst",
+          "unit": "embryo",
+          "table_value": 38,
+          "result": "direct_source_count_extracted",
+          "note": "Printed developmental count. Blank pooled-total cells are not filled; source zeros are preserved. ICSI culture removals remain unquantified.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4b!G4",
+          "verbatim_anchor": "38",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4b",
+            "cell_range": "G4"
+          }
+        },
+        {
+          "metric": "Dataset 4b row 4 blastocyst at 96h",
+          "unit": "embryo",
+          "table_value": 7,
+          "result": "direct_source_count_extracted",
+          "note": "Printed developmental count. Blank pooled-total cells are not filled; source zeros are preserved. ICSI culture removals remain unquantified.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4b!H4",
+          "verbatim_anchor": "7 (10)",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4b",
+            "cell_range": "H4"
+          }
+        },
+        {
+          "metric": "Dataset 4b row 5 initial injected oocytes",
+          "unit": "oocyte",
+          "table_value": 157,
+          "result": "direct_source_count_extracted",
+          "note": "Printed developmental count. Blank pooled-total cells are not filled; source zeros are preserved. ICSI culture removals remain unquantified.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4b!B5",
+          "verbatim_anchor": "157",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4b",
+            "cell_range": "B5"
+          }
+        },
+        {
+          "metric": "Dataset 4b row 5 normal Pb2/2pn",
+          "unit": "embryo",
+          "table_value": 92,
+          "result": "direct_source_count_extracted",
+          "note": "Printed developmental count. Blank pooled-total cells are not filled; source zeros are preserved. ICSI culture removals remain unquantified.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4b!C5",
+          "verbatim_anchor": "92",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4b",
+            "cell_range": "C5"
+          }
+        },
+        {
+          "metric": "Dataset 4b row 5 abnormal Pb2/2pn",
+          "unit": "embryo",
+          "table_value": 0,
+          "result": "direct_source_count_extracted",
+          "note": "Printed developmental count. Blank pooled-total cells are not filled; source zeros are preserved. ICSI culture removals remain unquantified.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4b!D5",
+          "verbatim_anchor": "0",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4b",
+            "cell_range": "D5"
+          }
+        },
+        {
+          "metric": "Dataset 4b row 5 two-cell",
+          "unit": "embryo",
+          "table_value": 82,
+          "result": "direct_source_count_extracted",
+          "note": "Printed developmental count. Blank pooled-total cells are not filled; source zeros are preserved. ICSI culture removals remain unquantified.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4b!E5",
+          "verbatim_anchor": "82",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4b",
+            "cell_range": "E5"
+          }
+        },
+        {
+          "metric": "Dataset 4b row 5 more than three-cell",
+          "unit": "embryo",
+          "table_value": 76,
+          "result": "direct_source_count_extracted",
+          "note": "Printed developmental count. Blank pooled-total cells are not filled; source zeros are preserved. ICSI culture removals remain unquantified.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4b!F5",
+          "verbatim_anchor": "76",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4b",
+            "cell_range": "F5"
+          }
+        },
+        {
+          "metric": "Dataset 4b row 5 morula-blastocyst",
+          "unit": "embryo",
+          "table_value": 61,
+          "result": "direct_source_count_extracted",
+          "note": "Printed developmental count. Blank pooled-total cells are not filled; source zeros are preserved. ICSI culture removals remain unquantified.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4b!G5",
+          "verbatim_anchor": "61",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4b",
+            "cell_range": "G5"
+          }
+        },
+        {
+          "metric": "Dataset 4b row 5 blastocyst at 96h",
+          "unit": "embryo",
+          "table_value": 33,
+          "result": "direct_source_count_extracted",
+          "note": "Printed developmental count. Blank pooled-total cells are not filled; source zeros are preserved. ICSI culture removals remain unquantified.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4b!H5",
+          "verbatim_anchor": "33 (40)",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4b",
+            "cell_range": "H5"
+          }
+        },
+        {
+          "metric": "Dataset 4b row 6 normal Pb2/2pn",
+          "unit": "embryo",
+          "table_value": 0,
+          "result": "direct_source_count_extracted",
+          "note": "Printed developmental count. Blank pooled-total cells are not filled; source zeros are preserved. ICSI culture removals remain unquantified.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4b!C6",
+          "verbatim_anchor": "0",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4b",
+            "cell_range": "C6"
+          }
+        },
+        {
+          "metric": "Dataset 4b row 6 abnormal Pb2/2pn",
+          "unit": "embryo",
+          "table_value": 65,
+          "result": "direct_source_count_extracted",
+          "note": "Printed developmental count. Blank pooled-total cells are not filled; source zeros are preserved. ICSI culture removals remain unquantified.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4b!D6",
+          "verbatim_anchor": "65",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4b",
+            "cell_range": "D6"
+          }
+        },
+        {
+          "metric": "Dataset 4b row 6 two-cell",
+          "unit": "embryo",
+          "table_value": 62,
+          "result": "direct_source_count_extracted",
+          "note": "Printed developmental count. Blank pooled-total cells are not filled; source zeros are preserved. ICSI culture removals remain unquantified.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4b!E6",
+          "verbatim_anchor": "62",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4b",
+            "cell_range": "E6"
+          }
+        },
+        {
+          "metric": "Dataset 4b row 6 more than three-cell",
+          "unit": "embryo",
+          "table_value": 55,
+          "result": "direct_source_count_extracted",
+          "note": "Printed developmental count. Blank pooled-total cells are not filled; source zeros are preserved. ICSI culture removals remain unquantified.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4b!F6",
+          "verbatim_anchor": "55",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4b",
+            "cell_range": "F6"
+          }
+        },
+        {
+          "metric": "Dataset 4b row 6 morula-blastocyst",
+          "unit": "embryo",
+          "table_value": 34,
+          "result": "direct_source_count_extracted",
+          "note": "Printed developmental count. Blank pooled-total cells are not filled; source zeros are preserved. ICSI culture removals remain unquantified.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4b!G6",
+          "verbatim_anchor": "34",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4b",
+            "cell_range": "G6"
+          }
+        },
+        {
+          "metric": "Dataset 4b row 6 blastocyst at 96h",
+          "unit": "embryo",
+          "table_value": 5,
+          "result": "direct_source_count_extracted",
+          "note": "Printed developmental count. Blank pooled-total cells are not filled; source zeros are preserved. ICSI culture removals remain unquantified.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4b!H6",
+          "verbatim_anchor": "5 (8)",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4b",
+            "cell_range": "H6"
+          }
+        },
+        {
+          "metric": "Dataset 4b row 7 initial injected oocytes",
+          "unit": "oocyte",
+          "table_value": 54,
+          "result": "direct_source_count_extracted",
+          "note": "Printed developmental count. Blank pooled-total cells are not filled; source zeros are preserved. ICSI culture removals remain unquantified.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4b!B7",
+          "verbatim_anchor": "54",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4b",
+            "cell_range": "B7"
+          }
+        },
+        {
+          "metric": "Dataset 4b row 7 normal Pb2/2pn",
+          "unit": "embryo",
+          "table_value": 54,
+          "result": "direct_source_count_extracted",
+          "note": "Printed developmental count. Blank pooled-total cells are not filled; source zeros are preserved. ICSI culture removals remain unquantified.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4b!C7",
+          "verbatim_anchor": "54",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4b",
+            "cell_range": "C7"
+          }
+        },
+        {
+          "metric": "Dataset 4b row 7 abnormal Pb2/2pn",
+          "unit": "embryo",
+          "table_value": 0,
+          "result": "direct_source_count_extracted",
+          "note": "Printed developmental count. Blank pooled-total cells are not filled; source zeros are preserved. ICSI culture removals remain unquantified.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4b!D7",
+          "verbatim_anchor": "0",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4b",
+            "cell_range": "D7"
+          }
+        },
+        {
+          "metric": "Dataset 4b row 7 two-cell",
+          "unit": "embryo",
+          "table_value": 11,
+          "result": "direct_source_count_extracted",
+          "note": "Printed developmental count. Blank pooled-total cells are not filled; source zeros are preserved. ICSI culture removals remain unquantified.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4b!E7",
+          "verbatim_anchor": "11",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4b",
+            "cell_range": "E7"
+          }
+        },
+        {
+          "metric": "Dataset 4b row 7 more than three-cell",
+          "unit": "embryo",
+          "table_value": 11,
+          "result": "direct_source_count_extracted",
+          "note": "Printed developmental count. Blank pooled-total cells are not filled; source zeros are preserved. ICSI culture removals remain unquantified.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4b!F7",
+          "verbatim_anchor": "11",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4b",
+            "cell_range": "F7"
+          }
+        },
+        {
+          "metric": "Dataset 4b row 7 morula-blastocyst",
+          "unit": "embryo",
+          "table_value": 11,
+          "result": "direct_source_count_extracted",
+          "note": "Printed developmental count. Blank pooled-total cells are not filled; source zeros are preserved. ICSI culture removals remain unquantified.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4b!G7",
+          "verbatim_anchor": "11",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4b",
+            "cell_range": "G7"
+          }
+        },
+        {
+          "metric": "Dataset 4b row 7 blastocyst at 96h",
+          "unit": "embryo",
+          "table_value": 9,
+          "result": "direct_source_count_extracted",
+          "note": "Printed developmental count. Blank pooled-total cells are not filled; source zeros are preserved. ICSI culture removals remain unquantified.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4b!H7",
+          "verbatim_anchor": "9 (82)",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4b",
+            "cell_range": "H7"
+          }
+        },
+        {
+          "metric": "Dataset 4c row 3 initial injected oocytes",
+          "unit": "oocyte",
+          "table_value": 171,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer count in the published table. Pregnant recipients are recorded separately; an implant or pup is not a recipient.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!B3",
+          "verbatim_anchor": "171",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "B3"
+          }
+        },
+        {
+          "metric": "Dataset 4c row 3 normal Pb2/2pn",
+          "unit": "embryo",
+          "table_value": 132,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer count in the published table. Pregnant recipients are recorded separately; an implant or pup is not a recipient.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!C3",
+          "verbatim_anchor": "132",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "C3"
+          }
+        },
+        {
+          "metric": "Dataset 4c row 3 abnormal Pb2/2pn",
+          "unit": "embryo",
+          "table_value": 0,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer count in the published table. Pregnant recipients are recorded separately; an implant or pup is not a recipient.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!D3",
+          "verbatim_anchor": "0",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "D3"
+          }
+        },
+        {
+          "metric": "Dataset 4c row 3 two-cell embryos transferred",
+          "unit": "embryo",
+          "table_value": 132,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer count in the published table. Pregnant recipients are recorded separately; an implant or pup is not a recipient.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!E3",
+          "verbatim_anchor": "132",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "E3"
+          }
+        },
+        {
+          "metric": "Dataset 4c row 3 implants",
+          "unit": "implantation_site",
+          "table_value": 24,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer count in the published table. Pregnant recipients are recorded separately; an implant or pup is not a recipient.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!G3",
+          "verbatim_anchor": "24",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "G3"
+          }
+        },
+        {
+          "metric": "Dataset 4c row 3 pups",
+          "unit": "pup",
+          "table_value": 0,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer count in the published table. Pregnant recipients are recorded separately; an implant or pup is not a recipient.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!H3",
+          "verbatim_anchor": "0",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "H3"
+          }
+        },
+        {
+          "metric": "Dataset 4c row 3 pregnant recipients",
+          "unit": "recipient",
+          "table_value": 5,
+          "result": "direct_source_count_extracted",
+          "note": "Direct numerator of the printed recipient fraction; not an embryo count.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!F3",
+          "verbatim_anchor": "5/6",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "F3"
+          }
+        },
+        {
+          "metric": "Dataset 4c row 3 recipients",
+          "unit": "recipient",
+          "table_value": 6,
+          "result": "direct_source_count_extracted",
+          "note": "Direct recipient denominator; kept separate from transferred embryo total.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!F3",
+          "verbatim_anchor": "5/6",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "F3"
+          }
+        },
+        {
+          "metric": "Dataset 4c row 4 normal Pb2/2pn",
+          "unit": "embryo",
+          "table_value": 0,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer count in the published table. Pregnant recipients are recorded separately; an implant or pup is not a recipient.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!C4",
+          "verbatim_anchor": "0",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "C4"
+          }
+        },
+        {
+          "metric": "Dataset 4c row 4 abnormal Pb2/2pn",
+          "unit": "embryo",
+          "table_value": 39,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer count in the published table. Pregnant recipients are recorded separately; an implant or pup is not a recipient.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!D4",
+          "verbatim_anchor": "39",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "D4"
+          }
+        },
+        {
+          "metric": "Dataset 4c row 4 two-cell embryos transferred",
+          "unit": "embryo",
+          "table_value": 39,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer count in the published table. Pregnant recipients are recorded separately; an implant or pup is not a recipient.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!E4",
+          "verbatim_anchor": "39",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "E4"
+          }
+        },
+        {
+          "metric": "Dataset 4c row 4 implants",
+          "unit": "implantation_site",
+          "table_value": 0,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer count in the published table. Pregnant recipients are recorded separately; an implant or pup is not a recipient.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!G4",
+          "verbatim_anchor": "0",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "G4"
+          }
+        },
+        {
+          "metric": "Dataset 4c row 4 pups",
+          "unit": "pup",
+          "table_value": 0,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer count in the published table. Pregnant recipients are recorded separately; an implant or pup is not a recipient.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!H4",
+          "verbatim_anchor": "0",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "H4"
+          }
+        },
+        {
+          "metric": "Dataset 4c row 4 pregnant recipients",
+          "unit": "recipient",
+          "table_value": 0,
+          "result": "direct_source_count_extracted",
+          "note": "Direct numerator of the printed recipient fraction; not an embryo count.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!F4",
+          "verbatim_anchor": "0/2",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "F4"
+          }
+        },
+        {
+          "metric": "Dataset 4c row 4 recipients",
+          "unit": "recipient",
+          "table_value": 2,
+          "result": "direct_source_count_extracted",
+          "note": "Direct recipient denominator; kept separate from transferred embryo total.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!F4",
+          "verbatim_anchor": "0/2",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "F4"
+          }
+        },
+        {
+          "metric": "Dataset 4c row 5 initial injected oocytes",
+          "unit": "oocyte",
+          "table_value": 121,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer count in the published table. Pregnant recipients are recorded separately; an implant or pup is not a recipient.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!B5",
+          "verbatim_anchor": "121",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "B5"
+          }
+        },
+        {
+          "metric": "Dataset 4c row 5 normal Pb2/2pn",
+          "unit": "embryo",
+          "table_value": 60,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer count in the published table. Pregnant recipients are recorded separately; an implant or pup is not a recipient.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!C5",
+          "verbatim_anchor": "60",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "C5"
+          }
+        },
+        {
+          "metric": "Dataset 4c row 5 abnormal Pb2/2pn",
+          "unit": "embryo",
+          "table_value": 0,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer count in the published table. Pregnant recipients are recorded separately; an implant or pup is not a recipient.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!D5",
+          "verbatim_anchor": "0",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "D5"
+          }
+        },
+        {
+          "metric": "Dataset 4c row 5 two-cell embryos transferred",
+          "unit": "embryo",
+          "table_value": 60,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer count in the published table. Pregnant recipients are recorded separately; an implant or pup is not a recipient.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!E5",
+          "verbatim_anchor": "60",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "E5"
+          }
+        },
+        {
+          "metric": "Dataset 4c row 5 implants",
+          "unit": "implantation_site",
+          "table_value": 13,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer count in the published table. Pregnant recipients are recorded separately; an implant or pup is not a recipient.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!G5",
+          "verbatim_anchor": "13",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "G5"
+          }
+        },
+        {
+          "metric": "Dataset 4c row 5 pups",
+          "unit": "pup",
+          "table_value": 0,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer count in the published table. Pregnant recipients are recorded separately; an implant or pup is not a recipient.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!H5",
+          "verbatim_anchor": "0",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "H5"
+          }
+        },
+        {
+          "metric": "Dataset 4c row 5 pregnant recipients",
+          "unit": "recipient",
+          "table_value": 2,
+          "result": "direct_source_count_extracted",
+          "note": "Direct numerator of the printed recipient fraction; not an embryo count.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!F5",
+          "verbatim_anchor": "2/2",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "F5"
+          }
+        },
+        {
+          "metric": "Dataset 4c row 5 recipients",
+          "unit": "recipient",
+          "table_value": 2,
+          "result": "direct_source_count_extracted",
+          "note": "Direct recipient denominator; kept separate from transferred embryo total.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!F5",
+          "verbatim_anchor": "2/2",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "F5"
+          }
+        },
+        {
+          "metric": "Dataset 4c row 6 normal Pb2/2pn",
+          "unit": "embryo",
+          "table_value": 0,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer count in the published table. Pregnant recipients are recorded separately; an implant or pup is not a recipient.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!C6",
+          "verbatim_anchor": "0",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "C6"
+          }
+        },
+        {
+          "metric": "Dataset 4c row 6 abnormal Pb2/2pn",
+          "unit": "embryo",
+          "table_value": 61,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer count in the published table. Pregnant recipients are recorded separately; an implant or pup is not a recipient.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!D6",
+          "verbatim_anchor": "61",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "D6"
+          }
+        },
+        {
+          "metric": "Dataset 4c row 6 two-cell embryos transferred",
+          "unit": "embryo",
+          "table_value": 61,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer count in the published table. Pregnant recipients are recorded separately; an implant or pup is not a recipient.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!E6",
+          "verbatim_anchor": "61",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "E6"
+          }
+        },
+        {
+          "metric": "Dataset 4c row 6 implants",
+          "unit": "implantation_site",
+          "table_value": 0,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer count in the published table. Pregnant recipients are recorded separately; an implant or pup is not a recipient.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!G6",
+          "verbatim_anchor": "0",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "G6"
+          }
+        },
+        {
+          "metric": "Dataset 4c row 6 pups",
+          "unit": "pup",
+          "table_value": 0,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer count in the published table. Pregnant recipients are recorded separately; an implant or pup is not a recipient.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!H6",
+          "verbatim_anchor": "0",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "H6"
+          }
+        },
+        {
+          "metric": "Dataset 4c row 6 pregnant recipients",
+          "unit": "recipient",
+          "table_value": 0,
+          "result": "direct_source_count_extracted",
+          "note": "Direct numerator of the printed recipient fraction; not an embryo count.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!F6",
+          "verbatim_anchor": "0/3",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "F6"
+          }
+        },
+        {
+          "metric": "Dataset 4c row 6 recipients",
+          "unit": "recipient",
+          "table_value": 3,
+          "result": "direct_source_count_extracted",
+          "note": "Direct recipient denominator; kept separate from transferred embryo total.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!F6",
+          "verbatim_anchor": "0/3",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "F6"
+          }
+        },
+        {
+          "metric": "Dataset 4c row 7 initial injected oocytes",
+          "unit": "oocyte",
+          "table_value": 32,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer count in the published table. Pregnant recipients are recorded separately; an implant or pup is not a recipient.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!B7",
+          "verbatim_anchor": "32",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "B7"
+          }
+        },
+        {
+          "metric": "Dataset 4c row 7 normal Pb2/2pn",
+          "unit": "embryo",
+          "table_value": 32,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer count in the published table. Pregnant recipients are recorded separately; an implant or pup is not a recipient.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!C7",
+          "verbatim_anchor": "32",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "C7"
+          }
+        },
+        {
+          "metric": "Dataset 4c row 7 abnormal Pb2/2pn",
+          "unit": "embryo",
+          "table_value": 0,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer count in the published table. Pregnant recipients are recorded separately; an implant or pup is not a recipient.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!D7",
+          "verbatim_anchor": "0",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "D7"
+          }
+        },
+        {
+          "metric": "Dataset 4c row 7 two-cell embryos transferred",
+          "unit": "embryo",
+          "table_value": 32,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer count in the published table. Pregnant recipients are recorded separately; an implant or pup is not a recipient.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!E7",
+          "verbatim_anchor": "32",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "E7"
+          }
+        },
+        {
+          "metric": "Dataset 4c row 7 implants",
+          "unit": "implantation_site",
+          "table_value": 24,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer count in the published table. Pregnant recipients are recorded separately; an implant or pup is not a recipient.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!G7",
+          "verbatim_anchor": "24",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "G7"
+          }
+        },
+        {
+          "metric": "Dataset 4c row 7 pups",
+          "unit": "pup",
+          "table_value": 18,
+          "result": "direct_source_count_extracted",
+          "note": "Direct integer count in the published table. Pregnant recipients are recorded separately; an implant or pup is not a recipient.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!H7",
+          "verbatim_anchor": "18",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "H7"
+          }
+        },
+        {
+          "metric": "Dataset 4c row 7 pregnant recipients",
+          "unit": "recipient",
+          "table_value": 3,
+          "result": "direct_source_count_extracted",
+          "note": "Direct numerator of the printed recipient fraction; not an embryo count.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!F7",
+          "verbatim_anchor": "3/4",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "F7"
+          }
+        },
+        {
+          "metric": "Dataset 4c row 7 recipients",
+          "unit": "recipient",
+          "table_value": 4,
+          "result": "direct_source_count_extracted",
+          "note": "Direct recipient denominator; kept separate from transferred embryo total.",
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!F7",
+          "verbatim_anchor": "3/4",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "F7"
+          }
+        }
+      ],
+      "source_location": "downloads_full/objects/4ef2e1da031dfdec7807779fa0f6b5cbdbfe56aa3316b2e530a417cfd075ddee.xml :: /article/body/sec[2]/sec[3]/p",
+      "verbatim_anchor": "imprint erosion in ahaESCs would explain why they failed to support ‘semicloning’",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/4ef2e1da031dfdec7807779fa0f6b5cbdbfe56aa3316b2e530a417cfd075ddee.xml",
+        "format": "jats_xml",
+        "xpath": "/article/body/sec[2]/sec[3]/p"
+      }
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "reason": "D1 can be evaluated for the complete reported ahES+ normal-Pb2/2pn versus ICSI embryo-to-pups benchmark, keeping intervention/control orientation. Its contrast is nonpositive, so a positive-direction-loss threshold is undefined. D2 is only partially specified: the ICSI pup count and eGFP-positive offspring count are direct, but F and u are not directly reported.",
+      "execution_status": "ready",
+      "unit": "embryo",
+      "submode": "both",
+      "D1_arms": [
+        {
+          "group_id": "1",
+          "group_label": "129/Sv-J-eGFP+ ahES, normal Pb2/2pn",
+          "group_role": "intervention",
+          "group_role_note": "First normal-Pb2/2pn ahES row is retained as intervention; no reversal to manufacture a positive contrast.",
+          "n_total": 132,
+          "y_success": 0,
+          "unit": "embryo",
+          "endpoint": "pups obtained per two-cell embryo transferred",
+          "cohort": "Supplementary Dataset 4c row 3",
+          "derived_from_pct": false,
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!A11",
+              "verbatim_anchor": "§oviductal embryo transfer (ET) was at the 2-cell stage",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+                "format": "xlsx",
+                "sheet": "Supplementary_Dataset_4c",
+                "cell_range": "A11"
+              }
+            },
+            {
+              "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!A2:H2",
+              "verbatim_anchor": "Donor No. Pb2, 2pn* abnormal* 2-cell ET§ pregnant implants pups",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+                "format": "xlsx",
+                "sheet": "Supplementary_Dataset_4c",
+                "cell_range": "A2:H2"
+              }
+            }
+          ],
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!A3:H3",
+          "verbatim_anchor": "129/Sv-J-eGFP+ ahES 171 132 0 132 5/6 24 0",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "A3:H3"
+          }
+        },
+        {
+          "group_id": "0",
+          "group_label": "129/Sv-J-eGFP+/- ICSI",
+          "group_role": "control",
+          "group_role_note": "ICSI is the comparator under the same Table 4c transfer-to-pups definition.",
+          "n_total": 32,
+          "y_success": 18,
+          "unit": "embryo",
+          "endpoint": "pups obtained per two-cell embryo transferred",
+          "cohort": "Supplementary Dataset 4c row 7",
+          "derived_from_pct": false,
+          "additional_evidence": [
+            {
+              "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!A11",
+              "verbatim_anchor": "§oviductal embryo transfer (ET) was at the 2-cell stage",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+                "format": "xlsx",
+                "sheet": "Supplementary_Dataset_4c",
+                "cell_range": "A11"
+              }
+            },
+            {
+              "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!A2:H2",
+              "verbatim_anchor": "Donor No. Pb2, 2pn* abnormal* 2-cell ET§ pregnant implants pups",
+              "source_evidence": {
+                "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+                "format": "xlsx",
+                "sheet": "Supplementary_Dataset_4c",
+                "cell_range": "A2:H2"
+              }
+            }
+          ],
+          "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!A7:H7",
+          "verbatim_anchor": "129/Sv-J-eGFP+/- ICSI¶ 32 32 0 32 3/4 24 18",
+          "source_evidence": {
+            "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+            "format": "xlsx",
+            "sheet": "Supplementary_Dataset_4c",
+            "cell_range": "A7:H7"
+          }
+        }
+      ],
+      "D2_counts": {
+        "S_pos": 18,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": 8,
+        "u_unknown_in_S": null,
+        "known_in_F": null,
+        "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!A12",
+        "verbatim_anchor": "¶sperm from 129/Sv-J-eGFP+/- transgenic mice; 8 of the offspring were eGFP+",
+        "source_evidence": {
+          "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+          "format": "xlsx",
+          "sheet": "Supplementary_Dataset_4c",
+          "cell_range": "A12"
+        }
+      },
+      "primary_claim_direction": "negative",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "The selected intervention-minus-control pup-yield contrast is negative and the paper does not claim improved pup yield from ahES transfer. No positive-claim-collapse classification is assigned."
+      },
+      "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!A3:H3",
+      "verbatim_anchor": "129/Sv-J-eGFP+ ahES 171 132 0 132 5/6 24 0",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+        "format": "xlsx",
+        "sheet": "Supplementary_Dataset_4c",
+        "cell_range": "A3:H3"
+      },
+      "missing_inputs": [
+        "D2: direct F_neg count of transferred embryos without pups",
+        "D2: direct u_unknown_in_S count among the ICSI pups",
+        "D2: known phenotype-positive/negative counts among unsuccessful transferred embryos"
+      ],
+      "masking_threshold_recheck": {
+        "value_kind": "audit_computation",
+        "operator": "D1",
+        "feasible": true,
+        "strictly_positive_full_benchmark": false,
+        "reason": "Full-benchmark contrast is not strictly positive; kappa_id and kappa_link require y1/n1 > y0/n0",
+        "group1": {
+          "n_total": 132,
+          "y_success": 0,
+          "f_failure": 132
+        },
+        "group0": {
+          "n_total": 32,
+          "y_success": 18,
+          "f_failure": 14
+        },
+        "full_contrast": {
+          "proportion_rational": "-9/16",
+          "pp_rational": "-225/4",
+          "pp_float": -56.25,
+          "pp_rounded": "-56.2500"
+        },
+        "enumerated_mask_patterns": 1995,
+        "defined_mask_patterns": 1980,
+        "kappa_id": null,
+        "kappa_id_status": "not_applicable_nonpositive_full_contrast",
+        "kappa_id_witness": null,
+        "kappa_link": null,
+        "kappa_link_status": "not_applicable_nonpositive_full_contrast",
+        "kappa_link_witness": null
+      }
+    }
+  },
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "not_quantified",
+      "note": "Outcome totals are printed by donor/phenotype row; no count of lost embryo-to-group linkage is given.",
+      "unit": "embryo",
+      "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!A2:H2",
+      "verbatim_anchor": "Donor No. Pb2, 2pn* abnormal* 2-cell ET§ pregnant implants pups",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+        "format": "xlsx",
+        "sheet": "Supplementary_Dataset_4c",
+        "cell_range": "A2:H2"
+      }
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "not_quantified",
+      "note": "Pup counts are reported for transferred cohorts, but unobserved follow-up and censoring are not separately enumerated; the descriptive D1 benchmark is restricted to the reported table.",
+      "unit": "embryo",
+      "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!A7:H7",
+      "verbatim_anchor": "129/Sv-J-eGFP+/- ICSI¶ 32 32 0 32 3/4 24 18",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+        "format": "xlsx",
+        "sheet": "Supplementary_Dataset_4c",
+        "cell_range": "A7:H7"
+      }
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "not_quantified",
+      "note": "The in-vitro ICSI series explicitly removes some embryos for transfer. Their count is not inferred by subtracting later-stage totals.",
+      "unit": "embryo",
+      "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4b!A11",
+      "verbatim_anchor": "§sperm from 129/SvJ-eGFP+/- transgenic mice; some embryos in this series were transferred to pseudopregnant females",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+        "format": "xlsx",
+        "sheet": "Supplementary_Dataset_4b",
+        "cell_range": "A11"
+      }
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "not_quantified_as_direct_failures",
+      "note": "Stage counts are printed but separate direct failure counts are not; no arithmetic complement is inserted as a source-observed count.",
+      "unit": "embryo",
+      "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4b!A2:H2",
+      "verbatim_anchor": "Donor No. Pb2, 2pn* abnormal* 2-cell >3-cell mb b [96h] (% 2-cell)",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+        "format": "xlsx",
+        "sheet": "Supplementary_Dataset_4b",
+        "cell_range": "A2:H2"
+      }
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "not_quantified",
+      "note": "The eGFP-positive offspring count does not establish complete phenotype ascertainment among all pups or failed transferred embryos.",
+      "unit": "embryo",
+      "source_location": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx :: Supplementary_Dataset_4c!A12",
+      "verbatim_anchor": "¶sperm from 129/Sv-J-eGFP+/- transgenic mice; 8 of the offspring were eGFP+",
+      "source_evidence": {
+        "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+        "format": "xlsx",
+        "sheet": "Supplementary_Dataset_4c",
+        "cell_range": "A12"
+      }
+    }
+  },
+  "count_evidence": [
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/n_total",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "E3",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/y_success",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "H3",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/n_total",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "E7",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/y_success",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "H7",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D2_counts/S_pos",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "H7",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D2_counts/a_known_pheno_pos_in_S",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "A12",
+      "group": 1,
+      "pattern": "; (8) of the offspring were eGFP\\+",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/0/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4a",
+      "cell_range": "D4",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/1/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4a",
+      "cell_range": "E4",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/2/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4a",
+      "cell_range": "D5",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/3/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4a",
+      "cell_range": "F5",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/4/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4a",
+      "cell_range": "D6",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/5/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4a",
+      "cell_range": "E6",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/6/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4a",
+      "cell_range": "D7",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/7/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4a",
+      "cell_range": "F7",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/8/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4a",
+      "cell_range": "D8",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/9/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4a",
+      "cell_range": "E8",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/10/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4a",
+      "cell_range": "D9",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/11/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4a",
+      "cell_range": "F9",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/12/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4a",
+      "cell_range": "D10",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/13/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4a",
+      "cell_range": "E10",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/14/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4a",
+      "cell_range": "D11",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/15/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4a",
+      "cell_range": "F11",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/16/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4b",
+      "cell_range": "B3",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/17/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4b",
+      "cell_range": "C3",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/18/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4b",
+      "cell_range": "D3",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/19/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4b",
+      "cell_range": "E3",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/20/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4b",
+      "cell_range": "F3",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/21/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4b",
+      "cell_range": "G3",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/22/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4b",
+      "cell_range": "H3",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/23/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4b",
+      "cell_range": "C4",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/24/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4b",
+      "cell_range": "D4",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/25/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4b",
+      "cell_range": "E4",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/26/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4b",
+      "cell_range": "F4",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/27/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4b",
+      "cell_range": "G4",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/28/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4b",
+      "cell_range": "H4",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/29/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4b",
+      "cell_range": "B5",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/30/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4b",
+      "cell_range": "C5",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/31/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4b",
+      "cell_range": "D5",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/32/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4b",
+      "cell_range": "E5",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/33/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4b",
+      "cell_range": "F5",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/34/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4b",
+      "cell_range": "G5",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/35/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4b",
+      "cell_range": "H5",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/36/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4b",
+      "cell_range": "C6",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/37/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4b",
+      "cell_range": "D6",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/38/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4b",
+      "cell_range": "E6",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/39/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4b",
+      "cell_range": "F6",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/40/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4b",
+      "cell_range": "G6",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/41/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4b",
+      "cell_range": "H6",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/42/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4b",
+      "cell_range": "B7",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/43/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4b",
+      "cell_range": "C7",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/44/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4b",
+      "cell_range": "D7",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/45/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4b",
+      "cell_range": "E7",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/46/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4b",
+      "cell_range": "F7",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/47/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4b",
+      "cell_range": "G7",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/48/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4b",
+      "cell_range": "H7",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/49/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "B3",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/50/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "C3",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/51/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "D3",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/52/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "E3",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/53/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "G3",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/54/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "H3",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/55/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "F3",
+      "group": 1,
+      "pattern": "^(\\d+)/\\d+$",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/56/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "F3",
+      "group": 1,
+      "pattern": "^\\d+/(\\d+)$",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/57/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "C4",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/58/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "D4",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/59/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "E4",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/60/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "G4",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/61/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "H4",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/62/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "F4",
+      "group": 1,
+      "pattern": "^(\\d+)/\\d+$",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/63/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "F4",
+      "group": 1,
+      "pattern": "^\\d+/(\\d+)$",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/64/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "B5",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/65/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "C5",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/66/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "D5",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/67/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "E5",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/68/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "G5",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/69/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "H5",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/70/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "F5",
+      "group": 1,
+      "pattern": "^(\\d+)/\\d+$",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/71/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "F5",
+      "group": 1,
+      "pattern": "^\\d+/(\\d+)$",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/72/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "C6",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/73/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "D6",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/74/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "E6",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/75/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "G6",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/76/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "H6",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/77/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "F6",
+      "group": 1,
+      "pattern": "^(\\d+)/\\d+$",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/78/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "F6",
+      "group": 1,
+      "pattern": "^\\d+/(\\d+)$",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/79/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "B7",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/80/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "C7",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/81/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "D7",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/82/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "E7",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/83/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "G7",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/84/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "H7",
+      "group": 1,
+      "pattern": "^\\s*(\\d+)(?:\\s*\\(|\\s*$)",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/85/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "F7",
+      "group": 1,
+      "pattern": "^(\\d+)/\\d+$",
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_C_batch_and_reconciliation/reconciliation_records/86/table_value",
+      "mode": "literal_regex",
+      "source_path": "supplemental_fetched_objects/8b7ee2a4fbb4d2cef98faef4231d8f54d2eb02e8f6ec13ff51335fd2b1bc0499.xlsx",
+      "format": "xlsx",
+      "sheet": "Supplementary_Dataset_4c",
+      "cell_range": "F7",
+      "group": 1,
+      "pattern": "^\\d+/(\\d+)$",
+      "derived_from_pct": false
+    }
+  ],
+  "human_verification_flags": [
+    "Preserve the negative ahES-minus-ICSI pup-yield contrast. kappa_id is undefined because its strictly positive benchmark condition fails; this is not positive-claim collapse.",
+    "For external D2, obtain directly reported failed-transfer and phenotype-ascertainment totals; do not manufacture F from 32 minus 18 or assume the other offspring are eGFP-negative.",
+    "Keep two-cell embryos transferred, pregnant recipient fractions, implantation sites and pups distinct; do not link Dataset 4a adjacent-stage cohorts or turn Dataset 4b ICSI removals into developmental deaths."
+  ]
+}

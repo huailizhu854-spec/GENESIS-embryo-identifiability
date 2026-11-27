@@ -1,0 +1,1204 @@
+[
+  {
+    "pmcid": "PMC10694400",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "没有结局已知失败而质量组身份失联的事件集合；未公开患者键并不满足B的H定义。",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "原表给出所选互斥比较组的直接结局分子及分母，可作为固定队列的合成失败标签掩蔽基准；这不估计研究中的实际失联频率。",
+    "D_missing_inputs": [],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC10694400.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC10866708",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "No embryo transfer into surrogate recipients was performed (explicitly noted as future work in Discussion).",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "Primary embryo survival in MOESM20 ('Fig.6A') is a censoring-free time-to-collapse curve (all embryos eventually reach status=1 in vitro by day 15 vs day 34) without a prespecified binary endpoint summary cell or post-transfer live-birth contrast.",
+    "D_missing_inputs": [
+      "Prespecified binary survival/transfer endpoint with direct single-cell integer n_total and y_success per arm."
+    ],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC10866708.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC10940163",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "No explicitly unlinked known-failure pool H with feasible group capacities is reported. Selection/exclusion and blank cell measurements are different missingness states.",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "In-vitro implantation and mouse egg-cylinder outcomes are reported as percentages. Main human endpoints are lineage-cell counts. No direct complete human binary success numerator or outcome-by-unmeasured-phenotype table supports D1 or D2; no percentage inversion or zero-imputation is used.",
+    "D_missing_inputs": [
+      "direct embryo endpoint-success integers for each complete group",
+      "explicit binary embryo outcome definition distinct from cell count",
+      "outcome-specific measured and unmeasured phenotype counts with linkage"
+    ],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC10940163.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC10978378",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "没有已知获仔失败而组身份缺失的事件池；未移植及未致密化者不得计作 H。",
+    "B_missing_inputs": [],
+    "D2_status": "not_applied_to_selected_exposure_contrast",
+    "D_overall_reason": "两组同单位、同观察窗的原文整数 n/y 可构造已报告结局基准的合成失败标签掩蔽实验；这不是对该研究真实失联频率的估计。",
+    "D_missing_inputs": [],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC10978378.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC11087473",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "No known-failure pool with lost embryo-to-group linkage and capacity constraints is reported for the expression cohorts.",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "Neither binary endpoint counts for D1 nor an outcome-by-binary-phenotype table for D2 is available. The measured Myc intensities are continuous, and genotype-specific collection Ns are not success counts.",
+    "D_missing_inputs": [],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC11087473.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC11139661",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "The source describes reconstruction exclusions and selected transferred embryos, not a known-failure pool whose phenotype/group linkage is lost. Unknown measurement status is not recoded as a failed transfer.",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "The paper explicitly reports selection of transferred/PGT-A blastocysts and reconstruction failures. D1 lacks fixed phenotype-group outcome counts; D2 lacks outcome-by-unmeasured-phenotype cross-classification. Direct selected-DS1 outcome margins are retained only as partial D2 inputs, without being extrapolated to excluded embryos.",
+    "D_missing_inputs": [
+      "A fixed published binary contact-phenotype definition and two directly reported benchmark arm n/y counts.",
+      "Known phenotype-positive and unknown-phenotype counts within outcome-positive and outcome-negative strata.",
+      "Outcome distribution of excluded reconstruction failures in the original candidate sets; DS1 and DS2 cannot be merged."
+    ],
+    "D2_direct_integer_fields": {
+      "S_pos": true,
+      "F_neg": true,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC11139661.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC11176042",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "自然交配与LIF挽救实验未报告移植结果组身份失联的已知失败H。",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "Table4满足正文表准入，但两列均接受LIF且路线标签与正文有冲突；原主张对应的分支模型/对照比较没有相应直接二元成功分子分母，暂不构造D1两组。",
+    "D_missing_inputs": [
+      "Direct matched genetic-model versus control implantation-success counts and denominators",
+      "Resolution of the route-label conflict before any route-labelled sensitivity contrast"
+    ],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC11176042.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC11213519",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "The study reanalyses cross-sectional embryonic-cell transcriptomes, not a binary embryo-development or uterine-transfer outcome cohort.",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "The study reanalyses cross-sectional embryonic-cell transcriptomes, not a binary embryo-development or uterine-transfer outcome cohort.",
+    "D_missing_inputs": [],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC11213519.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC11377718",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "All randomized participants retain arm assignment; there is no pool of known failures with missing treatment-group labels.",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "Table 3 reports direct ITT integers (372/497 vs 328/495), but footnotes e and f report participant loss to follow-up after clinical and ongoing pregnancy confirmation in the cleavage-stage group without confirming whether those footnotes refer to one or two women or whether all remaining non-live-births are verified failures; per frozen v3 rules, imputed/unknown follow-up outcomes are not treated as known failures.",
+    "D_missing_inputs": [
+      "Arm-specific split of verified known live-birth failures versus lost-to-follow-up / unmeasured delivery outcomes in ITT (and per-protocol) denominators."
+    ],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC11377718.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC11532605",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "年龄分层n/N已给出；无报告已知失败但年龄组失联的H，不能把无患者身份链接当该类H。",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "原表给出所选互斥比较组的直接结局分子及分母，可作为固定队列的合成失败标签掩蔽基准；这不估计研究中的实际失联频率。",
+    "D_missing_inputs": [],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC11532605.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC11564097",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "Possible absence of a measured outcome is not a known failure with missing treatment identity. The article does not define the latter allocation pool, so H remains null.",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "D1 is conceptually relevant and the reported ITT n/y pairs are transcribed. However, the reviewed text does not establish whether all ITT non-successes are observed failures or include unmeasured/imputed outcomes. A complete known-outcome benchmark is not asserted.",
+    "D_missing_inputs": [
+      "Arm-specific measured versus unmeasured primary outcomes in the selected ITT population.",
+      "Explicit treatment of missing/untransferred cases establishing that every n-y benchmark record is a known failure; no subtraction is transcribed as a source count."
+    ],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC11564097.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC11629973",
+    "external": true,
+    "B_execution_status": "applicable_missing_inputs",
+    "B_reason": "单孕囊结局的胚胎归属不明；是否存在符合B的已知失败且组身份失联事件池，需原始胚胎—移植—结局链接记录确认。公开正文没有直接报告该类已知失败总数、候选容量及分组，当前仅标记潜在适用性待核。",
+    "B_missing_inputs": [
+      "Original embryo-outcome linkage records establishing whether any events are confirmed failures with missing group identities; their directly reported total if established",
+      "Candidate phenotype groups and capacities for any confirmed unlinked known-failure pool",
+      "Confirmation that the relevant outcomes are observed, distinct from lost-to-follow-up or ambiguous outcome attribution"
+    ],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "作者正向模型分组结论仅在正文给百分比，缺少可直接读取的两组整数分子分母；不得反推。RNA失败与失访排除还限制完整队列解释。",
+    "D_missing_inputs": [
+      "Direct clinical-pregnancy successes and totals by predicted good/moderate group",
+      "Outcome-specific phenotype missingness for excluded failed-RNA and ambiguous-transfer records",
+      "Full eligible transferred-cohort outcome totals, including exclusions",
+      "Phenotype-positive and phenotype-unknown counts within each outcome group before selection"
+    ],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC11629973.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC11700900",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "退出、受精失败、未移植等原因有报告，但没有失败结局已知且组标签丢失的事件池。",
+    "B_missing_inputs": [],
+    "D2_status": "not_applied_to_selected_exposure_contrast",
+    "D_overall_reason": "两组同单位、同观察窗的原文整数 n/y 可构造已报告结局基准的合成失败标签掩蔽实验；这不是对该研究真实失联频率的估计。",
+    "D_missing_inputs": [],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC11700900.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC11711444",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "Electronic health record cohort keyed to individual first treatment cycles without unlinked failure pools.",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "MOESM4_ESM.xlsx prints integer rule denominators ('Figure 4a'/'4b': n=14140, n_trues, n_falses) only for continuous mature oocyte yield, whereas binary live birth in Table 2 (30.48% of 12,724, 33% missing) and 'Figure 5c' (decimal Mean and bin N) has zero directly printed integer success numerators; percentage-to-integer reconstruction is strictly prohibited.",
+    "D_missing_inputs": [
+      "Direct integer live-birth numerators and denominators stratified by follicle-size rule (13–18 mm vs lead-follicle threshold)",
+      "Integer counts of excluded/missing LBR cycles (33% of 19,082) crossed by follicle-size exposure"
+    ],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC11711444.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC11718296",
+    "external": false,
+    "B_execution_status": "not_applicable",
+    "B_reason": "本发育队列没有身份失联但结局已知为失败的移植记录，也未定义其候选容量；不能以阶段未达作为该类失联事件。",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "NCS 与 ACS 的已报告分母和72小时囊胚计数构成固定二元benchmark，可按母版 D1 人为隐藏终点阴性记录的组标签；这不表示原研究实际发生身份失联。D2 所需结局分层的未知表型集合未被报告，不强行填入。",
+    "D_missing_inputs": [],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC11718296.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC11759129",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "退出和插补属于结局观察/流程处理，未报告已知失败但随机组身份失联的H。",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "原表给出所选互斥比较组的直接结局分子及分母，可作为固定队列的合成失败标签掩蔽基准；这不估计研究中的实际失联频率。",
+    "D_missing_inputs": [],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC11759129.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC11881891",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "没有报告母版B所需的已知失败且身份失联集合。Fig.5的百分比缺少原始移植分母，不能将该缺口改写为H，也不能填H=0。",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "Fig.4C直接给出同一CD-1培养比较的完整已纳入两臂整数，可在固定36小时二元终点上执行母版D1的合成标签掩蔽。D2的结局分层未知表型计数没有报告。",
+    "D_missing_inputs": [],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC11881891.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC11906357",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "No mixed-group co-transfer or known failed-embryo pool with missing linkage is present in the focal mouse in-vitro patterning design.",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "Reported exclusion rules indicate selection, but no initial-versus-excluded developmental binary arm pairs or failed-embryo phenotype table are given. Cell-fate changes to PrE and EPI are different endpoints, not D1 intervention arms.",
+    "D_missing_inputs": [
+      "D1: two source-defined same-endpoint binary embryo success/total pairs with explicit comparison roles",
+      "D2: direct outcome-positive/outcome-negative embryo cohorts and their binary-phenotype missingness totals"
+    ],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC11906357.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC12000469",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "In vitro imaging study on commercially sourced mouse embryos terminated immediately post-hatching with no live-mouse transfer.",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "Embryos are grouped by developmental outcome (blastocyst vs arrested; hatched vs unhatched) to compare continuous cell-cycle durations (ECC2, cc2a, ECC3) that have row-level 'NA' missingness in Sheet1, but no binary phenotype threshold or direct summary count cells are defined. The worksheet defines NA as not applicable; its biological meaning is not inferred from the string alone.",
+    "D_missing_inputs": [
+      "Prespecified binary phenotype cutoff on continuous morphokinetic timings (ECC2 / cc2a / ECC3)",
+      "Direct single-cell integer counts of outcome-positive and outcome-negative embryos in JATS or Sheet1"
+    ],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC12000469.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC12137813",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "Withdrawals without further data and transfers outside the mITT window are not known failed outcomes with lost arm identity. No such allocation problem is established.",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "Two directly reported mITT clinical-pregnancy benchmarks are available. This is a synthetic hidden-failure stress test of reported transferred-patient outcomes, not an attribution of original exclusions to failure. The author primary claim is null.",
+    "D_missing_inputs": [],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC12137813.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC12357936",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "No explicit unlinked known-failure pool or capacities is reported; missing measurement linkage is not equivalent to an unlinked failed transfer.",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "D1 remains input-incomplete: the caption gives Ns of surviving embryos weighed, but does not explicitly establish that every survivor was weighed. Those measurement Ns cannot be promoted to exhaustive survival numerators. D2 lacks outcome-by-phenotype missingness counts.",
+    "D_missing_inputs": [
+      "explicit complete survival numerators, distinct from surviving-embryo measurement sample sizes",
+      "cohort-completeness and per-dam linkage statement",
+      "outcome-by-measured/unmeasured phenotype cross-counts"
+    ],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC12357936.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC12687725",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "The relevant post-implantation experiment is natural mating. No multi-embryo co-transfer linkage-loss pool H and group capacities are reported; implantation sites are not transferred-embryo attempts.",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "Fig6C contains direct graphical developmental integers, but these are not recoverable by either frozen PDF text reader; D1 is not promoted to ready through new OCR. D2 also lacks same-cohort binary embryo phenotype counts in developmental failures; genomic methylation percentages and pooled libraries are not substitutes.",
+    "D_missing_inputs": [
+      "D1: literal-reader-replayable paired developmental numerator/denominator inputs for the specified comparison; published Fig6C is graphical-only",
+      "D2: individual binary embryo phenotype, outcome-specific measured/unmeasured totals, and linkage of failed embryos to the molecular assay cohort"
+    ],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC12687725.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC12769442",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "报告的是未知结局/协变量，而不是已知失败且组身份缺失；不能以插补或全队列差额构造 H。",
+    "B_missing_inputs": [],
+    "D2_status": "not_applied_to_selected_exposure_contrast",
+    "D_overall_reason": "两组同单位、同观察窗的原文整数 n/y 可构造已报告结局基准的合成失败标签掩蔽实验；这不是对该研究真实失联频率的估计。",
+    "D_missing_inputs": [],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC12769442.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC12787582",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "A chimera transfer experiment is present, but it does not report a documented pool of known failures whose group linkage is lost. Missing reporting alone does not establish the Operator B problem.",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "The combined-inhibitor arm has direct text counts, but the comparator has no machine-replayable integer total/success tuple in the available files. No binary host-outcome-by-phenotype missingness table is reported.",
+    "D_missing_inputs": [
+      "Directly recorded comparator total and successes",
+      "Defined fixed line-establishment follow-up window"
+    ],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC12787582.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC12807875",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "No embryo-transfer experiment or known-failure pool with lost group linkage is defined in the audited embryo RNA-seq cohorts.",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "The outcomes are continuous molecular measurements; no binary developmental endpoint or outcome-stratified missing embryo phenotype table is available.",
+    "D_missing_inputs": [],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC12807875.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC12828018",
+    "external": true,
+    "B_execution_status": "applicable_missing_inputs",
+    "B_reason": "Multiple embryos and recipient counts are reported per treatment, but no known-failure pool with lost treatment linkage, linked group totals or group-specific unlinked capacities is reported. Recipient pregnancy counts cannot be converted into embryo failures.",
+    "B_missing_inputs": [
+      "known group-unlinked embryo failure total H",
+      "linked embryo totals per treatment",
+      "group-specific unlinked capacities"
+    ],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "D1 executes the literal printed mouse CPI live-birth 55/108 versus IVF 63/198 comparison conditionally. The IVF denominator/percentage definition is unresolved; positiveclaim_candidate_pending_adjudication is excluded from positive-claim-collapse aggregation. D2 lacks a shared embryo cohort linking a binary measured phenotype to success/failure: histone assays are destructive and the article explicitly requests same-embryo epigenetic/clinical data.",
+    "D_missing_inputs": [
+      "D2 shared phenotype/outcome cohort",
+      "D2 binary phenotype measurement rule",
+      "D2 measured/unmeasured phenotype counts among failed embryos"
+    ],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC12828018.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC12835920",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "没有报告已知失败但分组身份未知的移植事件池；不能将未获仔视为身份失联。",
+    "B_missing_inputs": [],
+    "D2_status": "not_applied_to_selected_exposure_contrast",
+    "D_overall_reason": "两组同单位、同观察窗的原文整数 n/y 可构造已报告结局基准的合成失败标签掩蔽实验；这不是对该研究真实失联频率的估计。",
+    "D_missing_inputs": [],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC12835920.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC12848059",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "失访者处理标签仍已知，但结局未知；这是 unknown_outcome，不符合 B 的已知失败且组归属缺失。",
+    "B_missing_inputs": [],
+    "D2_status": "not_applied_to_selected_exposure_contrast",
+    "D_overall_reason": "所选 PP 表提供可作为基准候选的 n/y，但 Methods 将各分析中的未知结局编码为无事件，且未明确失访者在 PP 队列中的归属。母版 D1 要求真实已知失败，不能将 imputed non-events 当作已知失败。",
+    "D_missing_inputs": [
+      "Whether the participants with unknown outcomes after transfer were retained in the PP denominators; directly reported known failures or a complete-case PP endpoint crosswalk."
+    ],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC12848059.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC12848575",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "The core experiment is in vitro development; no embryo-transfer outcome or documented pool of known failures lacking group linkage is reported.",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "D1 cannot be evaluated from percentage-only outcomes. D2 is not defined because the molecular phenotypes are not jointly tabulated by later success/failure in the same embryos.",
+    "D_missing_inputs": [
+      "Direct integer successes for treatment and comparator",
+      "A prespecified pair of binary developmental outcome groups"
+    ],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC12848575.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC12913626",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "No explicit unlinked known-failure total H or eligible group capacities is reported. Weaned pups, embryos and litters are different units.",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "The authors acknowledge phenotype-dependent recovery of surviving embryos, but neither the complete initial/outcome cohort nor missingness-by-phenotype counts is reported. D2 cannot execute. Litter size and sex counts do not supply a D1 embryo-survival denominator.",
+    "D_missing_inputs": [
+      "common outcome-positive and outcome-negative cohort sizes",
+      "phenotype-positive measured and unmeasured counts by outcome",
+      "defined binary phenotype rule among lost embryos"
+    ],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC12913626.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC13009206",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "Transfers are performed but no known-unlinked-failure pool H, recipient/guide-linked totals or group capacities are reported. Failure cannot be inferred from absent recovered embryos.",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "D1 is an explicitly scoped descriptive pigmentation benchmark among recovered E11.5 embryos. D2 lacks a directly enumerated failed-outcome cohort and its phenotype ascertainment. Positive precision-claim collapse is ineligible.",
+    "D_missing_inputs": [],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC13009206.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC13013832",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "作者的结局赋值与失访/未达阶段处理不构成已知失败但组别失联的H；禁止将未移植或未知结局自动纳入B。",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "原表主结局n/y可作为报告值转录，但正文对未达阶段赋阴性且有退出者；缺少逐组区分结构性无事件与实际未观测结局的充分记录，尚不认证为全部已知失败的D1完整基准。",
+    "D_missing_inputs": [
+      "Reconcile outcome ascertainment of withdrawn participants separately from structural no-event coding for participants who did not reach IVF stages; the public aggregate does not identify these categories per arm."
+    ],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC13013832.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC13065755",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "No disclosed pool of known transfer failures with missing group linkage. Individual single-transfer outcomes are tabulated. An unreported failure pool is not assigned H=0.",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "D1 is a descriptive validation-score-3 versus score-0 clinical-pregnancy stress test, not a test of AUC or a treatment-effect claim. D2 is not applicable to these measured metabolic scores because individual values and outcome labels are available in both outcome groups; destructive molecular phenotype missingness is not asserted.",
+    "D_missing_inputs": [],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC13065755.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC13153255",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "Natural-mating fertility and IVF developmental follow-up do not disclose a pooled embryo-transfer known-failure population with lost genotype linkage. No H or group capacity is fabricated.",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "D1 executes the printed mzKO versus CTR 96 hpi blastocyst contrast as a negative-claim diagnostic. D2 is relevant to selection of morphologically normal embryos, but destructive continuous histone measurements do not supply a binary phenotype rule, a shared later-outcome cohort, or measured/unmeasured phenotype counts in failed embryos.",
+    "D_missing_inputs": [
+      "D2 binary phenotype definition",
+      "D2 common outcome-positive and outcome-negative cohort totals",
+      "D2 phenotype measurement counts among failed embryos"
+    ],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC13153255.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC13168238",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "All randomized cycles retain treatment-group assignment; no unlinked failure pool exists.",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "Co-primary PPS CLBR per COS cycle (Table 3: mLP 39/153 vs GnRH-ant 36/150) has direct integers and Methods explicitly define PPS as subjects with fully documented CRFs without critical omissions in primary efficacy data; excluded from positive-claim collapse summary because primary claim is null.",
+    "D_missing_inputs": [],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC13168238.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC13334922",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "没有报告结局已知失败但处理身份丢失的事件池；受体非妊娠不等于身份失联。",
+    "B_missing_inputs": [],
+    "D2_status": "not_applied_to_selected_exposure_contrast",
+    "D_overall_reason": "两组同单位、同观察窗的原文整数 n/y 可构造已报告结局基准的合成失败标签掩蔽实验；这不是对该研究真实失联频率的估计。",
+    "D_missing_inputs": [],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC13334922.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC13550666",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "选择性移植不等于组身份失联，未报告已知失败的无标签事件池。",
+    "B_missing_inputs": [],
+    "D2_status": "not_applied_to_selected_exposure_contrast",
+    "D_overall_reason": "两组同单位、同观察窗的原文整数 n/y 可构造已报告结局基准的合成失败标签掩蔽实验；这不是对该研究真实失联频率的估计。",
+    "D_missing_inputs": [],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC13550666.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC13627692",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "No known unlinked failures from a uterine embryo-transfer cohort are studied.",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "The GFP-positive arm is directly 6/21. The comparator numerator/denominator is visibly printed in Supplementary Fig.1f but not available to the frozen literal-PDF reader; D1 is withheld pending independent transcription. D2 lacks outcome-by-phenotype counts.",
+    "D_missing_inputs": [
+      "machine-replayable comparator integer pair",
+      "S, F, a, u and failure-phenotype measurement scope"
+    ],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC13627692.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC13650144",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "资料描述的是未移植及结局失访；分组在公开患者记录中已给出。不存在已确认可用于B的“结局已知失败、组别链接未知”集合。",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "两臂实际已移植患者的整数分母及持续妊娠成功数可直接从Table1/2读取，适合D1合成标签掩蔽。不是原研究实际发生失联的估计。",
+    "D_missing_inputs": [],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC13650144.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC13680382",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "Ex vivo preimplantation culture and endogenous natural-mating crosses without surgical embryo transfer.",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "Main-text Fig. 3E caption directly prints Day 3 cohort denominators (Hprt n = 16; ASO1 n = 14) and MOESM6_ESM.xlsx ('Figure 3E'!E7,F7) directly prints integer blastocyst counts (11 and 10), enabling D1 failure-label masking stress testing; excluded from positive-claim collapse summary because primary claim direction is mixed/null for single-STAG1 depletion.",
+    "D_missing_inputs": [],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC13680382.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC13737210",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "No uterine transfer, known unlinked-failure pool or group capacity problem is reported.",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "D1 uses a post-hoc descriptive contrast between matched supplement formulations: CMRL1066 row3 versus DMEM/F12 row26. Both have identical supplementary components. D2 remains incomplete despite explicit morphology-based selection.",
+    "D_missing_inputs": [
+      "D2: selected and failed embryo-phenotype counts"
+    ],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC13737210.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC8217501",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "Dataset 4 stratifies observed development by donor and Pb2/2pn status, but it does not enumerate any known failed embryos whose group linkage was lost; H and group allocation capacities are unknown, not zero.",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "D1 can be evaluated for the complete reported ahES+ normal-Pb2/2pn versus ICSI embryo-to-pups benchmark, keeping intervention/control orientation. Its contrast is nonpositive, so a positive-direction-loss threshold is undefined. D2 is only partially specified: the ICSI pup count and eGFP-positive offspring count are direct, but F and u are not directly reported.",
+    "D_missing_inputs": [
+      "D2: direct F_neg count of transferred embryos without pups",
+      "D2: direct u_unknown_in_S count among the ICSI pups",
+      "D2: known phenotype-positive/negative counts among unsuccessful transferred embryos"
+    ],
+    "D2_direct_integer_fields": {
+      "S_pos": true,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": true,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC8217501.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC8719925",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "The report separates canceled transfer, miscarriage, delivery and an ongoing pregnancy. It does not report known failed transfers with missing group identity. Repeated FET cycles in a patient must not be conflated with embryo or recipient counts.",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "Descriptive infection-phase comparisons and selective later transfer warrant selection auditing. The body provides patient-cycle rows rather than complete direct group-level binary benchmark totals or an outcome-by-missing-phenotype matrix. No pooled n/y is invented.",
+    "D_missing_inputs": [
+      "Two complete comparably defined benchmark arms with directly reported aggregate n/y, preserving patient clustering and observation windows.",
+      "Outcome-positive/outcome-negative cross-classification of measured and unmeasured embryo-level phenotype; tissue viral non-detection is not an embryo phenotype label."
+    ],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC8719925.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC8872833",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "Available-case analyses and missing baseline covariates do not establish known failed transfers whose vaccination-group identity is lost. No H or group capacities can be transcribed for B.",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "The reported fresh-transfer clinical-pregnancy counts and valid-data denominators provide a D1 synthetic benchmark; no-imputation handling is explicit. Missing baseline covariates in regression are not failed clinical outcomes.",
+    "D_missing_inputs": [],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC8872833.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC9340116",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "已移植子集的成功/失败总数被报告，但没有证据其组身份发生失联；公开AI分组交叉表不足不等于已知H。",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "可定义同一已移植子集内AI阈值组的D1审计，但正文仅给准确率等比例及全子集计数，缺少两互斥AI组的直接n/y。清洗前后是重叠集合，不可作两独立组。",
+    "D_missing_inputs": [
+      "Direct total and successful-pregnancy counts within AI score >=5 versus <5 groups",
+      "Outcome and phenotype missingness disposition by score group"
+    ],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC9340116.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC9388523",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "No enumerated pool of known failed transfers with missing group linkage or group capacities is reported; unknown follow-up must not be reclassified as a known failure.",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "Human groups are defined by outcome and measured using continuous hormone levels; a binary phenotype cutoff is absent. Mouse mating-rate percentages lack direct success numerators and denominators. Neither D1 nor D2 is executable from these data.",
+    "D_missing_inputs": [],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC9388523.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC9433850",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "已公开移植结局按组汇总；没有报告已知失败而组身份失联的事件集合。",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "原表给出所选互斥比较组的直接结局分子及分母，可作为固定队列的合成失败标签掩蔽基准；这不估计研究中的实际失联频率。",
+    "D_missing_inputs": [],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC9433850.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC9527461",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "未报告组标签缺失但已知失败的事件池；已排除对象和潜在表型缺失不能充作 H。",
+    "B_missing_inputs": [],
+    "D2_status": "not_applied_to_selected_exposure_contrast",
+    "D_overall_reason": "两组同单位、同观察窗的原文整数 n/y 可构造已报告结局基准的合成失败标签掩蔽实验；这不是对该研究真实失联频率的估计。",
+    "D_missing_inputs": [],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC9527461.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC9627811",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "Reported pregnancy follow-up does not establish a pool of known failed transfers with lost group identity. Unknown outcome, untransferred embryos and non-live-birth events cannot be relabelled as unlinked known failures.",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "The directly printed Table VI SBP live-birth n/N pairs provide a two-group finite-cohort benchmark for synthetic D1 masking. Its low-minus-high sign is distinct from the author claim that higher BP predicts poorer outcome. No outcome-by-missing-phenotype inputs support D2.",
+    "D_missing_inputs": [],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC9627811.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC9636173",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "In vitro preimplantation culture study with no embryo transfer or unlinked recipient outcomes.",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "Direct pooled integer denominators and blastocyst counts in MOESM6_ESM.xlsx ('Fig. 2d,f,g' Total rows: siBzw1 42/184 vs siCtrl 168/250) support D1 failure-label masking stress testing; excluded from positive-claim collapse aggregation because primary claim direction is negative. The four D1 arm totals in C33, G33, C24 and G24 are source-published cached SUM aggregates, each independently verified against all literal integer replicate cells. They are not four new direct observations and are not reconstructed from percentages; see reports/integer_value_provenance.json.",
+    "D_missing_inputs": [],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC9636173.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC9643329",
+    "external": false,
+    "B_execution_status": "not_applicable",
+    "B_reason": "Single embryo transfers preserve 1-to-1 embryo-to-pregnancy linkage without unlinked failure pools.",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "Canonical D2 missing-phenotype study: S_pos = 80 and F_neg = 76 are directly printed in Methods, while 2-cell nuclear phenotypes were left completely unmeasured in the 76 heartbeat-negative transfers. Under frozen audit_schema.json v2.0.0, count_evidence restricts direct count extraction to single-cell integers or literal regexes; because Figure 6E!D4:D83 stores 80 categorical strings ('YES'/'NO'/'N/A') without a pre-summed COUNTIF integer cell, a_known_pheno_pos_in_S and u_unknown_in_S remain null under strict single-cell schema extraction while embryo_piaudit deterministically tallies all three rules directly from MOESM17_ESM.xlsx (28/45/7 -> -73.08 to +62.81 pp; 28/44/8 -> -73.08 to +63.33 pp; 9/63/8 -> -89.41 to +54.68 pp).",
+    "D_missing_inputs": [
+      "2-cell nuclear phenotype scoring for the 76 heartbeat-negative single embryo transfers (unassessed in Figure 6)",
+      "Single-cell summary integer counts for YES/NO/N/A rows in MOESM17_ESM.xlsx Figure 6E!D4:D83 under strict cell_integer count_evidence rules"
+    ],
+    "D2_direct_integer_fields": {
+      "S_pos": true,
+      "F_neg": true,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC9643329.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC9755531",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "Oviductal transfers in 'Fig.7' (7b) transferred single-group 2-cell embryos (13–16 per surrogate) into 4 fertile surrogates per arm without unlinked failed recipients.",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "Replicate-level survival ('Fig.3' 3d: 4 replicates per arm) and birth ('Fig.7' 7b: 4 surrogates per arm) counts are printed in MOESM10_ESM.xlsx, but pooled arm totals (n_total, y_success) are not printed as single cells in JATS or XLSX, and surrogate-level embryo clustering in 'Fig.7' lacks pooled denominator cells under strict single-cell count_evidence rules.",
+    "D_missing_inputs": [
+      "Directly printed pooled single-cell integer n_total and y_success for the primary PAF survival or post-transfer birth contrast."
+    ],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC9755531.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  },
+  {
+    "pmcid": "PMC9831660",
+    "external": true,
+    "B_execution_status": "not_applicable",
+    "B_reason": "No known-failure pool with missing donor-vaccination group identity is described. Excluded recipient cycles and incomplete recipient covariates are distinct missingness states.",
+    "B_missing_inputs": [],
+    "D2_status": "not_separately_coded",
+    "D_overall_reason": "Table 5 reports direct n/N clinical-pregnancy counts for two separate recipient groups. Synthetic D1 masking can use that reported outcome cohort; it does not assert vaccine benefit or identify unmeasured recipient vaccination status.",
+    "D_missing_inputs": [],
+    "D2_direct_integer_fields": {
+      "S_pos": false,
+      "F_neg": false,
+      "a_known_pheno_pos_in_S": false,
+      "u_unknown_in_S": false
+    },
+    "D2_complete_four_field_tuple": false,
+    "D2_claim_scope": "Availability in formal audit fields; not a claim that every nonexecuted design should report these quantities.",
+    "source_audit": "audits/PMC9831660.audit.json",
+    "B_pointer": "/operator_inputs/operator_B_unlinked_failures",
+    "D_pointer": "/operator_inputs/operator_D_selection_and_missing_phenotype"
+  }
+]

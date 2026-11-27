@@ -1,0 +1,1024 @@
+{
+  "paper_id": "10.1038/s41467-022-34427-x",
+  "metadata": {
+    "pmcid": "PMC9636173",
+    "doi": "10.1038/s41467-022-34427-x",
+    "title": "Translation regulatory factor BZW1 regulates preimplantation embryo development and compaction by restricting global non-AUG Initiation",
+    "journal": "Nature Communications",
+    "year": 2022,
+    "species": "mouse",
+    "frozen_sampling_species": "mouse",
+    "journal_tier": "Tier 1",
+    "evidence_channel": "supplement_xlsx_csv",
+    "in_original_methodology_paper": false,
+    "primary_claim_direction": "negative",
+    "primary_claim_verbatim": "Notably, most Bzw1-knockdown embryos failed to undergo compaction (Fig. 2c, d).",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/6cc446a24cf41f2b0107ee2dc5f9666db4c67a1fab4f612dc4b43f88a8df9152.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[2]",
+      "verbatim_anchor": "Notably, most Bzw1-knockdown embryos failed to undergo compaction (Fig. 2c, d).",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/6cc446a24cf41f2b0107ee2dc5f9666db4c67a1fab4f612dc4b43f88a8df9152.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[2]"
+      }
+    },
+    "claim_direction_note": "Primary biological intervention (siBzw1 knockdown) represses morula compaction and blastocyst formation relative to siCtrl.",
+    "species_verification": {
+      "status": "target_species_confirmed",
+      "actual_species": "mouse",
+      "cohort_scope": "C57BL/6 mouse zygotes microinjected with siCtrl (N = 250 at 2-cell) or siBzw1 (N = 184 at 2-cell) cultured in vitro through morula and blastocyst stages.",
+      "source_location": "downloads_full/objects/6cc446a24cf41f2b0107ee2dc5f9666db4c67a1fab4f612dc4b43f88a8df9152.xml :: /article[1]/body[1]/sec[4]/sec[4]/p[1]",
+      "verbatim_anchor": "Embryos that reached the 2-cell, 4-cell, 8-cell, morula, and blastocyst stages were collected at 36, 48, 60, 72, and 84 h",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/6cc446a24cf41f2b0107ee2dc5f9666db4c67a1fab4f612dc4b43f88a8df9152.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[4]/p[1]"
+      }
+    },
+    "source_files": [
+      {
+        "path": "downloads_full/objects/6cc446a24cf41f2b0107ee2dc5f9666db4c67a1fab4f612dc4b43f88a8df9152.xml",
+        "role": "frozen_article_fulltext_jats",
+        "sha256": "6cc446a24cf41f2b0107ee2dc5f9666db4c67a1fab4f612dc4b43f88a8df9152",
+        "original_filename": "PMC9636173.1.xml",
+        "pmc_version": 1
+      },
+      {
+        "path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+        "role": "source_data_workbook_xlsx",
+        "sha256": "ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf",
+        "original_filename": "41467_2022_34427_MOESM6_ESM.xlsx",
+        "pmc_version": 1
+      }
+    ],
+    "coding_provenance": {
+      "method": "AI-assisted full-text and workbook coding followed by deterministic offline source replay",
+      "independent_human_review_completed": false,
+      "frozen_rules_changed": false
+    }
+  },
+  "checklist_audit": [
+    {
+      "item_id": 1,
+      "item_name": "source_and_version",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: Fig. 2d,f,g!B17:G24",
+      "verbatim_anchor": "siCtrl 2 cell 4 cell 8 cell morula blastocyst Rep1 17 15 14 14 13",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig. 2d,f,g",
+        "cell_range": "B17:G24"
+      },
+      "deficiency_note": "DOI/PMCID and Source Data workbook MOESM6_ESM.xlsx with replicate stage counts are provided, without file hashes or extraction specification."
+    },
+    {
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: Fig.6e!A24:G24",
+      "verbatim_anchor": "Rep12 22 17 16 12 14",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig.6e",
+        "cell_range": "A24:G24"
+      },
+      "deficiency_note": "Replicate culture drops (Rep1..Rep5) report stage counts cross-sectionally without individual embryo trajectory IDs; in Fig.6e Rep12, blastocysts (14) exceed 72h morulae (12), confirming unpaired cross-sectional stage scoring."
+    },
+    {
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: Fig. 2d,f,g!B17:G24",
+      "verbatim_anchor": "siCtrl 2 cell 4 cell 8 cell morula blastocyst Rep1 17 15 14 14 13",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig. 2d,f,g",
+        "cell_range": "B17:G24"
+      },
+      "deficiency_note": "2-cell denominators per microinjection replicate are tabulated in MOESM6_ESM.xlsx, whereas pre-2-cell microinjection lysis counts after zygote injection are not tabulated."
+    },
+    {
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule",
+      "status": "reported",
+      "source_location": "downloads_full/objects/6cc446a24cf41f2b0107ee2dc5f9666db4c67a1fab4f612dc4b43f88a8df9152.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "injecting Bzw1-targeting small interfering RNAs (siBzw1s) into the cytoplasm of wild-type (WT) zygotes.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/6cc446a24cf41f2b0107ee2dc5f9666db4c67a1fab4f612dc4b43f88a8df9152.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+      },
+      "deficiency_note": "Control siRNA (siCtrl) versus Bzw1-targeting siRNA (siBzw1) zygote microinjection groups and standard cleavage/morula/blastocyst morphological stages are explicitly specified."
+    },
+    {
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window",
+      "status": "reported",
+      "source_location": "downloads_full/objects/6cc446a24cf41f2b0107ee2dc5f9666db4c67a1fab4f612dc4b43f88a8df9152.xml :: /article[1]/body[1]/sec[4]/sec[4]/p[1]",
+      "verbatim_anchor": "Embryos that reached the 2-cell, 4-cell, 8-cell, morula, and blastocyst stages were collected at 36, 48, 60, 72, and 84 h",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/6cc446a24cf41f2b0107ee2dc5f9666db4c67a1fab4f612dc4b43f88a8df9152.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[4]/p[1]"
+      },
+      "deficiency_note": "Stage scoring times after hCG injection (2-cell, 4-cell, 8-cell, morula at 72 h, blastocyst at 84–96 h) are defined across figure legends and MOESM6_ESM.xlsx."
+    },
+    {
+      "item_id": 6,
+      "item_name": "two_stage_margins",
+      "status": "reported",
+      "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: Fig. 2d,f,g!B26:G33",
+      "verbatim_anchor": "siBzw1 2 cell 4 cell 8 cell morula blastocyst Rep1 15 13 9 5 4 Rep2 41 33",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig. 2d,f,g",
+        "cell_range": "B26:G33"
+      },
+      "deficiency_note": "Replicate-by-group 2-cell (N), morula (M), and blastocyst (B) integer margins are directly tabulated across five experiments in MOESM6_ESM.xlsx ('Fig. 2d,f,g')."
+    },
+    {
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes",
+      "status": "not_applicable",
+      "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: Fig. 2d,f,g!B17:G24",
+      "verbatim_anchor": "siCtrl 2 cell 4 cell 8 cell morula blastocyst Rep1 17 15 14 14 13",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig. 2d,f,g",
+        "cell_range": "B17:G24"
+      },
+      "deficiency_note": "In vitro preimplantation culture study with no surgical embryo transfer or unlinked recipient failures."
+    },
+    {
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: S Fig. 2c-e!A48:F51",
+      "verbatim_anchor": "siBzw2+cBzw1 2 cell 4 cell 8 cell morula blastocyst Rep1 21 16 12 9 8",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+        "format": "xlsx",
+        "sheet": "S Fig. 2c-e",
+        "cell_range": "A48:F51"
+      },
+      "deficiency_note": "Group and replicate totals are printed in 'Fig. 2d,f,g' (250 and 184), but 'S Fig. 2c-e' and 'Fig5.d' contain mismatched Total rows."
+    },
+    {
+      "item_id": 9,
+      "item_name": "batch_and_clustering",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/6cc446a24cf41f2b0107ee2dc5f9666db4c67a1fab4f612dc4b43f88a8df9152.xml :: /article[1]/body[1]/sec[4]/sec[11]/p[1]",
+      "verbatim_anchor": "Each experiment was repeated at least three times. The results for two experimental groups were compared using two-tailed unpaired",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/6cc446a24cf41f2b0107ee2dc5f9666db4c67a1fab4f612dc4b43f88a8df9152.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[11]/p[1]"
+      },
+      "deficiency_note": "Replicate labels Rep1..Rep5 are given within each treatment block, but whether identically numbered rows across stacked siCtrl and siBzw1 blocks share the same superovulation batch is unstated."
+    },
+    {
+      "item_id": 10,
+      "item_name": "source_reconciliation",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: Fig5.d!A21:G32",
+      "verbatim_anchor": "Rep1 25 25 20 12 7 5 Rep2 20 20 17 10 5 4",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig5.d",
+        "cell_range": "A21:G32"
+      },
+      "deficiency_note": "Primary 'Fig. 2d,f,g' replicate rows sum cleanly to printed totals, whereas 'S Fig. 2c-e' (siBzw2+cBzw1 Total 149 vs 21+36=57) and 'Fig5.d' (EIF5 Total sums Rep1..5 for stages but Rep1..11 for 2-cell) exhibit internal arithmetic discrepancies."
+    },
+    {
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness",
+      "status": "not_applicable",
+      "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: Fig. 2d,f,g!B17:G24",
+      "verbatim_anchor": "siCtrl 2 cell 4 cell 8 cell morula blastocyst Rep1 17 15 14 14 13",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig. 2d,f,g",
+        "cell_range": "B17:G24"
+      },
+      "deficiency_note": "Comparison arms are defined by experimental siRNA microinjection rather than an endogenous embryo phenotype subject to missingness."
+    },
+    {
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification",
+      "status": "unreported",
+      "source_location": "downloads_full/objects/6cc446a24cf41f2b0107ee2dc5f9666db4c67a1fab4f612dc4b43f88a8df9152.xml :: /article[1]/body[1]/sec[4]/sec[11]/p[1]",
+      "verbatim_anchor": "Each experiment was repeated at least three times. The results for two experimental groups were compared using two-tailed unpaired",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/6cc446a24cf41f2b0107ee2dc5f9666db4c67a1fab4f612dc4b43f88a8df9152.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[11]/p[1]"
+      },
+      "deficiency_note": "Mean +/- SD t-tests across replicate percentages are reported without Fréchet trajectory bounds or analysis scripts."
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": true,
+      "reason": "MOESM6_ESM.xlsx ('Fig. 2d,f,g') reports cross-sectional 2-cell (N), morula (M), and blastocyst (B) integer counts across 5 replicates per group without individual embryo trajectory pairing; cross-sectional non-nested scoring in this workflow is explicitly evidenced by 'Fig.6e'!A24:G24 where Rep12 records 12 morulae at 72h and 14 blastocysts at 96h out of 22 embryos.",
+      "execution_status": "ready",
+      "unit": "2_cell_embryo_in_culture_replicate",
+      "strata": [
+        {
+          "stratum_id": "siCtrl_Rep1",
+          "experiment_id": "Rep1",
+          "subtype_id": "2cell_cohort",
+          "group": "0",
+          "N": 17,
+          "M": 14,
+          "B": 13,
+          "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: Fig. 2d,f,g!B19:G19",
+          "verbatim_anchor": "Rep1 17",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 2d,f,g",
+            "cell_range": "B19:G19"
+          }
+        },
+        {
+          "stratum_id": "siCtrl_Rep2",
+          "experiment_id": "Rep2",
+          "subtype_id": "2cell_cohort",
+          "group": "0",
+          "N": 83,
+          "M": 52,
+          "B": 48,
+          "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: Fig. 2d,f,g!B20:G20",
+          "verbatim_anchor": "Rep2 83",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 2d,f,g",
+            "cell_range": "B20:G20"
+          }
+        },
+        {
+          "stratum_id": "siCtrl_Rep3",
+          "experiment_id": "Rep3",
+          "subtype_id": "2cell_cohort",
+          "group": "0",
+          "N": 63,
+          "M": 52,
+          "B": 46,
+          "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: Fig. 2d,f,g!B21:G21",
+          "verbatim_anchor": "Rep3 63",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 2d,f,g",
+            "cell_range": "B21:G21"
+          }
+        },
+        {
+          "stratum_id": "siCtrl_Rep4",
+          "experiment_id": "Rep4",
+          "subtype_id": "2cell_cohort",
+          "group": "0",
+          "N": 24,
+          "M": 18,
+          "B": 15,
+          "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: Fig. 2d,f,g!B22:G22",
+          "verbatim_anchor": "Rep4 24",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 2d,f,g",
+            "cell_range": "B22:G22"
+          }
+        },
+        {
+          "stratum_id": "siCtrl_Rep5",
+          "experiment_id": "Rep5",
+          "subtype_id": "2cell_cohort",
+          "group": "0",
+          "N": 63,
+          "M": 52,
+          "B": 46,
+          "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: Fig. 2d,f,g!B23:G23",
+          "verbatim_anchor": "Rep5 63",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 2d,f,g",
+            "cell_range": "B23:G23"
+          }
+        },
+        {
+          "stratum_id": "siBzw1_Rep1",
+          "experiment_id": "Rep1",
+          "subtype_id": "2cell_cohort",
+          "group": "1",
+          "N": 15,
+          "M": 5,
+          "B": 4,
+          "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: Fig. 2d,f,g!B28:G28",
+          "verbatim_anchor": "Rep1 15",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 2d,f,g",
+            "cell_range": "B28:G28"
+          }
+        },
+        {
+          "stratum_id": "siBzw1_Rep2",
+          "experiment_id": "Rep2",
+          "subtype_id": "2cell_cohort",
+          "group": "1",
+          "N": 41,
+          "M": 10,
+          "B": 3,
+          "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: Fig. 2d,f,g!B29:G29",
+          "verbatim_anchor": "Rep2 41",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 2d,f,g",
+            "cell_range": "B29:G29"
+          }
+        },
+        {
+          "stratum_id": "siBzw1_Rep3",
+          "experiment_id": "Rep3",
+          "subtype_id": "2cell_cohort",
+          "group": "1",
+          "N": 48,
+          "M": 20,
+          "B": 16,
+          "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: Fig. 2d,f,g!B30:G30",
+          "verbatim_anchor": "Rep3 48",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 2d,f,g",
+            "cell_range": "B30:G30"
+          }
+        },
+        {
+          "stratum_id": "siBzw1_Rep4",
+          "experiment_id": "Rep4",
+          "subtype_id": "2cell_cohort",
+          "group": "1",
+          "N": 32,
+          "M": 10,
+          "B": 6,
+          "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: Fig. 2d,f,g!B31:G31",
+          "verbatim_anchor": "Rep4 32",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 2d,f,g",
+            "cell_range": "B31:G31"
+          }
+        },
+        {
+          "stratum_id": "siBzw1_Rep5",
+          "experiment_id": "Rep5",
+          "subtype_id": "2cell_cohort",
+          "group": "1",
+          "N": 48,
+          "M": 16,
+          "B": 13,
+          "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: Fig. 2d,f,g!B32:G32",
+          "verbatim_anchor": "Rep5 48",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 2d,f,g",
+            "cell_range": "B32:G32"
+          }
+        }
+      ],
+      "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: Fig. 2d,f,g!B17:G24",
+      "verbatim_anchor": "siCtrl 2 cell 4 cell 8 cell morula blastocyst Rep1 17 15 14 14 13",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig. 2d,f,g",
+        "cell_range": "B17:G24"
+      }
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "reason": "In vitro preimplantation culture study with no embryo transfer or unlinked recipient outcomes.",
+      "execution_status": "not_applicable",
+      "unit": "embryo",
+      "endpoint": "blastocyst formation",
+      "H_unlinked_known_failures": null,
+      "groups": [],
+      "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: Fig. 2d,f,g!B17:G24",
+      "verbatim_anchor": "siCtrl 2 cell 4 cell 8 cell morula blastocyst Rep1 17 15 14 14 13",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig. 2d,f,g",
+        "cell_range": "B17:G24"
+      }
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "reason": "Workbook internal reconciliation across MOESM6_ESM.xlsx sheets reveals two internal arithmetic discrepancies in 'S Fig. 2c-e' and 'Fig5.d', while stacked replicate rows in 'Fig. 2d,f,g' lack confirmed shared batch/date linkage keys and balanced subtypes for Kitagawa decomposition.",
+      "execution_status": "applicable_missing_inputs",
+      "unit": "embryo",
+      "batch_variable": "experimental_replicate_without_cross_arm_date_key",
+      "batches_and_strata": [],
+      "source_discrepancies": [
+        {
+          "discrepancy_type": "internal_reporting",
+          "metric": "siBzw2+cBzw1 Total embryo and blastocyst counts vs sum of Rep1 + Rep2 in S Fig. 2c-e",
+          "unit": "embryo",
+          "value_a": "Total row B51:F51 = 149 (2-cell), 27 (blastocyst)",
+          "value_b": "Rep1 + Rep2 sum (B49:F50) = 57 (21+36 2-cell), 25 (8+17 blastocyst)",
+          "locations": "MOESM6_ESM.xlsx :: 'S Fig. 2c-e'!A49:F51",
+          "status": "unresolved_pending_adjudication",
+          "note": "In 'S Fig. 2c-e', only two replicates (Rep1=21, Rep2=36; sum=57) are listed for siBzw2+cBzw1, but the Total row prints 149 (matching 3-replicate sizes of earlier groups) and 27 blastocysts instead of 8+17=25.",
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: S Fig. 2c-e!A48:F51",
+            "verbatim_anchor": "siBzw2+cBzw1 2 cell 4 cell 8 cell morula blastocyst Rep1 21 16 12 9 8",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+              "format": "xlsx",
+              "sheet": "S Fig. 2c-e",
+              "cell_range": "A48:F51"
+            }
+          },
+          "evidence_sides": [
+            {
+              "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: S Fig. 2c-e!A48:F51",
+              "verbatim_anchor": "siBzw2+cBzw1 2 cell 4 cell 8 cell morula blastocyst Rep1 21 16 12 9 8",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+                "format": "xlsx",
+                "sheet": "S Fig. 2c-e",
+                "cell_range": "A48:F51"
+              }
+            }
+          ],
+          "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: S Fig. 2c-e!A48:F51",
+          "verbatim_anchor": "siBzw2+cBzw1 2 cell 4 cell 8 cell morula blastocyst Rep1 21 16 12 9 8",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+            "format": "xlsx",
+            "sheet": "S Fig. 2c-e",
+            "cell_range": "A48:F51"
+          }
+        },
+        {
+          "discrepancy_type": "internal_reporting",
+          "metric": "EIF5 overexpression Total row vs Rep1..Rep11 stage sums and duplicated Rep9..Rep11 rows in Fig5.d",
+          "unit": "embryo",
+          "value_a": "Total row B32:G32 = 303 (2-cell), 132 (4-cell), 95 (8-cell), 74 (morula), 41 (early blastocyst), 25 (blastocyst)",
+          "value_b": "Rep1..Rep11 sum = 303 (2-cell) but 294, 211, 160, 102, 62 for later stages (132, 95, 74, 41, 25 equals Rep1..Rep5 only)",
+          "locations": "MOESM6_ESM.xlsx :: 'Fig5.d'!A21:G32",
+          "status": "unresolved_pending_adjudication",
+          "note": "In 'Fig5.d', cell B32 sums all 11 replicates (303), whereas C32:G32 sum only Rep1..Rep5, and stage counts in Rep9..Rep11 duplicate Rep1..Rep3.",
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: Fig5.d!A21:G32",
+            "verbatim_anchor": "Rep1 25 25 20 12 7 5 Rep2 20 20 17 10 5 4",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+              "format": "xlsx",
+              "sheet": "Fig5.d",
+              "cell_range": "A21:G32"
+            }
+          },
+          "evidence_sides": [
+            {
+              "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: Fig5.d!A21:G32",
+              "verbatim_anchor": "Rep1 25 25 20 12 7 5 Rep2 20 20 17 10 5 4",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+                "format": "xlsx",
+                "sheet": "Fig5.d",
+                "cell_range": "A21:G32"
+              }
+            }
+          ],
+          "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: Fig5.d!A21:G32",
+          "verbatim_anchor": "Rep1 25 25 20 12 7 5 Rep2 20 20 17 10 5 4",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig5.d",
+            "cell_range": "A21:G32"
+          }
+        }
+      ],
+      "submode_status": {
+        "source_reconciliation": "performed_with_discrepancies",
+        "batch_decomposition": "applicable_missing_inputs"
+      },
+      "missing_inputs": [
+        "Shared experimental date/litter batch identifiers across siCtrl and siBzw1 replicates and stratified subtype counts."
+      ],
+      "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: S Fig. 2c-e!A48:F51",
+      "verbatim_anchor": "siBzw2+cBzw1 2 cell 4 cell 8 cell morula blastocyst Rep1 21 16 12 9 8",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+        "format": "xlsx",
+        "sheet": "S Fig. 2c-e",
+        "cell_range": "A48:F51"
+      }
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "reason": "Direct pooled integer denominators and blastocyst counts in MOESM6_ESM.xlsx ('Fig. 2d,f,g' Total rows: siBzw1 42/184 vs siCtrl 168/250) support D1 failure-label masking stress testing; excluded from positive-claim collapse aggregation because primary claim direction is negative. The four D1 arm totals in C33, G33, C24 and G24 are source-published cached SUM aggregates, each independently verified against all literal integer replicate cells. They are not four new direct observations and are not reconstructed from percentages; see reports/integer_value_provenance.json.",
+      "execution_status": "ready",
+      "unit": "2_cell_embryo",
+      "submode": "D1_masking",
+      "D1_arms": [
+        {
+          "group_id": "1",
+          "group_label": "siBzw1 zygote microinjection",
+          "group_role": "intervention",
+          "group_role_note": "Bzw1 siRNA knockdown arm reducing blastocyst formation.",
+          "unit": "2_cell_embryo",
+          "endpoint": "blastocyst formation at 84 h post-hCG",
+          "cohort": "Pooled 5-replicate 2-cell embryos in Fig. 2d,f,g",
+          "n_total": 184,
+          "y_success": 42,
+          "derived_from_pct": false,
+          "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: Fig. 2d,f,g!B33:G33",
+          "verbatim_anchor": "Total/Avrg 184 152 109 61 42",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 2d,f,g",
+            "cell_range": "B33:G33"
+          }
+        },
+        {
+          "group_id": "0",
+          "group_label": "siCtrl zygote microinjection",
+          "group_role": "control",
+          "group_role_note": "Negative-control siRNA microinjection arm.",
+          "unit": "2_cell_embryo",
+          "endpoint": "blastocyst formation at 84 h post-hCG",
+          "cohort": "Pooled 5-replicate 2-cell embryos in Fig. 2d,f,g",
+          "n_total": 250,
+          "y_success": 168,
+          "derived_from_pct": false,
+          "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: Fig. 2d,f,g!B24:G24",
+          "verbatim_anchor": "Total/Avrg 250 232 210 188 168",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+            "format": "xlsx",
+            "sheet": "Fig. 2d,f,g",
+            "cell_range": "B24:G24"
+          }
+        }
+      ],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "negative",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "Primary claim direction is negative (siBzw1 represses compaction and blastocyst formation: 42/184 vs 168/250)."
+      },
+      "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: Fig. 2d,f,g!B33:G33",
+      "verbatim_anchor": "Total/Avrg 184 152 109 61 42",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig. 2d,f,g",
+        "cell_range": "B33:G33"
+      }
+    }
+  },
+  "human_verification_flags": [
+    "Confirm whether 'S Fig. 2c-e' siBzw2+cBzw1 Total=149 reflects an omitted Rep3 row in MOESM6_ESM.xlsx or a copy-paste formula range error.",
+    "Confirm in 'Fig5.d' (EIF5 group) why Total cell B32 sums Rep1..Rep11 (303) whereas stage Total cells C32:G32 sum only Rep1..Rep5.",
+    "In 'Fig.6e' Rep12 (GFP control), blastocysts at 96h (14) exceed morulae at 72h (12) out of 22 embryos, directly demonstrating non-nested cross-sectional stage scoring."
+  ],
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "unpaired_stage_margins_within_replicates",
+      "note": "Individual embryo IDs are not tracked longitudinally between 72h morula and 84h blastocyst counts within each replicate drop.",
+      "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: Fig. 2d,f,g!B17:G24",
+      "verbatim_anchor": "siCtrl 2 cell 4 cell 8 cell morula blastocyst Rep1 17 15 14 14 13",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig. 2d,f,g",
+        "cell_range": "B17:G24"
+      },
+      "unit": "2_cell_embryo"
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "none_reported_in_cultured_cohorts",
+      "note": "All 250 siCtrl and 184 siBzw1 2-cell embryos in Fig. 2d,f,g were scored at the terminal blastocyst timepoint.",
+      "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: Fig. 2d,f,g!B24:G24",
+      "verbatim_anchor": "Total/Avrg 250 232 210 188 168",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig. 2d,f,g",
+        "cell_range": "B24:G24"
+      },
+      "unit": "2_cell_embryo",
+      "endpoint": "blastocyst formation"
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "not_applicable_in_vitro_only",
+      "note": "In vitro preimplantation culture design with no surgical transfer step.",
+      "source_location": "downloads_full/objects/6cc446a24cf41f2b0107ee2dc5f9666db4c67a1fab4f612dc4b43f88a8df9152.xml :: /article[1]/body[1]/sec[4]/sec[4]/p[1]",
+      "verbatim_anchor": "Embryos that reached the 2-cell, 4-cell, 8-cell, morula, and blastocyst stages were collected at 36, 48, 60, 72, and 84 h",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/6cc446a24cf41f2b0107ee2dc5f9666db4c67a1fab4f612dc4b43f88a8df9152.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/sec[4]/p[1]"
+      },
+      "unit": "embryo"
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "captured_in_stage_complements",
+      "note": "In Fig. 2d,f,g Total rows, 62/250 siCtrl and 123/184 siBzw1 2-cell embryos did not reach morula, and 82/250 and 142/184 did not reach blastocyst.",
+      "source_location": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx :: Fig. 2d,f,g!B33:G33",
+      "verbatim_anchor": "Total/Avrg 184 152 109 61 42",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+        "format": "xlsx",
+        "sheet": "Fig. 2d,f,g",
+        "cell_range": "B33:G33"
+      },
+      "unit": "2_cell_embryo"
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "not_applicable_experimental_arm",
+      "note": "Groups are experimentally assigned by siCtrl vs siBzw1 microinjection; immunofluorescence quantifications use separate fixed-embryo subsets.",
+      "source_location": "downloads_full/objects/6cc446a24cf41f2b0107ee2dc5f9666db4c67a1fab4f612dc4b43f88a8df9152.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "injecting Bzw1-targeting small interfering RNAs (siBzw1s) into the cytoplasm of wild-type (WT) zygotes.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/6cc446a24cf41f2b0107ee2dc5f9666db4c67a1fab4f612dc4b43f88a8df9152.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+      },
+      "unit": "embryo"
+    }
+  },
+  "count_evidence": [
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/0/N",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 2d,f,g",
+      "cell": "C19",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/0/M",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 2d,f,g",
+      "cell": "F19",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/0/B",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 2d,f,g",
+      "cell": "G19",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/1/N",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 2d,f,g",
+      "cell": "C20",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/1/M",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 2d,f,g",
+      "cell": "F20",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/1/B",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 2d,f,g",
+      "cell": "G20",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/2/N",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 2d,f,g",
+      "cell": "C21",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/2/M",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 2d,f,g",
+      "cell": "F21",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/2/B",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 2d,f,g",
+      "cell": "G21",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/3/N",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 2d,f,g",
+      "cell": "C22",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/3/M",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 2d,f,g",
+      "cell": "F22",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/3/B",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 2d,f,g",
+      "cell": "G22",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/4/N",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 2d,f,g",
+      "cell": "C23",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/4/M",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 2d,f,g",
+      "cell": "F23",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/4/B",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 2d,f,g",
+      "cell": "G23",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/5/N",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 2d,f,g",
+      "cell": "C28",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/5/M",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 2d,f,g",
+      "cell": "F28",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/5/B",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 2d,f,g",
+      "cell": "G28",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/6/N",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 2d,f,g",
+      "cell": "C29",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/6/M",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 2d,f,g",
+      "cell": "F29",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/6/B",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 2d,f,g",
+      "cell": "G29",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/7/N",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 2d,f,g",
+      "cell": "C30",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/7/M",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 2d,f,g",
+      "cell": "F30",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/7/B",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 2d,f,g",
+      "cell": "G30",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/8/N",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 2d,f,g",
+      "cell": "C31",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/8/M",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 2d,f,g",
+      "cell": "F31",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/8/B",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 2d,f,g",
+      "cell": "G31",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/9/N",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 2d,f,g",
+      "cell": "C32",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/9/M",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 2d,f,g",
+      "cell": "F32",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_A_unpaired_margins/strata/9/B",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 2d,f,g",
+      "cell": "G32",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/n_total",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 2d,f,g",
+      "cell": "C33",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/y_success",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 2d,f,g",
+      "cell": "G33",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/n_total",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 2d,f,g",
+      "cell": "C24",
+      "group": null,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/y_success",
+      "mode": "cell_integer",
+      "source_path": "downloads_full/objects/ed9c8b138d860f0466a50f4a4e33b781e3ef7b0c8e34570ee135a326b59aabdf.xlsx",
+      "format": "xlsx",
+      "sheet": "Fig. 2d,f,g",
+      "cell": "G24",
+      "group": null,
+      "derived_from_pct": false
+    }
+  ]
+}

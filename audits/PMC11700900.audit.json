@@ -1,0 +1,655 @@
+{
+  "paper_id": "10.1093/humrep/deae251",
+  "metadata": {
+    "pmcid": "PMC11700900",
+    "doi": "10.1093/humrep/deae251",
+    "title": "Empirical use of growth hormone in IVF is useless: the largest randomized controlled trial",
+    "journal": "Human Reproduction",
+    "year": 2024,
+    "publication_year_basis": "Electronic publication year in the frozen JATS front matter; issue/collection year may differ.",
+    "species": "human",
+    "primary_claim_direction": "null",
+    "primary_claim_verbatim": "Similar to earlier RCTs targeting the general IVF population, our results found no clinical advantage from routine use of GH.",
+    "primary_claim_evidence": {
+      "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[4]/p[1]",
+      "verbatim_anchor": "our results found no clinical advantage from routine use of GH.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[4]/p[1]"
+      }
+    },
+    "claim_direction_note": "本文主要随机试验主张为常规 GH 无临床获益；选定鲜胚移植 clinical pregnancy，不将原文阴性结论计作正向主张坍塌。",
+    "source_files": [
+      {
+        "path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+        "role": "frozen_article_fulltext_jats",
+        "sha256": "80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53"
+      }
+    ],
+    "in_original_methodology_paper": false,
+    "evidence_channel": "body_jats_table_wrap",
+    "frozen_sampling_species": "human",
+    "journal_tier": "Tier 2",
+    "frozen_failure_category": "no_verified_numeric_supplement",
+    "frozen_failure_detail": "no_discoverable_numeric_attachment",
+    "species_verification": {
+      "status": "target_species_confirmed",
+      "actual_species": "human",
+      "cohort_scope": "人类 IVF 患者鲜胚移植周期；每患者原研究周期与冻胚延续移植分别报告。",
+      "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[4]",
+      "verbatim_anchor": "We included women aged between 30 and 42 years with primary or secondary infertility, undergoing a GnRH antagonist protocol, who",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[4]"
+      }
+    },
+    "selection_reason": "依据原文 primary clinical-pregnancy endpoint，选择已合格 Table 4 鲜胚移植子队列；该表在正文中先于 FET 表。避免使用存在分母定义冲突的 live-birth 行作为准入见证，不修正 FET 分母。",
+    "audit_scope_note": "Checklist coding covers the frozen article text and body-table reporting. Operator inputs cover the explicitly selected same-cohort benchmark only; other endpoints and subgroups are not claimed to have been exhaustively extracted. No original images were reannotated.",
+    "original_failure_preserved": true,
+    "recovery_origin": "attachment_gate",
+    "coding_provenance": {
+      "method": "AI-assisted full-text coding followed by deterministic source replay",
+      "independent_human_review_completed": false,
+      "frozen_rules_changed": false
+    },
+    "body_table_admission": {
+      "unit": "transfer_cycle",
+      "endpoint": "clinical pregnancy with fetal heartbeat at 6–8 weeks",
+      "cohort": "Growth-hormone fresh embryo-transfer cycles",
+      "n_total": 78,
+      "y_success": 34,
+      "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2] ; denominator /article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]",
+      "verbatim_anchor": "34 (44%)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]"
+      },
+      "additional_evidence": [
+        {
+          "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]",
+          "verbatim_anchor": "Growth hormone group (n = 78)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]"
+          }
+        },
+        {
+          "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/caption[1]",
+          "verbatim_anchor": "Reproductive outcomes in fresh embryo transfer cycles.",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/caption[1]"
+          }
+        }
+      ],
+      "four_conditions": {
+        "target_endpoint": true,
+        "analysis_unit": true,
+        "same_cohort_integer_numerator": true,
+        "direct_integer_denominator": true
+      },
+      "numerator_evidence": {
+        "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]",
+        "verbatim_anchor": "34 (44%)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]"
+        },
+        "pattern": "^(\\d+)",
+        "group": 1
+      },
+      "denominator_evidence": {
+        "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]",
+        "verbatim_anchor": "Growth hormone group (n = 78)",
+        "source_evidence": {
+          "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+          "format": "jats_xml",
+          "xpath": "/article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]"
+        },
+        "pattern": "n\\s*=\\s*(\\d+)",
+        "group": 1
+      },
+      "note": "Uses the unambiguous primary clinical-pregnancy row in the same qualified table. The separately reported live-birth denominator definition and FET header remain unresolved and are not substituted into this pair."
+    }
+  },
+  "checklist_audit": [
+    {
+      "item_id": 1,
+      "item_name": "source_and_version",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/back[1]/sec[1]",
+      "verbatim_anchor": "Data availabilityThe data underlying this article will be shared on reasonable request to the corresponding author.",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/back[1]/sec[1]"
+      },
+      "deficiency_note": "临床试验标识及数据按请求提供的信息清楚；公开数据版本和逐源计数核对日志未提供。"
+    },
+    {
+      "item_id": 2,
+      "item_name": "analysis_unit_and_linkage",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[3]",
+      "verbatim_anchor": "We recruited women seeking IVF services at Ovo clinic from June 2014 to January 2020. Both treatment and control groups",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[3]"
+      },
+      "deficiency_note": "单个研究 IVF 周期和鲜/冻移植分析说明存在；活产分母定义与正文表周期口径不一致，故本次仅用 clinical-pregnancy 周期基准。"
+    },
+    {
+      "item_id": 3,
+      "item_name": "cohort_and_candidate_flow",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[3]/p[1]",
+      "verbatim_anchor": "Out of 2380 pre-screened patients, 412 were assessed for eligibility, and 288 were equally and randomly allocated to both study",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/p[1]"
+      },
+      "deficiency_note": "逐组脱落/失败/未移植原因有列举；鲜胚、后续首冻胚与 PP 的分母不自动合并。"
+    },
+    {
+      "item_id": 4,
+      "item_name": "group_and_phenotype_rule",
+      "status": "reported",
+      "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[3]",
+      "verbatim_anchor": "We recruited women seeking IVF services at Ovo clinic from June 2014 to January 2020. Both treatment and control groups",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[3]"
+      },
+      "deficiency_note": "GH 剂量、给药时间、标准刺激对照及随机分配方案明确。"
+    },
+    {
+      "item_id": 5,
+      "item_name": "endpoint_and_observation_window",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+      "verbatim_anchor": "This was a phase III, single-center, open-label RCT, conducted at Ovo clinic in Montreal, Canada. The primary objective was to",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+      },
+      "deficiency_note": "clinical pregnancy 的胎心及孕周定义明确；活产分母另有未解表述冲突，不能把所有终点视为同一口径。"
+    },
+    {
+      "item_id": 6,
+      "item_name": "two_stage_margins",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]",
+      "verbatim_anchor": "Table 3.Ovarian stimulation outcomes by intention to treat (ITT) and per protocol (PP) analysis.ITT analysisGrowth hormone group (n = 144)Control",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]"
+      },
+      "deficiency_note": "发育结果主要为均值与汇总率，不提供共同胚胎队列的直接两阶段整数边缘。"
+    },
+    {
+      "item_id": 7,
+      "item_name": "linked_and_unlinked_outcomes",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[3]/p[1]",
+      "verbatim_anchor": "Out of 2380 pre-screened patients, 412 were assessed for eligibility, and 288 were equally and randomly allocated to both study",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/p[1]"
+      },
+      "deficiency_note": "失去进入移植资格和退出已按原因报告，不能解释为已知失败但组标签缺失；鲜胚结局按原分组可读。"
+    },
+    {
+      "item_id": 8,
+      "item_name": "capacities_and_group_totals",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]",
+      "verbatim_anchor": "Table 4.Reproductive outcomes in fresh embryo transfer cycles.Fresh embryo transferGrowth hormone group (n = 78)Control group (n = 90) P-valueMean",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]"
+      },
+      "deficiency_note": "鲜胚组总数有直接整数，原文没有失联失败可行分配的分组容量。"
+    },
+    {
+      "item_id": 9,
+      "item_name": "batch_and_clustering",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[3]",
+      "verbatim_anchor": "We recruited women seeking IVF services at Ovo clinic from June 2014 to January 2020. Both treatment and control groups",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[3]"
+      },
+      "deficiency_note": "单中心招募跨时间，未给逐批次终点表；一位患者后续冻胚周期不算独立新受试者。"
+    },
+    {
+      "item_id": 10,
+      "item_name": "source_reconciliation",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[3]/sec[3]/table-wrap[2]",
+      "verbatim_anchor": "Table 5.Reproductive outcomes in first frozen embryo transfer cycles.First frozen embryo transferGH group (n = 76)Control group (n = 69)",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[3]/table-wrap[2]"
+      },
+      "deficiency_note": "保留活产单位冲突与 FET 列头/正文范围未解问题；未自行用百分比改分母，所选鲜胚 clinical-pregnancy 整数保留。"
+    },
+    {
+      "item_id": 11,
+      "item_name": "outcome_by_phenotype_missingness",
+      "status": "partly_reported",
+      "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[2]/sec[3]/p[1]",
+      "verbatim_anchor": "This study implemented a flexible GnRH antagonist protocol. It began with estradiol priming, using 4 mg of oral Estrace starting",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[3]/p[1]"
+      },
+      "deficiency_note": "移植要求形态良好且有分级定义，但没有各结局组中缺测形态/IGF-1 表型的完整计数。"
+    },
+    {
+      "item_id": 12,
+      "item_name": "reproducible_audit_specification",
+      "status": "unreported",
+      "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[2]/sec[4]/p[1]",
+      "verbatim_anchor": "Sample size was calculated assuming a 50% increase in the clinical pregnancy rate, from around 30% to 45%, which signifies",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[4]/p[1]"
+      },
+      "deficiency_note": "原文给 ITT/PP 常规分析，无部分识别可行域和可复验审计入口。"
+    }
+  ],
+  "operator_inputs": {
+    "operator_A_unpaired_margins": {
+      "applicable": false,
+      "reason": "发育阶段仅有患者级均值/率，且鲜胚与后续 FET 队列不同；不具备同一胚胎队列非配对 N/M/B。",
+      "execution_status": "not_applicable",
+      "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]",
+      "verbatim_anchor": "Table 3.Ovarian stimulation outcomes by intention to treat (ITT) and per protocol (PP) analysis.ITT analysisGrowth hormone group (n = 144)Control",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[2]/table-wrap[1]"
+      },
+      "unit": "transfer_cycle",
+      "strata": []
+    },
+    "operator_B_unlinked_failures": {
+      "applicable": false,
+      "reason": "退出、受精失败、未移植等原因有报告，但没有失败结局已知且组标签丢失的事件池。",
+      "execution_status": "not_applicable",
+      "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[3]/p[1]",
+      "verbatim_anchor": "Out of 2380 pre-screened patients, 412 were assessed for eligibility, and 288 were equally and randomly allocated to both study",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/p[1]"
+      },
+      "endpoint": "clinical pregnancy with fetal heartbeat at 6–8 weeks",
+      "H_unlinked_known_failures": null,
+      "groups": []
+    },
+    "operator_C_batch_and_reconciliation": {
+      "applicable": true,
+      "reason": "仅作正文定义与表格范围的内部核对；活产单位及 FET 范围未解，保留双边表述。",
+      "execution_status": "ready",
+      "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]",
+      "verbatim_anchor": "Table 4.Reproductive outcomes in fresh embryo transfer cycles.Fresh embryo transferGrowth hormone group (n = 78)Control group (n = 90) P-valueMean",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]"
+      },
+      "batch_variable": "recruitment period / participant",
+      "batches_and_strata": [],
+      "source_discrepancies": [
+        {
+          "discrepancy_type": "internal_reporting",
+          "metric": "Live-birth denominator definition: Methods versus fresh-cycle table context",
+          "value_a": "Methods: percentage of live births out of the number of embryos transferred",
+          "value_b": "Table 4: Reproductive outcomes in fresh embryo transfer cycles; group characteristics as n (%)",
+          "status": "unresolved_definition_difference",
+          "note": "No integer or denominator is corrected. The admission and D1 endpoint use clinical pregnancy, whose unit and time window are directly defined.",
+          "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[2]/sec[2]/list[1]/list-item[3]/p[1]",
+          "verbatim_anchor": "live birth rate (percentage of live births out of the number of embryos transferred)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[2]/sec[2]/list[1]/list-item[3]/p[1]"
+          },
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/caption[1]",
+            "verbatim_anchor": "Reproductive outcomes in fresh embryo transfer cycles.",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/caption[1]"
+            }
+          },
+          "locations": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[2]/sec[2]/list[1]/list-item[3]/p[1] ; downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/caption[1]"
+        }
+      ],
+      "submode_status": {
+        "source_reconciliation": "internal_reporting_review_performed",
+        "batch_decomposition": "applicable_missing_inputs"
+      },
+      "source_reconciliation_status": "limited_internal_comparison_only",
+      "reconciliation_scope": {
+        "evidence_channel": "body_jats_table_wrap",
+        "scope": "Only the specifically listed JATS table/text/caption comparisons were checked. No external workbook or image transcription was used.",
+        "external_source_workbook_checked": false
+      },
+      "reconciliation_records": [
+        {
+          "metric": "Fresh-transfer clinical-pregnancy table and Methods",
+          "result": "endpoint_window_linked",
+          "comparison": "Clinical pregnancy is defined by fetal heartbeat at the viability scan. The fresh-cycle counts are retained as reported.",
+          "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]",
+          "verbatim_anchor": "34 (44%)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]"
+          },
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[1]",
+            "verbatim_anchor": "This was a phase III, single-center, open-label RCT, conducted at Ovo clinic in Montreal, Canada. The primary objective was to",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[1]"
+            }
+          }
+        },
+        {
+          "metric": "FET header versus Results scope",
+          "result": "unresolved_scope_not_corrected",
+          "comparison": "The Results identify a first-FET subset whereas Table 5 carries different column totals; no denominator is reconstructed from percentages or adjacent rows.",
+          "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[3]/sec[3]/table-wrap[2]/table[1]/thead[1]/tr[1]/th[2]",
+          "verbatim_anchor": "GH group (n = 76)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[3]/table-wrap[2]/table[1]/thead[1]/tr[1]/th[2]"
+          },
+          "comparison_evidence": {
+            "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[3]/sec[3]/p[2]",
+            "verbatim_anchor": "Regarding the first cycle of FETs (n = 57), 36.8% of the GH group had Day 3 embryos transferred compared",
+            "source_evidence": {
+              "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+              "format": "jats_xml",
+              "xpath": "/article[1]/body[1]/sec[3]/sec[3]/p[2]"
+            }
+          }
+        }
+      ],
+      "missing_inputs": [
+        "Same-cohort clarification for FET header totals and reproductive-outcome denominators; period-by-treatment integer endpoints."
+      ]
+    },
+    "operator_D_selection_and_missing_phenotype": {
+      "applicable": true,
+      "reason": "两组同单位、同观察窗的原文整数 n/y 可构造已报告结局基准的合成失败标签掩蔽实验；这不是对该研究真实失联频率的估计。",
+      "execution_status": "ready",
+      "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]",
+      "verbatim_anchor": "Table 4.Reproductive outcomes in fresh embryo transfer cycles.Fresh embryo transferGrowth hormone group (n = 78)Control group (n = 90) P-valueMean",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]"
+      },
+      "unit": "transfer_cycle",
+      "submode": "D1_masking",
+      "D1_arms": [
+        {
+          "unit": "transfer_cycle",
+          "endpoint": "clinical pregnancy with fetal heartbeat at 6–8 weeks",
+          "cohort": "Growth-hormone fresh embryo-transfer cycles",
+          "n_total": 78,
+          "y_success": 34,
+          "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2] ; denominator /article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]",
+          "verbatim_anchor": "34 (44%)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]",
+              "verbatim_anchor": "Growth hormone group (n = 78)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/caption[1]",
+              "verbatim_anchor": "Reproductive outcomes in fresh embryo transfer cycles.",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/caption[1]"
+              }
+            }
+          ],
+          "group_id": "1",
+          "group_label": "Growth hormone",
+          "group_role": "intervention",
+          "group_role_note": "The group role records the reported comparison; it does not establish a causal estimand.",
+          "derived_from_pct": false
+        },
+        {
+          "unit": "transfer_cycle",
+          "endpoint": "clinical pregnancy with fetal heartbeat at 6–8 weeks",
+          "cohort": "Control fresh embryo-transfer cycles",
+          "n_total": 90,
+          "y_success": 45,
+          "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[3] ; denominator /article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[3]",
+          "verbatim_anchor": "45 (50%)",
+          "source_evidence": {
+            "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+            "format": "jats_xml",
+            "xpath": "/article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[3]"
+          },
+          "additional_evidence": [
+            {
+              "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[3]",
+              "verbatim_anchor": "Control group (n = 90)",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[3]"
+              }
+            },
+            {
+              "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/caption[1]",
+              "verbatim_anchor": "Reproductive outcomes in fresh embryo transfer cycles.",
+              "source_evidence": {
+                "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+                "format": "jats_xml",
+                "xpath": "/article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/caption[1]"
+              }
+            }
+          ],
+          "group_id": "0",
+          "group_label": "Control",
+          "group_role": "control",
+          "group_role_note": "The group role records the reported comparison; it does not establish a causal estimand.",
+          "derived_from_pct": false
+        }
+      ],
+      "D2_counts": {
+        "S_pos": null,
+        "F_neg": null,
+        "a_known_pheno_pos_in_S": null,
+        "u_unknown_in_S": null,
+        "known_in_F": null
+      },
+      "primary_claim_direction": "null",
+      "benchmark_claim_direction": "null",
+      "selection_reason": "依据原文 primary clinical-pregnancy endpoint，选择已合格 Table 4 鲜胚移植子队列；该表在正文中先于 FET 表。避免使用存在分母定义冲突的 live-birth 行作为准入见证，不修正 FET 分母。",
+      "D2_status": "not_applied_to_selected_exposure_contrast",
+      "D2_note": "No outcome-by-phenotype missingness table is asserted for the selected treatment/exposure contrast. Unmeasured phenotypes are not equated with negative outcomes.",
+      "meta_analysis_eligibility": {
+        "required_primary_claim_direction": "positive",
+        "eligible_for_positive_claim_collapse": false,
+        "reason": "The primary RCT claim is null. The reported fresh-transfer clinical-pregnancy contrast is not positive."
+      },
+      "complete_benchmark_note": "The reported aggregate endpoint defines the benchmark. Hypothetical masking concerns group labels of known benchmark failures, not an estimate of actual missing outcomes.",
+      "masking_threshold_recheck": {
+        "kappa_id": null,
+        "value_kind": "audit_computation",
+        "status": "not_computed_in_count_extraction",
+        "note": "No observed count is inferred from a masking computation. A strictly positive full-benchmark contrast and known-outcome benchmark are prerequisites."
+      }
+    }
+  },
+  "human_verification_flags": [
+    "Table 5 的列头及 FET 观察子集口径未解，不能用百分比反推替换分母。",
+    "活产定义写胚胎分母而鲜胚表为周期口径，保留冲突；本次采用临床妊娠而不暗中调和。",
+    "这项 RCT 原文为 null 主结论；不得作为正向主张在掩蔽下坍塌的案例。"
+  ],
+  "count_evidence": [
+    {
+      "field": "/metadata/body_table_admission/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]",
+      "pattern": "n\\s*=\\s*(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/metadata/body_table_admission/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[2]",
+      "pattern": "n\\s*=\\s*(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/0/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[2]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/n_total",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/thead[1]/tr[1]/th[3]",
+      "pattern": "n\\s*=\\s*(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    },
+    {
+      "field": "/operator_inputs/operator_D_selection_and_missing_phenotype/D1_arms/1/y_success",
+      "mode": "literal_regex",
+      "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+      "format": "jats_xml",
+      "xpath": "/article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]/table[1]/tbody[1]/tr[5]/td[3]",
+      "pattern": "^(\\d+)",
+      "group": 1,
+      "derived_from_pct": false
+    }
+  ],
+  "missingness_states": {
+    "unknown_linkage": {
+      "count": null,
+      "status": "not_separately_enumerated",
+      "note": "鲜胚 clinical-pregnancy 表按治疗组给数；没有单独报告标签失联事件。",
+      "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]",
+      "verbatim_anchor": "Table 4.Reproductive outcomes in fresh embryo transfer cycles.Fresh embryo transferGrowth hormone group (n = 78)Control group (n = 90) P-valueMean",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/sec[3]/table-wrap[1]"
+      }
+    },
+    "unknown_outcome": {
+      "count": null,
+      "status": "not_separately_enumerated",
+      "note": "退出与未移植原因不等于未知移植结局；本表观测终点的未知状态未单列。",
+      "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[3]/p[1]",
+      "verbatim_anchor": "Out of 2380 pre-screened patients, 412 were assessed for eligibility, and 288 were equally and randomly allocated to both study",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/p[1]"
+      }
+    },
+    "not_transferred": {
+      "count": null,
+      "status": "not_separately_enumerated",
+      "note": "研究明确存在未进入移植的多类原因；避免跨鲜/冻范围相加或统一写为失败。",
+      "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[3]/p[1]",
+      "verbatim_anchor": "Out of 2380 pre-screened patients, 412 were assessed for eligibility, and 288 were equally and randomly allocated to both study",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/p[1]"
+      }
+    },
+    "stage_not_reached": {
+      "count": null,
+      "status": "not_separately_enumerated",
+      "note": "受精失败与差胚胎质量分别记录；本次不由群均值和比例反推阶段失败胚胎数。",
+      "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[3]/p[1]",
+      "verbatim_anchor": "Out of 2380 pre-screened patients, 412 were assessed for eligibility, and 288 were equally and randomly allocated to both study",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[3]/p[1]"
+      }
+    },
+    "phenotype_unmeasured": {
+      "count": null,
+      "status": "not_separately_enumerated",
+      "note": "IGF-1 检测时间有报告，但未给结局组内未知表型整数表。",
+      "source_location": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml :: /article[1]/body[1]/sec[2]/sec[2]/p[5]",
+      "verbatim_anchor": "Data pertaining to the medical history of each participant were collected, including BMI, AMH, antral follicular count (AFC), and early",
+      "source_evidence": {
+        "source_path": "downloads_full/objects/80a9f42a2cafa55b514432eb43ccf9769fd3f1c17e3d3f87d1b6662b0f062a53.xml",
+        "format": "jats_xml",
+        "xpath": "/article[1]/body[1]/sec[2]/sec[2]/p[5]"
+      }
+    }
+  }
+}
