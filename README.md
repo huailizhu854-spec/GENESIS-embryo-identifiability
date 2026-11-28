@@ -8,6 +8,8 @@ Start with the [one-page quick-start](templates/QUICKSTART_FOR_EMBRYO_RESEARCHER
 
 ## Paper and evidence
 
+The public code repository is [GENESIS on GitHub](https://github.com/huailizhu854-spec/GENESIS-embryo-identifiability). The permanent archive for release v1.0.0 is [Zenodo DOI 10.5281/zenodo.24590881](https://doi.org/10.5281/zenodo.24590881).
+
 Read the [manuscript](GENESIS_Manuscript_Round7_Patched.pdf) and [S1 mathematical specification](S1_Text.pdf). The 53 study audit JSONs are under [audits](audits/), and the M1–M7 registry, checklists and numerical provenance are under [Data](Data/). The [adjudication workbench](adjudication/adjudication_workbench.csv) preserves the 33 unresolved comparisons in 24 studies. The [prospective coding forms](human_blind_coding/) contain empty rating and signature fields. No empirical inter-rater coefficient is available.
 
 ## Offline verification
